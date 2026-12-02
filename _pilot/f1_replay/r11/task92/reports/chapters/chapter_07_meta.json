@@ -1,0 +1,32 @@
+{
+  "chapter_id": 7,
+  "chapter_title": "Evidence Gaps and Remediation Plan",
+  "chapter_goals": [
+    "Consolidate the outstanding gaps and the executable retrieval plan so the survey can be completed once sources are reachable",
+    "Close with the overall status of the review"
+  ],
+  "sections_description": "### 1. Gap register\n- 1.1 Missing per-method year/citation/technique/dataset attributions for hand-crafted and depth categories; missing all benchmark scores; unverifiable equivalence to the blocked article's tables.\n### 2. Remediation procedure\n- 2.1 Probe egress first; enforce prohibitions with include_domains allowlists (arxiv.org, openaccess.thecvf.com, ieeexplore.ieee.org, dl.acm.org) rather than exclude_domains lists, which returned zero results.\n- 2.2 Per-category enumerative sweeps; record year, technique, accuracy and split protocol per row; screen each item individually against the mid-2019 cutoff.\n### 3. Overall assessment\n- The report satisfies the requested structure but remains evidence-constrained; completion requires source access.\nExpected output form: gap register table plus numbered remediation steps and closing narrative.",
+  "candidate_evidence": [
+    "747cd0",
+    "0996a6",
+    "a75c6f",
+    "4dd213",
+    "d7c690"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:34",
+  "reranked_evidence": [
+    "0996a6",
+    "747cd0",
+    "4dd213",
+    "a75c6f",
+    "d7c690"
+  ],
+  "cited_urls": [
+    "https://arxiv.org/abs/1406.2199",
+    "https://arxiv.org/abs/1607.02276",
+    "https://arxiv.org/abs/1704.01916",
+    "https://ieeexplore.ieee.org/document/8050533"
+  ]
+}

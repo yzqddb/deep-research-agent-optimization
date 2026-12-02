@@ -1,0 +1,283 @@
+{
+ "runs": "/tmp/m3/r1pre",
+ "tasks": 2,
+ "spans_total": 92,
+ "totals": {
+  "report": 32,
+  "notes_only": 2,
+  "bodies_only": 7,
+  "absent": 51
+ },
+ "per_task": [
+  {
+   "idx": 1,
+   "task_id": "task7",
+   "spans": 32,
+   "notes": 16,
+   "bodies": 137,
+   "layers": {
+    "report": 15,
+    "notes_only": 0,
+    "bodies_only": 2,
+    "absent": 15
+   },
+   "missing": [
+    {
+     "span": "社会总福利最高",
+     "layer": "absent"
+    },
+    {
+     "span": "居民总福利最高",
+     "layer": "absent"
+    },
+    {
+     "span": "政府税收收入最少",
+     "layer": "absent"
+    },
+    {
+     "span": "政府税收收入最多",
+     "layer": "absent"
+    },
+    {
+     "span": "社会总福利损失最大",
+     "layer": "absent"
+    },
+    {
+     "span": "兼顾政府和居民的利益，更为灵活",
+     "layer": "absent"
+    },
+    {
+     "span": "未考虑税收外部性，居民福利受损",
+     "layer": "absent"
+    },
+    {
+     "span": "对土地和建筑物实行差别税率",
+     "layer": "absent"
+    },
+    {
+     "span": "最灵活",
+     "layer": "absent"
+    },
+    {
+     "span": "可以最大化政府和居民的利益",
+     "layer": "absent"
+    },
+    {
+     "span": "土地和建筑物价值需分开评估，现实中可行性最差",
+     "layer": "absent"
+    },
+    {
+     "span": "政府或居民",
+     "layer": "absent"
+    },
+    {
+     "span": "劳动力资本化",
+     "layer": "bodies_only"
+    },
+    {
+     "span": "转变为",
+     "layer": "bodies_only"
+    },
+    {
+     "span": "第一部分：当前模式的困境",
+     "layer": "absent"
+    },
+    {
+     "span": "第二部分：建议的转型机制",
+     "layer": "absent"
+    },
+    {
+     "span": "不同房地产税收制度的优缺点比较（土地公有制下）",
+     "layer": "absent"
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "task_id": "task51",
+   "spans": 60,
+   "notes": 48,
+   "bodies": 460,
+   "layers": {
+    "report": 17,
+    "notes_only": 2,
+    "bodies_only": 5,
+    "absent": 36
+   },
+   "missing": [
+    {
+     "span": "e-Japan strategy",
+     "layer": "notes_only"
+    },
+    {
+     "span": "i-Japan Strategy 2015",
+     "layer": "notes_only"
+    },
+    {
+     "span": "行政计算机化五年总体规划",
+     "layer": "absent"
+    },
+    {
+     "span": "国家计算机化计划",
+     "layer": "absent"
+    },
+    {
+     "span": "国家IT计划",
+     "layer": "absent"
+    },
+    {
+     "span": "IT 2000",
+     "layer": "bodies_only"
+    },
+    {
+     "span": "智慧国2015",
+     "layer": "absent"
+    },
+    {
+     "span": "智慧国家计划",
+     "layer": "absent"
+    },
+    {
+     "span": "eGov 2015",
+     "layer": "bodies_only"
+    },
+    {
+     "span": "IT 2010",
+     "layer": "bodies_only"
+    },
+    {
+     "span": "泰国国家总体规划",
+     "layer": "absent"
+    },
+    {
+     "span": "IT 2020",
+     "layer": "bodies_only"
+    },
+    {
+     "span": "实现数字社会优先政策计划",
+     "layer": "absent"
+    },
+    {
+     "span": "每个公民都能通过数字技术选择满足其需求的服务并实现各种幸福的社会",
+     "layer": "absent"
+    },
+    {
+     "span": "面向公民的公共服务数字化",
+     "layer": "absent"
+    },
+    {
+     "span": "生活方式的数字化",
+     "layer": "absent"
+    },
+    {
+     "span": "产业的数字化",
+     "layer": "absent"
+    },
+    {
+     "span": "数字社会系统与技术",
+     "layer": "absent"
+    },
+    {
+     "span": "数字政府总体规划",
+     "layer": "absent"
+    },
+    {
+     "span": "2021-2025年",
+     "layer": "absent"
+    },
+    {
+     "span": "数字，通往更美好世界的大门",
+     "layer": "absent"
+    },
+    {
+     "span": "实施智能公共服务",
+     "layer": "absent"
+    },
+    {
+     "span": "促进基于数据的政府",
+     "layer": "absent"
+    },
+    {
+     "span": "加强数字化转型基础",
+     "layer": "absent"
+    },
+    {
+     "span": "智慧国家战略",
+     "layer": "absent"
+    },
+    {
+     "span": "2018年11月",
+     "layer": "absent"
+    },
+    {
+     "span": "建设一个智慧国家",
+     "layer": "absent"
+    },
+    {
+     "span": "数字经济与社会发展规划",
+     "layer": "absent"
+    },
+    {
+     "span": "2018年3月",
+     "layer": "absent"
+    },
+    {
+     "span": "向数字泰国转型",
+     "layer": "absent"
+    },
+    {
+     "span": "建设全国范围的大容量数字基础设施",
+     "layer": "absent"
+    },
+    {
+     "span": "利用数字技术提振经济",
+     "layer": "absent"
+    },
+    {
+     "span": "通过数字技术创造优质公平的社会",
+     "layer": "absent"
+    },
+    {
+     "span": "转变为数字化政府",
+     "layer": "absent"
+    },
+    {
+     "span": "为数字时代培养劳动⼒",
+     "layer": "absent"
+    },
+    {
+     "span": "非常高",
+     "layer": "absent"
+    },
+    {
+     "span": "灰色数字鸿沟",
+     "layer": "absent"
+    },
+    {
+     "span": "智慧国家",
+     "layer": "absent"
+    },
+    {
+     "span": "Seniors Go Digital",
+     "layer": "bodies_only"
+    },
+    {
+     "span": "数字社区中心",
+     "layer": "absent"
+    },
+    {
+     "span": "物质接入",
+     "layer": "absent"
+    },
+    {
+     "span": "各国数字化发展历程回顾",
+     "layer": "absent"
+    },
+    {
+     "span": "当前数字化战略对比",
+     "layer": "absent"
+    }
+   ]
+  }
+ ]
+}

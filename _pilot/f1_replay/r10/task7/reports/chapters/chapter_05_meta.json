@@ -1,0 +1,30 @@
+{
+  "chapter_id": 5,
+  "chapter_title": "增量模式重构：普通商品房利润税与改善型住房土地出让金",
+  "chapter_goals": [
+    "说明对新增普通商品房征收利润税的设计",
+    "给出改善型住房定义（容积率低于1.0或建筑面积超过144平方米）及土地出让金征收重点转移"
+  ],
+  "sections_description": "1. 新增普通商品房利润税\n- 征税对象为新增普通商品房开发环节利润\n- 设计意图：抑制'拿地—抬价'循环，压缩超额利润\n2. 土地出让金征收重点转向改善型住房\n- 改善型住房定义：容积率低于1.0或建筑面积超过144平方米\n- 该阈值属题设定义而非普遍法定定义\n- 普通住房基本需求不再依赖高额出让金满足\n3. 增量模式的运行逻辑与风险\n- 财政收入来源由普适出让金转为面向高端需求的定向出让金\n- 需防范规避设计与税基过窄问题",
+  "candidate_evidence": [
+    "3bf678",
+    "a6fce1",
+    "21d439",
+    "668ba6"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:00:27",
+  "reranked_evidence": [
+    "a6fce1",
+    "668ba6",
+    "21d439",
+    "3bf678"
+  ],
+  "cited_urls": [
+    "https://www.sohu.com/a/692307880_828724",
+    "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+    "http://ier.ruc.edu.cn/docs/2026-08/9d170a00d91642deb8864b383f9bbaf1.pdf",
+    "https://www.shui5.cn/article/87/141326.html"
+  ]
+}

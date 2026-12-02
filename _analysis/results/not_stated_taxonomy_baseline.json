@@ -1,0 +1,44 @@
+{
+ "probe": "_analysis/not_stated_probe.py",
+ "corpus": "$BT/report_baseline/ms_deepresearch_v2_baseline (132 reports)",
+ "universe": {
+  "all_rows": 3880,
+  "report_cell_rows": 1687,
+  "report_cell_zeros_bucket_not_stated": 415,
+  "reason_buckets_all_rows": {
+   "not_stated": 1220,
+   "format": 1016,
+   "other": 970,
+   "citation": 344,
+   "has_related_no_assertion": 308,
+   "value_wrong": 21,
+   "mention_only": 1
+  }
+ },
+ "sample_n": 20,
+ "method": "human read of the printed criterion + judge reason + every occurrence of the quoted span (with line shape) for a deterministic every-k-th sample of the 415 report-cell not_stated criteria; no lexical detector was added",
+ "taxonomy": [
+  {"key": "entity_absent", "n": 7, "pct": 35.0,
+   "meaning": "the named entity, study or citation is not in the report at all (span not found, or found only as an unrelated string)",
+   "idx": [40, 47, 54, 70, 70, 98, 121]},
+  {"key": "attribute_missing", "n": 6, "pct": 30.0,
+   "meaning": "the entity/section IS present but the criterion's specific attribute, link or conclusion is not asserted",
+   "idx": [1, 2, 24, 48, 72, 102]},
+  {"key": "enumeration_partial", "n": 3, "pct": 15.0,
+   "meaning": "a required set is partly completed (some members present, one or more missing)",
+   "idx": [12, 92, 123]},
+  {"key": "value_not_computed", "n": 2, "pct": 10.0,
+   "meaning": "the required number was not produced at all; the report sometimes says the contrasts were not computed",
+   "idx": [94, 94]},
+  {"key": "naming_or_precision", "n": 2, "pct": 10.0,
+   "meaning": "the report states a close variant (different policy acronym/year, or a hedged judgement where the rubric wants a cell value)",
+   "idx": [22, 64]}
+ ],
+ "readings": [
+  "Only 10% of the sampled losses are naming/precision mismatches; the rest are content that is genuinely not in the text.",
+  "35% are entities/citations that never reached the report -- a coverage/handoff loss, not a writing-style loss.",
+  "30% are entities present with the required attribute/conclusion unstated: this is the part a writing-side rule can address (assert the criterion's proposition, its links and its attribution).",
+  "10% are values the pipeline declined to compute -- the same family as the refusal tax measured earlier.",
+  "This refines, and does not contradict, the ledger claim that 80% of zero-scored criteria sit in the 'report' cell: the quoted span is often present, while the criterion's proposition is not."
+ ]
+}

@@ -1,0 +1,115 @@
+--- ms-agent-r10/projects/deep_research/v2/tools/report_tool.py	2026-11-26 00:34:53.000000000 +0800
++++ ms-agent-r11/projects/deep_research/v2/tools/report_tool.py	2026-12-01 22:52:41.511830700 +0800
+@@ -389,7 +389,9 @@
+                              max_facts: int = 400,
+                              per_note_max_claims: int = 40,
+                              max_chars: int = 300,
+-                             char_budget: int = 30000) -> str:
++                             char_budget: int = 30000,
++                             start: int = 0,
++                             count: int = 0) -> str:
+     """Build the assertion-worklist text for an evidence-notes directory.
+ 
+     Module-level and free of any model call, so offline pre-flight scripts can
+@@ -402,6 +404,7 @@
+         return empty
+     names = sorted(n for n in os.listdir(notes_dir) if n.endswith('.md'))
+     lines: List[str] = []
++    items: List[str] = []
+     used = 0
+     omitted = 0
+     size = 0
+@@ -432,9 +435,38 @@
+             used += 1
+             entry = '%d. [%s] %s' % (used, name, claim)
+             lines.append(entry)
++            items.append(entry)
+             size += len(entry)
+     if not used:
+         return empty
++    if count and count > 0:
++        total = len(items)
++        lo = max(0, start)
++        hi = min(total, lo + count)
++        batch = items[lo:hi]
++        if not batch:
++            return ('ASSERTION WORKLIST: no items in range %d-%d '
++                    '(the list holds %d items).' % (lo + 1, hi, total))
++        head = (
++            'ASSERTION WORKLIST - batch %d-%d of %d (facts you already hold).\n'
++            'Process ONLY this batch before requesting the next one: your live '
++            'constraint set is these %d items.\n'
++            'Requirement: each numbered item must appear in the report as an '
++            'explicit declarative sentence\n(subject + value/date/name/'
++            'mechanism/direction) inside the chapter that owns it.\n'
++            'A heading, a table cell, a bullet or a bare mention of the entity '
++            'is NOT an assertion.\n'
++            'For every item below append exactly one line to the file '
++            'assertion_ledger.md:\n  "<n>. STATED <chapter_id> :: <the '
++            'sentence you wrote>"\nor\n  "<n>. OMITTED <one-line reason>".\n'
++            'Write the sentences first, then the ledger lines. When this batch '
++            'is done, call get_assertion_worklist again with start=%d%s.\n'
++            % (lo + 1, hi, total, len(batch), hi,
++               '' if hi >= total else ' and count=%d' % count))
++        tail = ('\n\n(batch %d-%d of %d%s.)'
++                % (lo + 1, hi, total,
++                   ', %d more omitted at build time' % omitted if omitted else ''))
++        return head + '\n'.join(batch) + tail
+     header = (
+         'ASSERTION WORKLIST - every item below is a fact you already hold.\n'
+         'Requirement: each numbered item must appear in the report as an '
+@@ -1046,9 +1078,11 @@
+                     ('Return a numbered list of the claim-level facts already '
+                      'held in the evidence notes. Every listed item must appear '
+                      'in the report as an explicit declarative sentence, not as '
+-                     'a heading, table cell, bullet or bare mention. Call this '
+-                     'before assembling the draft and walk the list chapter by '
+-                     'chapter. Deterministic: no model call, no new facts.'),
++                     'a heading, table cell, bullet or bare mention. Call it '
++                     'with count=6 and start=0, assert those items, append their '
++                     'lines to assertion_ledger.md, then call it again with the '
++                     'start value in the footer until the list is exhausted. '
++                     'Deterministic: no model call, no new facts.'),
+                     parameters={
+                         'type': 'object',
+                         'properties': {
+@@ -1058,6 +1092,18 @@
+                                 'Maximum number of facts to list (claim-level sentences taken from note prose as well as KEY FACTS bullets).',
+                                 'default': 400,
+                             },
++                            'start': {
++                                'type': 'integer',
++                                'description':
++                                'Zero-based index of the first item of the batch to return. Use 0 for the first batch, then the value the footer tells you.',
++                                'default': 0,
++                            },
++                            'count': {
++                                'type': 'integer',
++                                'description':
++                                'Batch size. Set 6 to work the list in small batches instead of reading the whole list at once (0 = return the whole list).',
++                                'default': 0,
++                            },
+                         },
+                         'required': [],
+                         'additionalProperties': False,
+@@ -1067,7 +1113,9 @@
+         }
+         return tools
+ 
+-    async def get_assertion_worklist(self, max_facts: int = 400) -> str:
++    async def get_assertion_worklist(self, max_facts: int = 400,
++                                     start: int = 0,
++                                     count: int = 0) -> str:
+         """Return a note-seeded, numbered list of facts that must be asserted.
+ 
+         Deterministic (no model call): reads the writer's own evidence notes
+@@ -1080,7 +1128,8 @@
+         coverage offline.
+         """
+         return build_assertion_worklist(
+-            self._paths()['evidence_notes_dir'], max_facts=max_facts)
++            self._paths()['evidence_notes_dir'], max_facts=max_facts,
++            start=start, count=count)
+ 
+     async def call_tool(self, server_name: str, *, tool_name: str,
+                         tool_args: dict) -> str:

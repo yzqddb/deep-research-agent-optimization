@@ -1,0 +1,56 @@
+{
+  "chapter_id": 2,
+  "chapter_title": "Image Acquisition Enhancement: Event Positioning, TOF/Timing, Randoms and Scatter",
+  "chapter_goals": [
+    "Explain how AI improves the rawest signals: detector event positioning, DOI, inter-crystal scatter, coincidence sorting/randoms, TOF timing and TOF synthesis, and scatter estimation.",
+    "State objective, techniques and quantified effects for each."
+  ],
+  "sections_description": "1. Event positioning and crystal identification\n   - CNN/DNN vs Anger-logic centroiding; crystal ID, sub-crystal localisation, DOI; Monte-Carlo-simulation caveat.\n2. Coincidence sorting and randoms\n   - Supervised 4-2x4-1 ANN sorter: randoms fraction 69% to 53% at matched 94% efficiency; CRC 0.72 to 0.79; spill-over ratio 65% to 60%.\n3. TOF timing and TOF information generation\n   - Berg & Cherry CNN waveform timing ~20% CTR gain; Onishi 2022 ~10%; Loignon-Houle BGO 115 ps FWHM vs LED; DL-ToF, Deep-TOF-PET CycleGAN, DeepTOFSino ResNet with SNR/noise/contrast/SUV-bias figures.\n4. Scatter estimation and correction\n   - DKFZ DSE U-Net ~40x faster than SSS (5.3 s vs 3.5 min per bed), 7.1% scatter / 3.6% reconstruction NMAE; Laurent 2023 DLSE modelling all scatter.\n5. Attenuation/scatter correction context and limitations\n   - McMillan & Bradshaw AI-based AC and scatter corrections review.\n   Expected output: per-method objective/technique/effect narrative plus a summary table.",
+  "candidate_evidence": [
+    "46b515",
+    "fd6098",
+    "4eb5bb",
+    "6e1218",
+    "a720a9",
+    "f7b004",
+    "6f70cf",
+    "a736e1",
+    "fdda1f",
+    "f7c901",
+    "d1d70c",
+    "b12dca"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:49",
+  "reranked_evidence": [
+    "6f70cf",
+    "a736e1",
+    "fdda1f",
+    "46b515",
+    "b12dca",
+    "fd6098",
+    "4eb5bb",
+    "a720a9",
+    "6e1218",
+    "f7b004",
+    "d1d70c"
+  ],
+  "cited_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10691821/",
+    "https://doi.org/10.1109/JPROC.2019.2936809",
+    "https://researchconnect.suny.edu/en/publications/convolutional-neural-network-for-crystal-identification-and-gamma",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11025679",
+    "https://arxiv.org/abs/2403.18240",
+    "https://iopscience.iop.org/article/10.1088/1361-6560/ad682e",
+    "https://paperhost.org/proceedings/embs/EMBC21/files/1014.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11739447",
+    "https://digital.csic.es/bitstream/10261/412617/1/XarNeu_FinalVersion.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9582376",
+    "https://www.sciencedirect.com/science/article/pii/S105381192100811X",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399038",
+    "https://www.dkfz.de/fileadmin/user_upload/Abteilungen/E025/Conf2018/MIC_Berker.pdf",
+    "https://pubmed.ncbi.nlm.nih.gov/36240745",
+    "https://arxiv.org/abs/2108.12412"
+  ]
+}

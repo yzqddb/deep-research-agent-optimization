@@ -1,0 +1,54 @@
+{
+  "chapter_id": 6,
+  "chapter_title": "总结：核心方法论为何难以普及",
+  "chapter_goals": [
+    "综合前述证据回答用户第四问",
+    "给出谨慎的证据结论：未形成统一行业标准而非从业者普遍拒绝"
+  ],
+  "sections_description": "### 1. 三重叠加的解释\n- 跨领域概念与词汇未统一\n- 设计活动的迭代性与语境依赖性\n- 知识表达形式各自只覆盖局部层面\n**产出形式**：论证段落\n\n### 2. 模式路线的特定困难\n- 半形式知识语言不等于端到端流程\n- 缺乏量化采纳证据与有效性研究\n- 平行系统竞争与整合缺失\n**产出形式**：总结段落 + 展望（截至 2021 年中的状态）",
+  "candidate_evidence": [
+    "dad6eb",
+    "e20d3d",
+    "0dd308",
+    "0aa265",
+    "b7f693",
+    "61a37d",
+    "db022f",
+    "cfd64c",
+    "47f1c0",
+    "89df6c"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:39",
+  "reranked_evidence": [
+    "dad6eb",
+    "e20d3d",
+    "0dd308",
+    "0aa265",
+    "b7f693",
+    "61a37d",
+    "db022f",
+    "cfd64c",
+    "47f1c0",
+    "89df6c",
+    "4ac114",
+    "374ab4",
+    "ecf116",
+    "4b9234",
+    "520794",
+    "1b073f"
+  ],
+  "cited_urls": [
+    "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+    "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey",
+    "https://dl.digra.org/index.php/dl/article/download/606/606",
+    "https://www.sbgames.org/sbgames2013/proceedings/artedesign/33-dt-paper.pdf",
+    "http://www.fdg2013.org/program/workshops/papers/DPG2013/b3-dormans.pdf",
+    "https://tt.utu.fi/ar/wp-content/uploads/2016/09/Comparative-Analysis-on-Game-Design-Pattern-Collections-final_typokorjaus.pdf",
+    "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf",
+    "https://gameactive.org/dist/ACGD.pdf",
+    "https://mitpress.mit.edu/9780262240451/rules-of-play",
+    "https://dl.digra.org/index.php/dl/article/download/1935/1934"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "chapter_id": 4,
+  "chapter_title": "'存量模式'：房产税设计与租赁税收减免",
+  "chapter_goals": [
+    "阐述存量模式：对第二套普通商品房及改善型住房征收房产税",
+    "说明对租赁性房产提供税收减免的目标与真实政策依据",
+    "区分建议设计与现行政策"
+  ],
+  "sections_description": "### 4.1 存量房产税的征收范围\n- 对第二套普通商品房及改善型住房征收房产税；首套及基本居住需求免税的设计逻辑。\n- 渐进过渡路径（赵燕菁方案九条相关内容）。\n### 4.2 租赁性房产的税收减免\n- 现实依据：财政部、税务总局、住建部公告2021年第24号（增值税减按1.5%、房产税减按4%），2021-07-15起执行。\n- 目标：扩大合规长租供给；风险：虚假租赁与优惠套利。\n### 4.3 现状对照\n- 上海、重庆2011年起窄范围个人住房房产税试点；对个人自住住房目前不普遍征收房产税。",
+  "candidate_evidence": [
+    "3bf678",
+    "8014be",
+    "a6fce1",
+    "02b0b2",
+    "87eeeb",
+    "21d439",
+    "a71c5e"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:59:35",
+  "reranked_evidence": [
+    "a6fce1",
+    "da4982",
+    "21d439",
+    "87eeeb",
+    "a71c5e",
+    "3bf678",
+    "02b0b2"
+  ],
+  "cited_urls": [
+    "https://www.sohu.com/a/692307880_828724",
+    "https://www.guancha.cn/zhaoyanjing/2022_12_09_670449.shtml",
+    "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+    "http://www.crfoundation.org/filesCser/201202.pdf",
+    "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+    "http://www.news.cn/politics/2021-10/23/c_1127988515.htm",
+    "https://www.shui5.cn/article/87/141326.html",
+    "https://m.21jingji.com/article/20260727/herald/f343668eb0ea77126e5dd91cffb6e432.html",
+    "https://news.qq.com/rain/a/20261118A0AXKJ00",
+    "https://www.lincolninst.edu/publications/articles/chinas-property-tax-reform"
+  ]
+}

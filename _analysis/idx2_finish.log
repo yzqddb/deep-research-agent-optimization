@@ -1,0 +1,83 @@
+[18:32:19] waiting for the idx-2 recheck judge to exit
+[18:35:16] no run_evaluation.py running any more
+  recheck rows=1 errors=[]
+[18:35:17] recheck looks clean
+[18:35:17] merging arm result + recheck -> result_ms_deepresearch_v2_r1_full.jsonl
+  result_ms_deepresearch_v2_r1.jsonl                         rows=15   errors=1
+  result_subset_idx2_cs2.jsonl                               rows=1    errors=0
+  -> <HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_r1_full.jsonl
+     unique idx=15  overridden=[]
+     dropped error rows=[2]
+[18:35:17] === R1-pre verdict over the complete matched set (15 idx) ===
+
+== pooled over paired criteria ==
+info_recall   base   318/689   = 0.4615   cand   352/689   = 0.5109   delta +0.0493
+analysis      base    83/230   = 0.3609   cand    60/230   = 0.2609   delta -0.1000
+presentation  base    75/90    = 0.8333   cand    77/90    = 0.8556   delta +0.0222
+ALL           base   476/1009  = 0.4718   cand   489/1009  = 0.4846   delta +0.0129
+
+== transitions (base -> cand) ==
+info_recall   n=689   1->1: 272  1->0: 46  0->1: 79  0->0: 287  -1->1: 1  -1->-1: 4
+analysis      n=230   1->1: 42  1->0: 39  1->-1: 2  0->1: 17  0->0: 121  0->-1: 5  -1->1: 1  -1->0: 3
+presentation  n=90    1->1: 67  1->0: 8  0->1: 10  0->0: 3  -1->0: 2
+ALL           n=1009  1->1: 381  1->0: 93  1->-1: 2  0->1: 106  0->0: 411  0->-1: 5  -1->1: 2  -1->0: 5  -1->-1: 4
+
+== newly hit (0/-1 -> 1): 108 ==
+  idx1 info_recall: 明确指出转型的核心是从‘土地财政’转向‘税收财政’。
+  idx1 info_recall: 明确将‘先租后售’住房定义为一种先租赁，然后根据合同出售给承租人的模式。
+  idx1 info_recall: 明确提及东莞市政府为华为员工设计的‘先租后售’案例作为例子。
+  idx1 info_recall: 明确提及有产者和无产者之间日益扩大的财富差距是社会阶层固化的一个关键因素。
+  idx1 info_recall: 明确指出‘土地财政’模式源于1994年的分税制改革，该改革将土地收入划归地方政府。
+  idx1 info_recall: 明确指出对于流动人口大的城市，政策应是建立租赁性保障住房。
+  idx1 info_recall: 明确提及大量资本涌入房地产市场对实体经济的投资产生了‘挤出效应’，导致中国实体经济发展中严重的结构性失衡。
+  idx1 analysis: 解释对第二套住房征收房产税的双重目的：既能产生稳定的收入流（‘税收财政’），又能抑制投机性囤积房产，鼓励其进入租赁市场。
+  idx1 analysis: 对于‘对土地和建筑物统一征税’行，明确指出‘主要受益者’是‘政府’。
+  idx1 analysis: 对于‘差别税率’行，明确指出‘主要受益者’是‘政府或居民’。
+  idx2 info_recall: Correctly summarize 'Single Women Allowance' program as aiming to provide monthly cash ass
+  idx2 info_recall: Correctly specify 'National Old Age Pension Scheme' program type as 'Pension'.
+
+== newly missed (1 -> 0/-1): 95 ==
+  idx1 analysis: 对于‘对建筑物征税’行，明确指出‘主要受益者’是‘政府’。
+  idx1 analysis: 分析房地产市场的高回报如何产生‘挤出效应’，将资本从实体（工业）经济中转移出去，并阻碍创新。
+  idx2 info_recall: Correctly summarize 'Janani Suraksha Yojana' program as aiming to encourage institutional 
+  idx2 info_recall: Correctly list India's program: 'Janani Suraksha Yojana'.
+  idx2 info_recall: Correctly specify 'Janani Suraksha Yojana' program type as 'Cash incentive'.
+  idx2 analysis: Correctly explain the phenomenon of the poor choosing not to participate due to the 'stigm
+  idx2 analysis: Correctly explain the phenomenon of requiring social connections to participate in India's
+  idx2 analysis: Correctly categorize the phenomenon of the poor having to pay bribes or lose a day's wage 
+  idx3 info_recall: 明确指出韩国自2002年起开始推动电子政务。
+  idx3 info_recall: 明确指出日本从2013年开始，其数字化战略重点转向数字数据的利用。
+  idx3 info_recall: 在对比表格中，正确列出新加坡当前战略的全部三个主要支柱：“数字经济”、“数字政府”、“数字社会”。
+  idx3 info_recall: 在对比表格中，正确列出泰国当前战略的五个主要支柱，如“建设全国范围的大容量数字基础设施”、“利用数字技术提振经济”、“通过数字技术创造优质公平的社会”、“转变为数字化政府”、“为数
+[18:35:18] === per-task paired view (more reliable than pooled item counts) ===
+arms: baseline(132), r1pre_full(15)
+shared tasks: 15 -> [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16]
+
+arm                               ALL      n   info_recall      analysis  presentation
+--------------------------------------------------------------------------------------
+baseline                       0.4718   1009        0.4615        0.3609        0.8333
+r1pre_full                     0.4846   1009        0.5109        0.2609        0.8556
+
+== paired per-task totals vs baseline ==
+arm                              ref     arm    delta      W/L/T  p(two-sided)
+r1pre_full                    0.4833  0.5007  +0.0174      9/5/1  0.4240
+[18:35:18] === which tasks moved the analysis delta ===
+dim=analysis  ref=result_ms_deepresearch_v2_baseline.jsonl  arm=result_ms_deepresearch_v2_r1_full.jsonl
+shared idx: 15   scored: 15   unjudged (excluded): []
+paired criteria: 230   baseline ones=83   arm ones=60   delta=-23  (-0.1000 of all)
+gained 0/-1 -> 1: 18    lost 1 -> 0/-1: 41    held 1: 42    held 0: 129
+
+per-task net (arm - baseline), sorted by |net|:
+   idx    n  gain  loss   net
+     9   41     3    21   -18
+    14   14     0     5    -5
+     6   13     0     3    -3
+    15   15     4     1    +3
+     2   17     1     3    -2
+     5   20     0     2    -2
+  top-1 tasks carry 46% of gross movement (9)
+  top-3 tasks carry 67% of gross movement (9,14,15)
+  top-5 tasks carry 79% of gross movement (9,14,15,6,5)
+
+reconciliation: delta = gained - lost = 18 - 41 = -23
+[18:35:19] done

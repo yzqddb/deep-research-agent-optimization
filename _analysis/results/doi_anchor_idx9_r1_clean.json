@@ -1,0 +1,841 @@
+{
+ "idx": 9,
+ "window": 400,
+ "arms": [
+  {
+   "work": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r1/ms_deepresearch_v2_r1/task4+",
+   "corpus": {
+    "report": 1,
+    "notes": 15,
+    "bodies": 365
+   },
+   "corpus_dois": 413,
+   "claims": {
+    "36.16": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 4,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 4,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "47.53": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 4,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 4,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "18.02": {
+     "report": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 41,
+      "hits_with_doi": 10,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1016/j.frl.2018.02.001"
+      ]
+     },
+     "verdict": {
+      "total_hits": 43,
+      "hits_with_doi": 10,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "48.98": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 7,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 7,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "14": {
+     "report": {
+      "hits": 40,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 31,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 4715,
+      "hits_with_doi": 259,
+      "example_doi": [
+       "10.1016/j.heliyon.2019.e01904",
+       "10.1016/j.eneco.2020.104762",
+       "10.1016/j.iref.2022.08.009"
+      ]
+     },
+     "verdict": {
+      "total_hits": 4786,
+      "hits_with_doi": 259,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "30": {
+     "report": {
+      "hits": 24,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 25,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 3821,
+      "hits_with_doi": 145,
+      "example_doi": [
+       "10.1016/j.heliyon.2019.e01904",
+       "10.1016/j.reseneeco.2019.02.001",
+       "10.1016/j.iref.2022.08.009"
+      ]
+     },
+     "verdict": {
+      "total_hits": 3870,
+      "hits_with_doi": 145,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "500": {
+     "report": {
+      "hits": 12,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 13,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 3173,
+      "hits_with_doi": 36,
+      "example_doi": [
+       "10.1371/journal.pone.0232508",
+       "10.1002/fut.21919",
+       "10.1016/j"
+      ]
+     },
+     "verdict": {
+      "total_hits": 3198,
+      "hits_with_doi": 36,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "2016": {
+     "report": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 476,
+      "hits_with_doi": 100,
+      "example_doi": [
+       "10.1177/2394901519870888",
+       "10.1016/j.reseneeco.2019.02.001",
+       "10.1016/j.econmod.2015.08.035"
+      ]
+     },
+     "verdict": {
+      "total_hits": 478,
+      "hits_with_doi": 100,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "2009": {
+     "report": {
+      "hits": 7,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 6,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 248,
+      "hits_with_doi": 32,
+      "example_doi": [
+       "10.1002/fut.21582",
+       "10.1016/j.qref.2004.02.003",
+       "10.1016/j.irfa.2014.03.007"
+      ]
+     },
+     "verdict": {
+      "total_hits": 261,
+      "hits_with_doi": 32,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "19": {
+     "report": {
+      "hits": 47,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 58,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 7236,
+      "hits_with_doi": 437,
+      "example_doi": [
+       "10.1177/2394901519870888",
+       "10.1371/journal.pone.0232508",
+       "10.1016/j.heliyon.2019.e01904"
+      ]
+     },
+     "verdict": {
+      "total_hits": 7341,
+      "hits_with_doi": 437,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "0.5": {
+     "report": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 666,
+      "hits_with_doi": 18,
+      "example_doi": [
+       "10.5547/01956574.40.SI2.fjaw",
+       "10.5755/j01.ee.30.5.21611",
+       "10.5604/01.3001.0014.5726"
+      ]
+     },
+     "verdict": {
+      "total_hits": 668,
+      "hits_with_doi": 18,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "19.03": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 46,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 46,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "14.50": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 10,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 10,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "325.15": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 19,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 19,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "1.0": {
+     "report": {
+      "hits": 7,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 3,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 773,
+      "hits_with_doi": 78,
+      "example_doi": [
+       "10.1016/j.jimonfin.2005.11.010",
+       "10.1111/j.1540-6288.2010.00244",
+       "10.1016/j.eneco.2011.01.009"
+      ]
+     },
+     "verdict": {
+      "total_hits": 783,
+      "hits_with_doi": 78,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "5.42": {
+     "report": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 59,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 61,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "0.2": {
+     "report": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 894,
+      "hits_with_doi": 29,
+      "example_doi": [
+       "10.1086/261140",
+       "10.2469/faj.v62.n2.4085",
+       "10.1016/j.rfe.2013.03.001"
+      ]
+     },
+     "verdict": {
+      "total_hits": 896,
+      "hits_with_doi": 29,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "17.36": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 45,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.025"
+      ]
+     },
+     "verdict": {
+      "total_hits": 45,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "5.13": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 87,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 87,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "8.88": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 8,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 8,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "1.13": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 18,
+      "hits_with_doi": 6,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 18,
+      "hits_with_doi": 6,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "2.44": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 33,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 33,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "7.48": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 56,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 56,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "9.14": {
+     "report": {
+      "hits": 2,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 2,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 31,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 35,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "82.69": {
+     "report": {
+      "hits": 9,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 6,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 39,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 54,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "2.59": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 13,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 13,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "11.39": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 5,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t001",
+       "10.1371/journal.pone.0251752.t001|0.004|1.92|-17.64|24.86|2.36|31.21|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 5,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "0.44": {
+     "report": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 26,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t002",
+       "10.1371/journal.pone.0251752.t002|0.02|-0.01|0.13|0.37|0.26|1.00|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 28,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "0.02": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 359,
+      "hits_with_doi": 6,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t002",
+       "10.1371/journal.pone.0251752.t002|0.02|-0.01|0.13|0.37|0.26|1.00|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 359,
+      "hits_with_doi": 6,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "0.68": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 24,
+      "hits_with_doi": 6,
+      "example_doi": [
+       "10.1371/journal.pone.0251752",
+       "10.1371/journal.pone.0251752.t002",
+       "10.1371/journal.pone.0251752.t002|0.02|-0.01|0.13|0.37|0.26|1.00|"
+      ]
+     },
+     "verdict": {
+      "total_hits": 24,
+      "hits_with_doi": 6,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "2020.2": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "verdict": {
+      "total_hits": 0,
+      "hits_with_doi": 0,
+      "label": "absent from corpus"
+     }
+    },
+    "2020.8": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "verdict": {
+      "total_hits": 1,
+      "hits_with_doi": 0,
+      "label": "present without DOI"
+     }
+    }
+   }
+  }
+ ]
+}

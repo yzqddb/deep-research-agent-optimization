@@ -1,0 +1,58 @@
+{
+  "chapter_id": 8,
+  "chapter_title": "Dosimetry, Radiomics and Radiogenomics, with Deployment Status",
+  "chapter_goals": [
+    "Summarise DL internal dosimetry including voxel dosimetry and pre-therapeutic dose prediction.",
+    "Summarise radiomics and radiogenomics pipelines supporting diagnosis and prognosis.",
+    "Note regulatory and deployment status of PET AI products."
+  ],
+  "sections_description": "1. Voxel dosimetry acceleration\n   - Deep-dose CNN 2.54% +/- 2.09% voxel error vs direct Monte Carlo, 235.2 h reduced to 3.6 min, beating VSV 9.97% and OLINDA/EXM 34.22% organ error; DblurDoseNet unified 90Y framework NMAE 8.6% in lesions vs 24.0% for Monte Carlo on SPECT, ~20 s runtime.\n2. Pre-therapeutic personalised dose prediction\n   - 68Ga-PSMA PET to 177Lu-PSMA I&T kidney MAPE 15.8% vs 29.6% population-based (n=23, 43 cycles); 68Ga-DOTATATE to 177Lu-DOTATATE PRRT random-forest tumour-dose R2=0.64, MAE 0.73 Gy/GBq; residual CNN voxel dosimetry 5.5% tumour error in ~2 s on GPU.\n3. Radiomics pipelines\n   - Feature classes and the Front Oncol 2023 review of 39 PET/CT NSCLC radiomics studies with per-study metrics.\n4. Radiogenomics\n   - Shiri 2020 FDG-PET/CT radiomics with SGD machine learning: EGFR AUC 0.82 and KRAS AUC 0.83 in 150 NSCLC patients, exceeding SUVpeak 0.69 and MTV 0.55.\n5. Deployment and regulation\n   - FDA AI/ML device counts (694 total; 1 nuclear medicine PET post-processing) and named cleared PET products; physics-AI versus clinical-AI framing.\n   Expected output: dosimetry performance table, radiomics/radiogenomics table, and a deployment-status section.",
+  "candidate_evidence": [
+    "246e1e",
+    "8faf26",
+    "1e5c7a",
+    "5ee71f",
+    "6e4c3a",
+    "6b2d64",
+    "0b282c",
+    "505157",
+    "b37001",
+    "c13bf3",
+    "6618dd"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:00:49",
+  "reranked_evidence": [
+    "246e1e",
+    "8faf26",
+    "1e5c7a",
+    "5ee71f",
+    "6e4c3a",
+    "6b2d64",
+    "0b282c",
+    "505157",
+    "b37001",
+    "343ad1",
+    "25eae6",
+    "73debb",
+    "52c8e9",
+    "571c0e"
+  ],
+  "cited_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6635490",
+    "https://link.springer.com/article/10.1186/s40658-023-00598-9",
+    "https://doi.org/10.1007/s00259-022-05883-w",
+    "https://pubmed.ncbi.nlm.nih.gov/37171633",
+    "https://link.springer.com/article/10.1007/s00259-022-05891-w",
+    "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2023.1133164/full",
+    "https://doi.org/10.1007/s11307-020-01487-8",
+    "https://www.nature.com/articles/s41598-019-46620-y",
+    "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902118",
+    "https://www.autopet.org/autopeti.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955503",
+    "https://link.springer.com/article/10.1186/s13014-023-02388-0",
+    "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2023.1119008/full"
+  ]
+}

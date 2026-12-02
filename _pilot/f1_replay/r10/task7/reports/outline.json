@@ -1,0 +1,230 @@
+{
+  "title": "中国地方\"土地财政\"模式的困境与\"增量—存量\"协同转型方案研究（截至2021年）",
+  "created_at": "2026-12-01T22:58:07",
+  "updated_at": "2026-12-01T23:02:09",
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "title": "土地财政的定义与历史渊源",
+      "goals": [
+        "界定'土地财政'并非单一税种而是地方政府以出让国有土地使用权收入为核心、以土地抵押融资及相关开发税费为支撑的财政模式",
+        "梳理1994年分税制改革、1998年住房市场化改革与招拍挂制度三条历史主线"
+      ],
+      "sections_description": "1. 概念界定\n- '土地财政'不是单独税种，而是依靠出让国有土地使用权取得收入并以土地抵押融资及相关开发税费为支撑的发展模式\n- 土地出让收益归地方所形成的激励结构\n2. 历史渊源\n- 1994年分税制改革后地方财权与事权重配、土地出让收益归地方\n- 1998年住房福利分配制度终结与住房市场化改革启动\n- 经营性用地招拍挂出让制度对土地融资能力的强化\n3. 与既有财政体制的关系\n- 土地出让收入属于政府性基金预算，不等于一般公共预算或税收收入\n- 与房地产相关税种（交易环节权重高）的结构特征",
+      "candidate_evidence": [
+        "02b0b2",
+        "737cfd",
+        "da4982",
+        "a71c5e"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://www.lincolninst.edu/publications/articles/chinas-property-tax-reform",
+        "https://english.ckgsb.edu.cn/knowledge/professor_analysis/series-chinas-real-estate-problem-4-land-finance-and-local-government-revenue-structures",
+        "https://www.unescap.org/sites/default/files/Day%202%20Session%204_Zheng%20Jian_Land%20lease%20in%20China.pdf",
+        "https://www.piie.com/research/piie-charts/2024/chinese-local-governments-reliance-land-revenue-drops-property-downturn",
+        "http://gks.mof.gov.cn/tongjishuju/202201/t20220128_3785692.htm",
+        "https://www.sohu.com/a/692307880_828724",
+        "http://www.news.cn/politics/2021-10/23/c_1127988515.htm",
+        "https://michael-hudson.com/2013/07/china-avoid-the-wests-debt-overhead-a-land-tax-is-needed-to-hold-down-housing-prices",
+        "https://www.progress.org/wiki/public-land-leasing"
+      ]
+    },
+    {
+      "chapter_id": 2,
+      "title": "增量土地财政模式的不可持续性：1998—2021年的数据证据",
+      "goals": [
+        "给出1998—2021年关键量化数据点：2021年全国土地出让收入及其占全国与地方一般公共预算收入的比重",
+        "计算并披露1998—2008年年均增长率及口径差异",
+        "论证增量模式在土地供给、周期依赖与债务暴露上的不可持续性"
+      ],
+      "sections_description": "1. 规模与增速\n- 1998年全国土地出让收入507亿元；2008年约9600亿元（国土口径）/10375.28亿元（财政部口径）\n- 1998—2008年年均复合增长率约34.8%（主方案），替代口径约35.8%\n- 1999—2008年累计5.3万亿元；2008—2014年年均增长26.3%\n2. 2021年峰值与财政依赖度\n- 2021年土地出让收入87051亿元、同比增3.5%\n- 相当于全国一般公共预算收入202539亿元的约43.0%、地方一般公共预算本级收入111077亿元的约78.4%\n3. 口径差异与不确定性\n- 合同价款口径与实际入库口径的制度性差别\n- 1998—2008年度序列拼接与2004年缺口\n4. 不可持续机制\n- 城市扩张与新增建设用地有限、边际地块稀缺\n- 收入高度依赖房地产周期；2021年后收缩（至2024年4.87万亿元）\n- 地方预算与债务暴露",
+      "candidate_evidence": [
+        "737cfd",
+        "06a12d",
+        "46a96b",
+        "e436e3",
+        "56d9b8",
+        "4bfe45",
+        "085f8e",
+        "87eeeb",
+        "02b0b2",
+        "30d522",
+        "668ba6",
+        "8014be"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "http://gks.mof.gov.cn/tongjishuju/202201/t20220128_3785692.htm",
+        "https://www.mof.gov.cn/jrttts/202201/t20220129_3785852.htm",
+        "https://m.yicai.com/news/101305481.html",
+        "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+        "https://www.yicai.com/news/101079337.html",
+        "https://www.ykzq.com/products/download-new/rpt/2024-02-25/b2edc85fb2d3404194fc697585bf2e2b.pdf",
+        "https://www.rmlt.com.cn/2014/0425/262145.shtml",
+        "http://www.xinhuanet.com/politics/2016-02/16/c_128721680.htm",
+        "https://finance.sina.cn/sa/2009-04-01/detail-ikknscsi7090508.d.html",
+        "https://www.sohu.com/a/212665450_807373",
+        "http://www.mof.gov.cn/gkml/diaochayanjiu/201505/t20150501_1226052.htm",
+        "https://plc.pku.edu.cn",
+        "http://ier.ruc.edu.cn/docs/2026-08/9d170a00d91642deb8864b383f9bbaf1.pdf"
+      ]
+    },
+    {
+      "chapter_id": 3,
+      "title": "土地财政的负面后果：保障房、阶层固化与经济泡沫",
+      "goals": [
+        "分析保障性住房供应不足的机制",
+        "分析资产门槛与代际传递导致的阶层固化",
+        "分析对实体经济的挤出效应与泡沫风险"
+      ],
+      "sections_description": "1. 保障性住房供应不足\n- 土地价格与房价上行抬高保障房供地与建设的机会成本\n- 地方政府供地激励偏向高价商品住宅与商业用地\n2. 社会阶层固化\n- 房产成为主要财富载体与资产门槛\n- 代际传递（父母购房能力）与无房群体积累速度差异\n3. 经济泡沫与挤出效应\n- 资本与信贷流向土地和房地产，挤出实体投资\n- 高地价推高居民与企业杠杆、形成泡沫风险\n- 需区分相关性与唯一因果",
+      "candidate_evidence": [
+        "02b0b2",
+        "87eeeb",
+        "21d439"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+        "http://www.crfoundation.org/filesCser/201202.pdf",
+        "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+        "https://www.sohu.com/a/692307880_828724",
+        "https://www.lincolninst.edu/publications/articles/chinas-property-tax-reform",
+        "https://pic.bankofchina.com/bocappd/rareport/202007/P020200727516042609001.pdf",
+        "https://www.sifl.org.cn/show.asp?id=1482"
+      ]
+    },
+    {
+      "chapter_id": 4,
+      "title": "转型方案的总体框架：从增量到增量—存量协同",
+      "goals": [
+        "说明两项关键转变：土地出让金征收对象由普通住房转向改善型住房；对存量住房引入房产税",
+        "交代方案的可追溯性与政策现状边界"
+      ],
+      "sections_description": "1. 两项关键转变\n- 增量端：土地出让金征收重点转向改善型住房\n- 存量端：对既有住房存量开征房产税\n2. 方案的来源分层与可追溯性\n- 第一方学术方案支持渐进对存量财产征税、增量维持土地财政并推行先租后售保障房\n- 逐项溯源未发现利润税、改善型住房专向、住房券财源化等条款的权威原始出处\n- 2021年人大授权五年期房地产税试点办法未印发并于2026年10月期满\n3. 现实约束基线\n- 宽税基房产税替代测算（覆盖地方土地出让收入16.7%至100%以上）\n- 其他真实方案要素参照（年租制、土地开发金与使用金双轨制、六项转型建议）",
+      "candidate_evidence": [
+        "3bf678",
+        "a6fce1",
+        "21d439",
+        "87eeeb"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://www.sohu.com/a/692307880_828724",
+        "https://www.sifl.org.cn/show.asp?id=1482",
+        "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+        "http://www.crfoundation.org/filesCser/201202.pdf",
+        "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+        "http://www.news.cn/politics/2021-10/23/c_1127988515.htm",
+        "https://www.shui5.cn/article/87/141326.html",
+        "https://m.21jingji.com/article/20260727/herald/f343668eb0ea77126e5dd91cffb6e432.html",
+        "https://news.qq.com/rain/a/20261118A0AXKJ00",
+        "https://www.guancha.cn/zhaoyanjing/2022_12_09_670449.shtml",
+        "https://www.aisixiang.com/data/184897.html",
+        "https://ghzyj.sh.gov.cn/ddsqzl/2025zxh/zjgd/20251211/4d9bd903fceb453a866d952b6d630301.html",
+        "https://www.guancha.cn/zhaoyanjing/2026_06_26_821696.shtml"
+      ]
+    },
+    {
+      "chapter_id": 5,
+      "title": "增量模式重构：普通商品房利润税与改善型住房土地出让金",
+      "goals": [
+        "说明对新增普通商品房征收利润税的设计",
+        "给出改善型住房定义（容积率低于1.0或建筑面积超过144平方米）及土地出让金征收重点转移"
+      ],
+      "sections_description": "1. 新增普通商品房利润税\n- 征税对象为新增普通商品房开发环节利润\n- 设计意图：抑制'拿地—抬价'循环，压缩超额利润\n2. 土地出让金征收重点转向改善型住房\n- 改善型住房定义：容积率低于1.0或建筑面积超过144平方米\n- 该阈值属题设定义而非普遍法定定义\n- 普通住房基本需求不再依赖高额出让金满足\n3. 增量模式的运行逻辑与风险\n- 财政收入来源由普适出让金转为面向高端需求的定向出让金\n- 需防范规避设计与税基过窄问题",
+      "candidate_evidence": [
+        "3bf678",
+        "a6fce1",
+        "21d439"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://www.sohu.com/a/692307880_828724",
+        "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+        "http://ier.ruc.edu.cn/docs/2026-08/9d170a00d91642deb8864b383f9bbaf1.pdf",
+        "https://www.shui5.cn/article/87/141326.html"
+      ]
+    },
+    {
+      "chapter_id": 6,
+      "title": "存量模式构建：房产税征收范围与租赁税收减免",
+      "goals": [
+        "说明对第二套普通商品房及改善型住房征收房产税",
+        "说明对租赁性房产提供税收减免的目标与防套利要求"
+      ],
+      "sections_description": "1. 存量房产税的征收范围\n- 首套普通商品房免征或低负担\n- 对第二套普通商品房征收房产税\n- 对改善型住房（容积率<1.0或面积>144㎡）征收房产税\n2. 渐进征收的技术路径\n- 按套数、面积或评估值累进；评估能力建设\n- 上海、重庆2011年试点对合并财产征税的经验与局限\n3. 租赁性房产的税收减免\n- 目标：扩大合规长租供给\n- 风险：虚假租赁与优惠套利\n4. 存量税基的替代潜力\n- 宽税基房产税理论覆盖比例区间",
+      "candidate_evidence": [
+        "a6fce1",
+        "3bf678",
+        "02b0b2",
+        "87eeeb",
+        "55f68c",
+        "21d439"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://www.sohu.com/a/692307880_828724",
+        "http://www.news.cn/politics/2021-10/23/c_1127988515.htm",
+        "https://www.shui5.cn/article/87/141326.html",
+        "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+        "http://www.crfoundation.org/filesCser/201202.pdf"
+      ]
+    },
+    {
+      "chapter_id": 7,
+      "title": "新增房产税收入的用途：先租后售与住房券",
+      "goals": [
+        "区分两类城市的政策方向：住房存量大的城市与流动人口多的城市",
+        "解释先租后售住房与住房券的定义及在新框架下的运作机制"
+      ],
+      "sections_description": "1. 住房存量大的城市\n- 收入用于收购、盘活存量商品房\n- 改造为保障性租赁住房并执行先租后售\n- 减少新建供地，形成存量去化与保障供给联动\n2. 流动人口多的城市\n- 通过住房券补贴符合条件家庭的租金或购房首付\n- 与公共服务准入衔接\n3. 先租后售住房机制\n- 定义、支付结构与产权转换路径\n- 第一方方案中的数字示例逻辑\n4. 住房券机制\n- 作为新增房产税收入分配工具的设计\n- 可追溯性提示：住房券财源化未见权威原始出处\n5. 财政闭环与治理要求\n- 专款专用、防止虚假租赁与套利",
+      "candidate_evidence": [
+        "a6fce1",
+        "3bf678",
+        "87eeeb",
+        "21d439"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://www.sohu.com/a/692307880_828724",
+        "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+        "http://www.crfoundation.org/filesCser/201202.pdf",
+        "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+        "https://www.shui5.cn/article/87/141326.html",
+        "http://www.news.cn/politics/2021-10/23/c_1127988515.htm"
+      ]
+    },
+    {
+      "chapter_id": 8,
+      "title": "土地公有制下四种房地产税收制度的比较",
+      "goals": [
+        "构建四行四列比较表：税收制度、优点、缺点、主要受益者",
+        "覆盖对土地征税、对建筑物征税、统一征税与差别税率四种制度并给出理论与实证依据"
+      ],
+      "sections_description": "1. 比较表\n- 四行：对土地征税、对建筑物征税、对土地和建筑物统一征税、对土地和建筑物实行差别税率\n- 四列：税收制度、优点、缺点、主要受益者\n2. 对土地征税\n- 固定供给、近零无谓损失、亨利·乔治定理、弗里曼与维克里支持\n- 丹麦准实验：税负不完全资本化、租户分担、租金管制下更累退\n- 公共土地已预收地租时的重复收费问题\n3. 对建筑物征税\n- 评估便利；抑制投资更新、密度下降与内城衰败、税基折旧\n- Pollock-Shoup 1977：取消改良税资本投资增加约25%\n4. 统一征税\n- 税基广、收入自主与稳定；归宿存在受益观与新课税观之争、公平性有争议\n5. 差别税率\n- 宾州、匹兹堡、哈里斯堡、麦基斯波特证据：促进建设、密度与企业创设\n- 奥克兰反证、双重评估复杂、规划管制使优势资本化为价格上涨",
+      "candidate_evidence": [
+        "3c6c41",
+        "3d83f3",
+        "a2244d",
+        "10c311",
+        "f6b195",
+        "5a3d07",
+        "55f68c",
+        "5910db",
+        "02b0b2"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://www.econlib.org/library/Enc/bios/George.html",
+        "https://www.maxwell.syr.edu/docs/default-source/research/cpr/property-tax-webinar-series/incidence-efficiency-of-land-value-taxation-2024-11-accessible.pdf",
+        "https://www.oecd.org/content/dam/oecd/en/publications/reports/2014/04/greening-the-property-tax_g17a247b/5jz5pzw9mwzn-en.pdf",
+        "https://www.lincolninst.edu/publications/articles/who-pays-property-tax",
+        "https://www.oecd.org/en/publications/making-property-tax-reform-happen-in-china_bd0fbae3-en/full-report/component-5.html",
+        "https://itep.org/land-value-taxes-how-smart-policy-design-can-advance-progressive-goals",
+        "https://www.lincolninst.edu/publications/articles/chinas-property-tax-reform"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "chapter_id": 6,
+  "chapter_title": "Segmentation, Lesion Detection and Classification in Clinical PET",
+  "chapter_goals": [
+    "Summarise DL auto-segmentation of tumours and organs, and DL detection and benign/malignant classification.",
+    "Report datasets, challenges and domain-generalisation limits."
+  ],
+  "sections_description": "1. From classical to deep auto-segmentation\n   - AAPM TG-211 canonical family (fixed/activity thresholding, watershed, fuzzy c-means, FLAB, active contours, graph cut, random walk, decision tree, STAPLE) vs DL (U-Net, V-Net, DeepMedic, DenseX-Net, nnU-Net).\n2. Tumour segmentation results\n   - nnU-Net lung DSC 0.74 (4D)/0.82 (3D); HNC Retina U-Net CV DSC 0.74, external 0.52-0.63, 0.67-0.76 after site-specific transfer learning; cervical cancer 13 OARs + 3 CTVs DSC 0.67-0.93.\n3. Whole-body lesion segmentation challenges\n   - autoPET Challenge 2022; AutoPET II MICCAI 2023 with 17 teams, best Dice 0.5038, pediatric 0.32, PSMA 0.18.\n4. Lesion detection\n   - LiDAR whole-body FDG CNN pipeline; U-Net + 3D CNN mediastinal nodes sens 0.87 at 0.41 FP/patient, 0.88 cross-scanner after transfer learning; nnU-Net F1 0.91/NPV 96%/PPV 74%; cascaded CNN 68Ga-Pentixafor myeloma bone lesions.\n5. Benign/malignant and response classification\n   - Stacked 3D CNN pulmonary nodule AUC 0.8385, sens 80%, spec 69%; LARS ResNet34 Deauville AUC 0.949-0.953, sens 87-91%, spec 83-95% over 16,583 scans.\n   Expected output: task-model-performance table.",
+  "candidate_evidence": [
+    "e115bc",
+    "3e3e6f",
+    "52c8e9",
+    "571c0e",
+    "25eae6",
+    "73debb",
+    "d7a9c9",
+    "382a04",
+    "daa206",
+    "b197b3",
+    "9a7759",
+    "d75784",
+    "c13bf3"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:01:39",
+  "reranked_evidence": [
+    "e115bc",
+    "9a7759",
+    "3e3e6f",
+    "25eae6",
+    "73debb",
+    "0b282c",
+    "d7a9c9",
+    "382a04",
+    "daa206",
+    "b197b3",
+    "52c8e9",
+    "c13bf3"
+  ],
+  "cited_urls": [
+    "https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.12124",
+    "https://pubmed.ncbi.nlm.nih.gov/36870800/",
+    "https://link.springer.com/article/10.1007/s00330-024-10751-2",
+    "https://www.autopet.org/autopeti.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955503",
+    "https://www.nature.com/articles/s41598-019-46620-y",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5817261",
+    "https://link.springer.com/article/10.1007/s00259-021-05513-x",
+    "https://link.springer.com/article/10.1007/s13139-023-00821-6",
+    "https://doi.org/10.1016/S2589-7500(23)00203-0"
+  ]
+}

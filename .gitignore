@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 环境与密钥（本仓库不含任何密钥；防止误提交）
+.env
+*.key
+*_key.txt
+
+# 运行期残留
+*.pid
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,11 @@
+loaded r5_old  <- <HOST_WORKSPACE>/ms-agent-r5
+loaded r6_new  <- <HOST_WORKSPACE>/ms-agent-r6
+
+tasks considered: 1680
+  r5_old  target  n=355  strict=252 ( 71.0%)  relaxed=265 ( 74.6%)
+  r5_old  control n=393  strict=316 ( 80.4%)  relaxed=329 ( 83.7%)
+  r5_old  worklist lines: median 174, max 260
+  r6_new  target  n=355  strict=288 ( 81.1%)  relaxed=300 ( 84.5%)
+  r6_new  control n=393  strict=328 ( 83.5%)  relaxed=339 ( 86.3%)
+  r6_new  worklist lines: median 221, max 435
+wrote _analysis/results/worklist_preflight_baseline.json

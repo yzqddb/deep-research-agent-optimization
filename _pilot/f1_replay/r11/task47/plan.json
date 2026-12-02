@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-01T23:00:34",
+  "todos": [
+    {
+      "id": "T1",
+      "content": "Load status + evidence index; verify nature of the 2 stored notes",
+      "status": "completed",
+      "priority": "high"
+    },
+    {
+      "id": "T2",
+      "content": "Verify no local corpus exists in workspace (search plans/results)",
+      "status": "completed",
+      "priority": "high"
+    },
+    {
+      "id": "T3",
+      "content": "Commit outline bound to available evidence, with explicit gap handling",
+      "status": "completed",
+      "priority": "high"
+    },
+    {
+      "id": "T4",
+      "content": "Record evidence-gap conflicts via commit_conflict",
+      "status": "completed",
+      "priority": "high"
+    },
+    {
+      "id": "T5",
+      "content": "prepare_chapter_bundle -> commit_chapter for each chapter",
+      "status": "completed",
+      "priority": "high"
+    },
+    {
+      "id": "T6",
+      "content": "Work assertion worklist batches; maintain assertion_ledger.md",
+      "status": "completed",
+      "priority": "medium"
+    },
+    {
+      "id": "T7",
+      "content": "assemble_draft -> reflect -> rewrite reports/report.md",
+      "status": "completed",
+      "priority": "high"
+    },
+    {
+      "id": "T8",
+      "content": "Return final JSON summary with artifacts",
+      "status": "in_progress",
+      "priority": "medium"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "chapter_id": 2,
+  "chapter_title": "三大支柱与四大黄金信号",
+  "chapter_goals": [
+    "准确定义指标、日志、分布式追踪三大支柱及其数据形态",
+    "说明 OpenTelemetry 的信号（signals）模型与带内/带外关联机制",
+    "完整给出 Google 四大黄金信号（延迟、流量、错误、饱和度）的定义与细分",
+    "补充 Blackbox/Whitebox 探测与合成监控等相关概念"
+  ],
+  "sections_description": "1. 指标（Metrics）\n   - 时序聚合数值、命名度量+时间戳+值+键值标签的数据模型\n   - 计数器/仪表/直方图与摘要等类型（以证据为准）\n2. 日志（Logs）\n   - 时间戳事件记录；结构化日志与非结构化日志\n   - 日志作为最古老也最灵活的信号\n3. 分布式追踪（Traces）\n   - Span 数据模型（操作名、起止时间、父子关系、标签、事件、链接）\n   - Trace/SpanContext 与上下文传播；Dapper 的奠基作用\n4. OpenTelemetry 信号模型\n   - traces/metrics/logs（以及 baggage、profiles 等扩展信号）\n   - 带内（in-band）与带外（out-of-band）关联\n5. 四大黄金信号\n   - 延迟 Latency：请求耗时，需区分成功与失败请求的延迟\n   - 流量 Traffic：系统承受的需求量（如每秒查询数、入站带宽）\n   - 错误 Errors：失败率与错误类型（显式与隐式）\n   - 饱和度 Saturation：资源最紧张部分的余量与预测性指标\n   - Google SRE 建议先聚焦这四个信号再逐步细化\n6. 支柱与黄金信号的落地关系",
+  "candidate_evidence": [
+    "51859e",
+    "007e7c",
+    "2a20df",
+    "cfd810",
+    "47e508",
+    "54a30b",
+    "df204a",
+    "e4827c",
+    "c619e0",
+    "55227a"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:25",
+  "reranked_evidence": [
+    "51859e",
+    "0a4a02",
+    "2a20df",
+    "e4827c",
+    "007e7c",
+    "c619e0",
+    "47e508",
+    "cfd810",
+    "54a30b",
+    "df204a"
+  ],
+  "cited_urls": [
+    "https://opentelemetry.io/docs/specs/otel/glossary/",
+    "https://opentelemetry.io/docs/concepts/signals/",
+    "https://www.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html",
+    "https://sre.google/sre-book/monitoring-distributed-systems/",
+    "https://dora.dev/capabilities/monitoring-and-observability",
+    "https://en.wikipedia.org/wiki/Observability_(software)",
+    "https://prometheus.io/docs/introduction/faq",
+    "https://github.com/jaegertracing/jaeger",
+    "https://aws.amazon.com/what-is/elk-stack"
+  ]
+}

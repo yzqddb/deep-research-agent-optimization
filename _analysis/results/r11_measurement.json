@@ -1,0 +1,131 @@
+{
+ "experiment": "P3 measurement defensibility (RUNBOOK section 82)",
+ "question": "Is any arm delta the arm's, or the instrument's?  And how big is the smallest delta this instrument can resolve?",
+ "method": {
+  "statistic": "paired per-task macro total (sum of the numeric leaves of result.scores over info_recall/analysis/presentation), differenced task by task; identical to arm_verdicts.py",
+  "mdd80": "MDD = (z_0.975 + z_0.80) * sd(delta) / sqrt(n); two-sided alpha 0.05, power 0.80; sd computed on the SAME paired deltas, not assumed",
+  "reference_rule": "an arm is only ever differenced against a reference judged under the same protocol; `baseline_cs8` (132 idx, chunk 8) is that reference for every full-set arm from r7 onward",
+  "subset_rule": "a 6-task subset's absolute score is NEVER compared to 0.4223; only paired deltas"
+ },
+ "pre_registered": {
+  "floor": 0.023,
+  "mdd_at_132_tasks": 0.0236
+ },
+ "pairs": [
+  {
+   "arm": "baseline_cs8",
+   "ref": "baseline",
+   "purpose": "THE INSTRUMENT: same 132 reports, chunk 8 vs chunk 25",
+   "n": 132,
+   "delta": -0.012299306500097194,
+   "ci95": [
+    -0.02020382096540364,
+    -0.0047054640902473395
+   ],
+   "sd_delta": 0.04639022644300303,
+   "se": 0.004037750939225999,
+   "mdd80": 0.011312103347723824,
+   "signed": true,
+   "clears_floor": false,
+   "resolvable_at_this_n": true
+  },
+  {
+   "arm": "p0_v2_20_cs8b",
+   "ref": "baseline_cs8",
+   "purpose": "the only protocol-matched full-set arm (the null)",
+   "n": 132,
+   "delta": 0.0003908558340616298,
+   "ci95": [
+    -0.017492949947150685,
+    0.017740302618062864
+   ],
+   "sd_delta": 0.10000992912125371,
+   "se": 0.008704747016861665,
+   "mdd80": 0.024387090574092083,
+   "signed": false,
+   "clears_floor": false,
+   "resolvable_at_this_n": false
+  },
+  {
+   "arm": "r7",
+   "ref": "baseline_cs8",
+   "purpose": "the pre-registered full-set test of the n=6 lead",
+   "n": 130,
+   "delta": 0.0023156114646642597,
+   "ci95": [
+    -0.019124394614146806,
+    0.022798827971539707
+   ],
+   "sd_delta": 0.12422843210970186,
+   "se": 0.010895554260775287,
+   "mdd80": 0.03052482376544229,
+   "signed": false,
+   "clears_floor": false,
+   "resolvable_at_this_n": false
+  },
+  {
+   "arm": "r6a",
+   "ref": "base6a",
+   "purpose": "an n=6 subset lead that was SIGNED",
+   "n": 6,
+   "delta": 0.04224109171435966,
+   "ci95": [
+    0.009540229885057464,
+    0.07724631637475675
+   ],
+   "sd_delta": 0.046738072855333955,
+   "se": 0.01908073834276557,
+   "mdd80": 0.05345631450106627,
+   "signed": true,
+   "clears_floor": true,
+   "resolvable_at_this_n": false
+  },
+  {
+   "arm": "r6",
+   "ref": "r5",
+   "purpose": "the single-variable extractor control, n=6",
+   "n": 6,
+   "delta": -0.038339146117367086,
+   "ci95": [
+    -0.07846525455221103,
+    -0.002430800595938217
+   ],
+   "sd_delta": 0.054621990067793086,
+   "se": 0.022299334066910634,
+   "mdd80": 0.062473484706480245,
+   "signed": true,
+   "clears_floor": true,
+   "resolvable_at_this_n": false
+  }
+ ],
+ "judge_strictness_disclosure": {
+  "baseline_report_cell_zeros": {
+   "n_zeros": 824,
+   "co_located_n": 149,
+   "co_located_pct": 18.1,
+   "discussed_but_unstated_pct": 65.0,
+   "p1_targetable_pct": 3.9
+  },
+  "p0v2_20_report_cell_zeros": {
+   "n_zeros": 877,
+   "co_located_n": 172,
+   "co_located_pct": 19.6,
+   "discussed_but_unstated_pct": 59.4,
+   "p1_targetable_pct": 3.6
+  },
+  "r7_all_zeros": {
+   "n_zeros": 5404,
+   "co_located_n": 1585,
+   "co_located_pct": 29.3,
+   "discussed_but_unstated_pct": 57.8,
+   "p1_targetable_pct": 3.8
+  }
+ },
+ "readings": [
+  "the instrument moves the score: `baseline_cs8 vs baseline` is the same 132 reports re-judged, so its delta is measurement, not an arm",
+  "at n>=100 the achieved MDD is 0.0305 ; at n=6 it is 0.0625, i.e. a subset lead is unreadable unless it is several times any full-set effect",
+  "no full-set arm delta in this project clears the pre-registered floor of 0.023 except the protocol effect itself, which is measurement",
+  "between 18.1% and 29.3% of the zeros are same-sentence co-location still scored 0: that share of any delta is the judge, not the writing",
+  "and only 3.6%-3.9% of the zeros are packaging a generation-side change could fix"
+ ]
+}

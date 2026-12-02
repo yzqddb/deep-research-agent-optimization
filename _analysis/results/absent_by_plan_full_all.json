@@ -1,0 +1,2368 @@
+{
+ "label": "baseline-full(130)",
+ "source": "all",
+ "sources": [
+  "question",
+  "search_plan",
+  "checklist",
+  "raw"
+ ],
+ "corpus_files": {
+  "question": 130,
+  "search_plan": 392,
+  "checklist": 130,
+  "raw": 28202
+ },
+ "totals": {
+  "absent": 1887,
+  "absent_planned": 206,
+  "absent_unplanned": 1681,
+  "hit_question": 205,
+  "hit_search_plan": 6,
+  "hit_checklist": 9,
+  "hit_raw": 0,
+  "spans": 3561
+ },
+ "per_task": [
+  {
+   "idx": 1,
+   "task_id": "task7",
+   "absent": 15,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 13,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 1,
+    "checklist": 1,
+    "raw": 186
+   }
+  },
+  {
+   "idx": 2,
+   "task_id": "task1+",
+   "absent": 19,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 17,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 5,
+    "checklist": 1,
+    "raw": 521
+   }
+  },
+  {
+   "idx": 3,
+   "task_id": "task51",
+   "absent": 41,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 39,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 154
+   }
+  },
+  {
+   "idx": 4,
+   "task_id": "task2+",
+   "absent": 43,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 43,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 222
+   }
+  },
+  {
+   "idx": 5,
+   "task_id": "task52",
+   "absent": 5,
+   "hits": {
+    "question": 5,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 185
+   }
+  },
+  {
+   "idx": 6,
+   "task_id": "task3+",
+   "absent": 5,
+   "hits": {
+    "question": 4,
+    "search_plan": 1,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 1,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 316
+   }
+  },
+  {
+   "idx": 7,
+   "task_id": "task53",
+   "absent": 2,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 2,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 144
+   }
+  },
+  {
+   "idx": 8,
+   "task_id": "task4",
+   "absent": 1,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 1,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 92
+   }
+  },
+  {
+   "idx": 9,
+   "task_id": "task4+",
+   "absent": 12,
+   "hits": {
+    "question": 3,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 9,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 1,
+    "checklist": 1,
+    "raw": 146
+   }
+  },
+  {
+   "idx": 10,
+   "task_id": "task54",
+   "absent": 7,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 5,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 5,
+    "checklist": 1,
+    "raw": 383
+   }
+  },
+  {
+   "idx": 11,
+   "task_id": "task5+",
+   "absent": 13,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 1,
+    "raw": 0
+   },
+   "absent_unplanned": 12,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 5,
+    "checklist": 1,
+    "raw": 191
+   }
+  },
+  {
+   "idx": 12,
+   "task_id": "task55",
+   "absent": 7,
+   "hits": {
+    "question": 4,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 3,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 177
+   }
+  },
+  {
+   "idx": 13,
+   "task_id": "task6+",
+   "absent": 78,
+   "hits": {
+    "question": 3,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 75,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 252
+   }
+  },
+  {
+   "idx": 14,
+   "task_id": "task57",
+   "absent": 22,
+   "hits": {
+    "question": 3,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 19,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 268
+   }
+  },
+  {
+   "idx": 15,
+   "task_id": "task57+",
+   "absent": 4,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 2,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 415
+   }
+  },
+  {
+   "idx": 16,
+   "task_id": "task8",
+   "absent": 6,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 2,
+    "raw": 0
+   },
+   "absent_unplanned": 4,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 103
+   }
+  },
+  {
+   "idx": 17,
+   "task_id": "task8+",
+   "absent": 6,
+   "hits": {
+    "question": 4,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 2,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 5,
+    "checklist": 1,
+    "raw": 216
+   }
+  },
+  {
+   "idx": 18,
+   "task_id": "task58",
+   "absent": 2,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 2,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 253
+   }
+  },
+  {
+   "idx": 19,
+   "task_id": "task9",
+   "absent": 1,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 1,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 178
+   }
+  },
+  {
+   "idx": 20,
+   "task_id": "task59",
+   "absent": 2,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 105
+   }
+  },
+  {
+   "idx": 21,
+   "task_id": "task59+",
+   "absent": 8,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 6,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 123
+   }
+  },
+  {
+   "idx": 22,
+   "task_id": "task10",
+   "absent": 18,
+   "hits": {
+    "question": 6,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 12,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 223
+   }
+  },
+  {
+   "idx": 23,
+   "task_id": "task10+",
+   "absent": 3,
+   "hits": {
+    "question": 3,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 292
+   }
+  },
+  {
+   "idx": 24,
+   "task_id": "task60",
+   "absent": 49,
+   "hits": {
+    "question": 5,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 44,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 179
+   }
+  },
+  {
+   "idx": 26,
+   "task_id": "task11+",
+   "absent": 0,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 146
+   }
+  },
+  {
+   "idx": 27,
+   "task_id": "task61",
+   "absent": 5,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 4,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 169
+   }
+  },
+  {
+   "idx": 28,
+   "task_id": "task12+",
+   "absent": 4,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 4,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 253
+   }
+  },
+  {
+   "idx": 29,
+   "task_id": "task62",
+   "absent": 14,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 14,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 5,
+    "checklist": 1,
+    "raw": 263
+   }
+  },
+  {
+   "idx": 30,
+   "task_id": "task13",
+   "absent": 11,
+   "hits": {
+    "question": 4,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 7,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 252
+   }
+  },
+  {
+   "idx": 31,
+   "task_id": "task13+",
+   "absent": 8,
+   "hits": {
+    "question": 1,
+    "search_plan": 1,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 7,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 99
+   }
+  },
+  {
+   "idx": 32,
+   "task_id": "task63",
+   "absent": 1,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 179
+   }
+  },
+  {
+   "idx": 33,
+   "task_id": "task14",
+   "absent": 23,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 23,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 198
+   }
+  },
+  {
+   "idx": 34,
+   "task_id": "task64",
+   "absent": 8,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 8,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 183
+   }
+  },
+  {
+   "idx": 35,
+   "task_id": "task64+",
+   "absent": 4,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 2,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 167
+   }
+  },
+  {
+   "idx": 36,
+   "task_id": "task15",
+   "absent": 3,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 2,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 173
+   }
+  },
+  {
+   "idx": 37,
+   "task_id": "task15+",
+   "absent": 44,
+   "hits": {
+    "question": 5,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 39,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 194
+   }
+  },
+  {
+   "idx": 38,
+   "task_id": "task65+",
+   "absent": 37,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 35,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 116
+   }
+  },
+  {
+   "idx": 39,
+   "task_id": "task16",
+   "absent": 9,
+   "hits": {
+    "question": 6,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 3,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 242
+   }
+  },
+  {
+   "idx": 40,
+   "task_id": "task16+",
+   "absent": 32,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 31,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 280
+   }
+  },
+  {
+   "idx": 41,
+   "task_id": "task17",
+   "absent": 25,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 25,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 119
+   }
+  },
+  {
+   "idx": 42,
+   "task_id": "task17+",
+   "absent": 13,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 13,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 291
+   }
+  },
+  {
+   "idx": 43,
+   "task_id": "task67",
+   "absent": 61,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 61,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 5,
+    "checklist": 1,
+    "raw": 232
+   }
+  },
+  {
+   "idx": 44,
+   "task_id": "task18",
+   "absent": 0,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 271
+   }
+  },
+  {
+   "idx": 45,
+   "task_id": "task68",
+   "absent": 0,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 165
+   }
+  },
+  {
+   "idx": 46,
+   "task_id": "task68+",
+   "absent": 10,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 10,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 150
+   }
+  },
+  {
+   "idx": 47,
+   "task_id": "task19",
+   "absent": 13,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 11,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 125
+   }
+  },
+  {
+   "idx": 48,
+   "task_id": "task69",
+   "absent": 17,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 16,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 193
+   }
+  },
+  {
+   "idx": 49,
+   "task_id": "task20",
+   "absent": 18,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 16,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 227
+   }
+  },
+  {
+   "idx": 50,
+   "task_id": "task20+",
+   "absent": 5,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 5,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 1,
+    "checklist": 1,
+    "raw": 147
+   }
+  },
+  {
+   "idx": 51,
+   "task_id": "task70",
+   "absent": 0,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 252
+   }
+  },
+  {
+   "idx": 52,
+   "task_id": "task21",
+   "absent": 5,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 3,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 296
+   }
+  },
+  {
+   "idx": 53,
+   "task_id": "task21+",
+   "absent": 25,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 25,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 149
+   }
+  },
+  {
+   "idx": 54,
+   "task_id": "task71",
+   "absent": 6,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 6,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 399
+   }
+  },
+  {
+   "idx": 55,
+   "task_id": "task22",
+   "absent": 7,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 7,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 162
+   }
+  },
+  {
+   "idx": 56,
+   "task_id": "task72",
+   "absent": 10,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 10,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 1,
+    "checklist": 1,
+    "raw": 196
+   }
+  },
+  {
+   "idx": 57,
+   "task_id": "task72+",
+   "absent": 35,
+   "hits": {
+    "question": 3,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 32,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 179
+   }
+  },
+  {
+   "idx": 58,
+   "task_id": "task23",
+   "absent": 0,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 176
+   }
+  },
+  {
+   "idx": 59,
+   "task_id": "task23+",
+   "absent": 35,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 33,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 202
+   }
+  },
+  {
+   "idx": 60,
+   "task_id": "task24",
+   "absent": 5,
+   "hits": {
+    "question": 3,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 2,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 453
+   }
+  },
+  {
+   "idx": 61,
+   "task_id": "task74",
+   "absent": 18,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 18,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 5,
+    "checklist": 1,
+    "raw": 267
+   }
+  },
+  {
+   "idx": 62,
+   "task_id": "task75",
+   "absent": 22,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 22,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 124
+   }
+  },
+  {
+   "idx": 64,
+   "task_id": "task26",
+   "absent": 11,
+   "hits": {
+    "question": 4,
+    "search_plan": 1,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 6,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 1,
+    "checklist": 1,
+    "raw": 61
+   }
+  },
+  {
+   "idx": 65,
+   "task_id": "task75+",
+   "absent": 3,
+   "hits": {
+    "question": 3,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 460
+   }
+  },
+  {
+   "idx": 66,
+   "task_id": "task76",
+   "absent": 10,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 2,
+    "raw": 0
+   },
+   "absent_unplanned": 8,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 5,
+    "checklist": 1,
+    "raw": 439
+   }
+  },
+  {
+   "idx": 67,
+   "task_id": "task26+",
+   "absent": 0,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 231
+   }
+  },
+  {
+   "idx": 68,
+   "task_id": "task27+",
+   "absent": 9,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 9,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 166
+   }
+  },
+  {
+   "idx": 69,
+   "task_id": "task27",
+   "absent": 3,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 3,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 271
+   }
+  },
+  {
+   "idx": 70,
+   "task_id": "task28",
+   "absent": 18,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 17,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 355
+   }
+  },
+  {
+   "idx": 71,
+   "task_id": "task77",
+   "absent": 5,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 5,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 242
+   }
+  },
+  {
+   "idx": 72,
+   "task_id": "task78",
+   "absent": 9,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 9,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 1,
+    "checklist": 1,
+    "raw": 74
+   }
+  },
+  {
+   "idx": 73,
+   "task_id": "task28+",
+   "absent": 1,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 1,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 271
+   }
+  },
+  {
+   "idx": 74,
+   "task_id": "task29+",
+   "absent": 27,
+   "hits": {
+    "question": 4,
+    "search_plan": 0,
+    "checklist": 1,
+    "raw": 0
+   },
+   "absent_unplanned": 23,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 77
+   }
+  },
+  {
+   "idx": 75,
+   "task_id": "task29",
+   "absent": 22,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 20,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 230
+   }
+  },
+  {
+   "idx": 76,
+   "task_id": "task30",
+   "absent": 8,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 8,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 336
+   }
+  },
+  {
+   "idx": 77,
+   "task_id": "task79",
+   "absent": 12,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 12,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 8,
+    "checklist": 1,
+    "raw": 385
+   }
+  },
+  {
+   "idx": 78,
+   "task_id": "task80+",
+   "absent": 14,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 14,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 270
+   }
+  },
+  {
+   "idx": 79,
+   "task_id": "task80",
+   "absent": 11,
+   "hits": {
+    "question": 3,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 8,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 265
+   }
+  },
+  {
+   "idx": 80,
+   "task_id": "task81",
+   "absent": 19,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 19,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 161
+   }
+  },
+  {
+   "idx": 81,
+   "task_id": "task31",
+   "absent": 22,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 21,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 313
+   }
+  },
+  {
+   "idx": 82,
+   "task_id": "task32",
+   "absent": 9,
+   "hits": {
+    "question": 5,
+    "search_plan": 1,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 4,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 295
+   }
+  },
+  {
+   "idx": 83,
+   "task_id": "task81+",
+   "absent": 10,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 10,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 142
+   }
+  },
+  {
+   "idx": 84,
+   "task_id": "task82",
+   "absent": 1,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 1,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 5,
+    "checklist": 1,
+    "raw": 212
+   }
+  },
+  {
+   "idx": 85,
+   "task_id": "task32+",
+   "absent": 10,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 10,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 166
+   }
+  },
+  {
+   "idx": 86,
+   "task_id": "task33+",
+   "absent": 28,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 27,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 312
+   }
+  },
+  {
+   "idx": 87,
+   "task_id": "task33",
+   "absent": 3,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 3,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 165
+   }
+  },
+  {
+   "idx": 88,
+   "task_id": "task34",
+   "absent": 27,
+   "hits": {
+    "question": 6,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 21,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 183
+   }
+  },
+  {
+   "idx": 89,
+   "task_id": "task83",
+   "absent": 5,
+   "hits": {
+    "question": 3,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 2,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 6,
+    "checklist": 1,
+    "raw": 493
+   }
+  },
+  {
+   "idx": 90,
+   "task_id": "task84+",
+   "absent": 2,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 1,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 225
+   }
+  },
+  {
+   "idx": 91,
+   "task_id": "task84",
+   "absent": 42,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 42,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 235
+   }
+  },
+  {
+   "idx": 92,
+   "task_id": "task35",
+   "absent": 18,
+   "hits": {
+    "question": 15,
+    "search_plan": 1,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 3,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 234
+   }
+  },
+  {
+   "idx": 93,
+   "task_id": "task85",
+   "absent": 0,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 125
+   }
+  },
+  {
+   "idx": 94,
+   "task_id": "task35+",
+   "absent": 4,
+   "hits": {
+    "question": 4,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 104
+   }
+  },
+  {
+   "idx": 95,
+   "task_id": "task86",
+   "absent": 58,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 58,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 150
+   }
+  },
+  {
+   "idx": 96,
+   "task_id": "task36",
+   "absent": 20,
+   "hits": {
+    "question": 8,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 12,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 352
+   }
+  },
+  {
+   "idx": 97,
+   "task_id": "task37+",
+   "absent": 18,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 18,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 144
+   }
+  },
+  {
+   "idx": 98,
+   "task_id": "task37",
+   "absent": 33,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 33,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 173
+   }
+  },
+  {
+   "idx": 99,
+   "task_id": "task88",
+   "absent": 19,
+   "hits": {
+    "question": 1,
+    "search_plan": 1,
+    "checklist": 1,
+    "raw": 0
+   },
+   "absent_unplanned": 18,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 186
+   }
+  },
+  {
+   "idx": 100,
+   "task_id": "task87",
+   "absent": 9,
+   "hits": {
+    "question": 4,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 5,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 198
+   }
+  },
+  {
+   "idx": 101,
+   "task_id": "task89",
+   "absent": 7,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 7,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 141
+   }
+  },
+  {
+   "idx": 102,
+   "task_id": "task39+",
+   "absent": 39,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 38,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 146
+   }
+  },
+  {
+   "idx": 103,
+   "task_id": "task90",
+   "absent": 9,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 9,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 118
+   }
+  },
+  {
+   "idx": 104,
+   "task_id": "task40",
+   "absent": 9,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 9,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 160
+   }
+  },
+  {
+   "idx": 105,
+   "task_id": "task91",
+   "absent": 7,
+   "hits": {
+    "question": 4,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 3,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 155
+   }
+  },
+  {
+   "idx": 106,
+   "task_id": "task41",
+   "absent": 20,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 19,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 222
+   }
+  },
+  {
+   "idx": 107,
+   "task_id": "task44",
+   "absent": 0,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 6,
+    "checklist": 1,
+    "raw": 470
+   }
+  },
+  {
+   "idx": 108,
+   "task_id": "task44+",
+   "absent": 1,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 109
+   }
+  },
+  {
+   "idx": 109,
+   "task_id": "task94",
+   "absent": 2,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 288
+   }
+  },
+  {
+   "idx": 110,
+   "task_id": "task42",
+   "absent": 3,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 1,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 257
+   }
+  },
+  {
+   "idx": 111,
+   "task_id": "task42+",
+   "absent": 33,
+   "hits": {
+    "question": 8,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 25,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 370
+   }
+  },
+  {
+   "idx": 112,
+   "task_id": "task92",
+   "absent": 44,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 42,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 5,
+    "checklist": 1,
+    "raw": 224
+   }
+  },
+  {
+   "idx": 113,
+   "task_id": "task43",
+   "absent": 2,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 1,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 285
+   }
+  },
+  {
+   "idx": 114,
+   "task_id": "task93",
+   "absent": 6,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 4,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 162
+   }
+  },
+  {
+   "idx": 115,
+   "task_id": "task45",
+   "absent": 27,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 1,
+    "raw": 0
+   },
+   "absent_unplanned": 26,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 73
+   }
+  },
+  {
+   "idx": 116,
+   "task_id": "task45+",
+   "absent": 35,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 35,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 323
+   }
+  },
+  {
+   "idx": 117,
+   "task_id": "task95",
+   "absent": 19,
+   "hits": {
+    "question": 5,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 14,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 68
+   }
+  },
+  {
+   "idx": 118,
+   "task_id": "task95+",
+   "absent": 11,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 11,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 233
+   }
+  },
+  {
+   "idx": 119,
+   "task_id": "task47",
+   "absent": 24,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 23,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 169
+   }
+  },
+  {
+   "idx": 120,
+   "task_id": "task47+",
+   "absent": 3,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 3,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 184
+   }
+  },
+  {
+   "idx": 121,
+   "task_id": "task97",
+   "absent": 9,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 9,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 268
+   }
+  },
+  {
+   "idx": 122,
+   "task_id": "task46",
+   "absent": 28,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 28,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 140
+   }
+  },
+  {
+   "idx": 123,
+   "task_id": "task46+",
+   "absent": 39,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 1,
+    "raw": 0
+   },
+   "absent_unplanned": 38,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 297
+   }
+  },
+  {
+   "idx": 124,
+   "task_id": "task96",
+   "absent": 18,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 18,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 259
+   }
+  },
+  {
+   "idx": 125,
+   "task_id": "task50",
+   "absent": 4,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 2,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 220
+   }
+  },
+  {
+   "idx": 126,
+   "task_id": "task50+",
+   "absent": 23,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 23,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 131
+   }
+  },
+  {
+   "idx": 127,
+   "task_id": "task100",
+   "absent": 11,
+   "hits": {
+    "question": 2,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 9,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 161
+   }
+  },
+  {
+   "idx": 128,
+   "task_id": "task48",
+   "absent": 1,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 1,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 178
+   }
+  },
+  {
+   "idx": 129,
+   "task_id": "task98",
+   "absent": 0,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 3,
+    "checklist": 1,
+    "raw": 241
+   }
+  },
+  {
+   "idx": 130,
+   "task_id": "task98+",
+   "absent": 4,
+   "hits": {
+    "question": 0,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 4,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 123
+   }
+  },
+  {
+   "idx": 131,
+   "task_id": "task49",
+   "absent": 26,
+   "hits": {
+    "question": 4,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 22,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 2,
+    "checklist": 1,
+    "raw": 72
+   }
+  },
+  {
+   "idx": 132,
+   "task_id": "task99",
+   "absent": 1,
+   "hits": {
+    "question": 1,
+    "search_plan": 0,
+    "checklist": 0,
+    "raw": 0
+   },
+   "absent_unplanned": 0,
+   "corpus_files": {
+    "question": 1,
+    "search_plan": 4,
+    "checklist": 1,
+    "raw": 241
+   }
+  }
+ ]
+}

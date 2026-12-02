@@ -1,0 +1,47 @@
+{
+  "chapter_id": 2,
+  "chapter_title": "增量土地财政的不可持续性与负面后果",
+  "chapter_goals": [
+    "分析依赖新增土地出让的'增量'模式为何不可持续",
+    "论述三方面负面后果：保障性住房供应不足、社会阶层固化、经济泡沫与对实体经济的挤出效应"
+  ],
+  "sections_description": "### 2.1 增量模式的不可持续性\n- 城市建设用地扩张与土地供给有限，边际地块稀缺。\n- 收入高度依赖房地产周期，2021年后连续下滑（2024年降至4.87万亿元，累计降幅逾44%）。\n- 地方预算与债务对土地收入的暴露风险。\n### 2.2 保障性住房供应不足\n- 高地价与高房价提高保障房供地与建设的机会成本，地方政府缺乏供地激励。\n### 2.3 社会阶层固化\n- 房产成为资产门槛与代际传递载体，加剧财富分化与阶层固化。\n### 2.4 经济泡沫与挤出效应\n- 资本与信贷流向土地和房地产，挤出实体投资；房价收入比与杠杆累积形成泡沫风险。\n- 写作要求：以证据支持因果链，不把相关性写成唯一因果。",
+  "candidate_evidence": [
+    "737cfd",
+    "87eeeb",
+    "02b0b2",
+    "21d439",
+    "a6fce1",
+    "668ba6",
+    "55f68c",
+    "da4982",
+    "8014be"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:13",
+  "reranked_evidence": [
+    "737cfd",
+    "87eeeb",
+    "02b0b2",
+    "21d439",
+    "a6fce1",
+    "da4982",
+    "8014be",
+    "55f68c",
+    "668ba6"
+  ],
+  "cited_urls": [
+    "http://gks.mof.gov.cn/tongjishuju/202201/t20220128_3785692.htm",
+    "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+    "https://www.piie.com/research/piie-charts/2024/chinese-local-governments-reliance-land-revenue-drops-property-downturn",
+    "https://english.ckgsb.edu.cn/knowledge/professor_analysis/series-chinas-real-estate-problem-4-land-finance-and-local-government-revenue-structures",
+    "https://www.lincolninst.edu/publications/articles/chinas-property-tax-reform",
+    "http://www.crfoundation.org/filesCser/201202.pdf",
+    "https://www.sifl.org.cn/show.asp?id=1482",
+    "https://www.sohu.com/a/692307880_828724",
+    "https://pic.bankofchina.com/bocappd/rareport/202007/P020200727516042609001.pdf",
+    "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+    "http://www.mof.gov.cn/gkml/diaochayanjiu/201505/t20150501_1226052.htm"
+  ]
+}

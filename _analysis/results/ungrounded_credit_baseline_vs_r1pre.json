@@ -1,0 +1,630 @@
+{
+ "baseline": {
+  "runs": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_baseline/ms_deepresearch_v2_baseline",
+  "result": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_baseline.jsonl",
+  "tally": {
+   "analysis": {
+    "earned": 26,
+    "earned_ungrounded": 26,
+    "missed_ungrounded": 17,
+    "earned_grounded": 0
+   },
+   "info_recall": {
+    "earned": 65,
+    "earned_ungrounded": 65,
+    "missed_ungrounded": 162,
+    "earned_grounded": 0
+   }
+  },
+  "per_task": [
+   {
+    "idx": 1,
+    "id": "task7",
+    "report": "task7/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 1
+     },
+     "info_recall": {
+      "earned": 2,
+      "earned_grounded": 0,
+      "earned_ungrounded": 2,
+      "missed_ungrounded": 10,
+      "ungrounded_written": 10
+     }
+    }
+   },
+   {
+    "idx": 3,
+    "id": "task51",
+    "report": "task51/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 1
+     },
+     "info_recall": {
+      "earned": 18,
+      "earned_grounded": 0,
+      "earned_ungrounded": 18,
+      "missed_ungrounded": 39,
+      "ungrounded_written": 54
+     }
+    }
+   },
+   {
+    "idx": 4,
+    "id": "task2+",
+    "report": "task2+/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 3,
+      "ungrounded_written": 4
+     },
+     "info_recall": {
+      "earned": 11,
+      "earned_grounded": 0,
+      "earned_ungrounded": 11,
+      "missed_ungrounded": 17,
+      "ungrounded_written": 28
+     }
+    }
+   },
+   {
+    "idx": 5,
+    "id": "task52",
+    "report": "task52/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 2,
+      "ungrounded_written": 3
+     },
+     "info_recall": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 22,
+      "ungrounded_written": 23
+     }
+    }
+   },
+   {
+    "idx": 6,
+    "id": "task3+",
+    "report": "task3+/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 1
+     },
+     "info_recall": {
+      "earned": 11,
+      "earned_grounded": 0,
+      "earned_ungrounded": 11,
+      "missed_ungrounded": 9,
+      "ungrounded_written": 20
+     }
+    }
+   },
+   {
+    "idx": 7,
+    "id": "task53",
+    "report": "task53/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 2,
+      "ungrounded_written": 2
+     },
+     "info_recall": {
+      "earned": 2,
+      "earned_grounded": 0,
+      "earned_ungrounded": 2,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 2
+     }
+    }
+   },
+   {
+    "idx": 8,
+    "id": "task4",
+    "report": "task4/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 5,
+      "ungrounded_written": 5
+     },
+     "info_recall": {
+      "earned": 3,
+      "earned_grounded": 0,
+      "earned_ungrounded": 3,
+      "missed_ungrounded": 52,
+      "ungrounded_written": 55
+     }
+    }
+   },
+   {
+    "idx": 9,
+    "id": "task4+",
+    "report": "task4+/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 21,
+      "earned_grounded": 0,
+      "earned_ungrounded": 21,
+      "missed_ungrounded": 4,
+      "ungrounded_written": 22
+     },
+     "info_recall": {
+      "earned": 4,
+      "earned_grounded": 0,
+      "earned_ungrounded": 4,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 4
+     }
+    }
+   },
+   {
+    "idx": 10,
+    "id": "task54",
+    "report": "task54/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 1,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 1,
+      "ungrounded_written": 0
+     }
+    }
+   },
+   {
+    "idx": 11,
+    "id": "task5+",
+    "report": "task5+/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 5,
+      "earned_grounded": 0,
+      "earned_ungrounded": 5,
+      "missed_ungrounded": 3,
+      "ungrounded_written": 6
+     }
+    }
+   },
+   {
+    "idx": 12,
+    "id": "task55",
+    "report": "task55/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 5,
+      "earned_grounded": 0,
+      "earned_ungrounded": 5,
+      "missed_ungrounded": 5,
+      "ungrounded_written": 9
+     }
+    }
+   },
+   {
+    "idx": 14,
+    "id": "task57",
+    "report": "task57/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 2,
+      "earned_grounded": 0,
+      "earned_ungrounded": 2,
+      "missed_ungrounded": 2,
+      "ungrounded_written": 4
+     }
+    }
+   },
+   {
+    "idx": 15,
+    "id": "task57+",
+    "report": "task57+/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 1,
+      "ungrounded_written": 2
+     }
+    }
+   },
+   {
+    "idx": 16,
+    "id": "task8",
+    "report": "task8/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 1,
+      "ungrounded_written": 0
+     }
+    }
+   }
+  ]
+ },
+ "r1pre": {
+  "runs": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r1/ms_deepresearch_v2_r1",
+  "result": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_r1.jsonl",
+  "tally": {
+   "analysis": {
+    "earned": 4,
+    "earned_ungrounded": 4,
+    "missed_ungrounded": 39,
+    "earned_grounded": 0
+   },
+   "info_recall": {
+    "earned": 70,
+    "earned_ungrounded": 70,
+    "missed_ungrounded": 157,
+    "earned_grounded": 0
+   }
+  },
+  "per_task": [
+   {
+    "idx": 1,
+    "id": "task7",
+    "report": "task7/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 1
+     },
+     "info_recall": {
+      "earned": 3,
+      "earned_grounded": 0,
+      "earned_ungrounded": 3,
+      "missed_ungrounded": 9,
+      "ungrounded_written": 10
+     }
+    }
+   },
+   {
+    "idx": 3,
+    "id": "task51",
+    "report": "task51/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 1,
+      "ungrounded_written": 1
+     },
+     "info_recall": {
+      "earned": 20,
+      "earned_grounded": 0,
+      "earned_ungrounded": 20,
+      "missed_ungrounded": 37,
+      "ungrounded_written": 55
+     }
+    }
+   },
+   {
+    "idx": 4,
+    "id": "task2+",
+    "report": "task2+/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 3,
+      "ungrounded_written": 4
+     },
+     "info_recall": {
+      "earned": 11,
+      "earned_grounded": 0,
+      "earned_ungrounded": 11,
+      "missed_ungrounded": 17,
+      "ungrounded_written": 28
+     }
+    }
+   },
+   {
+    "idx": 5,
+    "id": "task52",
+    "report": "task52/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 3,
+      "ungrounded_written": 3
+     },
+     "info_recall": {
+      "earned": 2,
+      "earned_grounded": 0,
+      "earned_ungrounded": 2,
+      "missed_ungrounded": 21,
+      "ungrounded_written": 23
+     }
+    }
+   },
+   {
+    "idx": 6,
+    "id": "task3+",
+    "report": "task3+/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 1
+     },
+     "info_recall": {
+      "earned": 12,
+      "earned_grounded": 0,
+      "earned_ungrounded": 12,
+      "missed_ungrounded": 8,
+      "ungrounded_written": 20
+     }
+    }
+   },
+   {
+    "idx": 7,
+    "id": "task53",
+    "report": "task53/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 1,
+      "ungrounded_written": 1
+     },
+     "info_recall": {
+      "earned": 2,
+      "earned_grounded": 0,
+      "earned_ungrounded": 2,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 2
+     }
+    }
+   },
+   {
+    "idx": 8,
+    "id": "task4",
+    "report": "task4/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 5,
+      "ungrounded_written": 5
+     },
+     "info_recall": {
+      "earned": 3,
+      "earned_grounded": 0,
+      "earned_ungrounded": 3,
+      "missed_ungrounded": 52,
+      "ungrounded_written": 55
+     }
+    }
+   },
+   {
+    "idx": 9,
+    "id": "task4+",
+    "report": "task4+/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 25,
+      "ungrounded_written": 7
+     },
+     "info_recall": {
+      "earned": 4,
+      "earned_grounded": 0,
+      "earned_ungrounded": 4,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 4
+     }
+    }
+   },
+   {
+    "idx": 10,
+    "id": "task54",
+    "report": "task54/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 1,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 1,
+      "ungrounded_written": 0
+     }
+    }
+   },
+   {
+    "idx": 11,
+    "id": "task5+",
+    "report": "task5+/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 3,
+      "earned_grounded": 0,
+      "earned_ungrounded": 3,
+      "missed_ungrounded": 5,
+      "ungrounded_written": 8
+     }
+    }
+   },
+   {
+    "idx": 12,
+    "id": "task55",
+    "report": "task55/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 7,
+      "earned_grounded": 0,
+      "earned_ungrounded": 7,
+      "missed_ungrounded": 3,
+      "ungrounded_written": 10
+     }
+    }
+   },
+   {
+    "idx": 14,
+    "id": "task57",
+    "report": "task57/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 2,
+      "earned_grounded": 0,
+      "earned_ungrounded": 2,
+      "missed_ungrounded": 2,
+      "ungrounded_written": 4
+     }
+    }
+   },
+   {
+    "idx": 15,
+    "id": "task57+",
+    "report": "task57+/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 1,
+      "earned_grounded": 0,
+      "earned_ungrounded": 1,
+      "missed_ungrounded": 1,
+      "ungrounded_written": 2
+     }
+    }
+   },
+   {
+    "idx": 16,
+    "id": "task8",
+    "report": "task8/final_report.md",
+    "detail": {
+     "analysis": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 0,
+      "ungrounded_written": 0
+     },
+     "info_recall": {
+      "earned": 0,
+      "earned_grounded": 0,
+      "earned_ungrounded": 0,
+      "missed_ungrounded": 1,
+      "ungrounded_written": 1
+     }
+    }
+   }
+  ]
+ }
+}

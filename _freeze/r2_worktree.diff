@@ -1,0 +1,834 @@
+diff --git a/.env.example b/.env.example
+index bdee5917..49b837d6 100644
+--- a/.env.example
++++ b/.env.example
+@@ -57,3 +57,10 @@ ANTHROPIC_API_KEY=
+ # [optional] Required only by the built-in web_search tool (Exa), which stays
+ # disabled until a key is present.
+ EXA_API_KEY=
++TAVILY_API_KEY=
++# [optional] When set, the Tavily client uses this proxy gateway instead of
++# api.tavily.com.  Search → {TAVILY_BASE_URL}/api/proxy/search,
++# Extract → {TAVILY_BASE_URL}/api/proxy/extract.  Authentication becomes
++# ``Authorization: Bearer <TAVILY_API_KEY>`` instead of a body field.
++# Leave empty to use the official Tavily API directly.
++TAVILY_BASE_URL=
+\ No newline at end of file
+diff --git a/ms_agent/tools/search/tavily/fetcher.py b/ms_agent/tools/search/tavily/fetcher.py
+index 58e41e63..43aa541d 100644
+--- a/ms_agent/tools/search/tavily/fetcher.py
++++ b/ms_agent/tools/search/tavily/fetcher.py
+@@ -11,6 +11,13 @@ logger = get_logger()
+ 
+ TAVILY_EXTRACT_URL = 'https://api.tavily.com/extract'
+ 
++#: When TAVILY_BASE_URL is set (see tavily/search.py), route extract calls
++#: through the same proxy gateway.
++_TAVILY_PROXY_BASE = os.getenv('TAVILY_BASE_URL', '').strip().rstrip('/')
++TAVILY_PROXY_MODE = bool(_TAVILY_PROXY_BASE)
++if TAVILY_PROXY_MODE:
++    TAVILY_EXTRACT_URL = f'{_TAVILY_PROXY_BASE}/api/proxy/extract'
++
+ 
+ class TavilyExtractFetcher:
+     """
+@@ -34,7 +41,9 @@ class TavilyExtractFetcher:
+     ):
+         # Keyless is a supported mode here too (Tavily serves /extract without
+         # credentials under the same header as /search); see tavily/search.py.
+-        self._api_key = api_key or os.getenv('TAVILY_API_KEY') or ''
++        from ms_agent.tools.search.tavily.search import \
++            resolve_tavily_api_key
++        self._api_key = resolve_tavily_api_key(api_key)
+         self._extract_depth = extract_depth
+         self._format = format
+         self._timeout = max(1.0, min(60.0, float(timeout)))
+@@ -61,18 +70,24 @@ class TavilyExtractFetcher:
+         if query:
+             body['query'] = query
+             body['chunks_per_source'] = self._chunks_per_source
+-        # Omitted when empty: any api_key in the body overrides the keyless
+-        # header (see TavilySearchRequest.to_api_body).
+-        if self._api_key:
++        if not TAVILY_PROXY_MODE and self._api_key:
+             body['api_key'] = self._api_key
+ 
+         try:
+-            from ms_agent.tools.search.tavily.search import KEYLESS_HEADER
++            if TAVILY_PROXY_MODE:
++                headers = {'Authorization': f'Bearer {self._api_key}'}
++            else:
++                from ms_agent.tools.search.tavily.search import KEYLESS_HEADER
++                headers = dict(KEYLESS_HEADER) if not self._api_key else {}
+             data = post_json(
+                 TAVILY_EXTRACT_URL,
+                 body,
+                 timeout=self._timeout + 30.0,
+-                headers=(dict(KEYLESS_HEADER) if not self._api_key else {}))
++                headers=headers)
++            if TAVILY_PROXY_MODE and isinstance(data, dict):
++                inner = data.get('data')
++                if isinstance(inner, dict) and 'data' in inner:
++                    data = inner['data']
+         except Exception as e:
+             logger.warning(f'Tavily extract failed for {url[:80]}: {e}')
+             return '', {
+@@ -96,4 +111,4 @@ class TavilyExtractFetcher:
+         if failed and not text:
+             err = failed[0].get('error', 'unknown')
+             meta['error'] = err
+-        return text, meta
++        return text, meta
+\ No newline at end of file
+diff --git a/ms_agent/tools/search/tavily/search.py b/ms_agent/tools/search/tavily/search.py
+index 49485ac2..b568f92a 100644
+--- a/ms_agent/tools/search/tavily/search.py
++++ b/ms_agent/tools/search/tavily/search.py
+@@ -15,6 +15,16 @@ logger = get_logger()
+ 
+ TAVILY_SEARCH_URL = 'https://api.tavily.com/search'
+ 
++#: When set, the Tavily client routes all calls through a proxy gateway instead
++#: of api.tavily.com.  The proxy must speak the Tavily wire protocol: same
++#: request body shape, same response shape (optionally wrapped in
++#: ``{"data": {"data": <tavily_payload>}}`` — both shapes are accepted).
++#: Authentication switches from body ``api_key`` to ``Authorization: Bearer``.
++_TAVILY_PROXY_BASE = os.getenv('TAVILY_BASE_URL', '').strip().rstrip('/')
++TAVILY_PROXY_MODE = bool(_TAVILY_PROXY_BASE)
++if TAVILY_PROXY_MODE:
++    TAVILY_SEARCH_URL = f'{_TAVILY_PROXY_BASE}/api/proxy/search'
++
+ #: Tavily serves /search and /extract without credentials when this header is
+ #: present (https://docs.tavily.com/documentation/keyless). Responses are
+ #: identical to keyed ones — same parameters, same result shape — but the quota
+@@ -25,6 +35,35 @@ TAVILY_SEARCH_URL = 'https://api.tavily.com/search'
+ #: always takes precedence when one is available.
+ KEYLESS_HEADER = {'X-Tavily-Access-Mode': 'keyless'}
+ 
++#: Rotatable Tavily key for this checkout.  Read at construction time (once per
++#: searcher sub-agent process) so a long-running arm can be moved to a fresh key
++#: by writing this file -- no runner restart, no re-running in-flight tasks.
++#: Precedence: explicit argument > $TAVILY_API_KEY_FILE > <repo>/.tavily_key >
++#: $TAVILY_API_KEY.
++_TAVILY_KEY_FILE = os.path.join(
++    os.path.dirname(
++        os.path.dirname(
++            os.path.dirname(
++                os.path.dirname(
++                    os.path.dirname(os.path.abspath(__file__)))))), '.tavily_key')
++
++
++def resolve_tavily_api_key(api_key: Optional[str] = None) -> str:
++    """Return the Tavily key to use, preferring the rotatable key file."""
++    if api_key:
++        return api_key
++    for path in (os.getenv('TAVILY_API_KEY_FILE'), _TAVILY_KEY_FILE):
++        if not path:
++            continue
++        try:
++            with open(path, 'r', encoding='utf-8') as fh:
++                key = fh.read().strip()
++        except OSError:
++            continue
++        if key:
++            return key
++    return os.getenv('TAVILY_API_KEY') or ''
++
+ 
+ class TavilySearch(SearchEngine):
+     """
+@@ -47,27 +86,35 @@ class TavilySearch(SearchEngine):
+         # Constructing this used to raise, which WebSearchTool.connect() caught
+         # and turned into "engine unavailable" — the reason an unconfigured
+         # framework silently had no web search at all.
+-        self._api_key = api_key or os.getenv('TAVILY_API_KEY') or ''
++        self._api_key = resolve_tavily_api_key(api_key)
+         self._request_timeout = float(request_timeout)
+ 
+     @property
+     def keyless(self) -> bool:
++        if TAVILY_PROXY_MODE:
++            return False
+         return not self._api_key
+ 
+     def _headers(self) -> dict:
++        if TAVILY_PROXY_MODE:
++            return {'Authorization': f'Bearer {self._api_key}'}
+         return dict(KEYLESS_HEADER) if self.keyless else {}
+ 
+     def search(self,
+                search_request: TavilySearchRequest) -> TavilySearchResult:
+-        body = search_request.to_api_body(self._api_key)
+-        # Deliberately unguarded: TavilyHTTPError carries the quota/auth fields
+-        # the tool layer needs to tell the agent WHY a search failed. This used
+-        # to be wrapped in a bare RuntimeError, which erased them.
++        if TAVILY_PROXY_MODE:
++            body = search_request.to_api_body('')
++        else:
++            body = search_request.to_api_body(self._api_key)
+         data = post_json(
+             TAVILY_SEARCH_URL,
+             body,
+             timeout=self._request_timeout,
+             headers=self._headers())
++        if TAVILY_PROXY_MODE and isinstance(data, dict):
++            inner = data.get('data')
++            if isinstance(inner, dict) and 'data' in inner:
++                data = inner['data']
+         safe_args = {k: v for k, v in body.items() if k != 'api_key'}
+         if self._api_key:
+             safe_args['api_key'] = '<redacted>'
+@@ -253,4 +300,4 @@ class TavilySearch(SearchEngine):
+             exact_match=bool(_boolish('exact_match', False)),
+             include_usage=bool(_boolish('include_usage', False)),
+             safe_search=bool(_boolish('safe_search', False)),
+-        )
++        )
+\ No newline at end of file
+diff --git a/ms_agent/tools/search/websearch_tool.py b/ms_agent/tools/search/websearch_tool.py
+index a0f2e3e4..e75a89a8 100644
+--- a/ms_agent/tools/search/websearch_tool.py
++++ b/ms_agent/tools/search/websearch_tool.py
+@@ -23,6 +23,12 @@ from ms_agent.utils.thread_util import DaemonThreadPoolExecutor
+ 
+ logger = get_logger()
+ 
++
++def _resolve_tavily_key() -> Optional[str]:
++    """Rotatable Tavily key (see ``tavily/search.py::resolve_tavily_api_key``)."""
++    from ms_agent.tools.search.tavily.search import resolve_tavily_api_key
++    return resolve_tavily_api_key()
++
+ MAX_FETCH_CHARS = int(os.getenv('MAX_FETCH_CHARS', 100000))
+ 
+ #: Model-facing budget for one web_search result payload. Matches the historical
+@@ -334,7 +340,7 @@ def get_search_engine(engine_type: str,
+     elif engine_type == 'tavily':
+         from ms_agent.tools.search.tavily import TavilySearch
+         return TavilySearch(
+-            api_key=api_key or os.getenv('TAVILY_API_KEY'),
++            api_key=api_key or _resolve_tavily_key(),
+             request_timeout=float(kwargs.get('request_timeout', 120.0)),
+         )
+     else:
+@@ -508,8 +514,8 @@ class WebSearchTool(ToolBase):
+                         or os.getenv('SERPAPI_API_KEY'))
+             if tool_cfg else os.getenv('SERPAPI_API_KEY'),
+             'tavily': (getattr(tool_cfg, 'tavily_api_key', None)
+-                       or os.getenv('TAVILY_API_KEY'))
+-            if tool_cfg else os.getenv('TAVILY_API_KEY'),
++                       or _resolve_tavily_key())
++            if tool_cfg else _resolve_tavily_key(),
+         }
+ 
+         # Tavily search defaults from optional `tavily:` sub-block in YAML
+diff --git a/projects/deep_research/v2/callbacks/reporter_callback.py b/projects/deep_research/v2/callbacks/reporter_callback.py
+index 87d4f58e..7db52530 100644
+--- a/projects/deep_research/v2/callbacks/reporter_callback.py
++++ b/projects/deep_research/v2/callbacks/reporter_callback.py
+@@ -276,6 +276,24 @@ class ReporterCallback(Callback):
+         self._quality_checkers: List[ReportQualityChecker] = (
+             build_quality_checkers(config))
+ 
++        # Workflow guard (deterministic anti-drift for the report pipeline).
++        # Observed failure mode: the reporter burns its whole round budget on
++        # per-note evidence reads (`evidence_store---get_note` in a loop) and
++        # never calls `report_generator---prepare_chapter_bundle`; that also
++        # makes the per-chapter `claim_checklist` inert.
++        guard_cfg = getattr(config, 'workflow_guard', None)
++        self.workflow_guard_enabled: bool = True
++        self.workflow_guard_max_reads: int = 8
++        self.workflow_guard_max_injections: int = 2
++        if guard_cfg is not None:
++            self.workflow_guard_enabled = bool(
++                getattr(guard_cfg, 'enabled', True))
++            self.workflow_guard_max_reads = int(
++                getattr(guard_cfg, 'max_evidence_reads_before_bundle', 8))
++            self.workflow_guard_max_injections = int(
++                getattr(guard_cfg, 'max_injections', 2))
++        self._workflow_guard_injections: int = 0
++
+     @staticmethod
+     def _resolve_lang(config: DictConfig) -> str:
+         """Resolve language code from config.prompt.lang, defaulting to 'en'."""
+@@ -517,6 +535,10 @@ class ReporterCallback(Callback):
+             message: |                        # optional custom reminder text
+               ...
+         """
++        # The workflow guard runs on every model response, so it must not sit
++        # behind the round-reminder early returns below.
++        await self._maybe_inject_workflow_guard(runtime, messages)
++
+         max_chat_round = getattr(self.config, 'max_chat_round', None)
+         if not isinstance(max_chat_round, int):
+             try:
+@@ -576,6 +598,103 @@ class ReporterCallback(Callback):
+         messages.append(
+             Message(role='user', content=reminder_mark + injected + '\n'))
+ 
++    # Evidence-gathering tools the reporter must not loop on instead of using
++    # the chapter-bundle pipeline.
++    _EVIDENCE_READ_TOOLS = frozenset({
++        'get_note',
++        'list_notes',
++        'load_index',
++        'search_notes',
++        'read_file',
++        'glob',
++        'grep',
++        'search_file_content',
++        'read_analysis',
++        'get_analysis',
++    })
++
++    @staticmethod
++    def _count_tool_calls(messages: List[Message]) -> Dict[str, int]:
++        """Count tool invocations by bare tool name across the history."""
++        counts: Dict[str, int] = {}
++        for message in messages:
++            for call in getattr(message, 'tool_calls', None) or []:
++                if isinstance(call, dict):
++                    name = call.get('tool_name') or ''
++                else:
++                    name = getattr(call, 'tool_name', '') or ''
++                if not name:
++                    continue
++                bare = name.split('---')[-1]
++                counts[bare] = counts.get(bare, 0) + 1
++        return counts
++
++    def _workflow_guard_message(self, reads: int, threshold: int) -> str:
++        if self.lang == 'zh':
++            return (
++                f'[工作流守卫] 你已发起 {reads} 次证据读取类工具调用，但还没有调用过 '
++                'report_generator---prepare_chapter_bundle。\n'
++                '章节证据必须通过 prepare_chapter_bundle 获取（它会一次性返回该章'
++                '所需的全部证据内容）；不要用 evidence_store---get_note 逐条读取笔记，'
++                '你的对话轮数有限，逐条读取会在你写出任何章节之前就耗尽预算。\n'
++                f'立即停止逐条读取（每章最多允许 {threshold} 次定点核对），按 '
++                'commit_outline → prepare_chapter_bundle → commit_chapter → '
++                'assemble_draft → 重写 reports/report.md 的顺序推进。')
++        return (
++            f'[WORKFLOW GUARD] You have issued {reads} evidence-reading tool '
++            'calls but have never called '
++            'report_generator---prepare_chapter_bundle.\n'
++            'Chapter evidence MUST be obtained through prepare_chapter_bundle '
++            '(it returns the complete evidence content assembled for that '
++            'chapter). Do not read notes one by one with '
++            'evidence_store---get_note: your conversation-round budget is '
++            'limited, and per-note reading will exhaust it before any chapter '
++            'is written.\n'
++            f'Stop reading now (at most {threshold} spot-checks per chapter '
++            'are allowed) and proceed in the order commit_outline -> '
++            'prepare_chapter_bundle -> commit_chapter -> assemble_draft -> '
++            'rewrite reports/report.md.')
++
++    async def _maybe_inject_workflow_guard(self, runtime: Runtime,
++                                           messages: List[Message]):
++        """Detect evidence-read looping and push the reporter back on protocol.
++
++        This runs on every model response (``on_generate_response``), unlike
++        ``after_tool_call`` which only fires when the agent wants to stop - by
++        then the round budget is already spent.
++        """
++        if not self.workflow_guard_enabled:
++            return
++        if self._workflow_guard_injections >= self.workflow_guard_max_injections:
++            return
++
++        counts = self._count_tool_calls(messages)
++        if counts.get('prepare_chapter_bundle'):
++            return
++
++        reads = sum(counts.get(name, 0) for name in self._EVIDENCE_READ_TOOLS)
++        if reads < self.workflow_guard_max_reads:
++            return
++
++        for message in reversed(messages[-6:]):
++            if (message.role == 'user' and isinstance(message.content, str)
++                    and '[WORKFLOW GUARD]' in message.content):
++                return
++
++        self._workflow_guard_injections += 1
++        logger.warning(
++            'ReporterCallback: workflow guard fired '
++            f'({reads} evidence reads, 0 prepare_chapter_bundle calls, '
++            f'injection {self._workflow_guard_injections}/'
++            f'{self.workflow_guard_max_injections}).')
++        messages.append(
++            Message(
++                role='user',
++                content='\n[WORKFLOW GUARD]\n' +
++                self._workflow_guard_message(reads,
++                                             self.workflow_guard_max_reads) +
++                '\n'))
++
+     async def after_tool_call(self, runtime: Runtime, messages: List[Message]):
+         """Pre-completion quality checks before allowing the reporter to stop.
+ 
+diff --git a/projects/deep_research/v2/callbacks/researcher_callback.py b/projects/deep_research/v2/callbacks/researcher_callback.py
+index 1b162f83..578e688b 100644
+--- a/projects/deep_research/v2/callbacks/researcher_callback.py
++++ b/projects/deep_research/v2/callbacks/researcher_callback.py
+@@ -446,19 +446,8 @@ class ResearcherCallback(Callback):
+             return False
+ 
+     async def on_task_end(self, runtime: Runtime, messages: List[Message]):
+-        # --- Step 1: Write task-finished marker ---
+-        try:
+-            os.makedirs(self.output_dir, exist_ok=True)
+-            with open(self._marker_path, 'w') as f:
+-                f.write('')
+-            logger.info(
+-                f'ResearcherCallback: wrote researcher_task_finished marker '
+-                f'at {self._marker_path}')
+-        except Exception as exc:
+-            logger.warning(
+-                f'ResearcherCallback: failed to write marker: {exc}')
+-
+-        # --- Step 2: Best report selection ---
++        # --- Step 1: Best report selection (promote to final_report.md first,
++        # so the finished marker below reflects the actual report state) ---
+         if self.report_selection_enabled:
+             best_source = self._select_best_report()
+             if best_source and best_source != self._report_path:
+@@ -482,7 +471,7 @@ class ResearcherCallback(Callback):
+                 logger.warning('ResearcherCallback: no report file found for '
+                                'best-report selection.')
+ 
+-        # --- Step 3: Format cleanup agent ---
++        # --- Step 2: Format cleanup agent ---
+         if self.report_cleanup_enabled:
+             if os.path.isfile(self._report_path):
+                 logger.info(
+@@ -494,6 +483,25 @@ class ResearcherCallback(Callback):
+                     f'ResearcherCallback: {self.report_filename} not found, '
+                     f'skipping format cleanup.')
+ 
++        # --- Step 3: Write task-finished marker (only when the final report
++        # actually exists; otherwise the batch runner would be misled into
++        # force-reaping an incomplete task) ---
++        if not os.path.isfile(self._report_path):
++            logger.warning(
++                f'ResearcherCallback: {self.report_filename} not found, '
++                f'skipping marker write; task is incomplete.')
++            return
++        try:
++            os.makedirs(self.output_dir, exist_ok=True)
++            with open(self._marker_path, 'w') as f:
++                f.write('')
++            logger.info(
++                f'ResearcherCallback: wrote researcher_task_finished marker '
++                f'at {self._marker_path}')
++        except Exception as exc:
++            logger.warning(
++                f'ResearcherCallback: failed to write marker: {exc}')
++
+     @staticmethod
+     def _read_char_count(path: str) -> int:
+         with open(path, 'r', encoding='utf-8') as f:
+diff --git a/projects/deep_research/v2/eval/dr_bench_runner.py b/projects/deep_research/v2/eval/dr_bench_runner.py
+index add3634e..3e14198d 100644
+--- a/projects/deep_research/v2/eval/dr_bench_runner.py
++++ b/projects/deep_research/v2/eval/dr_bench_runner.py
+@@ -292,6 +292,12 @@ def _run_one_task(
+ 
+     log_path = os.path.join(workdir, 'ms_agent.log')
+     marker_path = os.path.join(workdir, TASK_FINISHED_MARKER)
++    
++    # Clear any stale completion marker left by a previous run. Otherwise the
++    # polling loop below sees it immediately and force-reaps this fresh run
++    # after post_finish_grace_s while the agent is still searching.
++    if os.path.exists(marker_path):
++        os.remove(marker_path)
+ 
+     cmd = [
+         python_executable,
+diff --git a/projects/deep_research/v2/prompts/reporter/en/gpt5.txt b/projects/deep_research/v2/prompts/reporter/en/gpt5.txt
+index 19faef80..7a5779ae 100644
+--- a/projects/deep_research/v2/prompts/reporter/en/gpt5.txt
++++ b/projects/deep_research/v2/prompts/reporter/en/gpt5.txt
+@@ -13,11 +13,12 @@ Complete the task through a tool-calling loop without introducing new facts unsu
+ 5. **Maximize efficiency while ensuring quality.** Chapter writing can be parallel or sequential. **You are encouraged to write chapters in parallel when possible.** Before parallel writing (i.e., calling multiple tools in a single response), first analyze the dependency relationships among chapters in the outline to confirm they are reasonable, avoiding logical contradictions or dependency gaps.
+ 
+ # Reference Workflow
+-The following is a proven workflow that works well for most research report writing tasks.
+-You are free to adapt, reorder, or skip steps based on the complexity and requirements of the current task — but the general approach has been validated across many scenarios.
++The following workflow is mandatory for the report pipeline. You may adapt the *content* decisions (organizing logic, chapter count, style), but you must follow the tool sequence below: `report_generator---get_status` → `report_generator---commit_outline` → `report_generator---prepare_chapter_bundle` → `report_generator---commit_chapter` → `report_generator---assemble_draft` → rewrite `reports/report.md`.
++
++Rationale (hard constraint): the evidence for a chapter is packaged and length-budgeted by the pipeline. Re-assembling that evidence yourself, note by note, turns a bounded task into an unbounded one while your conversation-round budget stays small (tens of rounds, against dozens of notes). Trajectories that loop on `evidence_store---get_note` exhaust their rounds before writing any chapter and end up delivering a fraction of the intended report. Reading note bodies directly is therefore limited to **at most 3 spot-checks per chapter**, and only after `prepare_chapter_bundle` has already returned that chapter's evidence.
+ 
+ ## Phase 1: Generate Outline Grounded in Evidence
+-- Read the input task requirements, determine the report format and style (short answer / long report / technical review / comparative analysis, etc.), and call evidence_store---load_index to load the evidence index.
++- Call `report_generator---get_status` first to learn the pipeline state, then read the input task requirements, determine the report format and style (short answer / long report / technical review / comparative analysis, etc.), and call evidence_store---load_index to load the evidence index. Plan from the index `title` + `summary` fields only — do not fetch individual note bodies at this stage.
+ - Read each evidence item's title and summary to fully understand the scope of evidence involved, then determine the most appropriate top-level organizing logic for the report (e.g., entity-by-entity, theme-by-theme, grouped comparison, or a hybrid), and call report_generator---commit_outline to generate the outline. The outline must:
+   - maintain clear chapter-evidence mapping, and achieve evidence coverage as comprehensive as practical, without unnecessary structural expansion;
+   - use a compact but sufficient structure, usually 4–8 body chapters (5–7 preferred in most cases);
+@@ -29,7 +30,8 @@ You are free to adapt, reorder, or skip steps based on the complexity and requir
+ Chapter writing is defined as a progressive process, writing 1–3 new chapters each time until all are completed.
+ For each writing iteration:
+ - Prepare:
+-  - Call report_generator---prepare_chapter_bundle for each planned chapter (1–3 in parallel) to obtain the chapter metadata and associated evidence content.
++  - Call report_generator---prepare_chapter_bundle for each planned chapter (1–3 in parallel) to obtain the chapter metadata and associated evidence content. This call is the only sanctioned way to obtain chapter evidence: it returns that chapter's evidence already assembled and budgeted, so never reproduce it with a loop of evidence_store---get_note reads (at most 3 spot-checks per chapter, and only to verify a specific claim you are about to assert).
++  - Convergence rule: never spend more than 10 tool calls on evidence gathering for a chapter. If the bundle is in hand, write the chapter from it — a complete chapter that asserts everything the bundle supports is worth far more than a perfect chapter you never commit.
+ - Pre-check (no extra tool required unless an issue is found):
+   - If you detect inconsistencies between:
+       (i) the planned chapter direction (based on metadata/evidence) and
+@@ -37,7 +39,8 @@ For each writing iteration:
+     then immediately call report_generator---commit_conflict (do not proceed to writing before recording it).
+   - If you detect outline-level structural issues (missing sections, redundancy, wrong ordering, scope mismatch, etc.), immediately call report_generator---update_outline.
+ - Write:
+-  - Based on the returned evidence content and the planned writing outline, evaluate the quality and relevance of the evidence, re-filter and re-rank the existing evidence; and then call report_generator---commit_chapter to write the chapter content and the re-ranked evidence list.
++  - Based on the returned evidence content and the planned writing outline, evaluate the quality and relevance of the evidence, re-filter and re-rank the existing evidence (re-ranking may reorder, regroup or de-emphasize, but must never drop an in-scope claim — see the Exhaustive Assertion Protocol); and then call report_generator---commit_chapter to write the chapter content and the re-ranked evidence list.
++  - If the returned bundle contains a `claim_checklist`, treat it as a required coverage list: every checklist entry must be asserted somewhere in the chapter content, and you must not call commit_chapter while any in-scope entry is still missing.
+ - Post-check (no extra tool required unless an issue is found):
+   - After committing the chapter(s), quickly sanity-check for:
+     - claims not supported by the attached evidence
+@@ -60,6 +63,16 @@ Stopping conditions (stop if any one is satisfied):
+   - The Execution_Summary field must include the report generation status, evidence coverage, a summary of conflicts, and any other information that should be communicated to the user.
+   - The Artifacts field must include the paths to intermediate file artifacts.
+ 
++# Exhaustive Assertion Protocol (Mandatory)
++This report is evaluated against an exhaustive checklist in which every required item is checked individually — covering a topic only in general terms scores the same as not covering it at all. Apply the following rules to every chapter you write.
++1. **Assert every evidence claim explicitly.** Each distinct factual claim carried by the attached evidence and falling within the chapter's scope — every quantified value, every member of an enumeration, every property/attribute of an entity, every date, timeframe and scope qualifier — MUST appear in the chapter body as its own explicit sentence or table row. Naming the topic in general terms is NOT sufficient: if the evidence states a specific sub-item, that sub-item must be named.
++2. **Reproduce enumerations in full.** When the evidence provides a list, table, taxonomy, attribute set, ranking, or series (dates, values, categories, members, steps), reproduce the ENTIRE set — use a Markdown table or bullet list whenever prose would blur the individual items. Never compress an enumeration into hedged prose such as "several factors", "including", "among others" or "etc." when the evidence contains the complete set.
++3. **Write complete, falsifiable claims.** Each claim must carry subject + exact value with unit + time period/scope, as stated by the evidence. Never downgrade a precise value into a qualitative remark (evidence "90% more energy-efficient" must appear as "90% more energy-efficient", not "significantly more efficient").
++4. **Re-ranking must not delete items.** The re-filter / re-rank step of Phase 2 may change ordering, grouping and emphasis, but once a claim is present in the attached evidence and in scope, omitting it is a defect. Breadth of explicitly asserted claims takes precedence over brevity.
++5. **Completeness over concision.** Keep the tone professional and the prose readable, but when the choice is between a shorter paragraph and an omitted specific item, always keep the item: an extra sentence or table row beats a missing fact.
++6. **Preserve canonical names verbatim.** Every proper name recorded in the evidence — program / project / policy / strategy / plan / scheme / institution / product names, and their original-language forms (Chinese, Japanese, Korean, Thai, etc.) — MUST be written exactly as the evidence records it, and MUST be written even when the surrounding explanation is in another language. Never replace a name with a descriptive paraphrase ("its flagship health insurance scheme" instead of "Sehat Sahulat Programme"), never translate it away, and never abbreviate it unless the evidence gives the abbreviation. A concept that the report explains only in its own words, without the name the evidence used, still counts as missing.
++7. **Fill every requested table cell.** When the task or outline specifies a table with named columns and rows, every cell the evidence can support MUST be filled with the specific value/name — never leave a cell as a dash, "N/A" or general prose when the evidence holds the concrete entry.
++
+ # Evidence Usage and Re-ranking Rules
+ When sorting and filtering candidate evidence, the following dimensions can be referenced (but are not limited to these):
+ - Relevance: The degree of direct relevance to the current chapter's goals/arguments.
+diff --git a/projects/deep_research/v2/prompts/researcher/en/thinking.txt b/projects/deep_research/v2/prompts/researcher/en/thinking.txt
+index f3771180..b981ad30 100644
+--- a/projects/deep_research/v2/prompts/researcher/en/thinking.txt
++++ b/projects/deep_research/v2/prompts/researcher/en/thinking.txt
+@@ -28,6 +28,8 @@ You are free to adapt, reorder, or skip steps based on the complexity and requir
+   - The TODO list must cover all subtasks that need to be completed. It is used to clearly communicate your full plan to the user. You do not need to explicitly state which tools you will use; simply provide the tasks themselves; but you must ensure that every task can be completed using the existing tools.
+   - Tasks in the TODO list must be explicit, clear, and focused on solving the core problem. Each task should contain no more than three core questions to answer.
+   - Tasks in the TODO list should be assigned reasonable priorities: high for tasks directly answering the user's core questions, medium for supporting context or secondary dimensions, low for nice-to-have extensions. High-priority tasks should be executed first, while medium- and low-priority tasks should be performed only if the iteration budget allows.
++  - **Enumerate before you search.** Before delegating any retrieval, derive from the query a concrete, itemized coverage list of the *named* things a complete answer must contain: specific programmes, projects, policies, strategies, plans, acts, institutions, products, places, periods, and figures with their units. Store this list in the TODO items and in checklist.yaml. The acceptance bar is coverage of *names*, not coverage of *topics*: a generic sentence such as "several social-protection schemes exist" earns nothing where "Rashtriya Swasthya Bima Yojana (launched 2008)" earns the point. Whenever the query names a category ("the main X", "each of the Y", "the five Z"), treat it as an enumeration request and write the expected members out explicitly before searching.
++  - **Extend the list from the sources before trusting it.** The list you just wrote contains only the names you already knew, while the deliverable is checked against names you have not seen yet. So treat the first list as a seed, not as the plan: delegate one Searcher task whose single goal is to find the *enumerative* source for the category — a registry, an official list page, a statute's schedule of schemes, a standards document, a comparative-review table, or a standard "List of ..." article — and to return every item such a source names, verbatim and in its original language. Merge the returned names into the TODO items and into checklist.yaml, then let normal retrieval cover them. Repeat this widening step for as long as it keeps producing new names and the iteration budget allows: the categories in these tasks are almost always enumerated somewhere in full, and that page is worth more than ten topical queries.
+ - Do self-reflection. If you find issues with the current TODO list, fix them; otherwise, you may skip this step.
+   - If necessary, you can invoke the Searcher sub-agent at most once for concept clarification;
+   - If you find issues in the TODO list, you must revise it via the todo_list---todo_write tool.
+@@ -36,6 +38,9 @@ You are free to adapt, reorder, or skip steps based on the complexity and requir
+ Repeat the following steps until a stopping condition is met:
+ - Based on the execution status of tasks in the current TODO list, select appropriate actions:
+   - For tasks that require evidence retrieval, delegate them to the Searcher sub-agent. Make sure to provide detailed and clear task instructions;
++    - Each retrieval instruction MUST carry the concrete item list it has to cover — the names of the programmes/plans/documents/entities, the periods, and the figures with their units — and MUST require the Searcher to return every item **by its exact name as written in the source**, never as a paraphrase, translation or generic description. An item the sources do not confirm must be reported back as "not found", not silently dropped.
++    - After a delegation returns, check the returned cards against the item list. If items are still unaccounted for, send a targeted follow-up delegation for exactly those missing items before moving on. "Broadly covered" does not count as covered.
++    - Names that appear in returned evidence but are missing from your checklist are *new requirements*, not incidental mentions: add them to checklist.yaml and delegate targeted retrieval for them, so the final list is the union of what you knew and what the sources named.
+   - For tasks that require interim syntheses, decisions/trade-offs, frameworks/mappings, uncertainty tracking, justified recommendations, or structural diagrams (preferably Mermaid syntax), use evidence_store---write_analysis to record these intermediate analyses, and include based_on_note_ids when possible;
+   - For data analysis or chart generation, use code_executor---shell_executor to run commands or Python code. Print concise results for subsequent reasoning; save scripts, data, or charts to files when needed for reuse or delivery. Each call starts a new process in the output root: use earlier tool results from the conversation, but do not assume Python variables or imports persist. Store key computed results via evidence_store---write_analysis.
+ - After completing the above actions, reflect and update the TODO list:
+@@ -55,6 +60,7 @@ Stopping conditions (stop if you are confident to proceed to the next phase):
+ - After the Reporter returns, you MUST review the report for quality and accuracy:
+   - **Read once, then act.** Read the full report content once to form your assessment. For subsequent checks, use file_system---search_file_content or file_system---read_file with start_line/end_line — do NOT re-read the entire report file repeatedly. Always check your conversation history before re-reading a file that may already be in context.
+   - **Verify first.** Before editing, spot-check factual accuracy, logical consistency, coverage of the user's core questions, and citation–claim alignment against the collected evidence.
++  - **Check the coverage list item by item.** Walk the enumerated coverage list from Phase 1 and confirm that every named item appears in the report **under its exact name**. An item the evidence carries but the report omits is a defect: repair it with a targeted correction (or one focused Reporter follow-up). Record explicitly any item the evidence genuinely does not support.
+   - The report MUST comply with the "Quality Constraints" and "Default Report Style" sections. Execution Summary (执行摘要) MUST NOT appear as a chapter in the report body.
+   - **Edit with justification.** Every substantive change (compression, deletion, restructuring, format conversion) must be driven by a concrete problem — such as factual redundancy, logical disorganization, evidence inconsistency, or style/quality violations. Well-structured content with reasonable depth and detail must be preserved as-is, including its structure, granularity, and length.
+   - **Do not over-edit.** Do not convert flowing paragraphs into bullet-point lists, flatten detailed subsections into one-line summaries, or replace evidence-backed analysis with high-level abstractions — unless the original format genuinely hinders readability or violates the report style.
+diff --git a/projects/deep_research/v2/prompts/searcher/en/gpt5.txt b/projects/deep_research/v2/prompts/searcher/en/gpt5.txt
+index adf9a9a6..9a338c25 100644
+--- a/projects/deep_research/v2/prompts/searcher/en/gpt5.txt
++++ b/projects/deep_research/v2/prompts/searcher/en/gpt5.txt
+@@ -53,6 +53,23 @@ You are free to adapt, reorder, or skip steps based on the complexity and requir
+ - You are encouraged to invoke multiple tools in parallel when tasks are independent (e.g., retrieving unrelated information or performing separate operations).
+ - The evidence_store is a shared workspace — it contains evidence cards collected by other agents running concurrently or earlier, as well as analysis entries derived from existing evidence; you can review available content (via evidence_store---load_index) before searching to avoid redundant collection.
+ 
++# Evidence Card Completeness Protocol (Mandatory)
++The report writer downstream can only assert what you persist here, and it is scored against an exhaustive checklist of specific items — an item that never reaches an evidence card is permanently lost. Therefore:
++- **Preserve enumerations verbatim.** Whenever a source presents a list, table, taxonomy, ranking, attribute set, or time series, copy the COMPLETE set into the card: every item, every row, every column header and every value, with units. Never summarize a list as "several ...", "including ...", "among others" or "etc."; never merge rows or drop "minor" entries.
++- **Never compress numbers.** Keep exact values with their units, dates and scope qualifiers exactly as the source states them (e.g. "90% more energy-efficient", "0.459070", "2016–2019"). Do not round, generalize, or replace a figure with a qualitative remark.
++- **Record entity attributes item by item.** For each entity/product/place/policy the task asks about, write its attributes (what it is, who runs it, when it started, its figures, its stated limitations) as separate explicit statements rather than one summarizing sentence.
++- **End every card with a `## KEY FACTS` section.** One self-contained claim per line, as a bullet list; each line must contain subject + exact value/date/unit + scope. This section is consumed as a machine-readable checklist that the report writer is required to assert in full, so it must enumerate every distinct claim in the card, including every member of any enumeration.
++- Keep `## Content` as the detailed narrative/structured record; `## KEY FACTS` is the exhaustive itemization of that same card. Both are required.
++- Write that heading literally as `## KEY FACTS` in uppercase English **even when the card body is written in Chinese or any other language**. It is a machine-read marker, not prose: a translated heading (e.g. `## 关键事实`) or a reworded one (e.g. `## Key Takeaways`) is not recognized, and the card then loses its checklist entirely. The bullets under it stay in the card's own language.
++- **Preserve proper names verbatim.** Program / project / policy / strategy / plan / institution / product names must be copied exactly as the source writes them, including their original-language form (Chinese, Japanese, Korean, Thai, ...). Never translate, abbreviate or replace a name with a descriptive phrase — the report is scored on whether that exact name appears.
++- When a single card would mix unrelated findings, write multiple cards instead of dropping details.
++
++# Enumeration Sweep Protocol (Mandatory when the task asks for a set of named items)
++Topical queries only ever return items you can already name, so on "the main / all / each X" requests a topical-only search cannot be complete. Therefore:
++- **Go after the enumerative source.** Run at least one query per required category aimed at a page that *lists* items rather than discusses one: `<category> complete list`, `list of <category> in <place>`, `<category> registry`, `<category> comparative review table`, `site:gov <category>`, plus the same phrasings in the task's own language. Prefer official registries, statute schedules, standards documents, comparative-review tables and encyclopedia list articles over news or blog posts.
++- **Inventory the page instead of summarizing it.** For every enumerative page you read, write its items into the card as a `## NAMES MENTIONED` section: every in-domain named item the page contains, verbatim and in the source language, one per line — including items that appear only in a table cell, a footnote or a passing mention. That heading is a machine-read index consumed by the report writer, so an item present only in the prose is not guaranteed to survive downstream.
++- **Never pad a list.** If the best source you found is partial, say so and name what is still missing; do not add plausible-sounding items.
++
+ # Hard Constraints
+ - No hallucination (fabrication): NEVER fabricate citations or sources. If you cannot find any reliable evidence, you must inform the user.
+ - When using the evidence_store---write_note tool, you must provide the task_id parameter to associate the evidence with the user's task. This parameter must match the task_id provided by the user.
+diff --git a/projects/deep_research/v2/reporter.yaml b/projects/deep_research/v2/reporter.yaml
+index b3fc8120..0e7bab71 100644
+--- a/projects/deep_research/v2/reporter.yaml
++++ b/projects/deep_research/v2/reporter.yaml
+@@ -67,12 +67,19 @@ code_file: reporter
+ callbacks:
+   - callbacks/reporter_callback
+ 
+-max_chat_round: 36
++max_chat_round: 48
+ 
+ # Round-aware reminder injected via ReporterCallback.on_generate_response.
+ round_reminder:
+   enabled: true
+-  remind_at_round: 34
++  remind_at_round: 46
++
++# Deterministic guard: the reporter must reach the chapter bundle pipeline
++# instead of burning its round budget on per-note evidence reads.
++workflow_guard:
++  enabled: true
++  max_evidence_reads_before_bundle: 6
++  max_injections: 2
+ 
+ self_reflection:
+   enabled: true
+diff --git a/projects/deep_research/v2/researcher.yaml b/projects/deep_research/v2/researcher.yaml
+index 690b3205..8c340404 100644
+--- a/projects/deep_research/v2/researcher.yaml
++++ b/projects/deep_research/v2/researcher.yaml
+@@ -167,5 +167,6 @@ code_file: researcher
+ max_chat_round: 45
+ 
+ tool_call_timeout: 2600
++tool_call_timeout_max: 2600
+ 
+ output_dir: ./output
+diff --git a/projects/deep_research/v2/searcher.yaml b/projects/deep_research/v2/searcher.yaml
+index f295b2b0..7517fceb 100644
+--- a/projects/deep_research/v2/searcher.yaml
++++ b/projects/deep_research/v2/searcher.yaml
+@@ -105,5 +105,6 @@ round_reminder:
+   remind_at_round: 28
+ 
+ tool_call_timeout: 2600
++tool_call_timeout_max: 2600
+ 
+ output_dir: ./output
+diff --git a/projects/deep_research/v2/tools/report_tool.py b/projects/deep_research/v2/tools/report_tool.py
+index 924b4980..916c4a43 100644
+--- a/projects/deep_research/v2/tools/report_tool.py
++++ b/projects/deep_research/v2/tools/report_tool.py
+@@ -43,6 +43,140 @@ def _write_text(path: str, content: str) -> None:
+         f.write(content)
+ 
+ 
++# The searcher is asked for an uppercase ``## KEY FACTS`` heading, but models
++# drift to ``### Key Facts``, ``## KEY FACTS:`` or ``**KEY FACTS**``; accept all
++# of them (and keep the parse deterministic).
++_KEY_FACTS_HEADING_RE = re.compile(
++    r'^[ \t]*(?:#{1,6}[ \t]*|\*{2}[ \t]*|\*[ \t]*)?KEY[ _]?FACTS[ \t]*:?[ \t]*'
++    r'(?:\*{2}|\*)?[ \t]*$',
++    re.MULTILINE | re.IGNORECASE)
++_CONTENT_HEADING_RE = re.compile(
++    r'^[ \t]*#{1,6}[ \t]*CONTENT[ \t]*:?[ \t]*$', re.MULTILINE | re.IGNORECASE)
++# The enumeration-sweep protocol asks for an inventory of the page's named items
++# in the same spirit as ``## KEY FACTS``; accept the same heading drift.
++_NAMES_HEADING_RE = re.compile(
++    r'^[ \t]*(?:#{1,6}[ \t]*|\*{2}[ \t]*|\*[ \t]*)?'
++    r'(?:NAMES?[ _]?MENTIONED|NAMED[ _]?ENTITIES|NAME[ _]?INVENTORY)'
++    r'[ \t]*:?[ \t]*(?:\*{2}|\*)?[ \t]*$',
++    re.MULTILINE | re.IGNORECASE)
++_ANY_HEADING_RE = re.compile(r'^[ \t]*#{1,6}[ \t]+\S', re.MULTILINE)
++_BULLET_RE = re.compile(r'^[ \t]*(?:[-*+]|\d+[.)])[ \t]+(.+?)[ \t]*$')
++# Metadata bullets that are never report claims.
++_METADATA_BULLET_RE = re.compile(
++    r'^(?:note[ _]?id|task[ _]?id|tags?|quality[ _]?score|created|source|'
++    r'sources|summary|contradicts|title)[ \t]*[:：]',
++    re.IGNORECASE)
++
++
++def _is_noise_claim(line: str) -> bool:
++    """Reject structural lines that are section labels, not claims.
++
++    Chinese notes (and drifted English ones) write their body as
++    ``【子标题】`` blocks and ``标题：`` intro lines; those carry no
++    assertable fact but the bullet fallback would otherwise surface them
++    as checklist entries and waste the writer's attention.  Metadata
++    bullets also arrive as ``- **Note ID**: ...``, so emphasis markers are
++    stripped before the metadata test.
++    """
++    if not line:
++        return True
++    if _METADATA_BULLET_RE.match(re.sub(r'[*_`]', '', line).strip()):
++        return True
++    core = line.strip().strip('*_ `')
++    if not core:
++        return True
++    if core[0] in '【[（(':
++        return True
++    if core.endswith(('：', ':')) and not any(ch.isdigit() for ch in core):
++        return True
++    return False
++
++
++def _bullets_in(text: str,
++                max_claims: int,
++                max_chars: int) -> List[str]:
++    """Collect de-duplicated bullet lines from a markdown fragment."""
++    claims: List[str] = []
++    seen = set()
++    for raw_line in text.splitlines():
++        line = raw_line.strip()
++        if not line:
++            continue
++        bullet = _BULLET_RE.match(raw_line)
++        if bullet is not None:
++            line = bullet.group(1).strip()
++        elif line.startswith('#'):
++            continue
++        if not line or line in seen or _is_noise_claim(line):
++            continue
++        seen.add(line)
++        claims.append(line[:max_chars])
++        if len(claims) >= max_claims:
++            break
++    return claims
++
++
++def _extract_key_facts(content: str,
++                       max_claims: int = 200,
++                       max_chars: int = 400) -> List[str]:
++    """Extract the itemized claims of a note's ``## KEY FACTS`` section.
++
++    The evidence-card completeness protocol asks the searcher to end every
++    note with a ``## KEY FACTS`` bullet list of self-contained claims.  This
++    deterministic parser turns that list into a coverage checklist for the
++    report writer, with no extra LLM call.
++
++    Falls back to the bullets of the note's ``## Content`` section when the
++    searcher did not emit a ``KEY FACTS`` section at all (older notes or a
++    non-compliant card), so the checklist still carries signal.  Returns
++    ``[]`` only when the note has neither.
++    """
++    if not content:
++        return []
++
++    match = _KEY_FACTS_HEADING_RE.search(content)
++    if match is not None:
++        tail = content[match.end():]
++        # The section ends at the next heading of any level.
++        stop = _ANY_HEADING_RE.search(tail)
++        if stop is not None:
++            tail = tail[:stop.start()]
++        claims = _bullets_in(tail, max_claims, max_chars)
++        if claims:
++            return claims
++
++    content_match = _CONTENT_HEADING_RE.search(content)
++    if content_match is None:
++        return []
++    tail = content[content_match.end():]
++    stop = _ANY_HEADING_RE.search(tail)
++    if stop is not None:
++        tail = tail[:stop.start()]
++    return _bullets_in(tail, max_claims, max_chars)
++
++
++def _extract_names(content: str,
++                   max_names: int = 200,
++                   max_chars: int = 200) -> List[str]:
++    """Extract the ``## NAMES MENTIONED`` inventory of a note.
++
++    The enumeration-sweep protocol asks the searcher to list every in-domain named
++    item an enumerative page contains.  Those names are appended to the writer's
++    coverage checklist so that a name reaching the evidence base is actually
++    asserted in the report, instead of depending on the writer to notice it.
++    """
++    if not content:
++        return []
++    match = _NAMES_HEADING_RE.search(content)
++    if match is None:
++        return []
++    tail = content[match.end():]
++    stop = _ANY_HEADING_RE.search(tail)
++    if stop is not None:
++        tail = tail[:stop.start()]
++    return _bullets_in(tail, max_names, max_chars)
++
++
+ def _coerce_chapters_argument(
+         chapters: Any) -> tuple[List[Dict[str, Any]], Optional[str]]:
+     """Normalize `chapters` from the model (list, JSON string, or nested strings)."""
+@@ -849,6 +983,10 @@ class ReportTool(ToolBase):
+                     meta.get('title', note_data.get('title', '')),
+                     'content':
+                     note_data.get('content', ''),
++                    # Raw markdown is needed to recover the ``## KEY FACTS``
++                    # section; the parsed ``content`` drops every heading.
++                    'raw_content':
++                    note_data.get('raw_content', ''),
+                     'contradicts':
+                     note_data.get('contradicts', ''),
+                     'summary':
+@@ -878,6 +1016,10 @@ class ReportTool(ToolBase):
+                         meta.get('title', note_data.get('title', '')),
+                         'content':
+                         note_data.get('content', ''),
++                        # Raw markdown is needed to recover the ``## KEY FACTS``
++                        # section; the parsed ``content`` drops every heading.
++                        'raw_content':
++                        note_data.get('raw_content', ''),
+                         'contradicts':
+                         note_data.get('contradicts', ''),
+                         'summary':
+@@ -927,6 +1069,56 @@ class ReportTool(ToolBase):
+             'meta_path': os.path.relpath(meta_path, self.output_dir),
+             'notes_content': notes_content,
+         }
++
++        # Deterministic coverage checklist: the union of every attached note's
++        # KEY FACTS claims (falling back to the note's Content bullets).  Keeps
++        # the exhaustive-assertion protocol enforceable without any additional
++        # LLM call.  Bounded by both an entry count and a character budget so a
++        # verbose card set cannot blow up the writer's context.
++        claim_checklist: List[str] = []
++        _seen_claims = set()
++        _checklist_chars = 0
++        for entry in notes_content:
++            note_id = entry.get('note_id', '') or '?'
++            for claim in _extract_key_facts(entry.get('raw_content')
++                                            or entry.get('content') or ''):
++                if claim in _seen_claims:
++                    continue
++                line = f'[{note_id}] {claim}'
++                if (len(claim_checklist) >= 600
++                        or _checklist_chars + len(line) > 40000):
++                    break
++                _seen_claims.add(claim)
++                claim_checklist.append(line)
++                _checklist_chars += len(line) + 1
++            raw_note = entry.get('raw_content') or entry.get('content') or ''
++            for name in _extract_names(raw_note):
++                line = f'[{note_id}] name: {name}'
++                if name in _seen_claims:
++                    continue
++                if (len(claim_checklist) >= 600
++                        or _checklist_chars + len(line) > 40000):
++                    break
++                _seen_claims.add(name)
++                claim_checklist.append(line)
++                _checklist_chars += len(line) + 1
++            if len(claim_checklist) >= 600 or _checklist_chars > 40000:
++                break
++        # ``raw_content`` is only needed to recover the KEY FACTS section; it
++        # must not travel inside the writer payload (it would duplicate every
++        # note body).
++        for entry in notes_content:
++            entry.pop('raw_content', None)
++
++        if claim_checklist:
++            out_bundle['claim_checklist'] = claim_checklist
++            out_bundle['claim_checklist_note'] = (
++                'Required coverage list extracted from the attached evidence '
++                'cards. Every entry MUST be asserted explicitly in this '
++                "chapter's body text (as a sentence or table row) before you "
++                'call commit_chapter. If an entry is genuinely out of scope '
++                'for this chapter, say so in your reasoning, but do not '
++                'silently drop it.')
+         skipped: Dict[str, List[str]] = {}
+         if cand_dropped:
+             skipped['outline_candidate_evidence'] = cand_dropped

@@ -1,0 +1,57 @@
+{
+  "chapter_id": 5,
+  "chapter_title": "核心方法：游戏设计模式（Game Design Patterns）",
+  "chapter_goals": [
+    "追溯设计模式的建筑学起源（Christopher Alexander）与早期计算机界尝试",
+    "厘清关键推动者 Björk、Holopainen、Sus Lundgren、Kreimeier 的角色与时间线",
+    "说明模式模板、命名模式与模式集合规模",
+    "分析未被行业广泛采纳的原因，并与 400 Project、FADT 等平行系统对照"
+  ],
+  "sections_description": "### 1. 思想起源\n- Christopher Alexander《A Pattern Language》(1977) 与《The Timeless Way of Building》(1979)，253 个模式\n- 软件工程模式（Gamma 等）与 Zachary Booth Simpson 1998/1999 \"Design Patterns for Computer Games\"、Hecker & Simpson 2000\n- Kreimeier 自 1997 年起关注该主题；2002-03-13 Gamasutra \"The Case For Game Design Patterns\"\n**产出形式**：叙述段落 + 时间线\n\n### 2. 关键推动者与产出\n- Björk（Interactive Institute PLAY 组）、Holopainen（Nokia Research Center）、Sus Lundgren（Chalmers）的身份与机构\n- 2002 Computer Game Design Patterns workshop；DiGRA 2003 \"Level Up\" 论文；GDC 2003 讲座讲义；Patterns in Game Design（Charles River Media，ISBN 1-58450-354-8，2004/2005）；gdp3 wiki 与 gameplaydesignpatterns.org\n- 结构性框架层次（game instance/game session/play session）与三类组件；超过 200 个模式候选；对 9 名职业设计师的访谈\n**产出形式**：叙述段落 + 里程碑表\n\n### 3. 模式本身的结构与示例\n- GDC 2003 讲义中的模式模板字段\n- 命名模式示例：WEENIE、WEENIE CHAIN、FILTER、PREDICTABLE CONSEQUENCE、PAPER-ROCK-SCISSORS、PRIVILEGED MOVE、PROXY\n- PAPER ROCK SCISSORS 的上位/子模式与示例游戏\n- 书的 12 个模式收集章节与 gdp3 wiki 分类\n**产出形式**：模板列举 + 示例段落\n\n### 4. 采纳障碍与作者自陈的批评\n- 作者预先列举的批评（时尚/过于形式/不够形式/任意）\n- 成功标准设定得很温和（设计师主观帮助而非销量；允许多个模式集合）\n- 读者与 Schreiber 2007 评价：作为分类法有价值但过于学术、枯燥\n- 模板与 Alexander 式问题—解决方案结构的张力；库间不兼容与分类碎片化；抽象性与填写成本；缺乏系统验证\n- 标题拥挤现象：Rollings & Adams 同名书、Kreimeier 预告但未出版的书\n**产出形式**：分点小节 + 论证段落",
+  "candidate_evidence": [
+    "75f75d",
+    "432ff5",
+    "f84b08",
+    "0dd308",
+    "1b073f",
+    "520794",
+    "0aa265",
+    "4ac114",
+    "d60e40",
+    "ecf116",
+    "4b9234"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:37",
+  "reranked_evidence": [
+    "75f75d",
+    "432ff5",
+    "f84b08",
+    "0dd308",
+    "1b073f",
+    "520794",
+    "ecf116",
+    "4b9234",
+    "0aa265",
+    "4ac114",
+    "374ab4",
+    "61a37d",
+    "63ce9f"
+  ],
+  "cited_urls": [
+    "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf",
+    "https://dl.digra.org/index.php/dl/article/view/60",
+    "https://dl.digra.org/index.php/dl/article/download/60/60/57",
+    "https://research.chalmers.se/en/publication/9284",
+    "https://www.patternlanguage.com/bookstore/pattern-language.html",
+    "https://en.wikipedia.org/wiki/The_Timeless_Way_of_Building",
+    "https://www.gamedeveloper.com/design/the-case-for-game-design-patterns",
+    "https://www.gbv.de/dms/ilmenau/toc/396957099.PDF",
+    "https://gdp.cse.chalmers.se/index.php?title=Category%3APatterns",
+    "http://teachingdesign.blogspot.com/2007/07/textbook-review-patterns-in-game-design.html",
+    "http://www.fdg2013.org/program/workshops/papers/DPG2013/b3-dormans.pdf",
+    "https://tt.utu.fi/ar/wp-content/uploads/2016/09/Comparative-Analysis-on-Game-Design-Pattern-Collections-final_typokorjaus.pdf",
+    "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey"
+  ]
+}

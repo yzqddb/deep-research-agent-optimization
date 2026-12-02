@@ -1,0 +1,1131 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-11-26T09:36:10",
+  "notes": {
+    "374ab4": {
+      "title": "Lankoski & Holopainen (2017) \"Game design research: An introduction to theory & practice\" Ch.1 — enumerative history of game design research works, methods & frameworks",
+      "task_id": "T1/T2/T3 枚举源扩展",
+      "summary": "Lankoski & Holopainen's 2017 ETC Press chapter enumerates ~40 named game-design methodology works, frameworks and tools (MDA, Game Design Patterns, Game Ontology Project, GameFlow, Machinations, Rules of Play, Game Design Workshop, Book of Lenses, etc.), making it a core non-forbidden enumerative source.",
+      "sources": [
+        {
+          "url": "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+          "published_at": "2017-12-20",
+          "source_tier": "primary"
+        },
+        {
+          "url": "http://press.etc.cmu.edu/index.php/product/game-design-research/",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "enumerative-source",
+        "game-design-methodology",
+        "survey",
+        "frameworks",
+        "patterns",
+        "notation",
+        "Lankoski",
+        "Holopainen",
+        "pre-2021"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T09:20:37"
+    },
+    "9fa5bc": {
+      "title": "Almeida & da Silva (SBGames 2013) \"Requirements for game design tools: A Systematic Survey\" — full enumeration of design vocabularies, pattern systems, notations",
+      "task_id": "T1/T2/T3 枚举源扩展",
+      "summary": "Almeida & da Silva's SBGames 2013 systematic survey enumerates game-design vocabularies (FADT, GDP, MDA), rule collections (Falstein/Barwood \"400\", playability), ontologies/taxonomies (Zagal, Lindley) and visual notations (UML, Petri nets, game grammars, Ludocore, Sketch-It-Up, Machinations), plus a 14-item requirements list.",
+      "sources": [
+        {
+          "url": "https://www.sbgames.org/sbgames2013/proceedings/artedesign/33-dt-paper.pdf",
+          "published_at": "2013-01-01",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "enumerative-source",
+        "systematic-survey",
+        "game-design-tools",
+        "formal-notation",
+        "pattern-system",
+        "FADT",
+        "MDA",
+        "Machinations",
+        "pre-2021"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T09:21:49"
+    },
+    "63ce9f": {
+      "title": "Katharine Neil (DiGRA Nordic 2012) \"Game design tools: Time to evaluate\" — enumeration of formal models, taxonomies, graphical notations & software tools",
+      "task_id": "T1/T2/T3 枚举源扩展",
+      "summary": "Katharine Neil's DiGRA Nordic 2012 paper enumerates 8 formal/taxonomic/graphical-notation game design models plus 3 software tools (Machinations, Ludocore, Sketch-It-Up), naming game atoms, game diagramming, Petri nets, Koster's game grammar, Cook's chemistry of game design, and Rollings/Adams' resource flow model.",
+      "sources": [
+        {
+          "published_at": "2012-10-01",
+          "source_tier": "primary",
+          "url": "https://dl.digra.org/index.php/dl/article/download/606/606"
+        }
+      ],
+      "tags": [
+        "enumerative-source",
+        "game-design-tools",
+        "formal-notation",
+        "petri-nets",
+        "game-atoms",
+        "Machinations",
+        "Ludocore",
+        "Neil",
+        "DiGRA",
+        "pre-2021"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T09:22:52"
+    },
+    "61a37d": {
+      "title": "Pérez Domínguez (DiGRA 2021) \"Beyond the old game design… C-K Theory\" — canonical list of 7 popular game design contributions + 6 prior surveys",
+      "task_id": "T1/T2/T3 枚举源扩展",
+      "summary": "Pérez Domínguez (DiGRA 2021) gives a compact canonical enumeration of the seven \"popular academic game design contributions\" plus an explicit six-item list of prior game-design surveys, corroborating the name list independently of the forbidden Neves & Zagalo article.",
+      "sources": [
+        {
+          "published_at": "2021-06-01",
+          "source_tier": "primary",
+          "url": "https://dl.digra.org/index.php/dl/article/download/1935/1934"
+        }
+      ],
+      "tags": [
+        "enumerative-source",
+        "game-design-methodology",
+        "survey-list",
+        "C-K-Theory",
+        "MDA",
+        "game-atoms",
+        "Perez-Dominguez",
+        "DiGRA-2021"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T09:23:56"
+    },
+    "4ac114": {
+      "title": "Bernd Kreimeier (2003) \"Game Design Methods: A 2003 Survey\" — ORIGINAL enumeration of FADT, 400 Project rules, patterns, lexicon terms",
+      "task_id": "T1/T2/T3 枚举源扩展",
+      "summary": "Kreimeier's original 2003 Game Developer/Gamasutra survey enumerates the canonical method families (Game Design Document, FADT with INTENTION/PERCEIVED CONSEQUENCE/STORY, the 400 Project rules with its 5-part template, Alexandrian patterns incl. WEENIE/FILTER/etc., and the IC2 Lexicon Project) with verbatim lists of 24 lexicon terms and 19 published rules.",
+      "sources": [
+        {
+          "published_at": "2003-03-03",
+          "source_tier": "primary",
+          "url": "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey"
+        }
+      ],
+      "tags": [
+        "enumerative-source",
+        "original-survey",
+        "game-design-methods",
+        "FADT",
+        "400-Project",
+        "design-patterns",
+        "lexicon",
+        "Kreimeier",
+        "pre-2021"
+      ],
+      "quality_score": 96,
+      "created_at": "2026-11-26T09:24:54"
+    },
+    "75f75d": {
+      "title": "Holopainen & Björk (GDC 2003) \"Game Design Patterns\" lecture notes — original pattern template, named patterns, and method comparisons",
+      "task_id": "T1/T2/T3 枚举源扩展",
+      "summary": "The original Holopainen/Bjork/Bernd Kreimeier GDC 2003 \"Game Design Patterns\" lecture notes enumerate the pattern template, five motivations for patterns, named patterns (WEENIE, WEENIE CHAIN, FILTER, PREDICTABLE CONSEQUENCE, PAPER-ROCK-SCISSORS, PRIVILEGED MOVE, PROXY), Alexander's 253 patterns, and disambiguate two same-titled books by Rollings/Adams and Kreimeier.",
+      "sources": [
+        {
+          "published_at": "2003-03-01",
+          "source_tier": "primary",
+          "url": "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf"
+        },
+        {
+          "published_at": "2003-01-01",
+          "source_tier": "official",
+          "url": "https://dl.digra.org/index.php/dl/article/view/60"
+        }
+      ],
+      "tags": [
+        "enumerative-source",
+        "original-booklet",
+        "game-design-patterns",
+        "pattern-system",
+        "Bjork",
+        "Holopainen",
+        "Kreimeier",
+        "Alexander",
+        "pre-2021"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T09:25:22"
+    },
+    "dd9ee3": {
+      "title": "MDA Framework (Hunicke, LeBlanc & Zubek, 2004) — the 8 Aesthetics / 8 kinds of fun enumerated verbatim",
+      "task_id": "T1/T2/T3 枚举源扩展",
+      "summary": "The MDA framework (Hunicke, LeBlanc & Zubek, 2004) defines three components (Mechanics, Dynamics, Aesthetics) and enumerates exactly eight Aesthetics (\"8 kinds of fun\"): Sensation, Fantasy, Narrative, Challenge, Fellowship, Discovery, Expression, Submission.",
+      "sources": [
+        {
+          "url": "https://www.cs.northwestern.edu/itc/media/hunicke04mda.pdf",
+          "published_at": "2004-01-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://designatlas.org/en/disciplines/game-design/mda-framework",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "enumerative-source",
+        "framework",
+        "MDA",
+        "aesthetics",
+        "eight-kinds-of-fun",
+        "Hunicke",
+        "LeBlanc",
+        "Zubek",
+        "pre-2021"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T09:26:30"
+    },
+    "432ff5": {
+      "title": "Game Design Patterns full taxonomy — Patterns in Game Design (Björk & Holopainen 2005) book chapters + gdp3 wiki categories",
+      "task_id": "",
+      "summary": "The Game Design Patterns system (Björk, Lundgren & Holopainen 2003; Björk & Holopainen 2005 book; gdp3 wiki) enumerates a full pattern taxonomy: activity-based framework components, 12 book collection chapters, and dozens of thematic categories plus hundreds of individual named patterns.",
+      "sources": [
+        {
+          "url": "https://gdp.cse.chalmers.se/index.php?title=Category%3APatterns",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.eyrolles.com/Informatique/Livre/patterns-in-game-design-9781584503545",
+          "published_at": "2005-04-15",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.gbv.de/dms/ilmenau/toc/396957099.PDF",
+          "published_at": "2005-01-01",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "enumerative-source",
+        "pattern-system",
+        "game-design-patterns",
+        "taxonomy",
+        "Bjork",
+        "Holopainen",
+        "gdp3-wiki",
+        "pre-2021"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T09:26:48"
+    },
+    "d60e40": {
+      "title": "Doug Church (1999) \"Formal Abstract Design Tools\" — ORIGINAL text: design vs technology evolution, lack of common design vocabulary, FADT definition & three tools",
+      "task_id": "",
+      "summary": "Doug Church's original 1999 FADT article diagnoses the absence of a common design vocabulary as \"the primary inhibitor of design evolution\", separates design from the fast-evolving technical base, and proposes three example tools (INTENTION, PERCEIVED CONSEQUENCE, STORY) while admitting there is \"no correct or official method to identify\" them.",
+      "sources": [
+        {
+          "url": "https://www.yumpu.com/en/document/view/24588533/gamasutra-features-formal-abstract-design-tools-071699",
+          "published_at": "1999-07-16",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey",
+          "published_at": "2003-03-03",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://media.bloomsbury.com/rep/files/more-on-the-language-of-game-design-and-research.pdf",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "http://www.veronicazammitto.com/2008-01-22/formal-abstract-design-tools-by-doug-church",
+          "published_at": "2008-01-22",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "original-source",
+        "FADT",
+        "Doug-Church",
+        "design-vocabulary",
+        "game-design-vs-development",
+        "pre-2021",
+        "methodology-dilemma"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T09:29:09"
+    },
+    "89df6c": {
+      "title": "Kreimeier 2003 survey — FULL TEXT details on Game Design Documents, \"Discourse by Anecdote\", and Open Questions (why methods stay scattered)",
+      "task_id": "",
+      "summary": "Full-text detail from Kreimeier's 2003 survey on the Game Design Document/\"Design Bible Method\", the critical category \"Discourse by Anecdote\", the design-vs-production boundary (Cerny: design belongs to pre-production), and the eleven unresolved \"Open Questions\" that show no unified core method system existed in 2003.",
+      "sources": [
+        {
+          "url": "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey",
+          "published_at": "2003-03-03",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "original-source",
+        "Kreimeier",
+        "game-design-document",
+        "discourse-by-anecdote",
+        "game-design-vs-development",
+        "open-questions",
+        "methodology-dilemma",
+        "pre-2021"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T09:29:09"
+    },
+    "4b9234": {
+      "title": "Christopher Alexander's A Pattern Language (1977) & The Timeless Way of Building (1979) — the origin of pattern languages and how game design borrowed them",
+      "task_id": "T3",
+      "summary": "Alexander's A Pattern Language (Oxford UP, 1977; 253 patterns) and its companion The Timeless Way of Building (Oxford UP, 1979; \"quality without a name\") supplied the design-pattern idea that reached game design via Gamma et al.'s software Design Patterns (1994/95), Borchers' interaction-design adaptation (2001), and Bernd Kreimeier's \"The Case for Game Design Patterns\" (Gamasutra, 2002-03-13).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Timeless_Way_of_Building",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.patternlanguage.com/bookstore/pattern-language.html",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://dn720002.ca.archive.org/0/items/random-papers7/%28Game%20Development%20Series%29%20Staffan%20Bjork%2C%20Jussi%20Holopainen%20-%20Patterns%20in%20Game%20Design-Charles%20River%20Media%20%282004%29.pdf",
+          "published_at": "2004-01-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf",
+          "published_at": "2003-03-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1186/s40410-017-0073-1",
+          "published_at": "2017-07-01",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "origin",
+        "alexander",
+        "pattern-language",
+        "timeless-way-of-building",
+        "a-pattern-language",
+        "lineage",
+        "gamma-gof",
+        "kreimeier",
+        "pre-2021"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T09:29:56"
+    },
+    "dad6eb": {
+      "title": "Chris Crawford, The Art of Computer Game Design (1984/1997) — full-text contents: game taxonomy, 6 design precepts, the \"Game Design Sequence\", techniques & ideals",
+      "task_id": "T2",
+      "summary": "Crawford's The Art of Computer Game Design (Osborne/McGraw-Hill, 1984; free electronic version hosted by Washington State University from 1997) is a ~113-page essay-length treatise that defines games via representation/interaction/conflict/safety, taxonomizes computer games into skill-and-action vs strategy games, states six design precepts for computer games, and proposes an eight-stage \"Game Design Sequence\" plus craft techniques (balancing solitaire games, opponent relationships, smooth learning curves, illusion of winnability).",
+      "sources": [
+        {
+          "url": "https://archive.org/download/artofcomputergam00chri/artofcomputergam00chri.pdf",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://gameactive.org/dist/ACGD.pdf",
+          "published_at": "1997-01-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_art_of_computer_game_design",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.atarimagazines.com/creative/v10n7/208_The_art_of_computer_game_.php",
+          "published_at": "1984-07-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.e-booksdirectory.com/details.php?ebook=1572",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "book",
+        "Chris-Crawford",
+        "The-Art-of-Computer-Game-Design",
+        "McGraw-Hill-Osborne",
+        "1984",
+        "1997",
+        "design-sequence",
+        "precepts",
+        "taxonomy",
+        "primary-source-full-text",
+        "pre-2021"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T09:30:13"
+    },
+    "e20d3d": {
+      "title": "Salen & Zimmerman, Rules of Play: Game Design Fundamentals (MIT Press, 2003/2004) — scope, 18 game design schemas, meaningful play, three levels of rules; limitations as academic/theoretical",
+      "task_id": "T2",
+      "summary": "Rules of Play (MIT Press, hardcover ISBN 9780262240451, pub. date Sept 25 2003; catalogued 2004) is a 688-page, 225-illustration theoretical primer defining \"play,\" \"design,\" \"interactivity,\" organizing games around Core Concepts plus the three primary schemas RULES / PLAY / CULTURE through eighteen game design schemas; MIT Press itself labels it \"a textbook, reference book, and theoretical guide\" and \"the first comprehensive attempt to establish a solid theoretical framework,\" which reviewers note makes it curriculum-oriented and dense rather than an operational end-to-end design process.",
+      "sources": [
+        {
+          "url": "https://mitpress.mit.edu/9780262240451/rules-of-play",
+          "published_at": "2003-09-25",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://mitpress.mit.edu/9780262299930/rules-of-play",
+          "published_at": "2003-09-25",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://elib.lasalle.edu.sg/cgi-bin/spydus.exe/ENQ/WPAC/BIBENQ?SETLVL=&BRN=34375",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://bumblingthroughdungeons.com/rules-play-game-design-fundamentals-review",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://dixieching.wordpress.com/2011-10-02/salen-k-zimmerman-e-2004-rules-of-play-ch-3-7-8-9-11-12-13",
+          "published_at": "2011-10-02",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "book",
+        "Katie-Salen",
+        "Eric-Zimmerman",
+        "Rules-of-Play",
+        "MIT-Press",
+        "2003",
+        "meaningful-play",
+        "game-design-schemas",
+        "magic-circle",
+        "official-publisher-page",
+        "pre-2021"
+      ],
+      "quality_score": 94,
+      "created_at": "2026-11-26T09:30:13"
+    },
+    "f84b08": {
+      "title": "Staffan Björk, Jussi Holopainen and Sus Lundgren: verified affiliations, roles and chronology of the Game Design Patterns work (2002–2005)",
+      "task_id": "T3",
+      "summary": "Björk (Interactive Institute PLAY / Chalmers-Göteborg), Holopainen (Nokia Research Center Tampere) and Sus Lundgren (Chalmers Interaction Design Collegium) — not \"Lars-Erik Lundgren\" — produced the DiGRA 2003 \"Game Design Patterns\" paper, the GDC 2003 lecture notes with Kreimeier, and Patterns in Game Design (Charles River Media, ISBN 1-58450-354-8, 2004/2005).",
+      "sources": [
+        {
+          "published_at": "2003-01-01",
+          "source_tier": "official",
+          "url": "https://dl.digra.org/index.php/dl/article/view/60"
+        },
+        {
+          "published_at": "2003-01-01",
+          "source_tier": "primary",
+          "url": "https://dl.digra.org/index.php/dl/article/download/60/60/57"
+        },
+        {
+          "published_at": "2003-01-01",
+          "source_tier": "official",
+          "url": "https://research.chalmers.se/en/publication/9284"
+        },
+        {
+          "published_at": "2003-03-01",
+          "source_tier": "primary",
+          "url": "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf"
+        },
+        {
+          "published_at": "2004-01-01",
+          "source_tier": "primary",
+          "url": "https://dn720002.ca.archive.org/0/items/random-papers7/%28Game%20Development%20Series%29%20Staffan%20Bjork%2C%20Jussi%20Holopainen%20-%20Patterns%20in%20Game%20Design-Charles%20River%20Media%20%282004%29.pdf"
+        }
+      ],
+      "tags": [
+        "contributors",
+        "bjork",
+        "holopainen",
+        "sus-lundgren",
+        "kreimeier",
+        "digra-2003",
+        "gdc-2003",
+        "chronology",
+        "authorship-correction",
+        "pre-2021"
+      ],
+      "quality_score": 94,
+      "created_at": "2026-11-26T09:30:31"
+    },
+    "47f1c0": {
+      "title": "Why game design lacked a unified core method system — sourced arguments (Lankoski & Holopainen 2017 + pre-2021 critique chain)",
+      "task_id": "T1 方法论困境与方法分类",
+      "summary": "Lankoski & Holopainen (2017) plus the pre-2021 critique chain (Järvinen 2008, Neil 2012, Almeida & da Silva 2013, Kultima 2015/2018, Librande 2015) supply direct sourced reasons why game design lacked a unified core method system: absent shared vocabulary, anecdote/autobiography dominance, normative taste-bound methods, iterative team-embedded practice, interdisciplinary borrowing, and unvalidated partial coverage.",
+      "sources": [
+        {
+          "published_at": "2017-12-20",
+          "source_tier": "primary",
+          "url": "https://petrilankoski.com/2017-12-20/game-design-research-an-overview"
+        },
+        {
+          "published_at": "2017-12-20",
+          "source_tier": "official",
+          "url": "http://press.etc.cmu.edu/index.php/product/game-design-research/"
+        },
+        {
+          "published_at": "2023-01-01",
+          "source_tier": "primary",
+          "url": "https://dl.digra.org/index.php/dl/article/download/1935/1934"
+        }
+      ],
+      "tags": [
+        "methodology-dilemma",
+        "fragmentation-arguments",
+        "interdisciplinarity",
+        "iteration",
+        "empirical-normative",
+        "Lankoski",
+        "Holopainen",
+        "game-design-vs-development",
+        "pre-2021"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T09:30:37"
+    },
+    "cfd64c": {
+      "title": "Game Design vs Game Development — sourced definitions of the conceptual and responsibility split (Kreimeier 2003, Church 1999, Lankoski & Holopainen 2017, Schreiber & Braithwaite, institutional role tables)",
+      "task_id": "T1 方法论困境与方法分类",
+      "summary": "Q1 answered with ≥2 verifiable sources: design vs development separated along a stage axis (Cerny/Kreimeier: design = pre-production gameplay definition, excluding marketing/production/management) and a discipline axis (Schreiber & Braithwaite: design = rules and content only; development = the umbrella of all tasks), with Church's design-vs-technical-base framing and modern institutional role tables corroborating.",
+      "sources": [
+        {
+          "published_at": "2003-03-03",
+          "source_tier": "primary",
+          "url": "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey"
+        },
+        {
+          "published_at": "1999-07-16",
+          "source_tier": "primary",
+          "url": "https://www.yumpu.com/en/document/view/24588533/gamasutra-features-formal-abstract-design-tools-071699"
+        },
+        {
+          "published_at": "2017-12-20",
+          "source_tier": "primary",
+          "url": "https://petrilankoski.com/2017-12-20/game-design-research-an-overview"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://pressbooks.usnh.edu/creatinggames/chapter/what-is-game-design"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.champlain.edu/blog/stories/game-design-vs-game-development"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.albany.edu/cehc/communications/game-design-vs-game-development"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://vfs.edu/learn/games/game-development-process"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.snhu.edu/about-us/newsroom/stem/what-does-a-game-designer-do"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://danielzklein.medium.com/what-is-game-design-441522cf1aa0"
+        }
+      ],
+      "tags": [
+        "game-design-vs-development",
+        "role-separation",
+        "pre-production",
+        "definitions",
+        "Q1",
+        "pre-2021-core-plus-secondary"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T09:30:37"
+    },
+    "ecf116": {
+      "title": "The Game Design Patterns template and its descriptive/normative boundary — fields, rationale for rejecting problem-solution pairs, and statements that patterns are not a process method",
+      "task_id": "T3",
+      "summary": "The Game Design Patterns system uses a semiformal multi-field template (name, core definition, general description, using the pattern, consequences, relations, references), deliberately departs from Alexander/GoF problem–solution pairs, and positions patterns as descriptive hypotheses/a shared language rather than a prescriptive design process.",
+      "sources": [
+        {
+          "published_at": "2003-01-01",
+          "source_tier": "official",
+          "url": "https://dl.digra.org/index.php/dl/article/download/60/60/57"
+        },
+        {
+          "published_at": "2003-03-01",
+          "source_tier": "primary",
+          "url": "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf"
+        },
+        {
+          "published_at": "2004-01-01",
+          "source_tier": "primary",
+          "url": "https://dn720002.ca.archive.org/0/items/random-papers7/%28Game%20Development%20Series%29%20Staffan%20Bjork%2C%20Jussi%20Holopainen%20-%20Patterns%20in%20Game%20Design-Charles%20River%20Media%20%282004%29.pdf"
+        },
+        {
+          "published_at": "2005-01-01",
+          "source_tier": "primary",
+          "url": "https://www.gbv.de/dms/ilmenau/toc/396957099.PDF"
+        }
+      ],
+      "tags": [
+        "pattern-template",
+        "pattern-structure",
+        "descriptive-vs-normative",
+        "semiformal",
+        "problem-solution-pair",
+        "gof",
+        "meszaros-doble",
+        "pre-2021"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T09:31:08"
+    },
+    "1b073f": {
+      "title": "The knowledge-reuse problem Game Design Patterns aimed to solve — documented motivations from Kreimeier (2002), GDC 2003 notes, DiGRA 2003 and Patterns in Game Design (2005)",
+      "task_id": "T3",
+      "summary": "The pattern method targeted a knowledge-reuse deficit: rapid growth of game knowledge without any means to document individual designer experience, no shared vocabulary, discipline borrowed from narrative media unsuited to interactivity, academic siloing, and industry stagnation around sequels — hence the ambition for a cross-community \"lingua franca\".",
+      "sources": [
+        {
+          "published_at": "2002-03-13",
+          "source_tier": "primary",
+          "url": "https://www.gamedeveloper.com/design/the-case-for-game-design-patterns"
+        },
+        {
+          "published_at": "2003-03-01",
+          "source_tier": "primary",
+          "url": "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf"
+        },
+        {
+          "published_at": "2003-01-01",
+          "source_tier": "official",
+          "url": "https://dl.digra.org/index.php/dl/article/download/60/60/57"
+        },
+        {
+          "published_at": "2004-01-01",
+          "source_tier": "primary",
+          "url": "https://dn720002.ca.archive.org/0/items/random-papers7/%28Game%20Development%20Series%29%20Staffan%20Bjork%2C%20Jussi%20Holopainen%20-%20Patterns%20in%20Game%20Design-Charles%20River%20Media%20%282004%29.pdf"
+        },
+        {
+          "published_at": "2005-05-30",
+          "source_tier": "primary",
+          "url": "https://users.soe.ucsc.edu/~michaelm/publications/zagal-digra2005.pdf"
+        }
+      ],
+      "tags": [
+        "knowledge-reuse",
+        "motivation",
+        "shared-vocabulary",
+        "lingua-franca",
+        "documentation-deficit",
+        "kreimeier",
+        "industry-stagnation",
+        "pre-2021"
+      ],
+      "quality_score": 94,
+      "created_at": "2026-11-26T09:31:42"
+    },
+    "a533b0": {
+      "title": "Ernest Adams, Fundamentals of Game Design (New Riders; 3rd ed. 2013) — full 17-chapter TOC, \"player-centric game design\" aim, and limitations as an introductory genre-catalogue textbook",
+      "task_id": "T2",
+      "summary": "Ernest Adams's Fundamentals of Game Design (New Riders; 3rd ed. 2013, 576 pp., 17 chapters) is an explicitly introductory, pragmatic \"player-centric game design\" textbook covering genres, players, machines, business models, mechanics, balancing, level design and online play, but it supplies a topic-by-topic checklist rather than a formal notation or end-to-end process.",
+      "sources": [
+        {
+          "source_tier": "official",
+          "url": "https://www.designersnotebook.com/Books/Fundamentals3e/fundamentals3e.htm"
+        },
+        {
+          "published_at": "2013-12-19",
+          "source_tier": "primary",
+          "url": "https://books.google.com/books/about/Fundamentals_of_Game_Design.html?id=Lm1jAgAAQBAJ"
+        },
+        {
+          "source_tier": "official",
+          "url": "https://www.pearson.de/media/muster/toc/toc_9780133435702.pdf"
+        }
+      ],
+      "tags": [
+        "book",
+        "Ernest-Adams",
+        "Fundamentals-of-Game-Design",
+        "New-Riders",
+        "Peachpit",
+        "player-centric-game-design",
+        "textbook",
+        "genre-based",
+        "full-TOC",
+        "pre-2021"
+      ],
+      "quality_score": 94,
+      "created_at": "2026-11-26T09:31:59"
+    },
+    "c5f563": {
+      "title": "Adams & Dormans, Game Mechanics: Advanced Game Design (New Riders, 2012) — Machinations framework, design pattern library, chapter map, and mechanics-centric limitations",
+      "task_id": "T2",
+      "summary": "Game Mechanics: Advanced Game Design (Adams & Dormans, New Riders/Peachpit, 2012, ISBN 978-0-321-82027-3) contributes the Machinations visual-diagram/simulation framework and a design-pattern library of economy and feedback-loop structures, but its scope is mechanics/internal-economy centered and its 2012 tool depended on Adobe Flash.",
+      "sources": [
+        {
+          "published_at": "2012-03-20",
+          "source_tier": "official",
+          "url": "https://ptgmedia.pearsoncmg.com/images/9780321820273/samplepages/0321820274.pdf"
+        },
+        {
+          "published_at": "2012-08-16",
+          "source_tier": "primary",
+          "url": "https://www.gamedeveloper.com/design/the-designer-s-notebook-machinations-a-new-way-to-design-game-mechanics"
+        },
+        {
+          "published_at": "2012-03-01",
+          "source_tier": "primary",
+          "url": "https://gdcvault.com/play/1016743/Machinations-A-New-Way-to"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://dokumen.pub/game-mechanics-advanced-game-design-0321820274-9780321820273.html"
+        }
+      ],
+      "tags": [
+        "book",
+        "Ernest-Adams",
+        "Joris-Dormans",
+        "Game-Mechanics-Advanced-Game-Design",
+        "New-Riders",
+        "Peachpit",
+        "2012",
+        "Machinations",
+        "design-patterns",
+        "internal-economy",
+        "feedback-loops",
+        "skill-atoms",
+        "publisher-sample-pages",
+        "pre-2021"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T09:31:59"
+    },
+    "db022f": {
+      "title": "Kreimeier 2003 method-category coverage audit — exact headings and per-category characteristics (GDD / Discourse by Anecdote / FADT / 400 Rules / Patterns / Lexicon)",
+      "task_id": "",
+      "summary": "Exact-coverage verification that Kreimeier's 2003 survey enumerates precisely six method categories (Game Design Documents, Discourse by Anecdote, Formal Abstract Design Tools, The 400 Project: Rules, Patterns, The Lexicon Approach) with each category's defining features, strengths and named limitations.",
+      "sources": [
+        {
+          "published_at": "2003-03-03",
+          "source_tier": "primary",
+          "url": "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey"
+        }
+      ],
+      "tags": [
+        "Kreimeier",
+        "method-categories",
+        "coverage-check",
+        "game-design-document",
+        "discourse-by-anecdote",
+        "FADT",
+        "400-Project",
+        "patterns",
+        "lexicon-approach",
+        "Q2",
+        "pre-2021",
+        "primary"
+      ],
+      "quality_score": 96,
+      "created_at": "2026-11-26T09:32:01"
+    },
+    "520794": {
+      "title": "Direct evidence on academic/practical adoption limits of Game Design Patterns (Dormans 2013, Liukkonen et al. 2015, Folmer 2006/McGee 2007, practitioner reviews)",
+      "task_id": "T3",
+      "summary": "Adoption limits are directly evidenced by Dormans (FDG DPG 2013) on industry reluctance, Liukkonen et al. (GET 2015) on template/naming incompatibility and fragmentation, Folmer (2006)/McGee (2007)/Dormans (2013) on deviating from Alexander's problem–solution principle, and Schreiber's 2007 practitioner review — while no pre-2021 source quantifies studio-level uptake.",
+      "sources": [
+        {
+          "published_at": "2013-05-01",
+          "source_tier": "primary",
+          "url": "http://www.fdg2013.org/program/workshops/papers/DPG2013/b3-dormans.pdf"
+        },
+        {
+          "published_at": "2015-06-01",
+          "source_tier": "primary",
+          "url": "https://tt.utu.fi/ar/wp-content/uploads/2016/09/Comparative-Analysis-on-Game-Design-Pattern-Collections-final_typokorjaus.pdf"
+        },
+        {
+          "published_at": "2007-07-22",
+          "source_tier": "secondary",
+          "url": "http://teachingdesign.blogspot.com/2007/07/textbook-review-patterns-in-game-design.html"
+        },
+        {
+          "published_at": "2003-01-01",
+          "source_tier": "official",
+          "url": "https://dl.digra.org/index.php/dl/article/download/60/60/57"
+        },
+        {
+          "published_at": "2004-01-01",
+          "source_tier": "primary",
+          "url": "https://dn720002.ca.archive.org/0/items/random-papers7/%28Game%20Development%20Series%29%20Staffan%20Bjork%2C%20Jussi%20Holopainen%20-%20Patterns%20in%20Game%20Design-Charles%20River%20Media%20%282004%29.pdf"
+        },
+        {
+          "published_at": "2025-01-01",
+          "source_tier": "secondary",
+          "url": "https://galacticamedia.com/index.php/gmd/article/view/571"
+        }
+      ],
+      "tags": [
+        "adoption-barriers",
+        "criticism",
+        "dormans",
+        "liukkonen",
+        "folmer",
+        "mcgee",
+        "fragmentation",
+        "industry-reluctance",
+        "enumerative-source",
+        "names-mentioned",
+        "pre-2021"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T09:32:47"
+    },
+    "e65e5f": {
+      "title": "Daniel Cook, \"The Chemistry of Game Design\" (2007) — skill atoms / interaction loops: exact five elements, skill chain hierarchy, five atom statuses, arcs, and documented limitations",
+      "task_id": "T2",
+      "summary": "Dan Cook's \"The Chemistry of Game Design\" (Gamasutra 2007; Lostgarden repost 2021-03-13) defines the skill atom as a self-contained atomic feedback loop with five elements — Decision, Action, Simulation, Feedback, Modeling — chained into a \"skill chain\" (a directed graph of atoms) with five atom statuses (mastered, partially mastered, unexercised, active/grind, burned out), plus pre-existing skills and \"arcs\"; Cook himself calls it only \"the most basics aspects\" and a \"foundational starting point.\"",
+      "sources": [
+        {
+          "published_at": "2021-03-13",
+          "source_tier": "primary",
+          "url": "https://lostgarden.com/2021-03-13/the-chemistry-of-game-design-2"
+        },
+        {
+          "published_at": "2007-08-09",
+          "source_tier": "official",
+          "url": "https://www.gamasutra.com/view/feature/129948/the_chemistry_of_game_design.php"
+        },
+        {
+          "published_at": "2006-10-24",
+          "source_tier": "primary",
+          "url": "https://lostgarden.home.blog/2006-10-24/what-are-game-mechanics/"
+        },
+        {
+          "published_at": "2017-08-01",
+          "source_tier": "primary",
+          "url": "https://eprints.whiterose.ac.uk/id/eprint/120653/1/Horn_Cooper_Deterding_CTAGAMES.pdf"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "http://gamedesignreviews.com/scrapbook/critique-the-chemistry-of-game-design"
+        }
+      ],
+      "tags": [
+        "Dan-Cook",
+        "skill-atoms",
+        "interaction-loop",
+        "skill-chain",
+        "The-Chemistry-of-Game-Design",
+        "Gamasutra-2007",
+        "Lostgarden",
+        "notation",
+        "burnout",
+        "arcs",
+        "primary-source",
+        "critique",
+        "pre-2021"
+      ],
+      "quality_score": 96,
+      "created_at": "2026-11-26T09:33:46"
+    },
+    "375dea": {
+      "title": "MDA paper original wording (Hunicke, LeBlanc & Zubek 2004): \"formal approach to understanding games,\" \"taxonomy helps us describe games,\" \"no Grand Unified Theory of games or formula\" — descriptive, not prescriptive",
+      "task_id": "T2",
+      "summary": "The MDA paper (Hunicke, LeBlanc & Zubek, 2004) self-describes as \"a formal approach to understanding games\" whose taxonomy \"helps us describe games\" and which concedes \"there is no Grand Unified Theory of games or formula\" for fun — i.e., a descriptive/analytical vocabulary and lens, not a prescriptive end-to-end design procedure.",
+      "sources": [
+        {
+          "published_at": "2004-03-01",
+          "source_tier": "primary",
+          "url": "https://users.cs.northwestern.edu/~hunicke/pubs/MDA.pdf"
+        },
+        {
+          "published_at": "2004-03-26",
+          "source_tier": "official",
+          "url": "https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.gamedeveloper.com/design/revisiting-the-mda-framework"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "http://getcreativetoday.com/examining-mda-a-game-design-framework-in-practice"
+        }
+      ],
+      "tags": [
+        "MDA",
+        "framework",
+        "Robin-Hunicke",
+        "Marc-LeBlanc",
+        "Robert-Zubek",
+        "2004",
+        "GDC-Game-Design-and-Tuning-Workshop",
+        "descriptive-vs-prescriptive",
+        "verbatim-quotes",
+        "eight-aesthetics",
+        "primary-source",
+        "pre-2021"
+      ],
+      "quality_score": 96,
+      "created_at": "2026-11-26T09:33:46"
+    },
+    "0dd308": {
+      "title": "Reception & adoption evidence: authors' own \"Criticism of Patterns\" section (GDC 2003), modest success criteria, reader reviews, and bibliographic verification",
+      "task_id": "",
+      "summary": "Reception/adoption evidence: the GDC 2003 notes pre-emptively catalogue pattern criticisms (fad/too formal/not formal enough/arbitrary), define success modestly (designer-perceived help, not sales; plural collections acceptable), while reader reviews and Schreiber (2007) confirm the book was valued as a taxonomy yet judged too academic and dry for mainstream practitioner use.",
+      "sources": [
+        {
+          "url": "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf",
+          "published_at": "2003-03-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://dl.digra.org/index.php/dl/article/view/60",
+          "published_at": "2003-01-01",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://books.google.com/books/about/Patterns_in_Game_Design.html?id=IFQfyODK4wAC",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.goodreads.com/en/book/show/892433.Patterns_in_Game_Design",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.amazon.co.uk/Patterns-Design-Charles-River-Development/dp/1584503548",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://gdp.cse.chalmers.se",
+          "source_tier": "official"
+        },
+        {
+          "url": "http://teachingdesign.blogspot.com/2007/07/textbook-review-patterns-in-game-design.html",
+          "published_at": "2007-07-22",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "reception",
+        "adoption-barriers",
+        "criticism",
+        "gdc-2003",
+        "pattern-motivations",
+        "bibliographic-verification",
+        "gdp3-wiki",
+        "reviews",
+        "pre-2021"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T09:34:09"
+    },
+    "0aa265": {
+      "title": "The 400 Project (Barwood & Falstein 2001–2006) and FADT (Church 1999): primary-source details of the parallel semi-formal design-knowledge systems",
+      "task_id": "T3",
+      "summary": "Primary-source detail on the two main parallel semi-formal systems — Barwood/Falstein's 400 Project (112 of 400 rules, five-part template, contradictions unresolved, ended ~GDC 2006) and Church's FADT (1999) — plus Kreimeier's assessment of why each stalled, contextualizing Game Design Patterns' non-adoption.",
+      "sources": [
+        {
+          "published_at": "2006-04-06",
+          "source_tier": "secondary",
+          "url": "https://www.jesperjuul.net/ludologist/2006-04-06/the-400-project-now-at-112"
+        },
+        {
+          "published_at": "2006-03-01",
+          "source_tier": "primary",
+          "url": "https://www.finitearts.com/Pages/400page.html"
+        },
+        {
+          "published_at": "2002-03-01",
+          "source_tier": "primary",
+          "url": "https://www.cs.kent.ac.uk/people/staff/saf/patterns/gallery/short-term-goals.html"
+        },
+        {
+          "published_at": "2003-03-03",
+          "source_tier": "primary",
+          "url": "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey"
+        },
+        {
+          "published_at": "2003-03-01",
+          "source_tier": "primary",
+          "url": "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf"
+        },
+        {
+          "published_at": "2002-03-13",
+          "source_tier": "primary",
+          "url": "https://www.gamedeveloper.com/design/the-case-for-game-design-patterns"
+        }
+      ],
+      "tags": [
+        "400-project",
+        "FADT",
+        "parallel-systems",
+        "barwood",
+        "falstein",
+        "church",
+        "adoption-barriers",
+        "enumerative-source",
+        "names-mentioned",
+        "pre-2021"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T09:34:51"
+    },
+    "7ff12c": {
+      "title": "Machinations as a standalone framework/tool (Dormans PhD \"Engineering Emergence\" 2012 + machinations.io) — scope, notation elements, and self-documented limitations",
+      "task_id": "T2",
+      "summary": "Machinations (Dormans, from his 2012 thesis \"Engineering Emergence\" and formalised in Game Mechanics 2012) is an executable visual notation of pools/sources/drains/converters/inverters/counters for simulating resource-flow economies; it is prescriptive only for systemic mechanics, has no narrative/aesthetic/player-motivation coverage, carries an author-acknowledged steep learning curve (\"a lot to take in at once\"), lost its original Flash-based tool, and lacks systematic effectiveness evaluation.",
+      "sources": [
+        {
+          "url": "https://jorisdm.github.io/files/Dormans-Thesis-online-version.pdf",
+          "published_at": "2012-07-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.citcs.nl/wp-content/uploads/2018/04/Dormans-Engineering-Emergence.pdf",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://machinations.io/",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://dl.digra.org/index.php/dl/article/download/606/606",
+          "published_at": "2012-10-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://ptgmedia.pearsoncmg.com/images/9780321820273/samplepages/0321820274.pdf",
+          "published_at": "2012-03-20",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "Machinations",
+        "Joris-Dormans",
+        "Engineering-Emergence",
+        "visual-notation",
+        "resource-flow",
+        "simulation",
+        "internal-economy",
+        "emergence",
+        "limitations",
+        "primary-source",
+        "pre-2021"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T09:35:00"
+    },
+    "b7f693": {
+      "title": "T2 consolidation — all seven named items verified in primary sources with contributions and limitations; why none is a unified end-to-end prescriptive method",
+      "task_id": "",
+      "summary": "Primary-source verification of all seven Task-T2 items (Crawford 1984/1997; Salen &amp; Zimmerman 2003; Adams 2013; Adams &amp; Dormans 2012; Machinations; Cook's skill atoms 2007; MDA 2004) confirms each contributes a partial layer plus self-declared limitations, so none is a unified end-to-end prescriptive design method as of 2021-06-30.",
+      "sources": [
+        {
+          "url": "https://gameactive.org/dist/ACGD.pdf",
+          "published_at": "1997-01-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://mitpress.mit.edu/9780262240451/rules-of-play",
+          "published_at": "2003-09-25",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.designersnotebook.com/Books/Fundamentals3e/fundamentals3e.htm",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://ptgmedia.pearsoncmg.com/images/9780321820273/samplepages/0321820274.pdf",
+          "published_at": "2012-03-20",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://users.cs.northwestern.edu/~hunicke/pubs/MDA.pdf",
+          "published_at": "2004-03-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://lostgarden.com/2021-03-13/the-chemistry-of-game-design-2",
+          "published_at": "2021-03-13",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://dl.digra.org/index.php/dl/article/download/606/606",
+          "published_at": "2012-10-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://jorisdm.github.io/files/Dormans-Thesis-online-version.pdf",
+          "published_at": "2012-07-01",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "T2-consolidation",
+        "verification-table",
+        "game-design-methodology",
+        "Crawford",
+        "Salen-Zimmerman",
+        "Ernest-Adams",
+        "Game-Mechanics",
+        "Machinations",
+        "skill-atoms",
+        "MDA",
+        "descriptive-vs-prescriptive",
+        "pre-2021"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T09:35:31"
+    }
+  },
+  "analyses": {
+    "dcce55": {
+      "title": "综合框架：游戏设计方法为何呈现多元而未统一",
+      "task_id": "T4",
+      "summary": "将方法论困境解释为跨领域概念未统一、设计的迭代与语境依赖、知识表达形式覆盖不全三者叠加；设计模式是可复用的半形式知识语言，不等于端到端流程。",
+      "based_on_note_ids": [
+        "dad6eb",
+        "e20d3d",
+        "a533b0",
+        "c5f563",
+        "e65e5f",
+        "375dea",
+        "7ff12c",
+        "4b9234",
+        "f84b08",
+        "ecf116",
+        "1b073f",
+        "520794",
+        "0aa265"
+      ],
+      "tags": [
+        "synthesis",
+        "methodology",
+        "game-design-patterns",
+        "pre-2021"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T09:36:10",
+      "path": "evidence/analyses/analysis_dcce55.md"
+    }
+  }
+}

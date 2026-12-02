@@ -1,0 +1,3 @@
+5ff185a2ae1a1ce58f089780a4a0dea17935f1765dac8e5af3e0f8bad40a7ee7  projects/deep_research/v2/prompts/researcher/en/thinking.txt
+e5b4512097f7c9020375b36d182a49cd2e4fcb7f9f2b197f8c6ffeaa2ab5137f  projects/deep_research/v2/prompts/searcher/en/gpt5.txt
+14c0dbbd41fd4c3c14c3ae0e3d07318a7ddda258df45305996f40ec67a8aca99  projects/deep_research/v2/tools/report_tool.py

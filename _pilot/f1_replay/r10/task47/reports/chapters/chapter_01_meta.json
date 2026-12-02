@@ -1,0 +1,25 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "执行摘要与研究结论",
+  "chapter_goals": [
+    "明确说明本轮无法产出带来源的温度阈值与降水效应定量结论",
+    "区分“检索不可用”与“文献不存在”两种语义",
+    "给出可交付的结构性成果（覆盖矩阵、禁阅合规、重试路径）"
+  ],
+  "sections_description": "### 1. 核心结论\n- 报告目标与用户提出的三项分析要求（总体影响趋势、关键影响因素总结表、区域长期影响）。\n- 证据库现状：仅两张诊断性卡片，无任何主题性研究证据。\n- 因此本报告不提供任何摄氏度阈值、弹性系数或区域量化投影；所有活动×字段格子为 not found — retrieval unavailable。\n- 关键区分：not found ≠ 文献空白。\n\n### 2. 交付物边界\n- 可交付：任务范围界定、覆盖矩阵、缺口清单、禁阅合规声明、检索计划复用路径。\n- 不可交付：气温“过热”临界点、降雨/降雪差异效应、东北部与西南部长期影响对比。",
+  "candidate_evidence": [
+    "674e8b",
+    "444eeb"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:15",
+  "reranked_evidence": [
+    "674e8b",
+    "444eeb"
+  ],
+  "cited_urls": [
+    "local:ms_agent.log",
+    "local:.ms_agent/memory/deep-research-researcher-searcher_tool-0e54cc69.json"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "chapter_id": 4,
+  "chapter_title": "Post-processing and Restoration: Denoising, Partial-Volume Correction and Quality Improvement",
+  "chapter_goals": [
+    "Cover supervised, self-supervised and unsupervised denoising/restoration with worked examples and metrics.",
+    "Include joint partial-volume correction and denoising, plus failure modes."
+  ],
+  "sections_description": "1. Supervised restoration\n   - Kruzhilov 2024 benchmark of ResNet, U-Net, SwinIR, 3D MedNeXt, UX-Net at 30/60/90 s per bed; 3D MedNeXt best (+38.2% SSIM, +28.1% RMSE at 30 s).\n2. Unsupervised / adversarial methods\n   - CycleGAN and pix2pix in the same benchmark; GAN-based paired and unpaired translation.\n3. Self-supervised methods\n   - Noise2Noise / Noiser2Noise (Yie et al., U-Net, 14 FDG brain patients); Noise2Void family.\n4. Partial-volume correction and quality improvement\n   - Azimi et al. 2024 U-Net joint PVC + denoising for standard- and low-dose PET/CT.\n5. Failure modes and safeguards\n   - Hallucinated lesions, SUV bias, erroneous upstaging.\n   Expected output: supervised vs self-supervised vs unsupervised comparison table.",
+  "candidate_evidence": [
+    "6fce36",
+    "85fd00",
+    "4b7cd9",
+    "343ad1",
+    "55628a",
+    "f7c901",
+    "6f70cf",
+    "106d17",
+    "d8ff17"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:49",
+  "reranked_evidence": [
+    "6fce36",
+    "343ad1",
+    "85fd00",
+    "d8ff17",
+    "4b7cd9",
+    "55628a",
+    "6f70cf",
+    "f7c901"
+  ],
+  "cited_urls": [
+    "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2024.1415058/full",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7704825",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563445",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10963814/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902118",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10387227",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10691821/",
+    "https://pubmed.ncbi.nlm.nih.gov/37924769/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8670362"
+  ]
+}

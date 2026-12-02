@@ -1,0 +1,115 @@
+{
+ "shared_idx": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  14,
+  15,
+  16
+ ],
+ "arms": {
+  "baseline": {
+   "n": 476,
+   "mean": 0.4012605042016807,
+   "report-layer": {
+    "n": 256,
+    "mean": 0.48828125,
+    "zero": 129,
+    "scored1": 126
+   },
+   "all-spans-delivered": {
+    "n": 205,
+    "mean": 0.5463414634146342,
+    "zero": 91,
+    "scored1": 113
+   },
+   "delivered & span>=8": {
+    "n": 150,
+    "mean": 0.48,
+    "zero": 76,
+    "scored1": 73
+   },
+   "delivered & span>=16": {
+    "n": 113,
+    "mean": 0.46017699115044247,
+    "zero": 61,
+    "scored1": 52
+   },
+   "never retrieved": {
+    "n": 128,
+    "mean": 0.375,
+    "zero": 78,
+    "scored1": 49
+   },
+   "bodies only": {
+    "n": 56,
+    "mean": 0.14285714285714285,
+    "zero": 46,
+    "scored1": 9
+   },
+   "notes only": {
+    "n": 36,
+    "mean": 0.2777777777777778,
+    "zero": 26,
+    "scored1": 10
+   },
+   "earned_while_never_retrieved": 49
+  },
+  "r1pre": {
+   "n": 476,
+   "mean": 0.4726890756302521,
+   "report-layer": {
+    "n": 291,
+    "mean": 0.5498281786941581,
+    "zero": 123,
+    "scored1": 164
+   },
+   "all-spans-delivered": {
+    "n": 237,
+    "mean": 0.6118143459915611,
+    "zero": 84,
+    "scored1": 149
+   },
+   "delivered & span>=8": {
+    "n": 179,
+    "mean": 0.5810055865921788,
+    "zero": 67,
+    "scored1": 108
+   },
+   "delivered & span>=16": {
+    "n": 122,
+    "mean": 0.5901639344262295,
+    "zero": 42,
+    "scored1": 76
+   },
+   "never retrieved": {
+    "n": 116,
+    "mean": 0.4224137931034483,
+    "zero": 67,
+    "scored1": 49
+   },
+   "bodies only": {
+    "n": 62,
+    "mean": 0.1935483870967742,
+    "zero": 50,
+    "scored1": 12
+   },
+   "notes only": {
+    "n": 7,
+    "mean": 0.5714285714285714,
+    "zero": 1,
+    "scored1": 5
+   },
+   "earned_while_never_retrieved": 49
+  }
+ }
+}

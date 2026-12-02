@@ -1,0 +1,26 @@
+{
+  "updated_at": "2026-12-01T22:59:51",
+  "conflicts": [
+    {
+      "id": "conflict_ae1c64",
+      "description": "Evidence gap (not a source-to-source contradiction): the shared evidence store contains only two diagnostic cards (note 444eeb for task T3, note 674e8b for task T2), both of which record a total failure of the external retrieval backends on 2026-11-26. Neither card carries any substantive claim about weather or climate effects on outdoor recreation; note 674e8b explicitly declares in its \"Contradicting Evidence\" field that it constitutes no substantive assertion, and its quality_score is 0/100. Consequently every cell of the requested key-driver table — high-temperature effect direction, specific Celsius thresholds, precipitation effect direction, and participant-type sensitivity qualifiers — for all seven activity categories (general sightseeing/national park visitation, fishing, snow activities/skiing, water-based activities, camping split into tent vs RV, cycling, golf) is recorded as \"not found — retrieval unavailable\". The same applies to the three synthesis questions: the \"overheating\" participation tipping point, differential rainfall vs snowfall effects by activity, and long-term regional (Northeast vs Southwest) and season-length / extreme-weather impacts.",
+      "evidence_ids": [
+        "444eeb",
+        "674e8b"
+      ],
+      "chapter_id": 2,
+      "resolution": "Treated as an unresolved evidence gap rather than a conflict. Resolution discipline: (1) \"not found\" is interpreted strictly as \"retrieval unavailable, evidence status unknown\" and NOT as \"the literature does not exist\" — note 674e8b and search_result_T2.json both make this distinction explicit, and quantitative literature on US outdoor recreation weather sensitivity objectively exists. (2) No temperature thresholds, elasticities, percentages, dates, author-year pairings or DOIs are supplied from unaided model recall, because doing so would fabricate citations and misattribute thresholds across studies — prohibited by the no-hallucination constraint and by the task rule that thresholds from different studies must never be merged into universal thresholds. (3) The deliverable therefore reports the full requested structure with every data cell marked insufficient/unknown, plus the verifiable provenance of the outage and a concrete re-retrieval path, instead of an unsupported analytical report. (4) The mandated exclusion rule was respected throughout: the Wilkins & Horne systematic review and its four URLs were never searched, fetched, quoted or cited by any agent in this run.",
+      "created_at": "2026-12-01T22:57:53"
+    },
+    {
+      "id": "conflict_0b90e9",
+      "description": "Transcription-level discrepancy between two diagnostic cards describing the same fetch attempt. Note 444eeb records the failed Wikipedia fetch target as \"en.wikipedia.org/wiki/Effects_of_climate_on_tourism\", whereas search_result_T3.json (the companion execution record of the same run) records the identical attempt as \"en.wikipedia.org/wiki/Effects_of_climate_change_on_tourism\" — the word \"change\" is missing in the note version. This is not a substantive disagreement about weather or recreation; both entries describe one and the same fetch_success:false call.",
+      "evidence_ids": [
+        "444eeb"
+      ],
+      "chapter_id": 4,
+      "resolution": "Resolved in favour of the longer form \"Effects_of_climate_change_on_tourism\", which matches the actual Wikipedia article name and appears in the primary execution record. The final report presents that spelling and explicitly notes the discrepancy in section 4, treating it as a copy omission rather than two distinct requests. No impact on any analytical claim, since neither variant carries subject-matter content.",
+      "created_at": "2026-12-01T22:59:51"
+    }
+  ]
+}

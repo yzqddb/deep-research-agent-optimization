@@ -1,0 +1,31 @@
+{
+  "updated_at": "2026-12-01T22:59:39",
+  "conflicts": [
+    {
+      "id": "conflict_ac43c4",
+      "description": "ZerOps4E author/date discrepancy: note f3f4b5 attributed the paper to \"Bermbach, Wacker, Gulenko\" submitted 16 Feb 2021, while full-text verification (note 760d33) established the correct authors as Soeren Becker, Florian Schmidt, Anton Gulenko, Alexander Acker, Odej Kao (TU Berlin), arXiv:2102.09001v1 dated 12 Feb 2021, ©2020 IEEE (IEEE Big Data 2020, pp. 3470-3475).",
+      "evidence_ids": [
+        "f3f4b5",
+        "760d33",
+        "cde7f9"
+      ],
+      "chapter_id": 4,
+      "resolution": "Adopt the corrected attribution from notes 760d33/cde7f9 (full-text verified primary source); note 760d33 explicitly supersedes f3f4b5's guesses.",
+      "created_at": "2026-12-01T22:59:39"
+    },
+    {
+      "id": "conflict_cc374a",
+      "description": "SmartX MVF open-source status contradiction: note 63be76 originally claimed \"no public GitHub repository located / no standalone open-source release\", while notes 30694c, 561cc2 and f18be2 verified first-party public repos (SmartX-Team/Visibility-SmartX-MultiView created 2017-12-29; K-OpenNet/OpenStack-MultiView created 2016-02-16; SmartX-Team fork 2020-09-14) plus explicit self-description as \"open-source framework\" in the 2017 NetSoft paper.",
+      "evidence_ids": [
+        "63be76",
+        "30694c",
+        "561cc2",
+        "f18be2",
+        "dfe5e3"
+      ],
+      "chapter_id": 4,
+      "resolution": "Reconciled by note dfe5e3: SmartX MVF code was publicly available on GitHub as of early 2022 and self-described as open source, with the caveat that no formal LICENSE file exists (GitHub license=null). Report states \"yes (public repos exist; no formal license file)\".",
+      "created_at": "2026-12-01T22:59:39"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "hits": {
+  "target_score_0": {
+   "n": 165,
+   "all_note_sentences": 165,
+   "has_number": 146,
+   "has_number_or_quote": 162,
+   "has_number_or_named_entity": 165,
+   "has_unit_or_quote": 157
+  },
+  "control_score_1": {
+   "n": 90,
+   "all_note_sentences": 90,
+   "has_number": 86,
+   "has_number_or_quote": 90,
+   "has_number_or_named_entity": 90,
+   "has_unit_or_quote": 90
+  },
+  "other": {
+   "n": 0
+  }
+ },
+ "median_sizes": {
+  "all_note_sentences": 2329,
+  "has_number": 1125,
+  "has_number_or_quote": 1452,
+  "has_number_or_named_entity": 1382,
+  "has_unit_or_quote": 744
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "Image Post-processing and Restoration",
+  "chapter_goals": [
+    "Describe supervised denoising/restoration methods and quantitative gains",
+    "Describe self-supervised and unsupervised methods such as Noise2Noise, CycleGAN, pix2pix",
+    "Cover partial-volume correction combined with denoising",
+    "Provide benchmark comparisons across architectures"
+  ],
+  "sections_description": "1. Supervised restoration\n - ResNet, U-Net, SwinIR, 3D MedNeXt, UX-Net benchmark with SSIM/RMSE/SUV numbers at 30/60/90 s per bed\n2. Self-supervised / noise2noise approaches\n - Noise2Noise U-Net on FDG brain PET\n3. Unsupervised / GAN-based\n - CycleGAN, pix2pix paired/unpaired translation\n4. Joint partial-volume correction + denoising\n5. Taxonomy summary from Hashimoto review (supervised/self-supervised/unsupervised restoration)",
+  "candidate_evidence": [
+    "6fce36",
+    "85fd00",
+    "343ad1",
+    "4b7cd9",
+    "55628a",
+    "443ac0",
+    "fdda1f"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:42",
+  "reranked_evidence": [
+    "6fce36",
+    "343ad1",
+    "55628a",
+    "443ac0",
+    "85fd00",
+    "4b7cd9"
+  ],
+  "cited_urls": [
+    "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2024.1415058/full",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902118",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10387227",
+    "https://www.nature.com/articles/s41746-021-00497-2",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7704825",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10963814/"
+  ]
+}

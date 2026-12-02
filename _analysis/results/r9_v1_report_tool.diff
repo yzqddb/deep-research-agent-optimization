@@ -1,0 +1,72 @@
+--- <HOST_WORKSPACE>/_pilot/r9_orig_report_tool.py	2026-12-01 18:53:26.663448900 +0800
++++ <HOST_WORKSPACE>/_pilot/r9_v1_report_tool.py	2026-12-01 18:58:24.488449300 +0800
+@@ -401,10 +401,11 @@
+     if not notes_dir or not os.path.isdir(notes_dir):
+         return empty
+     names = sorted(n for n in os.listdir(notes_dir) if n.endswith('.md'))
+-    lines: List[str] = []
+-    used = 0
+-    omitted = 0
+-    size = 0
++    # Fair-representation pass: every note is read before the budget is spent,
++    # so the checklist can be shared across all of them instead of being
++    # consumed by whichever names happen to sort first.
++    notes: List[tuple] = []
++    available = 0
+     for name in names:
+         try:
+             with open(os.path.join(notes_dir, name), encoding='utf-8') as fh:
+@@ -420,19 +421,48 @@
+             if raw.startswith('# '):
+                 title = raw[2:].strip()[:120]
+                 break
+-        lines.append('\n### %s  %s' % (name, title))
++        kept: List[str] = []
+         for claim in claims:
+             # the Content fallback repeats the note's own title as its first
+             # paragraph; do not spend a worklist slot on it.
+             if title and claim.strip().rstrip('\uff1a:') == title.strip().rstrip('\uff1a:'):
+                 continue
++            kept.append(claim)
++        notes.append((name, title, kept))
++        available += len(kept)
++    # Round-robin allocation: pass k offers every note its (k+1)-th claim, so
++    # the first pass puts one fact from every note into the checklist and later
++    # passes deepen the coverage in step.  Filename-sorted order only breaks
++    # ties on the last partial pass.  Per-note breadth is already capped by
++    # _extract_key_facts(max_claims=per_note_max_claims, max_chars=max_chars);
++    # the only global limits remain max_facts and char_budget.
++    counts = [0] * len(notes)
++    used = 0
++    size = 0
++    depth = max((len(claims) for _n, _t, claims in notes), default=0)
++    for k in range(depth):
++        for i, (name, _title, claims) in enumerate(notes):
++            if k >= len(claims):
++                continue
+             if used >= max_facts or size >= char_budget:
+-                omitted += 1
+                 continue
+             used += 1
+-            entry = '%d. [%s] %s' % (used, name, claim)
+-            lines.append(entry)
+-            size += len(entry)
++            counts[i] += 1
++            # length model for the budget test; the emitted entry carries the
++            # same ordinal, so the character count is the emitted one.
++            size += len('%d. [%s] %s' % (used, name, claims[k]))
++    # every claim that did not make the checklist is part of the shortfall
++    omitted = available - used
++    # Emit grouped by note, exactly like the original checklist, so the
++    # prompt-visible grammar (heading, then ascending numbered items) is
++    # unchanged; only the allocation of the shared budget is now fair.
++    lines: List[str] = []
++    seq = 0
++    for i, (name, title, claims) in enumerate(notes):
++        lines.append('\n### %s  %s' % (name, title))
++        for k in range(counts[i]):
++            seq += 1
++            lines.append('%d. [%s] %s' % (seq, name, claims[k]))
+     if not used:
+         return empty
+     header = (

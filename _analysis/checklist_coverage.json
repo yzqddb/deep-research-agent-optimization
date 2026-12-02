@@ -1,0 +1,708 @@
+{
+ "summary": {
+  "baseline": {
+   "tasks": 132,
+   "spans": 5805,
+   "found": 492,
+   "rate": 0.08475452196382428
+  },
+  "r1": {
+   "tasks": 6,
+   "spans": 412,
+   "found": 83,
+   "rate": 0.20145631067961164
+  }
+ },
+ "per_task": {
+  "baseline:task1+": {
+   "idx": 2,
+   "found": 0,
+   "total": 143
+  },
+  "baseline:task10": {
+   "idx": 22,
+   "found": 1,
+   "total": 143
+  },
+  "baseline:task10+": {
+   "idx": 23,
+   "found": 0,
+   "total": 6
+  },
+  "baseline:task100": {
+   "idx": 127,
+   "found": 1,
+   "total": 29
+  },
+  "baseline:task11": {
+   "idx": 25,
+   "found": 0,
+   "total": 0
+  },
+  "baseline:task11+": {
+   "idx": 26,
+   "found": 0,
+   "total": 6
+  },
+  "baseline:task12+": {
+   "idx": 28,
+   "found": 0,
+   "total": 20
+  },
+  "baseline:task13": {
+   "idx": 30,
+   "found": 1,
+   "total": 26
+  },
+  "baseline:task13+": {
+   "idx": 31,
+   "found": 5,
+   "total": 29
+  },
+  "baseline:task14": {
+   "idx": 33,
+   "found": 0,
+   "total": 70
+  },
+  "baseline:task15": {
+   "idx": 36,
+   "found": 0,
+   "total": 6
+  },
+  "baseline:task15+": {
+   "idx": 37,
+   "found": 5,
+   "total": 66
+  },
+  "baseline:task16": {
+   "idx": 39,
+   "found": 0,
+   "total": 10
+  },
+  "baseline:task16+": {
+   "idx": 40,
+   "found": 1,
+   "total": 174
+  },
+  "baseline:task17": {
+   "idx": 41,
+   "found": 0,
+   "total": 60
+  },
+  "baseline:task17+": {
+   "idx": 42,
+   "found": 2,
+   "total": 77
+  },
+  "baseline:task18": {
+   "idx": 44,
+   "found": 0,
+   "total": 6
+  },
+  "baseline:task19": {
+   "idx": 47,
+   "found": 22,
+   "total": 191
+  },
+  "baseline:task2+": {
+   "idx": 4,
+   "found": 1,
+   "total": 82
+  },
+  "baseline:task20": {
+   "idx": 49,
+   "found": 1,
+   "total": 30
+  },
+  "baseline:task20+": {
+   "idx": 50,
+   "found": 0,
+   "total": 19
+  },
+  "baseline:task21": {
+   "idx": 52,
+   "found": 0,
+   "total": 16
+  },
+  "baseline:task21+": {
+   "idx": 53,
+   "found": 1,
+   "total": 78
+  },
+  "baseline:task22": {
+   "idx": 55,
+   "found": 4,
+   "total": 15
+  },
+  "baseline:task23": {
+   "idx": 58,
+   "found": 2,
+   "total": 80
+  },
+  "baseline:task23+": {
+   "idx": 59,
+   "found": 0,
+   "total": 44
+  },
+  "baseline:task24": {
+   "idx": 60,
+   "found": 3,
+   "total": 13
+  },
+  "baseline:task25": {
+   "idx": 63,
+   "found": 0,
+   "total": 0
+  },
+  "baseline:task26": {
+   "idx": 64,
+   "found": 0,
+   "total": 44
+  },
+  "baseline:task26+": {
+   "idx": 67,
+   "found": 7,
+   "total": 7
+  },
+  "baseline:task27": {
+   "idx": 69,
+   "found": 8,
+   "total": 15
+  },
+  "baseline:task27+": {
+   "idx": 68,
+   "found": 37,
+   "total": 131
+  },
+  "baseline:task28": {
+   "idx": 70,
+   "found": 0,
+   "total": 108
+  },
+  "baseline:task28+": {
+   "idx": 73,
+   "found": 0,
+   "total": 24
+  },
+  "baseline:task29": {
+   "idx": 75,
+   "found": 0,
+   "total": 46
+  },
+  "baseline:task29+": {
+   "idx": 74,
+   "found": 3,
+   "total": 60
+  },
+  "baseline:task3+": {
+   "idx": 6,
+   "found": 12,
+   "total": 54
+  },
+  "baseline:task30": {
+   "idx": 76,
+   "found": 2,
+   "total": 39
+  },
+  "baseline:task31": {
+   "idx": 81,
+   "found": 5,
+   "total": 86
+  },
+  "baseline:task32": {
+   "idx": 82,
+   "found": 0,
+   "total": 14
+  },
+  "baseline:task32+": {
+   "idx": 85,
+   "found": 0,
+   "total": 17
+  },
+  "baseline:task33": {
+   "idx": 87,
+   "found": 0,
+   "total": 11
+  },
+  "baseline:task33+": {
+   "idx": 86,
+   "found": 4,
+   "total": 61
+  },
+  "baseline:task34": {
+   "idx": 88,
+   "found": 0,
+   "total": 50
+  },
+  "baseline:task35": {
+   "idx": 92,
+   "found": 1,
+   "total": 42
+  },
+  "baseline:task35+": {
+   "idx": 94,
+   "found": 0,
+   "total": 66
+  },
+  "baseline:task36": {
+   "idx": 96,
+   "found": 7,
+   "total": 76
+  },
+  "baseline:task37": {
+   "idx": 98,
+   "found": 23,
+   "total": 89
+  },
+  "baseline:task37+": {
+   "idx": 97,
+   "found": 1,
+   "total": 31
+  },
+  "baseline:task39+": {
+   "idx": 102,
+   "found": 25,
+   "total": 211
+  },
+  "baseline:task4": {
+   "idx": 8,
+   "found": 0,
+   "total": 3
+  },
+  "baseline:task4+": {
+   "idx": 9,
+   "found": 3,
+   "total": 17
+  },
+  "baseline:task40": {
+   "idx": 104,
+   "found": 0,
+   "total": 34
+  },
+  "baseline:task41": {
+   "idx": 106,
+   "found": 0,
+   "total": 102
+  },
+  "baseline:task42": {
+   "idx": 110,
+   "found": 0,
+   "total": 8
+  },
+  "baseline:task42+": {
+   "idx": 111,
+   "found": 0,
+   "total": 35
+  },
+  "baseline:task43": {
+   "idx": 113,
+   "found": 0,
+   "total": 2
+  },
+  "baseline:task44": {
+   "idx": 107,
+   "found": 0,
+   "total": 9
+  },
+  "baseline:task44+": {
+   "idx": 108,
+   "found": 0,
+   "total": 2
+  },
+  "baseline:task45": {
+   "idx": 115,
+   "found": 6,
+   "total": 34
+  },
+  "baseline:task45+": {
+   "idx": 116,
+   "found": 12,
+   "total": 64
+  },
+  "baseline:task46": {
+   "idx": 122,
+   "found": 0,
+   "total": 115
+  },
+  "baseline:task46+": {
+   "idx": 123,
+   "found": 6,
+   "total": 59
+  },
+  "baseline:task47": {
+   "idx": 119,
+   "found": 0,
+   "total": 33
+  },
+  "baseline:task47+": {
+   "idx": 120,
+   "found": 6,
+   "total": 9
+  },
+  "baseline:task48": {
+   "idx": 128,
+   "found": 1,
+   "total": 13
+  },
+  "baseline:task49": {
+   "idx": 131,
+   "found": 0,
+   "total": 56
+  },
+  "baseline:task5+": {
+   "idx": 11,
+   "found": 19,
+   "total": 37
+  },
+  "baseline:task50": {
+   "idx": 125,
+   "found": 2,
+   "total": 17
+  },
+  "baseline:task50+": {
+   "idx": 126,
+   "found": 1,
+   "total": 78
+  },
+  "baseline:task51": {
+   "idx": 3,
+   "found": 3,
+   "total": 69
+  },
+  "baseline:task52": {
+   "idx": 5,
+   "found": 0,
+   "total": 7
+  },
+  "baseline:task53": {
+   "idx": 7,
+   "found": 0,
+   "total": 5
+  },
+  "baseline:task54": {
+   "idx": 10,
+   "found": 0,
+   "total": 49
+  },
+  "baseline:task55": {
+   "idx": 12,
+   "found": 4,
+   "total": 41
+  },
+  "baseline:task57": {
+   "idx": 14,
+   "found": 2,
+   "total": 43
+  },
+  "baseline:task57+": {
+   "idx": 15,
+   "found": 0,
+   "total": 6
+  },
+  "baseline:task58": {
+   "idx": 18,
+   "found": 0,
+   "total": 11
+  },
+  "baseline:task59": {
+   "idx": 20,
+   "found": 0,
+   "total": 15
+  },
+  "baseline:task59+": {
+   "idx": 21,
+   "found": 0,
+   "total": 10
+  },
+  "baseline:task6+": {
+   "idx": 13,
+   "found": 0,
+   "total": 113
+  },
+  "baseline:task60": {
+   "idx": 24,
+   "found": 2,
+   "total": 72
+  },
+  "baseline:task61": {
+   "idx": 27,
+   "found": 0,
+   "total": 9
+  },
+  "baseline:task62": {
+   "idx": 29,
+   "found": 0,
+   "total": 14
+  },
+  "baseline:task63": {
+   "idx": 32,
+   "found": 2,
+   "total": 8
+  },
+  "baseline:task64": {
+   "idx": 34,
+   "found": 0,
+   "total": 104
+  },
+  "baseline:task64+": {
+   "idx": 35,
+   "found": 0,
+   "total": 10
+  },
+  "baseline:task65+": {
+   "idx": 38,
+   "found": 3,
+   "total": 46
+  },
+  "baseline:task67": {
+   "idx": 43,
+   "found": 10,
+   "total": 181
+  },
+  "baseline:task68": {
+   "idx": 45,
+   "found": 4,
+   "total": 4
+  },
+  "baseline:task68+": {
+   "idx": 46,
+   "found": 11,
+   "total": 55
+  },
+  "baseline:task69": {
+   "idx": 48,
+   "found": 10,
+   "total": 80
+  },
+  "baseline:task7": {
+   "idx": 1,
+   "found": 17,
+   "total": 57
+  },
+  "baseline:task70": {
+   "idx": 51,
+   "found": 1,
+   "total": 11
+  },
+  "baseline:task71": {
+   "idx": 54,
+   "found": 35,
+   "total": 84
+  },
+  "baseline:task72": {
+   "idx": 56,
+   "found": 1,
+   "total": 52
+  },
+  "baseline:task72+": {
+   "idx": 57,
+   "found": 7,
+   "total": 50
+  },
+  "baseline:task74": {
+   "idx": 61,
+   "found": 0,
+   "total": 46
+  },
+  "baseline:task75": {
+   "idx": 62,
+   "found": 0,
+   "total": 24
+  },
+  "baseline:task75+": {
+   "idx": 65,
+   "found": 0,
+   "total": 3
+  },
+  "baseline:task76": {
+   "idx": 66,
+   "found": 23,
+   "total": 40
+  },
+  "baseline:task77": {
+   "idx": 71,
+   "found": 4,
+   "total": 10
+  },
+  "baseline:task78": {
+   "idx": 72,
+   "found": 0,
+   "total": 18
+  },
+  "baseline:task79": {
+   "idx": 77,
+   "found": 0,
+   "total": 28
+  },
+  "baseline:task8": {
+   "idx": 16,
+   "found": 2,
+   "total": 44
+  },
+  "baseline:task8+": {
+   "idx": 17,
+   "found": 0,
+   "total": 7
+  },
+  "baseline:task80": {
+   "idx": 79,
+   "found": 0,
+   "total": 19
+  },
+  "baseline:task80+": {
+   "idx": 78,
+   "found": 14,
+   "total": 65
+  },
+  "baseline:task81": {
+   "idx": 80,
+   "found": 0,
+   "total": 34
+  },
+  "baseline:task81+": {
+   "idx": 83,
+   "found": 7,
+   "total": 36
+  },
+  "baseline:task82": {
+   "idx": 84,
+   "found": 6,
+   "total": 25
+  },
+  "baseline:task83": {
+   "idx": 89,
+   "found": 0,
+   "total": 12
+  },
+  "baseline:task84": {
+   "idx": 91,
+   "found": 0,
+   "total": 88
+  },
+  "baseline:task84+": {
+   "idx": 90,
+   "found": 0,
+   "total": 7
+  },
+  "baseline:task85": {
+   "idx": 93,
+   "found": 0,
+   "total": 5
+  },
+  "baseline:task86": {
+   "idx": 95,
+   "found": 0,
+   "total": 84
+  },
+  "baseline:task87": {
+   "idx": 100,
+   "found": 13,
+   "total": 37
+  },
+  "baseline:task88": {
+   "idx": 99,
+   "found": 3,
+   "total": 37
+  },
+  "baseline:task89": {
+   "idx": 101,
+   "found": 7,
+   "total": 22
+  },
+  "baseline:task9": {
+   "idx": 19,
+   "found": 6,
+   "total": 7
+  },
+  "baseline:task90": {
+   "idx": 103,
+   "found": 0,
+   "total": 35
+  },
+  "baseline:task91": {
+   "idx": 105,
+   "found": 1,
+   "total": 16
+  },
+  "baseline:task92": {
+   "idx": 112,
+   "found": 0,
+   "total": 102
+  },
+  "baseline:task93": {
+   "idx": 114,
+   "found": 7,
+   "total": 33
+  },
+  "baseline:task94": {
+   "idx": 109,
+   "found": 0,
+   "total": 3
+  },
+  "baseline:task95": {
+   "idx": 117,
+   "found": 5,
+   "total": 44
+  },
+  "baseline:task95+": {
+   "idx": 118,
+   "found": 1,
+   "total": 30
+  },
+  "baseline:task96": {
+   "idx": 124,
+   "found": 3,
+   "total": 48
+  },
+  "baseline:task97": {
+   "idx": 121,
+   "found": 22,
+   "total": 44
+  },
+  "baseline:task98": {
+   "idx": 129,
+   "found": 0,
+   "total": 61
+  },
+  "baseline:task98+": {
+   "idx": 130,
+   "found": 15,
+   "total": 26
+  },
+  "baseline:task99": {
+   "idx": 132,
+   "found": 0,
+   "total": 11
+  },
+  "r1:task1+": {
+   "idx": 2,
+   "found": 38,
+   "total": 143
+  },
+  "r1:task2+": {
+   "idx": 4,
+   "found": 1,
+   "total": 82
+  },
+  "r1:task3+": {
+   "idx": 6,
+   "found": 41,
+   "total": 54
+  },
+  "r1:task51": {
+   "idx": 3,
+   "found": 0,
+   "total": 69
+  },
+  "r1:task52": {
+   "idx": 5,
+   "found": 0,
+   "total": 7
+  },
+  "r1:task7": {
+   "idx": 1,
+   "found": 3,
+   "total": 57
+  }
+ }
+}

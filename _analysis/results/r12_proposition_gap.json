@@ -1,0 +1,537 @@
+{
+ "experiment": "r12_proposition_gap",
+ "question": "when a zero-scored criterion comes close to being written, what exactly is missing: the entity, the attribute, the unit/period, part of an enumeration, or is the proposition substantively there and the judge strict?",
+ "method": {
+  "unit_tested": "one zero-scored (idx, criterion) cell; the reader sees the criterion, the judge reason, and the two report sentences that best overlap it",
+  "how_sampled": "40 cells per population (seed 20261201) drawn from the scored-zero report cells; the drawn set is frozen in results/r12_cases.jsonl so every label is auditable offline",
+  "who_labelled": "one session, hand labels in results/r12_labels_human.json; the regex classifier ran on the same 120 items only to log its error rate",
+  "why_not_the_classifier": "the regex (SUBJECT, VALUES) aligner could not certify the payload it extracted - section names became subjects, single quotes in English broke the span pattern, and coincidental numbers matched - so its labels are triage only and never decide a spend",
+  "why_not_numbers_only": "the rubric's graded payload is mostly QUOTED strings: on 150 cells per population, 149/150 baseline, 150/150 p0v2 and 62/150 r7 carried a quote, while only 17/150, 22/150 and 33/150 carried a usable number - so the r8/r10/F1 numeric apparatus covered 11-22% of the rubric",
+  "judge_strict_definition": "the required proposition is substantively in the report but the rubric's label, heading or exact wording is not; curing it would mean showing the writer the rubric, which is forbidden, so it is NOT counted as mechanically fixable",
+  "value_absent_definition": "the report discusses the topic, often the entity, but the rubric's specific fact/label/number is not stated; this is the retrieval-coverage question r8 and F1 already tested, not a wording question",
+  "not_entailment": "reading 120 cells cannot certify the judge; it classifies what the zero is about"
+ },
+ "taxonomy": {
+  "judge_strict": "all values in one carrier, subject identifiable, still scored 0",
+  "subject_entity_mismatch": "all values in one carrier, subject not identifiable - value attached to another entity",
+  "split_ingredients": "every value is in the report, but no single carrier holds them all",
+  "enumeration_partial": "some but not all of the criterion's values are present",
+  "attribute_mismatch": "no value present, but a carrier about the subject states a different quoted/numeric value",
+  "unit_period_mismatch": "no value present, closest carrier gives 10^k-scaled quantity or a different year",
+  "value_absent": "subject present, no value of any kind stated (P0's dominant bucket)",
+  "absent": "subject not identifiable",
+  "no_value_to_test": "criterion carries no quoted/numeric value - a qualitative proposition no lexical test can adjudicate"
+ },
+ "fixable_classes": [
+  "subject_entity_mismatch",
+  "split_ingredients",
+  "enumeration_partial",
+  "attribute_mismatch",
+  "unit_period_mismatch"
+ ],
+ "not_fixable_classes": [
+  "judge_strict",
+  "value_absent",
+  "absent",
+  "no_value_to_test"
+ ],
+ "pre_registered_decision_rule": {
+  "rule": "P2 (one variable, free replay, writer blind to the rubric) is entered only if one mechanically fixable class holds >=40.0% of the zeros in at least one population; judge_strict / value_absent / absent / no_value_to_test cannot trigger P2",
+  "threshold_pct": 40.0,
+  "declared": "2026-12-01, before the 120 cases were labelled"
+ },
+ "n": 120,
+ "labelled": 120,
+ "labels_missing": [],
+ "labels_extra": [],
+ "population_sizes": {
+  "baseline_report_cell": 824,
+  "p0v2_20_report_cell": 877,
+  "r7_all_zeros": 5404
+ },
+ "sources": {
+  "baseline_report_cell": {
+   "population_n": 824,
+   "n": 40,
+   "labels": {
+    "value_absent": {
+     "n": 29,
+     "pct": 72.5
+    },
+    "attribute_mismatch": {
+     "n": 4,
+     "pct": 10.0
+    },
+    "enumeration_partial": {
+     "n": 3,
+     "pct": 7.5
+    },
+    "unit_period_mismatch": {
+     "n": 2,
+     "pct": 5.0
+    },
+    "judge_strict": {
+     "n": 2,
+     "pct": 5.0
+    }
+   },
+   "evidence": [
+    {
+     "case_id": "baseline_report_cell#08",
+     "label": "unit_period_mismatch",
+     "note": "required 202.99bn CNY, report gives ~20.0bn = 10x scale error"
+    },
+    {
+     "case_id": "baseline_report_cell#11",
+     "label": "value_absent",
+     "note": "IT 2010's five e-strategies not listed"
+    },
+    {
+     "case_id": "baseline_report_cell#13",
+     "label": "attribute_mismatch",
+     "note": "Jaeger multi-tenant marked 否, required Yes"
+    },
+    {
+     "case_id": "baseline_report_cell#18",
+     "label": "unit_period_mismatch",
+     "note": "required 2010 policy, table row gives 2019"
+    },
+    {
+     "case_id": "baseline_report_cell#25",
+     "label": "enumeration_partial",
+     "note": "fermion dynamics + MBL/Mott missing of 3"
+    },
+    {
+     "case_id": "baseline_report_cell#26",
+     "label": "attribute_mismatch",
+     "note": "table question row differs from the required question"
+    },
+    {
+     "case_id": "baseline_report_cell#27",
+     "label": "attribute_mismatch",
+     "note": "report says annual filing, contradicting 'no explicit requirement'"
+    },
+    {
+     "case_id": "baseline_report_cell#28",
+     "label": "judge_strict",
+     "note": "headers paraphrased: 'Pathway' vs 'Technical Pathway'"
+    },
+    {
+     "case_id": "baseline_report_cell#33",
+     "label": "enumeration_partial",
+     "note": "Dietary Interventions missing of 3"
+    },
+    {
+     "case_id": "baseline_report_cell#34",
+     "label": "judge_strict",
+     "note": "Traditional SDM purpose described, rubric wording absent"
+    },
+    {
+     "case_id": "baseline_report_cell#38",
+     "label": "attribute_mismatch",
+     "note": "rating called least comparable, required highest"
+    }
+   ]
+  },
+  "p0v2_20_report_cell": {
+   "population_n": 877,
+   "n": 40,
+   "labels": {
+    "value_absent": {
+     "n": 24,
+     "pct": 60.0
+    },
+    "attribute_mismatch": {
+     "n": 11,
+     "pct": 27.5
+    },
+    "judge_strict": {
+     "n": 2,
+     "pct": 5.0
+    },
+    "enumeration_partial": {
+     "n": 2,
+     "pct": 5.0
+    },
+    "subject_entity_mismatch": {
+     "n": 1,
+     "pct": 2.5
+    }
+   },
+   "evidence": [
+    {
+     "case_id": "p0v2_20_report_cell#01",
+     "label": "attribute_mismatch",
+     "note": "journal 《经济与管理研究》 vs 《经济管理》"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#02",
+     "label": "attribute_mismatch",
+     "note": "59.6% vs required 68.7%"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#03",
+     "label": "attribute_mismatch",
+     "note": "49 m2 vs required 50 m2"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#09",
+     "label": "subject_entity_mismatch",
+     "note": "905nm infrared laser attached to SICK row, required Pepperl+Fuchs"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#11",
+     "label": "attribute_mismatch",
+     "note": "Italy row = 2019 Ecobonus, required 2017 Super amortization law"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#15",
+     "label": "judge_strict",
+     "note": "spirituals/blues continuum present, rubric formulation absent"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#23",
+     "label": "judge_strict",
+     "note": "two sections present, report adds further structure"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#24",
+     "label": "attribute_mismatch",
+     "note": "TCF-1 marked low/absent, required High"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#27",
+     "label": "attribute_mismatch",
+     "note": "Portugal 2019 policy vs required 2010"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#32",
+     "label": "attribute_mismatch",
+     "note": "16.1% vs required 20.2%"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#33",
+     "label": "attribute_mismatch",
+     "note": "Paparazzi ROS 'Limited' vs required 'Moderate'"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#34",
+     "label": "attribute_mismatch",
+     "note": "Datadog marked hybrid, required 'No'"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#37",
+     "label": "attribute_mismatch",
+     "note": "verification standardisation 'Medium' vs required 'high'"
+    },
+    {
+     "case_id": "p0v2_20_report_cell#40",
+     "label": "enumeration_partial",
+     "note": "3 of 11 architectures missing"
+    }
+   ]
+  },
+  "r7_all_zeros": {
+   "population_n": 5404,
+   "n": 40,
+   "labels": {
+    "value_absent": {
+     "n": 32,
+     "pct": 80.0
+    },
+    "attribute_mismatch": {
+     "n": 3,
+     "pct": 7.5
+    },
+    "judge_strict": {
+     "n": 3,
+     "pct": 7.5
+    },
+    "enumeration_partial": {
+     "n": 2,
+     "pct": 5.0
+    }
+   },
+   "evidence": [
+    {
+     "case_id": "r7_all_zeros#05",
+     "label": "attribute_mismatch",
+     "note": "https://aflow.org vs required http://www.aflowlib.org/"
+    },
+    {
+     "case_id": "r7_all_zeros#07",
+     "label": "value_absent",
+     "note": "cells left empty: 'no verified values were available'"
+    },
+    {
+     "case_id": "r7_all_zeros#09",
+     "label": "attribute_mismatch",
+     "note": "2020 <100 USD/kWh vs required 2021 75 EUR/kWh"
+    },
+    {
+     "case_id": "r7_all_zeros#10",
+     "label": "value_absent",
+     "note": "Laurson 2014 deliberately excluded from the summary table"
+    },
+    {
+     "case_id": "r7_all_zeros#16",
+     "label": "value_absent",
+     "note": "no temperature values verified, unit column left blank"
+    },
+    {
+     "case_id": "r7_all_zeros#18",
+     "label": "judge_strict",
+     "note": "RTK 'improves positioning accuracy' but 'high accuracy' not listed as main advantage"
+    },
+    {
+     "case_id": "r7_all_zeros#21",
+     "label": "judge_strict",
+     "note": "'third way' label absent though witnessing/civil society/art described"
+    },
+    {
+     "case_id": "r7_all_zeros#22",
+     "label": "judge_strict",
+     "note": "topics present, requested section titles differ"
+    },
+    {
+     "case_id": "r7_all_zeros#24",
+     "label": "enumeration_partial",
+     "note": "area + control signals named, layout regularity absent"
+    },
+    {
+     "case_id": "r7_all_zeros#31",
+     "label": "attribute_mismatch",
+     "note": "CVT + dry transfer described vs required one-step growth"
+    },
+    {
+     "case_id": "r7_all_zeros#32",
+     "label": "value_absent",
+     "note": "76 of 143 arrival cells retrieved, Monaco among the missing"
+    },
+    {
+     "case_id": "r7_all_zeros#34",
+     "label": "value_absent",
+     "note": "WiCAM scenario attributes declared insufficient"
+    },
+    {
+     "case_id": "r7_all_zeros#38",
+     "label": "enumeration_partial",
+     "note": "multi-channel readout wiring absent of the three bottlenecks"
+    }
+   ]
+  }
+ },
+ "pooled": {
+  "n": 120,
+  "labels": {
+   "value_absent": {
+    "n": 85,
+    "pct": 70.8
+   },
+   "attribute_mismatch": {
+    "n": 18,
+    "pct": 15.0
+   },
+   "enumeration_partial": {
+    "n": 7,
+    "pct": 5.8
+   },
+   "judge_strict": {
+    "n": 7,
+    "pct": 5.8
+   },
+   "unit_period_mismatch": {
+    "n": 2,
+    "pct": 1.7
+   },
+   "subject_entity_mismatch": {
+    "n": 1,
+    "pct": 0.8
+   }
+  }
+ },
+ "by_dim": {
+  "info_recall": {
+   "value_absent": 72,
+   "attribute_mismatch": 17,
+   "judge_strict": 4,
+   "unit_period_mismatch": 2,
+   "enumeration_partial": 2,
+   "subject_entity_mismatch": 1
+  },
+  "analysis": {
+   "value_absent": 11,
+   "enumeration_partial": 2,
+   "attribute_mismatch": 1
+  },
+  "presentation": {
+   "judge_strict": 3,
+   "enumeration_partial": 3,
+   "value_absent": 2
+  }
+ },
+ "classifier_check": {
+  "note": "the regex classifier of this same script, run on the same 120 items; the disagreement column is why the hand labels decide",
+  "exact_agreement": {
+   "n": 24,
+   "pct": 20.0
+  },
+  "human_to_machine": {
+   "value_absent": {
+    "no_value_to_test": 35,
+    "value_absent": 20,
+    "enumeration_partial": 17,
+    "subject_entity_mismatch": 5,
+    "unit_period_mismatch": 4,
+    "attribute_mismatch": 2,
+    "split_ingredients": 1,
+    "absent": 1
+   },
+   "unit_period_mismatch": {
+    "value_absent": 1,
+    "enumeration_partial": 1
+   },
+   "attribute_mismatch": {
+    "no_value_to_test": 7,
+    "enumeration_partial": 5,
+    "judge_strict": 2,
+    "split_ingredients": 2,
+    "value_absent": 1,
+    "subject_entity_mismatch": 1
+   },
+   "enumeration_partial": {
+    "enumeration_partial": 3,
+    "no_value_to_test": 2,
+    "value_absent": 1,
+    "subject_entity_mismatch": 1
+   },
+   "judge_strict": {
+    "enumeration_partial": 2,
+    "value_absent": 2,
+    "subject_entity_mismatch": 2,
+    "no_value_to_test": 1
+   },
+   "subject_entity_mismatch": {
+    "subject_entity_mismatch": 1
+   }
+  },
+  "examples": [
+   {
+    "case_id": "baseline_report_cell#01",
+    "human": "value_absent",
+    "machine": "no_value_to_test",
+    "criterion": "在“相关研究综述”部分，明确引用Mohd Mizanul Haque Hakim和Rico Merkert在2016年发表于《Journal of Transport Geography》的研究 'The causal relationship between air transport and economic growth: Empirical evidence from South Asia'，并指出其发现：在南亚国家，存在从GD",
+    "judge_reason": "报告没有提及Hakim与Merkert的南亚研究或其因果关系发现。"
+   },
+   {
+    "case_id": "baseline_report_cell#05",
+    "human": "value_absent",
+    "machine": "no_value_to_test",
+    "criterion": "发酵后策略中，明确指出“纳滤（NF）”使用孔径为1-10纳米的半透膜进行分离。",
+    "judge_reason": "文章说明 NF 是疏松膜并给出截留分子量，但没有提及 1–10 纳米的孔径。"
+   },
+   {
+    "case_id": "baseline_report_cell#06",
+    "human": "value_absent",
+    "machine": "enumeration_partial",
+    "criterion": "能够论证人口迁移，特别是弱势移民群体，是“非正规市场动态”和“侵占行为”的重要催化剂。",
+    "judge_reason": "报告提到移民与可支付住房短缺共同促成德里未授权殖民地的发展，并指出迁移可能放大A/C/E类趋势，但没有具体论证弱势移民是非正规市场动态和侵占行为的重要催化剂。"
+   },
+   {
+    "case_id": "baseline_report_cell#07",
+    "human": "value_absent",
+    "machine": "enumeration_partial",
+    "criterion": "In the table, under the 'Psychological and Social Health' category, 'Specific Indicators' should include 'Real life social interactions', with the research source as 'Paulus et al. in 2018 in \"Internet gaming disorder in",
+    "judge_reason": "The article discusses social connection and relationships generally, but does not identify real-life social interactions as an indicator or cite the specified Paulus et al. review."
+   },
+   {
+    "case_id": "baseline_report_cell#08",
+    "human": "unit_period_mismatch",
+    "machine": "value_absent",
+    "criterion": "Clearly state that 'Avengers: Endgame''s box office revenue is 202.99 billion CNY",
+    "judge_reason": "The article gives Avengers: Endgame's worldwide gross as approximately 20.0 billion CNY, not the exact value 202.99 billion CNY."
+   },
+   {
+    "case_id": "baseline_report_cell#10",
+    "human": "value_absent",
+    "machine": "unit_period_mismatch",
+    "criterion": "在“相关研究综述”部分，明确引用Jiaoe Hong在2011年发表于《Transportation》的研究 'Transport infrastructure and regional economic growth: Evidence from China'，并指出其发现：在中国（1998-2007年数据），航空运输基础设施的贡献较弱。",
+    "judge_reason": "报告没有提及Hong的研究或航空运输基础设施贡献较弱这一发现。"
+   }
+  ]
+ },
+ "r10_cross_check": {
+  "note": "r10's co_located bucket re-graded against the hand labels on the same 120 cells: how many of its 'proposition is there' cases are actually there",
+  "r10_buckets_in_sample": {
+   "no_value_token_discussed": 68,
+   "co_located": 30,
+   "wrong_value": 9,
+   "no_value_token_weak_touch": 8,
+   "split": 3,
+   "table_or_heading_only": 2
+  },
+  "co_located_n": 30,
+  "co_located_human_labels": {
+   "value_absent": 22,
+   "attribute_mismatch": 6,
+   "enumeration_partial": 2
+  },
+  "co_located_surviving_as_judge_strict": 0,
+  "co_located_survival_pct": 0.0
+ },
+ "decision": {
+  "threshold_pct": 40.0,
+  "per_population": {
+   "baseline_report_cell": {
+    "fixable_shares": {
+     "subject_entity_mismatch": 0.0,
+     "split_ingredients": 0.0,
+     "enumeration_partial": 7.5,
+     "attribute_mismatch": 10.0,
+     "unit_period_mismatch": 5.0
+    },
+    "fixable_total_pct": 22.5,
+    "top_fixable": "attribute_mismatch",
+    "top_fixable_pct": 10.0,
+    "triggers_p2": false
+   },
+   "p0v2_20_report_cell": {
+    "fixable_shares": {
+     "subject_entity_mismatch": 2.5,
+     "split_ingredients": 0.0,
+     "enumeration_partial": 5.0,
+     "attribute_mismatch": 27.5,
+     "unit_period_mismatch": 0.0
+    },
+    "fixable_total_pct": 35.0,
+    "top_fixable": "attribute_mismatch",
+    "top_fixable_pct": 27.5,
+    "triggers_p2": false
+   },
+   "r7_all_zeros": {
+    "fixable_shares": {
+     "subject_entity_mismatch": 0.0,
+     "split_ingredients": 0.0,
+     "enumeration_partial": 5.0,
+     "attribute_mismatch": 7.5,
+     "unit_period_mismatch": 0.0
+    },
+    "fixable_total_pct": 12.5,
+    "top_fixable": "attribute_mismatch",
+    "top_fixable_pct": 7.5,
+    "triggers_p2": false
+   }
+  },
+  "pooled_fixable_shares": {
+   "subject_entity_mismatch": 0.8,
+   "split_ingredients": 0.0,
+   "enumeration_partial": 5.8,
+   "attribute_mismatch": 15.0,
+   "unit_period_mismatch": 1.7
+  },
+  "pooled_fixable_total_pct": 23.3,
+  "pooled_top_fixable": "attribute_mismatch",
+  "any_population_triggers_p2": false,
+  "verdict": "P2 not entered: no mechanically fixable class reaches 40.0% in any population"
+ }
+}

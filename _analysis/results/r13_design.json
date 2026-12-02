@@ -1,0 +1,83 @@
+{
+  "experiment": "P3.1 judge self-agreement (run-to-run determinism)",
+  "question": "Does the judge's per-task macro total move between two identical independent runs of the same reports?",
+  "pre_registered": "2026-12-02 (design written before run-2 existed)",
+  "run1": {
+    "label": "baseline_cs8",
+    "file": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_baseline_cs8.jsonl"
+  },
+  "run2": {
+    "label": "baseline_cs8_self",
+    "file": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_baseline_cs8_self.jsonl",
+    "protocol": {
+      "chunk_size": 8,
+      "max_workers": 1,
+      "model": "gpt-5.6-terra"
+    }
+  },
+  "sample": {
+    "n": 40,
+    "seed": 20261202,
+    "idx": [
+      2,
+      3,
+      5,
+      9,
+      10,
+      15,
+      20,
+      29,
+      31,
+      34,
+      38,
+      39,
+      40,
+      43,
+      48,
+      50,
+      53,
+      55,
+      57,
+      61,
+      64,
+      69,
+      70,
+      72,
+      73,
+      80,
+      83,
+      84,
+      86,
+      87,
+      88,
+      102,
+      108,
+      110,
+      117,
+      119,
+      122,
+      127,
+      128,
+      132
+    ],
+    "first3": [
+      2,
+      3,
+      5
+    ],
+    "last3": [
+      127,
+      128,
+      132
+    ]
+  },
+  "statistic": "per-task macro total = h/n over (info_recall, analysis, presentation), via arm_verdicts.macro_for",
+  "decision_rule": {
+    "judge_noise_sd": "stdev(delta_i, ddof=1) over the paired sample, delta_i = macro(run2) - macro(run1)",
+    "protocol_sd_reference": 0.0464,
+    "floor": 0.023,
+    "ge_protocol_sd": "indistinguishable_from_judge_noise (downgrade the -0.0123 SIGNED protocol-effect claim)",
+    "le_floor": "judge_quiet (measurement defensible as-is)",
+    "between": "disclose_widen (requote MDD80 with noise in quadrature)"
+  }
+}

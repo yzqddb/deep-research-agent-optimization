@@ -1,0 +1,40 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "补充性方法之二：标记语言与设计工具",
+  "chapter_goals": [
+    "介绍 Machinations 的符号元素、用途与自陈局限",
+    "介绍 Dan Cook 的 skill atoms / 交互循环及其适用范围",
+    "概览其他形式化模型与工具（UML、Petri 网、Ludocore、Sketch-It-Up、Koster 的 game grammar、Rollings/Adams 资源流模型等）"
+  ],
+  "sections_description": "### 1. Machinations（Dormans）\n- 出处：Engineering Emergence 博士论文（2012）与 Game Mechanics（2012）\n- 符号元素：pools/sources/drains/converters/inverters/counters；可执行模拟资源流经济\n- 关注面：内部经济与涌现；局限：仅覆盖系统性机制，无叙事/美学/动机覆盖，学习曲线陡，原 Flash 工具失传，缺乏系统有效性评估\n**产出形式**：叙述段落 + 符号元素表\n\n### 2. Skill atoms（Daniel Cook, 2007）\n- 五要素：Decision、Action、Simulation、Feedback、Modeling\n- skill chain 有向图、五种原子状态、pre-existing skills 与 arcs\n- Cook 自评仅为\"最基础方面\"\"起点\"\n**产出形式**：叙述段落 + 状态列举\n\n### 3. 其他标记与工具\n- Neil 2012 列举的形式模型/图形标记/软件工具清单\n- Almeida & da Silva 2013 系统综述的分类（词汇表、规则集、本体/分类法、视觉标记）与 14 项工具需求\n**产出形式**：表格汇总（名称—关注面—局限）",
+  "candidate_evidence": [
+    "7ff12c",
+    "e65e5f",
+    "63ce9f",
+    "9fa5bc",
+    "b7f693",
+    "374ab4"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:33",
+  "reranked_evidence": [
+    "7ff12c",
+    "e65e5f",
+    "63ce9f",
+    "9fa5bc",
+    "b7f693",
+    "374ab4",
+    "c5f563"
+  ],
+  "cited_urls": [
+    "https://jorisdm.github.io/files/Dormans-Thesis-online-version.pdf",
+    "https://ptgmedia.pearsoncmg.com/images/9780321820273/samplepages/0321820274.pdf",
+    "https://www.gamedeveloper.com/design/the-designer-s-notebook-machinations-a-new-way-to-design-game-mechanics",
+    "https://lostgarden.com/2021-03-13/the-chemistry-of-game-design-2",
+    "https://www.gamasutra.com/view/feature/129948/the_chemistry_of_game_design.php",
+    "https://dl.digra.org/index.php/dl/article/download/606/606",
+    "https://www.sbgames.org/sbgames2013/proceedings/artedesign/33-dt-paper.pdf",
+    "https://petrilankoski.com/2017-12-20/game-design-research-an-overview"
+  ]
+}

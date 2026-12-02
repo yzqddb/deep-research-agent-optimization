@@ -1,0 +1,151 @@
+{
+  "pairs": [
+    {
+      "idx": 112,
+      "task": "task92",
+      "r7": {
+        "error": null,
+        "total": 5,
+        "n": 73,
+        "per": {
+          "info_recall": [
+            1,
+            60
+          ],
+          "analysis": [
+            1,
+            9
+          ],
+          "presentation": [
+            3,
+            4
+          ]
+        },
+        "report_chars": null
+      },
+      "r9v0": {
+        "error": null,
+        "total": 5,
+        "n": 73,
+        "per": {
+          "info_recall": [
+            1,
+            60
+          ],
+          "analysis": [
+            1,
+            9
+          ],
+          "presentation": [
+            3,
+            4
+          ]
+        },
+        "report_chars": null
+      },
+      "diff": 0,
+      "abs_diff": 0
+    },
+    {
+      "idx": 1,
+      "task": "task7",
+      "r7": {
+        "error": null,
+        "total": 18,
+        "n": 58,
+        "per": {
+          "info_recall": [
+            9,
+            26
+          ],
+          "analysis": [
+            6,
+            26
+          ],
+          "presentation": [
+            3,
+            6
+          ]
+        },
+        "report_chars": null
+      },
+      "r9v0": {
+        "error": null,
+        "total": 24,
+        "n": 58,
+        "per": {
+          "info_recall": [
+            12,
+            26
+          ],
+          "analysis": [
+            9,
+            26
+          ],
+          "presentation": [
+            3,
+            6
+          ]
+        },
+        "report_chars": null
+      },
+      "diff": 6,
+      "abs_diff": 6
+    },
+    {
+      "idx": 30,
+      "task": "task13",
+      "r7": {
+        "error": null,
+        "total": 19,
+        "n": 76,
+        "per": {
+          "info_recall": [
+            11,
+            58
+          ],
+          "analysis": [
+            4,
+            13
+          ],
+          "presentation": [
+            4,
+            5
+          ]
+        },
+        "report_chars": null
+      },
+      "r9v0": {
+        "error": null,
+        "total": 34,
+        "n": 76,
+        "per": {
+          "info_recall": [
+            23,
+            58
+          ],
+          "analysis": [
+            7,
+            13
+          ],
+          "presentation": [
+            4,
+            5
+          ]
+        },
+        "report_chars": null
+      },
+      "diff": 15,
+      "abs_diff": 15
+    }
+  ],
+  "r7_loaded": 132,
+  "r9_loaded": 3,
+  "diffs": [
+    0,
+    6,
+    15
+  ],
+  "mean_diff": 7,
+  "mean_abs_diff": 7
+}

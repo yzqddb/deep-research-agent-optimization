@@ -1,0 +1,16 @@
+{
+  "Execution_Summary": "Final report completed and delivered at reports/report.md. Status: all 8 outline chapters were committed, the draft was assembled (reports/draft.md), reviewed against the assertion worklist and conflict log, and rewritten into a polished standalone final report with an added executive summary (摘要), two-part structure ('第一部分 现状与困境' / '第二部分 转型方案'), and appendices (A: conflict & gap disclosure; B: key conclusions). Evidence coverage: all retained evidence notes are grounded across the chapters — full data series (1998=507亿元 → 2008≈9600亿元, CAGR≈34.8% main scenario with 34.9%/35.8% variants disclosed; 2021 peak 87051亿元 = ~43.0% of national general public budget revenue 202539亿元 and ~78.4% of local本级 revenue 111077亿元; 2022–2024 decline of 44.1% to 4.87万亿), negative consequences (land cost >40% of housing price, 2012 land-mortgage loans 5.95万亿 vs 2.69万亿 transfer fees, stratification mechanisms, bubble/cycle evidence), the eight-clause 'incremental-inventory synergy' proposal with clause-by-clause provenance layering (Zhao Yanjing's nine-point stock approach + rent-to-sell mechanism with numeric example and 30/70 financing anchor; Tong Chao's annual-rent dual-track; MOF/STA/MUD Announcement 2021 No.24 rental tax preferences; 国办发〔2005〕26号 FAR<1.0 / 144m² non-ordinary housing standard), and the four-regime property tax comparison table (land-only / building-only / unified / split-rate) with international implementation cases. Conflicts: 4 recorded in reports/conflict.json and all resolved and disclosed in the body — (1) 2021 execution vs settlement caliber (87051 vs 84977.85亿), (2) 2008 MoNR vs MoF caliber (9600 vs 10375.28亿) affecting CAGR, (3) mixed provenance of the eight-clause proposal (profit tax / improvement-type fee shift / housing-voucher funding traced only to AI-generated text, presented as normative design and flagged), (4) Announcement No.24 effective-date and subject wording variance (adopted issued 2021-07-15 / effective 2021-10-01 with variant disclosed). Known gap: exact 2004 annual figure unavailable, stated transparently. Per user instruction, the prohibited Wu et al. MDPI article was not cited or referenced anywhere. Citations use numbered markers [n] mapped to a 38-entry References section.",
+  "Artifacts": [
+    "reports/report.md",
+    "reports/draft.md",
+    "reports/chapters/chapter_01.md",
+    "reports/chapters/chapter_02.md",
+    "reports/chapters/chapter_03.md",
+    "reports/chapters/chapter_04.md",
+    "reports/chapters/chapter_05.md",
+    "reports/chapters/chapter_06.md",
+    "reports/chapters/chapter_07.md",
+    "reports/chapters/chapter_08.md",
+    "reports/conflict.json"
+  ]
+}

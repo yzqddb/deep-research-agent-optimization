@@ -1,0 +1,73 @@
+{
+ "a": {
+  "label": "base6c",
+  "path": "_analysis/results/ledger_base6c_rows.tsv",
+  "rows": 399
+ },
+ "b": {
+  "label": "r6",
+  "path": "_analysis/results/ledger_r6_rows.tsv",
+  "rows": 399
+ },
+ "shared": 399,
+ "only_a": 0,
+ "only_b": 0,
+ "contingency": {
+  "0,0": 297,
+  "0,1": 68,
+  "1,0": 34
+ },
+ "gained": {
+  "n": 68,
+  "a_cells": {
+   "report": 59,
+   "notes_only": 2,
+   "nowhere": 7
+  }
+ },
+ "lost": {
+  "n": 34,
+  "b_cells": {
+   "report": 27,
+   "nowhere": 7
+  }
+ },
+ "by_dim": {
+  "analysis": {
+   "n": 54,
+   "gained": 10,
+   "lost": 10,
+   "gained_from": {
+    "report": 10
+   },
+   "lost_from": {
+    "report": 10
+   }
+  },
+  "info_recall": {
+   "n": 331,
+   "gained": 48,
+   "lost": 23,
+   "gained_from": {
+    "report": 39,
+    "notes_only": 2,
+    "nowhere": 7
+   },
+   "lost_from": {
+    "report": 16,
+    "nowhere": 7
+   }
+  },
+  "presentation": {
+   "n": 14,
+   "gained": 10,
+   "lost": 1,
+   "gained_from": {
+    "report": 10
+   },
+   "lost_from": {
+    "report": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,2995 @@
+{
+ "stat": {
+  "0|notes": {
+   "prose": 146,
+   "wl_strict_prose": 40,
+   "wl_relaxed_prose": 48,
+   "bullet": 28,
+   "wl_strict_bullet": 1,
+   "wl_relaxed_bullet": 1,
+   "table": 4,
+   "wl_strict_table": 0,
+   "wl_relaxed_table": 0
+  },
+  "1|notes": {
+   "prose": 86,
+   "wl_strict_prose": 22,
+   "wl_relaxed_prose": 32,
+   "table": 7,
+   "wl_strict_table": 0,
+   "wl_relaxed_table": 0,
+   "bullet": 28,
+   "wl_strict_bullet": 4,
+   "wl_relaxed_bullet": 4
+  },
+  "1|other": {
+   "table": 1,
+   "wl_strict_table": 0,
+   "wl_relaxed_table": 0,
+   "prose": 2,
+   "wl_strict_prose": 0,
+   "wl_relaxed_prose": 0
+  },
+  "0|other": {
+   "prose": 13,
+   "wl_strict_prose": 0,
+   "wl_relaxed_prose": 0,
+   "bullet": 6,
+   "wl_strict_bullet": 0,
+   "wl_relaxed_bullet": 5,
+   "table": 5,
+   "wl_strict_table": 0,
+   "wl_relaxed_table": 0
+  },
+  "-1|notes": {
+   "prose": 1,
+   "wl_strict_prose": 0,
+   "wl_relaxed_prose": 0
+  }
+ },
+ "rows": [
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Benazir Income Support Programme"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Mahatma Gandhi National Rural Employment Guarantee Scheme"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Rashtriya Swasthya Bima Yojana"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Mahatma Gandhi National Rural Employment Guarantee Scheme"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Mahatma Gandhi National Rural Employment Guarantee Scheme"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Mahatma Gandhi National Rural Employment Guarantee Scheme"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Zakat program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Zakat program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Mahatma Gandhi National Rural Employment Guarantee Scheme"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Zakat program"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Challenging the Frontiers of Poverty"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Challenging the Frontiers of Poverty"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Mahatma Gandhi National Rural Employment Guarantee Scheme"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Mahatma Gandhi National Rural Employment Guarantee Scheme"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "National Old Age Pension Scheme"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Rashtriya Swasthya Bima Yojana"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Rashtriya Swasthya Bima Yojana"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Single Women Allowance"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Single Women Allowance"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Benazir Income Support Programme"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Benazir Income Support Programme"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "s program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Zakat Program"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Zakat Program"
+  },
+  {
+   "idx": 2,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "stigma"
+  },
+  {
+   "idx": 2,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": false,
+   "span": "Cost Data Compilation for Different Vehicle Models"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Cost Data Compilation for Different Vehicle Models"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 22,
+   "score": 1,
+   "support": "other",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "Cost Data Compilation for Different Vehicle Models"
+  },
+  {
+   "idx": 22,
+   "score": 1,
+   "support": "notes",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "Summary of Incentive Policies by Country"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Naive SP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Naive SP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Naive SP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Naive SP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Fictitious Play"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Fictitious Play"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Fictitious Play"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Fictitious Play"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": false,
+   "span": "FSP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": false,
+   "span": "FSP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": false,
+   "span": "FSP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": false,
+   "span": "FSP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "NFSP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "NFSP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "NFSP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "NFSP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "δ-Uniform FSP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "δ-Uniform FSP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "δ-Uniform FSP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "δ-Uniform FSP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Prioritized FSP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Prioritized FSP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Prioritized FSP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Prioritized FSP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "的优点包括"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "FCP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "FCP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "FCP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "FCP"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Hidden-Utility Self-Play"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Hidden-Utility Self-Play"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Hidden-Utility Self-Play"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Hidden-Utility Self-Play"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": false,
+   "span": "PBT"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": false,
+   "span": "PBT"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": false,
+   "span": "PBT"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": false,
+   "span": "PBT"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "MERL"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "MERL"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "MERL"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "MERL"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "CERL"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "CERL"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "CERL"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "CERL"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "DERL"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "DERL"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "DERL"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "DERL"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "PSROηN"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "PSROηN"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "PSROηN"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "PSROηN"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Diverse PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Diverse PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Diverse PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Diverse PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Pipeline PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Pipeline PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Pipeline PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Pipeline PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "α-PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "α-PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "α-PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": true,
+   "span": "α-PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Naive Self-Play"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "NFSP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "FCP"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": false,
+   "span": "PBT"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Pipeline PSRO"
+  },
+  {
+   "idx": 43,
+   "score": 1,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "所属类别"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "other",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": -1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": true,
+   "relaxed": true,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": true,
+   "relaxed": true,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": true,
+   "relaxed": true,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": true,
+   "relaxed": true,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": true,
+   "relaxed": true,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "工作范畴"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "多租户支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "多层监控支持"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": false,
+   "span": "数据来源"
+  },
+  {
+   "idx": 47,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "是否开源"
+  },
+  {
+   "idx": 47,
+   "score": 1,
+   "support": "notes",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "解决方案名称"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "other",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": true,
+   "span": "AI Transparency"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "other",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": true,
+   "span": "AI Transparency"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "other",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": true,
+   "span": "AI Transparency"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "other",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": true,
+   "span": "AI Transparency"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "other",
+   "carriage": "bullet",
+   "strict": false,
+   "relaxed": true,
+   "span": "AI Transparency"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "XAI"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "XAI"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "XAI"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "XAI"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": false,
+   "span": "XAI"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "other",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "AI Reasoning"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "other",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "AI Reasoning"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "other",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "AI Reasoning"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "other",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "AI Reasoning"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "other",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "AI Reasoning"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "predictive AI"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "generative AI"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Purpose"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Purpose"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Purpose"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "Output format"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "Output format"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "Output format"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "Workflow integration"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "Workflow integration"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "Workflow integration"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Personalization"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Personalization"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Personalization"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Patient role"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Patient role"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Patient role"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "Clinician role"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "Clinician role"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "table",
+   "strict": false,
+   "relaxed": false,
+   "span": "Clinician role"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "AI usage"
+  },
+  {
+   "idx": 68,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "AI usage"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "AI usage"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Transparency"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Transparency"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Transparency"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Limitations"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Limitations"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "Limitations"
+  },
+  {
+   "idx": 68,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "how"
+  },
+  {
+   "idx": 78,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "representational text"
+  },
+  {
+   "idx": 78,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "representational text"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "representational text"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "representational text"
+  },
+  {
+   "idx": 78,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "representational text"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "representational text"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "representational text"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "media form"
+  },
+  {
+   "idx": 78,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "media form"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "media form"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "media form"
+  },
+  {
+   "idx": 78,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "media form"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "media form"
+  },
+  {
+   "idx": 78,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "media form"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "genre"
+  },
+  {
+   "idx": 78,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "cultural uniqueness"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "other",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "cultural uniqueness"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "Nordic Noir"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "anime"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "anime"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": true,
+   "relaxed": true,
+   "span": "anime"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "representational text"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "cinema"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "critical academia"
+  },
+  {
+   "idx": 78,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "media form"
+  },
+  {
+   "idx": 78,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "media form"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "local expression"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "concept of"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "cultural uniqueness"
+  },
+  {
+   "idx": 78,
+   "score": 1,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "media form"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "representational text"
+  },
+  {
+   "idx": 78,
+   "score": 0,
+   "support": "notes",
+   "carriage": "prose",
+   "strict": false,
+   "relaxed": false,
+   "span": "media ecology"
+  }
+ ]
+}

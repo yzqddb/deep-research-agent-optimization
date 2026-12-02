@@ -1,0 +1,61 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "构建有效可观测性系统的关键要求",
+  "chapter_goals": [
+    "总结功能层面要求：多信号采集、数据关联、拓扑/依赖映射、上下文富化、统一事实来源、查询与告警",
+    "总结系统层面特性：可扩展性、低开销、自动化发现、跨层覆盖、多租户与权限、成本与采样策略",
+    "结合工业平台实践（Dynatrace Smartscape/Grail、Datadog、Splunk、Instana）说明这些要求如何被满足"
+  ],
+  "sections_description": "1. 多信号覆盖与统一采集\n   - 单一 instrumentation 标准产出三类信号（OpenTelemetry）\n   - 避免为每类信号单独接入 SDK\n2. 数据关联能力\n   - 通过 trace ID / span ID / 资源属性把日志-指标-追踪串起来\n   - 带内与带外关联的取舍\n3. 拓扑映射与依赖发现\n   - 自动服务发现与依赖图（Dynatrace Smartscape 等）\n   - 边缘/容器环境中拓扑动态变化带来的额外要求\n4. 关联上下文与单一事实来源\n   - 统一数据模型（Dynatrace Grail）、规范化与语义约定\n   - 避免数据孤岛\n5. 基本系统特性\n   - 水平扩展、高可用、存储与查询性能\n   - 低侵入性与运行时开销\n   - 采样与数据量/成本控制\n   - 多租户隔离与 RBAC\n   - 告警与异常检测（AIOps）\n6. 面向边缘与容器微服务的特殊约束\n   - 资源受限节点、高频指标采集（ZerOps4E/FMonE/CLAMBS 的做法）\n   - 拉取与推送模式、网络不稳定",
+  "candidate_evidence": [
+    "55227a",
+    "e4827c",
+    "c619e0",
+    "51859e",
+    "007e7c",
+    "47e508",
+    "f3f4b5",
+    "193986",
+    "33ef95",
+    "7771f9",
+    "794723",
+    "bf2607",
+    "4edebf",
+    "b869cc",
+    "724a6e"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:33",
+  "reranked_evidence": [
+    "c619e0",
+    "55227a",
+    "007e7c",
+    "51859e",
+    "f3f4b5",
+    "e4827c",
+    "47e508",
+    "7771f9",
+    "724a6e",
+    "794723",
+    "bf2607",
+    "4edebf",
+    "9ccd80",
+    "193986",
+    "33ef95",
+    "b869cc"
+  ],
+  "cited_urls": [
+    "https://dora.dev/capabilities/monitoring-and-observability",
+    "https://www.dynatrace.com/resources/ebooks/pillars-of-observability",
+    "https://sre.google/sre-book/monitoring-distributed-systems/",
+    "https://opentelemetry.io/docs/specs/otel/glossary/",
+    "https://arxiv.org/html/2102.09001",
+    "https://docs.datadoghq.com/tracing",
+    "https://www.ibm.com/products/instana/application-performance-monitoring",
+    "https://github.com/elastic/kibana/issues/96101",
+    "https://docs.citrix.com/us/en/uberagent/current-release/advanced-topics/multi-tenancy.html",
+    "https://thesai.org/Downloads/Volume10No1/Paper_78-EMMCS_An_Edge_Monitoring_Framework.pdf",
+    "https://github.com/Brandonage/execo-utilities-g5k"
+  ]
+}

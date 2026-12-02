@@ -1,0 +1,5 @@
+d52ecc27f0c4dcdc918ef97ba0e1a18efb4657956dd9c203b9a5d43678acc6de  <HOST_WORKSPACE>/ms-agent/ms-agent
+0be2e52f2984b8dd36ea9058ee2e8958608d50dc408b3be68f91fc132d4a4940  <HOST_WORKSPACE>/ms-agent-r2
+26c44d7160957138bc0cce5677edf823fe13b252fa67b03473ddd40f7f534e8e  <HOST_WORKSPACE>/ms-agent/ms-agent/projects/deep_research/v2/tools/report_tool.py
+a089006b777ffd124a07d2612a79bf4e9636852a2de8076427b43d851d80b37a  <HOST_WORKSPACE>/ms-agent-r2/projects/deep_research/v2/tools/report_tool.py
+  26c44d7160957138bc0cce5677edf823fe13b252fa67b03473ddd40f7f534e8e  projects/deep_research/v2/tools/report_tool.py

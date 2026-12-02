@@ -1,0 +1,147 @@
+{
+  "title": "从监控到可观测性：分布式边缘与容器化微服务系统的概念、系统要求与解决方案对比（截至2022年初）",
+  "created_at": "2026-12-01T22:58:20",
+  "updated_at": "2026-12-01T23:03:16",
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "title": "监控与可观测性的根本区别",
+      "goals": [
+        "给出监控与可观测性的权威定义（Google SRE、DORA、控制论起源）",
+        "阐明'被动预设阈值告警'与'主动探索未知问题'的本质差异",
+        "说明白盒/黑盒监控以及二者并非严格二分的行业共识"
+      ],
+      "sections_description": "1. 定义的来源与含义\n   - Google SRE Book 第6章对 monitoring 的官方定义及 dashboard/alert/root cause/node 等术语\n   - 可观测性的控制论起源（匈牙利语观察者，Rudolf Kálmán）与软件领域借用\n   - DORA 对 Monitoring 与 Observability 的形式化定义对比\n   预期输出：连贯段落 + 定义对照表\n2. 根本区别的展开\n   - 监控回答'已知问题'（预定义指标/日志），可观测性支持对'未预先定义属性'的主动调试\n   - 白盒 vs 黑盒监控；症状式告警理念\n   - 行业共识：两个术语有时互换使用，并非严格二分\n   预期输出：叙述性综合，引用厂商定义（Grafana/Honeycomb/IBM/Dynatrace/Google Cloud/New Relic）",
+      "candidate_evidence": [
+        "007e7c",
+        "2a20df",
+        "c619e0",
+        "51859e"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://sre.google/sre-book/monitoring-distributed-systems/",
+        "https://dora.dev/capabilities/monitoring-and-observability",
+        "https://en.wikipedia.org/wiki/Observability_(software)",
+        "https://cloud.google.com/architecture/devops/devops-measurement-monitoring-and-observability",
+        "https://www.ibm.com/topics/observability",
+        "https://www.dynatrace.com/news/blog/what-is-observability-2/",
+        "https://newrelic.com/blog/best-practices/what-is-observability",
+        "https://www.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html",
+        "https://www.w3.org/TR/2021/REC-trace-context-1-20211123/",
+        "https://opentelemetry.io/docs/concepts/signals/",
+        "https://opentelemetry.io/docs/specs/otel/glossary/"
+      ]
+    },
+    {
+      "chapter_id": 2,
+      "title": "三大支柱与四大黄金指标",
+      "goals": [
+        "完整解释 logs/metrics/traces 三大支柱的定义、类型与局限",
+        "交代'三大支柱'提法的出处（Sridharan 2018 Ch.4）与 tracing 的 Dapper 谱系",
+        "完整解释四大黄金指标 latency/traffic/errors/saturation 及 USE 方法",
+        "说明 OpenTelemetry 信号模型与跨信号关联机制"
+      ],
+      "sections_description": "1. 三大支柱\n   - 'Three Pillars of Observability' 提法起源于 Cindy Sridharan 2018 O'Reilly《Distributed Systems Observability》第4章\n   - 各支柱逐一定义：结构化日志/事件、指标类型（counter/gauge/histogram/summary）、分布式追踪（span 数据模型、Dapper 2010 谱系）\n   - Sridharan 的'必要而不充分'告诫\n   预期输出：分小节叙述 + 支柱对照表\n2. 四大黄金指标\n   - latency/traffic/errors/saturation 的官方定义与子定义（尾延迟、成功vs可重试延迟、端到端测量、N+0 饱和告诫）\n   - USE 方法（Utilization/Saturation/Errors）用于资源检查\n   预期输出：四指标表格\n3. 信号模型与关联\n   - OpenTelemetry 将遥测定义为 signals（traces/metrics/logs + baggage/profiles），in-band/out-of-band 传播、context propagation、semantic conventions、W3C Trace Context\n   预期输出：叙述性综合",
+      "candidate_evidence": [
+        "0a4a02",
+        "e4827c",
+        "51859e",
+        "55227a"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://www.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html",
+        "https://research.google/pubs/pub36356/",
+        "https://sre.google/sre-book/monitoring-distributed-systems/",
+        "https://opentelemetry.io/docs/concepts/signals/",
+        "https://opentelemetry.io/docs/specs/otel/glossary/",
+        "https://opentelemetry.io/docs/concepts/signals/traces/",
+        "https://opentelemetry.io/docs/specs/otel/overview/",
+        "https://www.dynatrace.com/resources/ebooks/pillars-of-observability",
+        "https://www.dynatrace.com/news/blog/what-is-observability-2/"
+      ]
+    },
+    {
+      "chapter_id": 3,
+      "title": "构建有效可观测性系统的关键要求",
+      "goals": [
+        "总结功能要求：数据关联、拓扑映射、统一事实来源",
+        "总结系统特性要求：上下文关联、单一事实来源、未知-未知处理、基数/维度计算能力",
+        "给出 DORA 六项能力清单与 Dynatrace 技术要求的对照"
+      ],
+      "sections_description": "1. 功能性要求\n   - 跨源/跨层数据关联：DORA 'connect data from all sources in one place'\n   - 拓扑映射：Dynatrace Smartscape 服务拓扑图；反对数据孤岛（siloed telemetry 'useless for root cause analysis'）\n   - 实体关联的上下文遥测与统一数据集（Grail）作为单一事实来源\n   预期输出：要求清单表\n2. 系统特性要求\n   - DORA 六项必备能力（含 unknown-unknowns 工具与跨服务交互追踪）\n   - 实施要求：instrumentation、跨层关联、cardinality/dimensionality 计算、learning/improving、symptom-based alerting\n   - 容器环境的自动插桩要求\n   预期输出：叙述性综合 + 能力核对表\n3. 要求到实践的映射\n   - OpenTelemetry 的关联机制如何满足上述要求\n   预期输出：简短衔接段",
+      "candidate_evidence": [
+        "c619e0",
+        "55227a",
+        "51859e",
+        "007e7c"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://dora.dev/capabilities/monitoring-and-observability",
+        "https://www.dynatrace.com/resources/ebooks/pillars-of-observability",
+        "https://www.dynatrace.com/news/blog/what-is-observability-2/",
+        "https://opentelemetry.io/docs/specs/otel/glossary/",
+        "https://opentelemetry.io/docs/concepts/signals/",
+        "https://opentelemetry.io/docs/concepts/signals/traces/",
+        "https://sre.google/sre-book/monitoring-distributed-systems/"
+      ]
+    },
+    {
+      "chapter_id": 4,
+      "title": "学术界与工业界解决方案对比",
+      "goals": [
+        "产出符合用户列要求的对比大表（名称/范畴/多租户/多层/数据来源/开源）",
+        "覆盖学术方案 EMMCS、ZerOps4E、FMonE、SmartX MVF、CLAMBS 及工业方案 Prometheus、Jaeger、OpenTelemetry、ELK、Instana、Splunk、Dynatrace、Datadog",
+        "说明关键判定依据与争议（如 SmartX 开源性、ELK 许可证）"
+      ],
+      "sections_description": "同原计划；在 4.2 末尾增加 arXiv:2206.07091 十系统枚举（含年份与开源标记：FMonE 2018 Yes; PyMon 2017 Yes; Prometheus 2018 Yes; Osmotic 2018 No; SCB 2019 No; Mobile 2018 No; Fogmon 2022 Yes; Switch 2018 Yes; TEEMon 2020 Yes; Rule Based 2019 No）。",
+      "candidate_evidence": [
+        "9ccd80",
+        "2020d3",
+        "f3f4b5",
+        "760d33",
+        "cde7f9",
+        "193986",
+        "63be76",
+        "30694c",
+        "561cc2",
+        "dfe5e3",
+        "f18be2",
+        "33ef95",
+        "2948ba",
+        "cfd810",
+        "54a30b",
+        "47e508",
+        "df204a",
+        "794723",
+        "724a6e",
+        "4edebf",
+        "bf2607",
+        "b869cc",
+        "7771f9"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://thesai.org/Downloads/Volume10No1/Paper_78-EMMCS_An_Edge_Monitoring_Framework.pdf",
+        "https://arxiv.org/pdf/2102.09001",
+        "https://arxiv.org/html/2206.07091v2",
+        "https://github.com/Brandonage/execo-utilities-g5k",
+        "https://www.mdpi.com/2076-3417/9/10/2045",
+        "https://github.com/SmartX-Team/Visibility-SmartX-MultiView",
+        "https://arxiv.org/pdf/1502.00206",
+        "https://prometheus.io/docs/introduction/faq",
+        "https://github.com/jaegertracing/jaeger",
+        "https://opentelemetry.io/docs/specs/status",
+        "https://aws.amazon.com/what-is/elk-stack",
+        "https://github.com/elastic/kibana/issues/96101",
+        "https://www.ibm.com/products/instana/application-performance-monitoring",
+        "https://www.splunk.com/en_us/products/splunk-enterprise-explainer.html",
+        "https://docs.splunk.com/Documentation/Phantom/4.10.7/Admin/MultiTenancy",
+        "https://www.dynatrace.com/platform/oneagent",
+        "https://docs.datadoghq.com/account_management/multi_organization"
+      ]
+    }
+  ]
+}

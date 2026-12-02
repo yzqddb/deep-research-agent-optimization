@@ -1,0 +1,1008 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-11-26T05:06:52",
+  "notes": {
+    "cfd810": {
+      "title": "Prometheus — official scope, data sources, licensing, multi-tenancy",
+      "task_id": "T4",
+      "summary": "Prometheus is a CNCF open-source (Apache 2.0) metrics-only monitoring/alerting TSDB; multi-tenancy is not native to the core server but achieved via external tools like Cortex/Thanos.",
+      "sources": [
+        {
+          "url": "https://prometheus.io/",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://prometheus.io/docs/introduction/faq",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://cortexmetrics.io/docs",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "prometheus",
+        "metrics",
+        "open-source",
+        "apache-2.0",
+        "cncf",
+        "multi-tenancy",
+        "storage-query-backend"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T04:53:20"
+    },
+    "007e7c": {
+      "title": "Google SRE Book Ch.6 \"Monitoring Distributed Systems\" — official definitions (monitoring, white-box/black-box, dashboard, alert, root cause, node)",
+      "task_id": "T2",
+      "summary": "",
+      "sources": [
+        {
+          "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+          "published_at": "2016-05-03",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "google-sre",
+        "monitoring",
+        "golden-signals",
+        "primary-source",
+        "alerting",
+        "definitions",
+        "pre-2022"
+      ],
+      "quality_score": 98,
+      "created_at": "2026-11-26T04:53:41"
+    },
+    "54a30b": {
+      "title": "Jaeger — official scope, tracing-only, Apache 2.0, single-tenant by design",
+      "task_id": "T4",
+      "summary": "Jaeger is a CNCF graduated open-source (Apache 2.0) distributed tracing platform; officially built for single-tenant with no explicit multi-tenancy support (achievable via span tags, storage-layer, or agent/collector separation).",
+      "sources": [
+        {
+          "url": "https://github.com/jaegertracing/jaeger",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.cncf.io/blog/2017/09/13/cncf-hosts-jaeger",
+          "published_at": "2017-09-13",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://medium.com/jaegertracing/jaeger-and-multitenancy-99dfa1d49dc0",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "jaeger",
+        "tracing",
+        "open-source",
+        "apache-2.0",
+        "cncf",
+        "multi-tenancy",
+        "uber"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T04:53:58"
+    },
+    "47e508": {
+      "title": "OpenTelemetry — official scope, three signals, producer/collector role, Apache 2.0",
+      "task_id": "T4",
+      "summary": "OpenTelemetry is a fully open-source (Apache 2.0) CNCF instrumentation standard/framework producing and collecting traces, metrics, and logs via APIs/SDKs/OTLP/Collector; it is not a storage backend, so multi-tenancy is not applicable (backend-determined).",
+      "sources": [
+        {
+          "url": "https://opentelemetry.io/docs/specs/status",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.cncf.io/blog/2022/05/25/the-components-of-opentelemetry",
+          "published_at": "2022-05-25",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.dynatrace.com/news/blog/what-is-opentelemetry",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "opentelemetry",
+        "otel",
+        "open-source",
+        "apache-2.0",
+        "cncf",
+        "traces-metrics-logs",
+        "producer-collector"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T04:53:58"
+    },
+    "df204a": {
+      "title": "ELK / Elastic Stack — scope, signals, Kibana Spaces tenancy, SSPL/Elastic License nuance",
+      "task_id": "T4",
+      "summary": "ELK/Elastic Stack (Elasticsearch+Logstash+Kibana) supports logs/metrics/traces/APM with Kibana Spaces for tenancy; as of early 2022 it is source-available under Elastic License/SSPL (not OSI open source since the Jan 2021 v7.11 license change from Apache 2.0).",
+      "sources": [
+        {
+          "url": "https://aws.amazon.com/what-is/elk-stack",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.instaclustr.com/blog/elk-stack",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://bigdataboutique.com/what-is-elk-stack",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.openmsp.ai/vendor/elastic-stack",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "elk",
+        "elastic",
+        "elasticsearch",
+        "kibana",
+        "logstash",
+        "sspl",
+        "license",
+        "multi-tenancy",
+        "integrated-platform"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T04:54:22"
+    },
+    "724a6e": {
+      "title": "IBM Instana — proprietary full-stack APM/observability platform, traces+metrics+logs",
+      "task_id": "T4",
+      "summary": "IBM Instana Observability is a proprietary full-stack enterprise APM/observability SaaS platform covering traces/metrics/logs with automatic discovery, zero-sampling tracing and 1s metrics; not open source; tenancy via RBAC/org scoping.",
+      "sources": [
+        {
+          "url": "https://www.ibm.com/products/instana/application-performance-monitoring",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.ibm.com/docs/en/instana-observability/saas?topic=capabilities-logging",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://info.techdata.com/rs/946-OMQ-360/images/Tech_Data_Market_Moment_-_Instana.pdf",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "instana",
+        "ibm",
+        "apm",
+        "proprietary",
+        "saas",
+        "full-stack",
+        "integrated-platform"
+      ],
+      "quality_score": 82,
+      "created_at": "2026-11-26T04:54:45"
+    },
+    "f3f4b5": {
+      "title": "ZerOps4E — AIOps/monitoring platform for edge (first-party: arXiv 2102.09001)",
+      "task_id": "T3",
+      "summary": "ZerOps4E is an AIOps/self-healing monitoring platform for heterogeneous distributed edge infrastructures, described first-hand in arXiv:2102.09001 (Bermbach, Wacker, Gulenko; submitted 16 Feb 2021), built on the Bitflow stream-processing framework and Kubernetes; it collects high-frequency resource metrics only.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2102.09001",
+          "published_at": "2021-02-16",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://arxiv.org/abs/2102.09001",
+          "published_at": "2021-02-16",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "ZerOps4E",
+        "AIOps",
+        "edge",
+        "monitoring",
+        "bitflow",
+        "anomaly-detection",
+        "academic-system"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T04:55:19"
+    },
+    "51859e": {
+      "title": "OpenTelemetry/CNCF signal model: metrics, logs, traces defined; in-band vs out-of-band correlation; span data model",
+      "task_id": "T2",
+      "summary": "OpenTelemetry (CNCF) defines telemetry as \"signals\" — traces, metrics, logs (plus baggage/profiles) — and specifies the in-band/out-of-band propagation, span data model, context propagation, semantic conventions and structured-log mechanisms that make cross-signal correlation possible.",
+      "sources": [
+        {
+          "url": "https://opentelemetry.io/docs/specs/otel/glossary/",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://opentelemetry.io/docs/concepts/signals/",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://opentelemetry.io/docs/specs/otel/overview/",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "opentelemetry",
+        "cncf",
+        "three-pillars",
+        "metrics",
+        "logs",
+        "traces",
+        "correlation",
+        "context-propagation",
+        "primary-source"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T04:55:44"
+    },
+    "2a20df": {
+      "title": "Definitions of observability across vendors + why \"observability vs monitoring\" is NOT a strict dichotomy (incl. Sridharan 2018 Ch.4 origin of \"Three Pillars\")",
+      "task_id": "T2",
+      "summary": "Wikipedia's \"Observability (software)\" aggregates dated vendor definitions (Grafana, Honeycomb, IBM Instana Oct 2021, Dynatrace Oct 2021, Google Cloud, New Relic Nov 2021) and documents that monitoring/observability are \"sometimes used interchangeably,\" with the \"three pillars\" phrase originating in Cindy Sridharan's 2018 O'Reilly book, Chapter 4.",
+      "sources": [
+        {
+          "published_at": "2023-01-01",
+          "source_tier": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Observability_(software)"
+        },
+        {
+          "published_at": "2021-10-15",
+          "source_tier": "secondary",
+          "url": "https://www.ibm.com/topics/observability"
+        },
+        {
+          "published_at": "2021-10-01",
+          "source_tier": "secondary",
+          "url": "https://www.dynatrace.com/news/blog/what-is-observability-2/"
+        },
+        {
+          "published_at": "2021-11-30",
+          "source_tier": "secondary",
+          "url": "https://newrelic.com/blog/best-practices/what-is-observability"
+        },
+        {
+          "published_at": "2021-01-01",
+          "source_tier": "official",
+          "url": "https://cloud.google.com/architecture/devops/devops-measurement-monitoring-and-observability"
+        },
+        {
+          "published_at": "2022-01-01",
+          "source_tier": "primary",
+          "url": "https://www.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html"
+        },
+        {
+          "published_at": "2021-11-23",
+          "source_tier": "official",
+          "url": "https://www.w3.org/TR/2021/REC-trace-context-1-20211123/"
+        }
+      ],
+      "tags": [
+        "definitions",
+        "observability-vs-monitoring",
+        "three-pillars",
+        "vendor-definitions",
+        "sridharan",
+        "w3c-trace-context",
+        "anti-false-dichotomy"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T04:55:44"
+    },
+    "4edebf": {
+      "title": "Splunk — proprietary integrated platform, logs/metrics/traces, RBAC/deployment tenancy",
+      "task_id": "T4",
+      "summary": "Splunk (Enterprise/Cloud + Observability Cloud + ITSI) is a proprietary integrated data/observability platform ingesting logs/metrics/traces via SPL and indexers; multi-tenancy via RBAC/deployment (dedicated SPLUNKS tenant features version-dependent); not open source.",
+      "sources": [
+        {
+          "url": "https://www.splunk.com/en_us/products/splunk-enterprise-explainer.html",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.splunk.com/en_us/blog/learn/distributed-tracing.html",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://help.splunk.com/en/splunk-observability-cloud/monitor-application-performance/manage-services-spans-and-traces-in-splunk-apm",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "splunk",
+        "proprietary",
+        "logs-metrics-traces",
+        "siem",
+        "itsi",
+        "multi-tenancy",
+        "integrated-platform"
+      ],
+      "quality_score": 80,
+      "created_at": "2026-11-26T04:55:50"
+    },
+    "b869cc": {
+      "title": "Dynatrace — proprietary full-stack platform, OneAgent MELT collection, SaaS/Managed",
+      "task_id": "T4",
+      "summary": "Dynatrace is a proprietary integrated full-stack observability platform (OneAgent collector + Davis AI + SaaS/Managed) covering metrics/events/logs/traces across all layers; tenancy at environment level with management-zone/RBAC scoping.",
+      "sources": [
+        {
+          "url": "https://www.dynatrace.com/hub/detail/oneagent",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://docs.dynatrace.com/docs/platform/oneagent/how-one-agent-works",
+          "published_at": "2018-10-13",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.dynatrace.com/platform/oneagent",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "dynatrace",
+        "oneagent",
+        "davis",
+        "proprietary",
+        "saas",
+        "full-stack",
+        "integrated-platform",
+        "melt"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T04:55:50"
+    },
+    "7771f9": {
+      "title": "Datadog — proprietary integrated SaaS platform, metrics/logs/traces, org/sub-org tenancy",
+      "task_id": "T4",
+      "summary": "Datadog is a proprietary integrated SaaS observability platform covering metrics/logs/traces across all layers with native multi-tenancy via parent/child organizations and RBAC/tag scoping; core platform closed source (agent relicensed BSL 2021).",
+      "sources": [
+        {
+          "url": "https://docs.datadoghq.com/account_management/multi_organization",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://docs.datadoghq.com/tracing",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.infralovers.com/glossary/datadog",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "datadog",
+        "proprietary",
+        "saas",
+        "metrics-logs-traces",
+        "multi-tenancy",
+        "integrated-platform",
+        "sub-organizations"
+      ],
+      "quality_score": 84,
+      "created_at": "2026-11-26T04:56:13"
+    },
+    "193986": {
+      "title": "## FMonE — Fog/Edge Monitoring Framework (verified via independent enumerative source + original paper)",
+      "task_id": "T3",
+      "summary": "FMonE (\"A Flexible Monitoring Solution at the Edge\", Brandón et al. 2018) is an open-source Marathon-based fog/edge monitoring framework covering infrastructure+platform+service layers with metrics-only telemetry; multi-tenancy is not addressed.",
+      "sources": [
+        {
+          "published_at": "2022-06-14",
+          "source_tier": "secondary",
+          "url": "https://arxiv.org/html/2206.07091v2"
+        },
+        {
+          "published_at": "2018-01-01",
+          "source_tier": "official",
+          "url": "https://github.com/Brandonage/execo-utilities-g5k"
+        }
+      ],
+      "tags": [
+        "FMonE",
+        "fog",
+        "edge",
+        "monitoring",
+        "marathon",
+        "open-source",
+        "multi-layer",
+        "academic-system"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T04:56:20"
+    },
+    "55227a": {
+      "title": "Dynatrace vendor doctrine: topology/service maps (Smartscape), anti-data-silo correlation requirement, unified dataset (Grail), auto-instrumentation of containers",
+      "task_id": "T2",
+      "summary": "Dynatrace's vendor documentation asserts the three-pillar model, argues siloed metrics/logs/traces are \"useless for root cause analysis,\" and specifies topology mapping (Smartscape), entity-linked contextual telemetry, and a unified dataset (Grail) as requirements — with the caveat that the live page contains post-2022 elements.",
+      "sources": [
+        {
+          "source_tier": "secondary",
+          "url": "https://www.dynatrace.com/resources/ebooks/pillars-of-observability"
+        },
+        {
+          "published_at": "2021-10-01",
+          "source_tier": "secondary",
+          "url": "https://www.dynatrace.com/news/blog/what-is-observability-2/"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.dynatrace.com/knowledge-base/unified-observability"
+        }
+      ],
+      "tags": [
+        "dynatrace",
+        "topology",
+        "service-map",
+        "correlation",
+        "data-silos",
+        "unified-source-of-truth",
+        "smartscape",
+        "grail",
+        "vendor-docs"
+      ],
+      "quality_score": 84,
+      "created_at": "2026-11-26T04:56:30"
+    },
+    "794723": {
+      "title": "ELK — Kibana Spaces multi-tenancy nuance (UI-level only, needs ES RBAC for data isolation)",
+      "task_id": "T4",
+      "summary": "Elastic Stack multi-tenancy is achieved via Kibana Spaces (UI/object-level isolation) plus Elasticsearch index-level RBAC for true data isolation; Spaces alone do not separate underlying data.",
+      "sources": [
+        {
+          "url": "https://github.com/elastic/kibana/issues/96101",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://discuss.elastic.co/t/multi-tenancy-siem/356108",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://oneuptime.com/blog/post/2026-02-09-kibana-spaces-multi-tenant/view",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "elk",
+        "kibana-spaces",
+        "multi-tenancy",
+        "rbac",
+        "deployment-dependent"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T04:56:42"
+    },
+    "bf2607": {
+      "title": "Splunk — multi-tenancy implementation detail (RBAC/index + SOAR on-prem tenants)",
+      "task_id": "T4",
+      "summary": "Splunk multi-tenancy is deployment/edition-dependent: RBAC + per-index permissions in Enterprise/Cloud, and a native tenant feature limited to on-prem Splunk SOAR/Phantom.",
+      "sources": [
+        {
+          "url": "https://docs.citrix.com/us/en/uberagent/current-release/advanced-topics/multi-tenancy.html",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://help.splunk.com/en/splunk-soar/soar-on-premises/rest-api-reference/8.7.0/multi-tenancy-endpoints",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://docs.splunk.com/Documentation/Phantom/4.10.7/Admin/MultiTenancy",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "splunk",
+        "multi-tenancy",
+        "rbac",
+        "soar",
+        "deployment-dependent"
+      ],
+      "quality_score": 80,
+      "created_at": "2026-11-26T04:56:42"
+    },
+    "33ef95": {
+      "title": "## CLAMBS — Cross-Layer Multi-Cloud Application Monitoring and Benchmarking as-a-Service",
+      "task_id": "T3",
+      "summary": "CLAMBS = \"Cross-Layer Multi-Cloud Application Monitoring and Benchmarking as-a-Service\" (Alhamazani et al., IEEE TCC 2015; conference precursor CLAMS, IEEE SCC 2014): a manager-agent, SNMP/SIGAR/JMeter-based multi-cloud cross-layer QoS monitoring+benchmarking prototype with metrics-only telemetry, no tenancy support and no public repository.",
+      "sources": [
+        {
+          "published_at": "2014-12-01",
+          "source_tier": "primary",
+          "url": "https://rajivranjan.net/wp-content/uploads/2015/02/clams2014.pdf"
+        },
+        {
+          "published_at": "2015-04-29",
+          "source_tier": "primary",
+          "url": "https://arxiv.org/pdf/1502.00206"
+        },
+        {
+          "published_at": "2015-02-01",
+          "source_tier": "primary",
+          "url": "https://arxiv.org/abs/1502.00206"
+        },
+        {
+          "published_at": "2019-01-01",
+          "source_tier": "official",
+          "url": "https://www.computer.org/csdl/journal/cc/2019/01/07126933/13rRUwvT9if"
+        },
+        {
+          "published_at": "2018-12-01",
+          "source_tier": "primary",
+          "url": "https://rajivranjan.net/wp-content/uploads/2019-07-66.pdf"
+        },
+        {
+          "published_at": "2022-06-14",
+          "source_tier": "secondary",
+          "url": "https://arxiv.org/html/2206.07091v2"
+        }
+      ],
+      "tags": [
+        "CLAMBS",
+        "CLAMS",
+        "multi-cloud",
+        "cross-layer",
+        "QoS",
+        "benchmarking",
+        "monitoring",
+        "academic-system"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T04:57:15"
+    },
+    "63be76": {
+      "title": "## SmartX MVF — Multi-View Visibility Framework (GIST / JongWon Kim group)",
+      "task_id": "T3",
+      "summary": "SmartX MVF = \"SmartX Multi-View Visibility Framework\" (Usman/Rathore/Kim, GIST; first at IEEE NetSoft 2017, journal versions 2019 MDPI Appl. Sci. and 2022 Wiley ETT): a multi-layer visibility/unified-monitoring framework for SDN-enabled multisite clouds and cloud-native edge boxes, with metrics + packet/flow telemetry, tenant-attributed tagging, and no standalone open-source release.",
+      "sources": [
+        {
+          "published_at": "2019-05-22",
+          "source_tier": "primary",
+          "url": "https://www.mdpi.com/2076-3417/9/10/2045"
+        },
+        {
+          "published_at": "2022-08-01",
+          "source_tier": "primary",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/ett.3819"
+        },
+        {
+          "published_at": "2021-09-24",
+          "source_tier": "primary",
+          "url": "https://scholar.gist.ac.kr/bitstream/local/11298/2/39149.pdf"
+        },
+        {
+          "published_at": "2020-01-01",
+          "source_tier": "secondary",
+          "url": "https://scispace.com/pdf/spatio-temporal-summarized-visualization-of-smartx-multi-1cunx8dinm.pdf"
+        },
+        {
+          "published_at": "2020-09-01",
+          "source_tier": "secondary",
+          "url": "https://www.semanticscholar.org/paper/b78ae7c13c90c83e1cbd65555f3aeb8d0f7d2c71"
+        }
+      ],
+      "tags": [
+        "SmartX-MVF",
+        "multi-view-visibility",
+        "SDN",
+        "multisite-cloud",
+        "edge",
+        "multi-layer",
+        "multi-tenancy",
+        "academic-system"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T04:58:02"
+    },
+    "c619e0": {
+      "title": "DORA \"Monitoring and observability\" capability — formal definitions, required capabilities checklist, correlation/unified-view requirement, symptom-based alerting doctrine (rooted in 2016–2021 State of DevOps research)",
+      "task_id": "T2",
+      "summary": "DORA formally defines Monitoring as tooling to watch/understand system state based on predefined metrics or logs, and Observability as tooling enabling active debugging based on exploring properties not defined in advance; lists six required capabilities (incl. unknown-unknowns tooling and cross-service interaction tracing) and implementation requirements spanning instrumentation, cross-layer correlation (\"connect data from all sources in one place\"), computation (cardinality/dimensionality), learning/improving, and symptom-based alerting.",
+      "sources": [
+        {
+          "url": "https://dora.dev/capabilities/monitoring-and-observability",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "dora",
+        "monitoring",
+        "observability",
+        "definitions",
+        "system-requirements",
+        "correlation",
+        "unified-source-of-truth",
+        "alerting",
+        "primary-source",
+        "pre-2022"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T04:58:18"
+    },
+    "e4827c": {
+      "title": "Google SRE Golden Signals (latency, traffic, errors, saturation) + USE method — official four-signal definitions and per-resource attributes",
+      "task_id": "T2",
+      "summary": "Google SRE Book Ch. 6 defines the Four Golden Signals — latency, traffic, errors, saturation — as the essential monitoring outputs for every online service, with detailed sub-definitions (tail latency, success vs retryable vs policy-request latency, end-to-end measurement, N+0 saturation caveat) and recommends the USE method for resource inspection.",
+      "sources": [
+        {
+          "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+          "published_at": "2016-05-03",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "google-sre",
+        "golden-signals",
+        "latency",
+        "traffic",
+        "errors",
+        "saturation",
+        "use-method",
+        "primary-source",
+        "pre-2022"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T04:58:18"
+    },
+    "0a4a02": {
+      "title": "Sridharan 2018 \"Distributed Systems Observability\": origin + verbatim definitions of the Three Pillars (logs/metrics/traces), necessary-but-not-sufficient caveat, Dapper 2010 lineage",
+      "task_id": "T2",
+      "summary": "Cindy Sridharan's 2018 O'Reilly book (Ch. 4) is the origin of the \"three pillars of observability\" (logs, metrics, traces), with verbatim definitions of each pillar plus her caveat that the pillars alone don't yield observability; Google Dapper (2010) underpins the tracing pillar.",
+      "sources": [
+        {
+          "published_at": "2018-11-01",
+          "source_tier": "primary",
+          "url": "https://www.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://sdtimes.com/monitor/three-pillars-of-observability"
+        },
+        {
+          "published_at": "2010-04-01",
+          "source_tier": "official",
+          "url": "https://research.google/pubs/pub36356/"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.goodreads.com/en/book/show/40182805-distributed-systems-observability"
+        }
+      ],
+      "tags": [
+        "sridharan",
+        "three-pillars",
+        "logs",
+        "metrics",
+        "traces",
+        "dapper",
+        "origin",
+        "pre-2022",
+        "primary-source"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T04:58:47"
+    },
+    "2020d3": {
+      "title": "## EMMCS — Edge Monitoring Framework for Multi-Cloud Environments using SNMP",
+      "task_id": "T3",
+      "summary": "EMMCS = \"An Edge Monitoring Framework for Multi-Cloud Environments using SNMP\" (Khoudali, Benzidane, Sekkaki; IJACSA 10(1), 2019): SNMP metrics-only, edge-placed RESTful-microservice monitoring across AWS/Azure; no multi-layer or multi-tenancy claims and no code release found.",
+      "sources": [
+        {
+          "published_at": "2019-01-31",
+          "source_tier": "primary",
+          "url": "https://thesai.org/Publications/ViewPaper?Volume=10&Issue=1&Code=IJACSA&SerialNo=78"
+        },
+        {
+          "published_at": "2019-01-01",
+          "source_tier": "official",
+          "url": "https://doi.org/10.14569/IJACSA.2019.0100178"
+        }
+      ],
+      "tags": [
+        "EMMCS",
+        "multi-cloud",
+        "edge",
+        "SNMP",
+        "monitoring",
+        "open-access",
+        "academic-system"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T04:58:52"
+    },
+    "760d33": {
+      "title": "## ZerOps4E — CORRECTIONS & ADDITIONAL VERIFIED DETAIL (supersedes author/date guesses in note f3f4b5)",
+      "task_id": "T3",
+      "summary": "Correction/verification card for ZerOps4E: authored by Becker, Schmidt, Gulenko, Acker, Kao (TU Berlin), arXiv 12 Feb 2021 / ©2020 IEEE; metrics-only telemetry via open-source bitflow-collector (libvirt + /proc), no tenancy support, no dedicated public ZerOps4E repo, partial multi-layer (host/VM/container) coverage.",
+      "sources": [
+        {
+          "published_at": "2021-02-12",
+          "source_tier": "primary",
+          "url": "https://arxiv.org/pdf/2102.09001"
+        },
+        {
+          "published_at": "2021-02-12",
+          "source_tier": "primary",
+          "url": "https://arxiv.org/html/2102.09001"
+        },
+        {
+          "published_at": "2020-01-01",
+          "source_tier": "official",
+          "url": "https://github.com/bitflow-stream/go-bitflow-collector"
+        },
+        {
+          "published_at": "2020-01-01",
+          "source_tier": "official",
+          "url": "https://github.com/bitflow-stream/bitflow-k8s-operator"
+        }
+      ],
+      "tags": [
+        "ZerOps4E",
+        "correction",
+        "edge",
+        "AIOps",
+        "bitflow",
+        "metrics",
+        "open-source",
+        "academic-system"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T04:59:31"
+    },
+    "2948ba": {
+      "title": "## Independent ENUMERATIVE SOURCE for academic monitoring/observability systems (verified, non-prohibited)",
+      "task_id": "T3",
+      "summary": "arXiv:2206.07091v2 (Bermbach et al., 2022) is a usable independent enumerative source listing ten fog/edge monitoring systems (FMonE, PyMon, Prometheus Stack, Osmotic, SCB, Mobile/Sensu, FogMon, Switch, TEEMon, Rule Based) with years, open-source flags and layer coverage, corroborating FMonE and CLAMBS without relying on the prohibited survey.",
+      "sources": [
+        {
+          "published_at": "2022-06-14",
+          "source_tier": "secondary",
+          "url": "https://arxiv.org/html/2206.07091v2"
+        },
+        {
+          "published_at": "2022-06-14",
+          "source_tier": "secondary",
+          "url": "https://arxiv.org/abs/2206.07091"
+        }
+      ],
+      "tags": [
+        "enumerative-source",
+        "survey",
+        "fog-monitoring",
+        "taxonomy",
+        "open-source-table",
+        "corroboration"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T05:00:21"
+    },
+    "30694c": {
+      "title": "SmartX MVF — CORRECTION: public open-source implementation exists on GitHub (SmartX-Team/Visibility-SmartX-MultiView)",
+      "task_id": "T3",
+      "summary": "SmartX MVF does have a first-party public GitHub implementation (SmartX-Team/Visibility-SmartX-MultiView, created 2017-12-29, last pushed 2018-10-17, 121 commits, visibility=public), so its code was publicly available at early 2022 — but with no license file (GitHub license=null).",
+      "sources": [
+        {
+          "url": "https://github.com/SmartX-Team/Visibility-SmartX-MultiView",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://api.github.com/repos/SmartX-Team/Visibility-SmartX-MultiView",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://api.github.com/repos/SmartX-Team/Visibility-SmartX-MultiView/commits?per_page=5",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "SmartX-MVF",
+        "correction",
+        "open-source",
+        "github",
+        "multi-layer",
+        "academic-system"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T05:02:19"
+    },
+    "561cc2": {
+      "title": "SmartX MVF — OpenStack-MultiView public repos (K-OpenNet 2016→2022, SmartX-Team fork 2020)",
+      "task_id": "T3",
+      "summary": "SmartX MVF also has the public OpenStack-MultiView repositories (K-OpenNet upstream created 2016-02-16, pushed through 2022-10-05; SmartX-Team fork created 2020-09-14), self-described as \"Open-source visibility software\", though with no detected license file.",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/SmartX-Team/OpenStack-MultiView",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://github.com/K-OpenNet/OpenStack-MultiView",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://github.com/orgs/SmartX-Team/repositories",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "SmartX-MVF",
+        "open-source",
+        "github",
+        "OpenStack-MultiView",
+        "K-OpenNet",
+        "academic-system"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T05:02:55"
+    },
+    "cde7f9": {
+      "title": "ZerOps4E — verified negative results: no tenancy/multi-layer language, no dedicated public code release",
+      "task_id": "T3",
+      "summary": "Full-text verification of the ZerOps4E paper shows zero mentions of tenants/tenancy or multi-layer monitoring, metrics-only telemetry (bitflow-collector via libvirt and /proc), and no dedicated ZerOps4E code release — only its Bitflow dependencies are open source.",
+      "sources": [
+        {
+          "published_at": "2021-02-12",
+          "source_tier": "primary",
+          "url": "https://arxiv.org/html/2102.09001"
+        },
+        {
+          "published_at": "2021-02-12",
+          "source_tier": "primary",
+          "url": "https://arxiv.org/pdf/2102.09001"
+        },
+        {
+          "published_at": "2020-12-10",
+          "source_tier": "official",
+          "url": "https://www.semanticscholar.org/paper/Towards-AIOps-in-Edge-Computing-Environments-Becker-Schmidt/7edf23a8341a47f58bb387f387cd36df8695bb8a"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.catalyzex.com/paper/towards-aiops-in-edge-computing-environments"
+        }
+      ],
+      "tags": [
+        "ZerOps4E",
+        "negative-result",
+        "multi-tenancy",
+        "multi-layer",
+        "open-source",
+        "IEEE-BigData-2020",
+        "academic-system"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T05:03:28"
+    },
+    "9ccd80": {
+      "title": "EMMCS — FULL-TEXT verification (IJACSA 2019): no tenancy language, cross-layer cited only as related work, no code release",
+      "task_id": "T3",
+      "summary": "Full-text verification of the EMMCS IJACSA 2019 paper: edge/multi-cloud SNMP metrics-only framework (MP+MMS microservices); zero tenant/tenancy mentions; multi-layer language appears only re: related works (Zeginis 2013, CLAMS), not EMMCS itself; no public code release found as of early 2022.",
+      "sources": [
+        {
+          "url": "https://thesai.org/Downloads/Volume10No1/Paper_78-EMMCS_An_Edge_Monitoring_Framework.pdf",
+          "published_at": "2019-01-31",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.14569/IJACSA.2019.0100178",
+          "published_at": "2019-01-31",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "EMMCS",
+        "full-text-verification",
+        "multi-cloud",
+        "SNMP",
+        "edge",
+        "negative-result",
+        "academic-system"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T05:04:49"
+    },
+    "dfe5e3": {
+      "title": "SmartX MVF — RECONCILIATION: first-party public GitHub repos exist (supersedes \"no repo located\" in note 63be76)",
+      "task_id": "T3",
+      "summary": "Resolves SmartX MVF open-source contradiction: first-party public GitHub repos (Visibility-SmartX-MultiView, OpenStack-MultiView) existed as of early 2022, correcting the earlier \"no repo located\" claim, though with no formal license file.",
+      "sources": [
+        {
+          "url": "https://github.com/SmartX-Team/Visibility-SmartX-MultiView",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://api.github.com/repos/SmartX-Team/Visibility-SmartX-MultiView",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://github.com/K-OpenNet/OpenStack-MultiView",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://api.github.com/repos/SmartX-Team/OpenStack-MultiView",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "SmartX-MVF",
+        "reconciliation",
+        "open-source",
+        "github",
+        "correction",
+        "academic-system"
+      ],
+      "quality_score": 94,
+      "created_at": "2026-11-26T05:04:49"
+    },
+    "f18be2": {
+      "title": "SmartX MVF — first-party papers+repos explicitly call it an \"open-source framework\" (corroborates early-2022 OSS status)",
+      "task_id": "T3",
+      "summary": "SmartX MVF is explicitly self-described as \"the proposed open-source framework\" in its 2017 NetSoft origin paper and across ≥3 first-party public GitHub repos, confirming open-source availability as of early 2022 (with no formal LICENSE file caveat).",
+      "sources": [
+        {
+          "published_at": "2017-07-07",
+          "source_tier": "primary",
+          "url": "https://ieeexplore.ieee.org/document/8004242"
+        },
+        {
+          "source_tier": "primary",
+          "url": "https://github.com/smartx-jsshin/SmartX-MultiSec"
+        },
+        {
+          "published_at": "2019-05-17",
+          "source_tier": "primary",
+          "url": "https://scholar.gist.ac.kr/bitstream/local/12713/2/34863.pdf"
+        }
+      ],
+      "tags": [
+        "SmartX-MVF",
+        "open-source",
+        "corroboration",
+        "github",
+        "multi-layer",
+        "academic-system"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T05:05:30"
+    }
+  },
+  "analyses": {
+    "1369ed": {
+      "title": "Comparison rubric and temporal/evidence caveats",
+      "task_id": "T5",
+      "summary": "Compare intrinsic product role and documented native capability; do not conflate layer coverage with full-stack integration or tenant attribution with isolation. Keep status anchored to early 2022 and qualify uncertain/negative results.",
+      "based_on_note_ids": [
+        "9ccd80",
+        "cde7f9",
+        "193986",
+        "f18be2",
+        "33ef95",
+        "cfd810",
+        "54a30b",
+        "47e508",
+        "df204a",
+        "724a6e",
+        "4edebf",
+        "b869cc",
+        "7771f9",
+        "794723",
+        "bf2607"
+      ],
+      "tags": [
+        "comparison",
+        "methodology",
+        "temporal-boundary"
+      ],
+      "quality_score": 94,
+      "created_at": "2026-11-26T05:06:52",
+      "path": "evidence/analyses/analysis_1369ed.md"
+    }
+  }
+}

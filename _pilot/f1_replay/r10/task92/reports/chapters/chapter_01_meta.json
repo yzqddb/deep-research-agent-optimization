@@ -1,0 +1,30 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "Scope, Prohibited-Source Constraints and Evidence Base",
+  "chapter_goals": [
+    "Restate the required report structure (three survey tables, two performance tables, one qualitative table) and the mid-2019 cutoff.",
+    "Document the hard prohibition on the Rodriguez-Moreno et al. article and its four URLs and explain the structural consequence that article-table membership cannot be verified.",
+    "Characterise the evidence base actually available: one source-verified method record plus documented retrieval failure."
+  ],
+  "sections_description": "1. Task specification recovered from project records\n- Required categories: Hand-crafted Motion Features, Depth Information-Based Methods, Deep Learning-Based Methods.\n- Required per-method fields: method name + citation, publication year, core technical approach, evaluation datasets.\n- Required benchmarks: MSRAction3D (depth methods); UCF101, HMDB51, Weizmann (hand-crafted and deep learning).\n- Output form: three survey tables, two performance tables, one qualitative comparison table; cutoff mid-2019.\n2. Prohibited-source constraint\n- Title and authors of the blocked article; the four blocked URLs.\n- Verbatim disclosure requirement that exact article-table membership cannot be checked.\n- Consequence: the inventory must be independent and equivalence to the blocked tables is structurally unverifiable.\n3. Evidence provenance audit\n- Seven notes in the store; only one carries source-verified method content.\n- Two notes record tool outage (search returned zero results; fetch succeeded once out of sixteen attempts).\n- Two notes hold prompt-derived seed families and bibliographic leads explicitly tagged NOT-source-verified.\n- Expected output: a scope statement plus a provenance table classifying each note by evidentiary status.",
+  "candidate_evidence": [
+    "d7c690",
+    "a75c6f",
+    "4dd213"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:11",
+  "reranked_evidence": [
+    "d7c690",
+    "a75c6f",
+    "4dd213"
+  ],
+  "cited_urls": [
+    "internal://workspace/checklist.yaml",
+    "internal://workspace/plan.md",
+    "https://arxiv.org/abs/1406.2199",
+    "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_Non-Local_Compact_Bilinear_CVPR_2017_paper.pdf",
+    "https://en.wikipedia.org/wiki/Action_recognition"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "chapter_id": 7,
+  "chapter_title": "Clinical Tasks III: Dosimetry, Radiomics and Radiogenomics",
+  "chapter_goals": [
+    "Describe DL internal radiation dosimetry prediction and voxel dosimetry acceleration",
+    "Describe radiomics feature extraction and clinical models",
+    "Describe radiogenotype prediction linking imaging to genetics"
+  ],
+  "sections_description": "1. Personalized internal dosimetry\n - Deep-dose CNN voxel dosimetry 2.54% error vs MC, 235h to 3.6min; DblurDoseNet 90Y NMAE 8.6%; 68Ga-DOTATATE to 177Lu PRRT RF tumor dose R2=0.64; pretherapeutic ML dosimetry kidney MAPE 15.8% vs 29.6%\n2. Radiomics\n - Feature classes, NSCLC PET/CT radiomics review of 39 studies, RaCat/LIFEx/PETSTAT tools\n3. Radiogenomics\n - Shiri 2020 FDG-PET/CT radiogenomics EGFR AUC 0.82 KRAS AUC 0.83; DL radiomics nomogram multiple myeloma\n4. Linking imaging phenotype to genotype for diagnosis/prognosis",
+  "candidate_evidence": [
+    "246e1e",
+    "8faf26",
+    "5ee71f",
+    "1e5c7a",
+    "6e4c3a",
+    "6b2d64",
+    "0b282c",
+    "9a7759",
+    "f7c901",
+    "106d17",
+    "6618dd",
+    "d8ff17"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:00:57",
+  "reranked_evidence": [
+    "246e1e",
+    "8faf26",
+    "5ee71f",
+    "1e5c7a",
+    "6e4c3a",
+    "6b2d64",
+    "0b282c"
+  ],
+  "cited_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6635490",
+    "https://link.springer.com/article/10.1186/s40658-023-00598-9",
+    "https://pubmed.ncbi.nlm.nih.gov/37171633",
+    "https://doi.org/10.1007/s00259-022-05883-w",
+    "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2023.1133164/full",
+    "https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/mib2020.pdf",
+    "https://www.nature.com/articles/s41598-017-00426-y",
+    "https://pubmed.ncbi.nlm.nih.gov/36870800/",
+    "https://pubmed.ncbi.nlm.nih.gov/37924769/"
+  ]
+}

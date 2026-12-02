@@ -1,0 +1,1182 @@
+{
+ "label": "baseline-full(130)",
+ "source": "both",
+ "totals": {
+  "absent": 1887,
+  "absent_planned": 14,
+  "absent_unplanned": 1873,
+  "spans": 3561
+ },
+ "per_task": [
+  {
+   "idx": 1,
+   "task_id": "task7",
+   "plans": 1,
+   "checklist": 1,
+   "absent": 15,
+   "absent_planned": 0,
+   "absent_unplanned": 15
+  },
+  {
+   "idx": 2,
+   "task_id": "task1+",
+   "plans": 5,
+   "checklist": 1,
+   "absent": 19,
+   "absent_planned": 0,
+   "absent_unplanned": 19
+  },
+  {
+   "idx": 3,
+   "task_id": "task51",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 41,
+   "absent_planned": 0,
+   "absent_unplanned": 41
+  },
+  {
+   "idx": 4,
+   "task_id": "task2+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 43,
+   "absent_planned": 0,
+   "absent_unplanned": 43
+  },
+  {
+   "idx": 5,
+   "task_id": "task52",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 5,
+   "absent_planned": 0,
+   "absent_unplanned": 5
+  },
+  {
+   "idx": 6,
+   "task_id": "task3+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 5,
+   "absent_planned": 1,
+   "absent_unplanned": 4
+  },
+  {
+   "idx": 7,
+   "task_id": "task53",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 2,
+   "absent_planned": 0,
+   "absent_unplanned": 2
+  },
+  {
+   "idx": 8,
+   "task_id": "task4",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 1,
+   "absent_planned": 0,
+   "absent_unplanned": 1
+  },
+  {
+   "idx": 9,
+   "task_id": "task4+",
+   "plans": 1,
+   "checklist": 1,
+   "absent": 12,
+   "absent_planned": 0,
+   "absent_unplanned": 12
+  },
+  {
+   "idx": 10,
+   "task_id": "task54",
+   "plans": 5,
+   "checklist": 1,
+   "absent": 7,
+   "absent_planned": 0,
+   "absent_unplanned": 7
+  },
+  {
+   "idx": 11,
+   "task_id": "task5+",
+   "plans": 5,
+   "checklist": 1,
+   "absent": 13,
+   "absent_planned": 1,
+   "absent_unplanned": 12
+  },
+  {
+   "idx": 12,
+   "task_id": "task55",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 7,
+   "absent_planned": 0,
+   "absent_unplanned": 7
+  },
+  {
+   "idx": 13,
+   "task_id": "task6+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 78,
+   "absent_planned": 0,
+   "absent_unplanned": 78
+  },
+  {
+   "idx": 14,
+   "task_id": "task57",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 22,
+   "absent_planned": 0,
+   "absent_unplanned": 22
+  },
+  {
+   "idx": 15,
+   "task_id": "task57+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 4,
+   "absent_planned": 0,
+   "absent_unplanned": 4
+  },
+  {
+   "idx": 16,
+   "task_id": "task8",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 6,
+   "absent_planned": 2,
+   "absent_unplanned": 4
+  },
+  {
+   "idx": 17,
+   "task_id": "task8+",
+   "plans": 5,
+   "checklist": 1,
+   "absent": 6,
+   "absent_planned": 0,
+   "absent_unplanned": 6
+  },
+  {
+   "idx": 18,
+   "task_id": "task58",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 2,
+   "absent_planned": 0,
+   "absent_unplanned": 2
+  },
+  {
+   "idx": 19,
+   "task_id": "task9",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 1,
+   "absent_planned": 0,
+   "absent_unplanned": 1
+  },
+  {
+   "idx": 20,
+   "task_id": "task59",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 2,
+   "absent_planned": 0,
+   "absent_unplanned": 2
+  },
+  {
+   "idx": 21,
+   "task_id": "task59+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 8,
+   "absent_planned": 0,
+   "absent_unplanned": 8
+  },
+  {
+   "idx": 22,
+   "task_id": "task10",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 18,
+   "absent_planned": 0,
+   "absent_unplanned": 18
+  },
+  {
+   "idx": 23,
+   "task_id": "task10+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 3,
+   "absent_planned": 0,
+   "absent_unplanned": 3
+  },
+  {
+   "idx": 24,
+   "task_id": "task60",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 49,
+   "absent_planned": 0,
+   "absent_unplanned": 49
+  },
+  {
+   "idx": 26,
+   "task_id": "task11+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 0,
+   "absent_planned": 0,
+   "absent_unplanned": 0
+  },
+  {
+   "idx": 27,
+   "task_id": "task61",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 5,
+   "absent_planned": 0,
+   "absent_unplanned": 5
+  },
+  {
+   "idx": 28,
+   "task_id": "task12+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 4,
+   "absent_planned": 0,
+   "absent_unplanned": 4
+  },
+  {
+   "idx": 29,
+   "task_id": "task62",
+   "plans": 5,
+   "checklist": 1,
+   "absent": 14,
+   "absent_planned": 0,
+   "absent_unplanned": 14
+  },
+  {
+   "idx": 30,
+   "task_id": "task13",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 11,
+   "absent_planned": 0,
+   "absent_unplanned": 11
+  },
+  {
+   "idx": 31,
+   "task_id": "task13+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 8,
+   "absent_planned": 1,
+   "absent_unplanned": 7
+  },
+  {
+   "idx": 32,
+   "task_id": "task63",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 1,
+   "absent_planned": 0,
+   "absent_unplanned": 1
+  },
+  {
+   "idx": 33,
+   "task_id": "task14",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 23,
+   "absent_planned": 0,
+   "absent_unplanned": 23
+  },
+  {
+   "idx": 34,
+   "task_id": "task64",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 8,
+   "absent_planned": 0,
+   "absent_unplanned": 8
+  },
+  {
+   "idx": 35,
+   "task_id": "task64+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 4,
+   "absent_planned": 0,
+   "absent_unplanned": 4
+  },
+  {
+   "idx": 36,
+   "task_id": "task15",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 3,
+   "absent_planned": 0,
+   "absent_unplanned": 3
+  },
+  {
+   "idx": 37,
+   "task_id": "task15+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 44,
+   "absent_planned": 0,
+   "absent_unplanned": 44
+  },
+  {
+   "idx": 38,
+   "task_id": "task65+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 37,
+   "absent_planned": 0,
+   "absent_unplanned": 37
+  },
+  {
+   "idx": 39,
+   "task_id": "task16",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 9,
+   "absent_planned": 0,
+   "absent_unplanned": 9
+  },
+  {
+   "idx": 40,
+   "task_id": "task16+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 32,
+   "absent_planned": 0,
+   "absent_unplanned": 32
+  },
+  {
+   "idx": 41,
+   "task_id": "task17",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 25,
+   "absent_planned": 0,
+   "absent_unplanned": 25
+  },
+  {
+   "idx": 42,
+   "task_id": "task17+",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 13,
+   "absent_planned": 0,
+   "absent_unplanned": 13
+  },
+  {
+   "idx": 43,
+   "task_id": "task67",
+   "plans": 5,
+   "checklist": 1,
+   "absent": 61,
+   "absent_planned": 0,
+   "absent_unplanned": 61
+  },
+  {
+   "idx": 44,
+   "task_id": "task18",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 0,
+   "absent_planned": 0,
+   "absent_unplanned": 0
+  },
+  {
+   "idx": 45,
+   "task_id": "task68",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 0,
+   "absent_planned": 0,
+   "absent_unplanned": 0
+  },
+  {
+   "idx": 46,
+   "task_id": "task68+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 10,
+   "absent_planned": 0,
+   "absent_unplanned": 10
+  },
+  {
+   "idx": 47,
+   "task_id": "task19",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 13,
+   "absent_planned": 0,
+   "absent_unplanned": 13
+  },
+  {
+   "idx": 48,
+   "task_id": "task69",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 17,
+   "absent_planned": 0,
+   "absent_unplanned": 17
+  },
+  {
+   "idx": 49,
+   "task_id": "task20",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 18,
+   "absent_planned": 0,
+   "absent_unplanned": 18
+  },
+  {
+   "idx": 50,
+   "task_id": "task20+",
+   "plans": 1,
+   "checklist": 1,
+   "absent": 5,
+   "absent_planned": 0,
+   "absent_unplanned": 5
+  },
+  {
+   "idx": 51,
+   "task_id": "task70",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 0,
+   "absent_planned": 0,
+   "absent_unplanned": 0
+  },
+  {
+   "idx": 52,
+   "task_id": "task21",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 5,
+   "absent_planned": 0,
+   "absent_unplanned": 5
+  },
+  {
+   "idx": 53,
+   "task_id": "task21+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 25,
+   "absent_planned": 0,
+   "absent_unplanned": 25
+  },
+  {
+   "idx": 54,
+   "task_id": "task71",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 6,
+   "absent_planned": 0,
+   "absent_unplanned": 6
+  },
+  {
+   "idx": 55,
+   "task_id": "task22",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 7,
+   "absent_planned": 0,
+   "absent_unplanned": 7
+  },
+  {
+   "idx": 56,
+   "task_id": "task72",
+   "plans": 1,
+   "checklist": 1,
+   "absent": 10,
+   "absent_planned": 0,
+   "absent_unplanned": 10
+  },
+  {
+   "idx": 57,
+   "task_id": "task72+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 35,
+   "absent_planned": 0,
+   "absent_unplanned": 35
+  },
+  {
+   "idx": 58,
+   "task_id": "task23",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 0,
+   "absent_planned": 0,
+   "absent_unplanned": 0
+  },
+  {
+   "idx": 59,
+   "task_id": "task23+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 35,
+   "absent_planned": 0,
+   "absent_unplanned": 35
+  },
+  {
+   "idx": 60,
+   "task_id": "task24",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 5,
+   "absent_planned": 0,
+   "absent_unplanned": 5
+  },
+  {
+   "idx": 61,
+   "task_id": "task74",
+   "plans": 5,
+   "checklist": 1,
+   "absent": 18,
+   "absent_planned": 0,
+   "absent_unplanned": 18
+  },
+  {
+   "idx": 62,
+   "task_id": "task75",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 22,
+   "absent_planned": 0,
+   "absent_unplanned": 22
+  },
+  {
+   "idx": 64,
+   "task_id": "task26",
+   "plans": 1,
+   "checklist": 1,
+   "absent": 11,
+   "absent_planned": 1,
+   "absent_unplanned": 10
+  },
+  {
+   "idx": 65,
+   "task_id": "task75+",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 3,
+   "absent_planned": 0,
+   "absent_unplanned": 3
+  },
+  {
+   "idx": 66,
+   "task_id": "task76",
+   "plans": 5,
+   "checklist": 1,
+   "absent": 10,
+   "absent_planned": 2,
+   "absent_unplanned": 8
+  },
+  {
+   "idx": 67,
+   "task_id": "task26+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 0,
+   "absent_planned": 0,
+   "absent_unplanned": 0
+  },
+  {
+   "idx": 68,
+   "task_id": "task27+",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 9,
+   "absent_planned": 0,
+   "absent_unplanned": 9
+  },
+  {
+   "idx": 69,
+   "task_id": "task27",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 3,
+   "absent_planned": 0,
+   "absent_unplanned": 3
+  },
+  {
+   "idx": 70,
+   "task_id": "task28",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 18,
+   "absent_planned": 0,
+   "absent_unplanned": 18
+  },
+  {
+   "idx": 71,
+   "task_id": "task77",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 5,
+   "absent_planned": 0,
+   "absent_unplanned": 5
+  },
+  {
+   "idx": 72,
+   "task_id": "task78",
+   "plans": 1,
+   "checklist": 1,
+   "absent": 9,
+   "absent_planned": 0,
+   "absent_unplanned": 9
+  },
+  {
+   "idx": 73,
+   "task_id": "task28+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 1,
+   "absent_planned": 0,
+   "absent_unplanned": 1
+  },
+  {
+   "idx": 74,
+   "task_id": "task29+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 27,
+   "absent_planned": 1,
+   "absent_unplanned": 26
+  },
+  {
+   "idx": 75,
+   "task_id": "task29",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 22,
+   "absent_planned": 0,
+   "absent_unplanned": 22
+  },
+  {
+   "idx": 76,
+   "task_id": "task30",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 8,
+   "absent_planned": 0,
+   "absent_unplanned": 8
+  },
+  {
+   "idx": 77,
+   "task_id": "task79",
+   "plans": 8,
+   "checklist": 1,
+   "absent": 12,
+   "absent_planned": 0,
+   "absent_unplanned": 12
+  },
+  {
+   "idx": 78,
+   "task_id": "task80+",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 14,
+   "absent_planned": 0,
+   "absent_unplanned": 14
+  },
+  {
+   "idx": 79,
+   "task_id": "task80",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 11,
+   "absent_planned": 0,
+   "absent_unplanned": 11
+  },
+  {
+   "idx": 80,
+   "task_id": "task81",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 19,
+   "absent_planned": 0,
+   "absent_unplanned": 19
+  },
+  {
+   "idx": 81,
+   "task_id": "task31",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 22,
+   "absent_planned": 0,
+   "absent_unplanned": 22
+  },
+  {
+   "idx": 82,
+   "task_id": "task32",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 9,
+   "absent_planned": 1,
+   "absent_unplanned": 8
+  },
+  {
+   "idx": 83,
+   "task_id": "task81+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 10,
+   "absent_planned": 0,
+   "absent_unplanned": 10
+  },
+  {
+   "idx": 84,
+   "task_id": "task82",
+   "plans": 5,
+   "checklist": 1,
+   "absent": 1,
+   "absent_planned": 0,
+   "absent_unplanned": 1
+  },
+  {
+   "idx": 85,
+   "task_id": "task32+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 10,
+   "absent_planned": 0,
+   "absent_unplanned": 10
+  },
+  {
+   "idx": 86,
+   "task_id": "task33+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 28,
+   "absent_planned": 0,
+   "absent_unplanned": 28
+  },
+  {
+   "idx": 87,
+   "task_id": "task33",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 3,
+   "absent_planned": 0,
+   "absent_unplanned": 3
+  },
+  {
+   "idx": 88,
+   "task_id": "task34",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 27,
+   "absent_planned": 0,
+   "absent_unplanned": 27
+  },
+  {
+   "idx": 89,
+   "task_id": "task83",
+   "plans": 6,
+   "checklist": 1,
+   "absent": 5,
+   "absent_planned": 0,
+   "absent_unplanned": 5
+  },
+  {
+   "idx": 90,
+   "task_id": "task84+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 2,
+   "absent_planned": 0,
+   "absent_unplanned": 2
+  },
+  {
+   "idx": 91,
+   "task_id": "task84",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 42,
+   "absent_planned": 0,
+   "absent_unplanned": 42
+  },
+  {
+   "idx": 92,
+   "task_id": "task35",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 18,
+   "absent_planned": 1,
+   "absent_unplanned": 17
+  },
+  {
+   "idx": 93,
+   "task_id": "task85",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 0,
+   "absent_planned": 0,
+   "absent_unplanned": 0
+  },
+  {
+   "idx": 94,
+   "task_id": "task35+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 4,
+   "absent_planned": 0,
+   "absent_unplanned": 4
+  },
+  {
+   "idx": 95,
+   "task_id": "task86",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 58,
+   "absent_planned": 0,
+   "absent_unplanned": 58
+  },
+  {
+   "idx": 96,
+   "task_id": "task36",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 20,
+   "absent_planned": 0,
+   "absent_unplanned": 20
+  },
+  {
+   "idx": 97,
+   "task_id": "task37+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 18,
+   "absent_planned": 0,
+   "absent_unplanned": 18
+  },
+  {
+   "idx": 98,
+   "task_id": "task37",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 33,
+   "absent_planned": 0,
+   "absent_unplanned": 33
+  },
+  {
+   "idx": 99,
+   "task_id": "task88",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 19,
+   "absent_planned": 1,
+   "absent_unplanned": 18
+  },
+  {
+   "idx": 100,
+   "task_id": "task87",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 9,
+   "absent_planned": 0,
+   "absent_unplanned": 9
+  },
+  {
+   "idx": 101,
+   "task_id": "task89",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 7,
+   "absent_planned": 0,
+   "absent_unplanned": 7
+  },
+  {
+   "idx": 102,
+   "task_id": "task39+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 39,
+   "absent_planned": 0,
+   "absent_unplanned": 39
+  },
+  {
+   "idx": 103,
+   "task_id": "task90",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 9,
+   "absent_planned": 0,
+   "absent_unplanned": 9
+  },
+  {
+   "idx": 104,
+   "task_id": "task40",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 9,
+   "absent_planned": 0,
+   "absent_unplanned": 9
+  },
+  {
+   "idx": 105,
+   "task_id": "task91",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 7,
+   "absent_planned": 0,
+   "absent_unplanned": 7
+  },
+  {
+   "idx": 106,
+   "task_id": "task41",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 20,
+   "absent_planned": 0,
+   "absent_unplanned": 20
+  },
+  {
+   "idx": 107,
+   "task_id": "task44",
+   "plans": 6,
+   "checklist": 1,
+   "absent": 0,
+   "absent_planned": 0,
+   "absent_unplanned": 0
+  },
+  {
+   "idx": 108,
+   "task_id": "task44+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 1,
+   "absent_planned": 0,
+   "absent_unplanned": 1
+  },
+  {
+   "idx": 109,
+   "task_id": "task94",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 2,
+   "absent_planned": 0,
+   "absent_unplanned": 2
+  },
+  {
+   "idx": 110,
+   "task_id": "task42",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 3,
+   "absent_planned": 0,
+   "absent_unplanned": 3
+  },
+  {
+   "idx": 111,
+   "task_id": "task42+",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 33,
+   "absent_planned": 0,
+   "absent_unplanned": 33
+  },
+  {
+   "idx": 112,
+   "task_id": "task92",
+   "plans": 5,
+   "checklist": 1,
+   "absent": 44,
+   "absent_planned": 0,
+   "absent_unplanned": 44
+  },
+  {
+   "idx": 113,
+   "task_id": "task43",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 2,
+   "absent_planned": 0,
+   "absent_unplanned": 2
+  },
+  {
+   "idx": 114,
+   "task_id": "task93",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 6,
+   "absent_planned": 0,
+   "absent_unplanned": 6
+  },
+  {
+   "idx": 115,
+   "task_id": "task45",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 27,
+   "absent_planned": 1,
+   "absent_unplanned": 26
+  },
+  {
+   "idx": 116,
+   "task_id": "task45+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 35,
+   "absent_planned": 0,
+   "absent_unplanned": 35
+  },
+  {
+   "idx": 117,
+   "task_id": "task95",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 19,
+   "absent_planned": 0,
+   "absent_unplanned": 19
+  },
+  {
+   "idx": 118,
+   "task_id": "task95+",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 11,
+   "absent_planned": 0,
+   "absent_unplanned": 11
+  },
+  {
+   "idx": 119,
+   "task_id": "task47",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 24,
+   "absent_planned": 0,
+   "absent_unplanned": 24
+  },
+  {
+   "idx": 120,
+   "task_id": "task47+",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 3,
+   "absent_planned": 0,
+   "absent_unplanned": 3
+  },
+  {
+   "idx": 121,
+   "task_id": "task97",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 9,
+   "absent_planned": 0,
+   "absent_unplanned": 9
+  },
+  {
+   "idx": 122,
+   "task_id": "task46",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 28,
+   "absent_planned": 0,
+   "absent_unplanned": 28
+  },
+  {
+   "idx": 123,
+   "task_id": "task46+",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 39,
+   "absent_planned": 1,
+   "absent_unplanned": 38
+  },
+  {
+   "idx": 124,
+   "task_id": "task96",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 18,
+   "absent_planned": 0,
+   "absent_unplanned": 18
+  },
+  {
+   "idx": 125,
+   "task_id": "task50",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 4,
+   "absent_planned": 0,
+   "absent_unplanned": 4
+  },
+  {
+   "idx": 126,
+   "task_id": "task50+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 23,
+   "absent_planned": 0,
+   "absent_unplanned": 23
+  },
+  {
+   "idx": 127,
+   "task_id": "task100",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 11,
+   "absent_planned": 0,
+   "absent_unplanned": 11
+  },
+  {
+   "idx": 128,
+   "task_id": "task48",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 1,
+   "absent_planned": 0,
+   "absent_unplanned": 1
+  },
+  {
+   "idx": 129,
+   "task_id": "task98",
+   "plans": 3,
+   "checklist": 1,
+   "absent": 0,
+   "absent_planned": 0,
+   "absent_unplanned": 0
+  },
+  {
+   "idx": 130,
+   "task_id": "task98+",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 4,
+   "absent_planned": 0,
+   "absent_unplanned": 4
+  },
+  {
+   "idx": 131,
+   "task_id": "task49",
+   "plans": 2,
+   "checklist": 1,
+   "absent": 26,
+   "absent_planned": 0,
+   "absent_unplanned": 26
+  },
+  {
+   "idx": 132,
+   "task_id": "task99",
+   "plans": 4,
+   "checklist": 1,
+   "absent": 1,
+   "absent_planned": 0,
+   "absent_unplanned": 1
+  }
+ ]
+}

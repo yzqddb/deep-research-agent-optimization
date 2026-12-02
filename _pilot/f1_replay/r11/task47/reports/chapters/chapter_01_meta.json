@@ -1,0 +1,27 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "调研范围、任务框架与证据来源边界",
+  "chapter_goals": [
+    "界定报告覆盖的七类美国户外休闲活动与分析维度，与用户提出的综合分析三问及关键影响因素总结表列结构一一对应",
+    "说明资料来源优先级（同行评审原始研究、政府与学术机构评估报告）、时间截点（2024年初）以及温度单位换算纪律",
+    "声明被排除的信息源边界，并交代本报告的实际证据载体性质"
+  ],
+  "sections_description": "1. 调研对象与分析维度界定\n   - 七类活动的完整枚举：一般性游览/国家公园访问、钓鱼、雪上活动/滑雪、水上活动、露营（区分帐篷与房车）、自行车、高尔夫\n   - 每类活动需回答的四个维度：温度影响方向、研究明确支持的摄氏阈值、降雨影响方向、降雪影响方向\n   - 预期产出形式：范围界定段落 + 活动与维度对照清单\n2. 资料优先级、时间窗与单位纪律\n   - 优先同行评审原始研究与政府/学术机构资料；不同研究的阈值不得混作普适阈值\n   - 原始单位须保留并注明摄氏换算；未找到即标注 not found，不做推算\n   - 预期产出形式：方法论约束段落\n3. 信息源排除边界与证据载体说明\n   - 系统综述类被禁阅文献在本轮完全未被接触，亦不得作为跳板或间接转述来源\n   - 本报告唯一可用的两份材料为检索故障诊断记录，不构成主题证据\n   - 预期产出形式：叙述段落，含排除合规结论",
+  "candidate_evidence": [
+    "674e8b",
+    "444eeb"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:15",
+  "reranked_evidence": [
+    "674e8b",
+    "444eeb"
+  ],
+  "cited_urls": [
+    "local:evidence/notes/note_674e8b.md",
+    "local:evidence/notes/note_444eeb.md",
+    "local:search_plan_T2_weather_outdoor_recreation_us.md",
+    "local:search_plan_T3_climate_outdoor_recreation_us.md"
+  ]
+}

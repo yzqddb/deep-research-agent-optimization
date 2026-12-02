@@ -1,0 +1,50 @@
+{
+ "probe": "<HOST_WORKSPACE>/_analysis/results/notes_variant_probe_baseline_grouped.json",
+ "census": "<HOST_WORKSPACE>/_analysis/results/doi_abstention_census_baseline_grouped.json",
+ "layers": "<HOST_WORKSPACE>/_analysis/results/criterion_layer_baseline.json",
+ "total_criteria": 3880,
+ "per_criterion": 0.00025773,
+ "unresolved_probe_rows": 429,
+ "families": {
+  "in_report_zero": {
+   "n": 824,
+   "pts": 0.21237
+  },
+  "handoff_absent": {
+   "name": "handoff_absent",
+   "n": 38,
+   "pts": 0.00979,
+   "overlap_with_in_report_zero": 11,
+   "overlap_pct": 28.95,
+   "score1": 0,
+   "score0": 38,
+   "layer_report": 11,
+   "layer_absent": 17
+  },
+  "handoff_all": {
+   "name": "handoff_all",
+   "n": 139,
+   "pts": 0.03582,
+   "overlap_with_in_report_zero": 42,
+   "overlap_pct": 30.22,
+   "score1": 2,
+   "score0": 135,
+   "layer_report": 43,
+   "layer_absent": 73
+  }
+ },
+ "union": {
+  "handoff_absent": {
+   "union_n": 851,
+   "union_pts": 0.21933,
+   "sum_of_parts_pts": 0.22216,
+   "double_counted_n": 11
+  },
+  "handoff_all": {
+   "union_n": 921,
+   "union_pts": 0.23737,
+   "sum_of_parts_pts": 0.2482,
+   "double_counted_n": 42
+  }
+ }
+}

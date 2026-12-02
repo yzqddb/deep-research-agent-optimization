@@ -1,0 +1,18 @@
+ M .env.example
+ M ms_agent/tools/search/tavily/fetcher.py
+ M ms_agent/tools/search/tavily/search.py
+ M projects/deep_research/v2/callbacks/reporter_callback.py
+ M projects/deep_research/v2/callbacks/researcher_callback.py
+ M projects/deep_research/v2/eval/dr_bench_runner.py
+ M projects/deep_research/v2/prompts/reporter/en/gpt5.txt
+ M projects/deep_research/v2/prompts/researcher/en/thinking.txt
+ M projects/deep_research/v2/prompts/searcher/en/gpt5.txt
+ M projects/deep_research/v2/reporter.yaml
+ M projects/deep_research/v2/researcher.yaml
+ M projects/deep_research/v2/searcher.yaml
+ M projects/deep_research/v2/tools/report_tool.py
+?? diagnose_endpoint.py
+?? eval/
+?? projects/deep_research/v2/callbacks/assertion_audit.py
+?? projects/deep_research/v2/callbacks/fact_coverage.py
+?? test_tavily_connectivity.py

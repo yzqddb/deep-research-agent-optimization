@@ -1,0 +1,36 @@
+{
+  "target": {
+    "rebuilt": {
+      "n": 394,
+      "strict": 142,
+      "relaxed": 324
+    },
+    "log": {
+      "n": 394,
+      "strict": 244,
+      "relaxed": 366
+    },
+    "notes": {
+      "n": 394,
+      "strict": 222,
+      "relaxed": 394
+    }
+  },
+  "control": {
+    "rebuilt": {
+      "n": 235,
+      "strict": 118,
+      "relaxed": 191
+    },
+    "log": {
+      "n": 235,
+      "strict": 171,
+      "relaxed": 220
+    },
+    "notes": {
+      "n": 235,
+      "strict": 164,
+      "relaxed": 235
+    }
+  }
+}

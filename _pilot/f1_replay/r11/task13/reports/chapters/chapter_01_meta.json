@@ -1,0 +1,42 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "Scope, Evidence Base and Overview of AI in the PET Pipeline",
+  "chapter_goals": [
+    "Frame the report: cutoff early 2024, two-part structure (technical workflow vs clinical tasks).",
+    "Establish the cross-cutting taxonomy of DL method families used across PET.",
+    "Introduce the systematic-review evidence base enumerating applications stage-by-stage from sinogram to image space."
+  ],
+  "sections_description": "1. Scope and evidence base\n   - Cutoff early 2024; two parts mirroring the request.\n   - Primary study notes plus enumerative reviews (Fallahpoor 99 studies 2017-2022; Gong/Berg/Cherry/Qi Proc IEEE; Hashimoto; Reader & Pan; AAPM TG-211; Veziroglu).\n2. Method families recurring across PET\n   - Named architectures: U-Net, V-Net, ResNet/ResNet34, DenseNet, VGG, GAN/Pix2Pix/CycleGAN, transformer/SwinIR/MedNeXt, GCN.\n   - Expected output: narrative plus an architecture-to-task mapping table.",
+  "candidate_evidence": [
+    "f7c901",
+    "c13bf3",
+    "6f70cf",
+    "343ad1",
+    "610181",
+    "e115bc",
+    "9a7759",
+    "b37001"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:00:47",
+  "reranked_evidence": [
+    "6f70cf",
+    "343ad1",
+    "f7c901",
+    "610181",
+    "b37001",
+    "e115bc",
+    "9a7759",
+    "c13bf3"
+  ],
+  "cited_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10691821",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902118",
+    "https://pubmed.ncbi.nlm.nih.gov/37924769/",
+    "https://academic.oup.com/bjr/article/96/1150/20230292/7499053",
+    "https://link.springer.com/article/10.1007/s00259-022-05891-w",
+    "https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.12124",
+    "https://pubmed.ncbi.nlm.nih.gov/36870800/"
+  ]
+}

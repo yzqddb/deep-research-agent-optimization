@@ -1,0 +1,51 @@
+{
+  "chapter_id": 2,
+  "chapter_title": "补充性方法之一：游戏设计书籍",
+  "chapter_goals": [
+    "介绍 Chris Crawford、Salen & Zimmerman、Ernest Adams、Adams & Dormans 等代表性著作的主要内容",
+    "说明每本书为什么未能成为统一的方法论"
+  ],
+  "sections_description": "### 2.1 Crawford《The Art of Computer Game Design》(1984/1997)\n- 第一本专注于计算机/电子游戏理论的著作；四个普遍属性 REPRESENTATION/INTERACTION/CONFLICT/SAFETY；技能-动作类与策略类游戏分类；六条设计准则；\"Game Design Sequence\"七阶段；单人游戏平衡四技术与\"illusion of winnability\"\n- 局限：作者自承从未按其理想流程设计；无记号、无形式模型、锁定1980年代街机技术；Orson Scott Card 的批评\n### 2.2 Salen & Zimmerman《Rules of Play》(2003)\n- 框架章节概念（systems, play, rules, culture, definitions, boundaries, conflict, decision-making, chance, randomness, emergence）与玩法章节（meaningful action, engagement, immersion, flow, interactivity, narrative, games as events/tournaments/prototypes）\n- 局限：理论驱动而非操作步骤；附录明确拒绝提供单一\"正确\"流程；\"Open-ended Conclusion\"\n### 2.3 Ernest Adams《Fundamentals of Game Design》(3rd ed. 2013) 与 Adams & Dormans《Game Mechanics》(2012)\n- 前作按类型逐一给出设计目标/结构/机制/情境/玩家动机五要素；后作宣称首个把机制设计提炼为经济结构与反馈循环的教材\n- 局限：教科书式经验总结/机制中心，不覆盖叙事、美学、生产全流程\n### 2.4 其他提及的著作\n- Rouse 2001、Fullerton《Game Design Workshop》(原型-迭代-试玩)、Schell《The Art of Game Design: A Book of Lenses》、Elias/Garfield/Gutschera《Characteristics of Games》、Rollings & Morris《Game Architecture and Design》",
+  "candidate_evidence": [
+    "dad6eb",
+    "e20d3d",
+    "c5f563",
+    "a533b0",
+    "374ab4",
+    "4ac114",
+    "b7f693",
+    "89df6c"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:19",
+  "reranked_evidence": [
+    "dad6eb",
+    "e20d3d",
+    "a533b0",
+    "c5f563",
+    "374ab4",
+    "4ac114",
+    "61a37d",
+    "63ce9f",
+    "b7f693",
+    "75f75d",
+    "4b9234"
+  ],
+  "cited_urls": [
+    "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey",
+    "https://www.yumpu.com/en/document/view/24588533/gamasutra-features-formal-abstract-design-tools-071699",
+    "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+    "https://dl.digra.org/index.php/dl/article/download/606/606",
+    "https://www.sbgames.org/sbgames2013/proceedings/artedesign/33-dt-paper.pdf",
+    "https://dl.digra.org/index.php/dl/article/download/1935/1934",
+    "https://gameactive.org/dist/ACGD.pdf",
+    "https://archive.org/download/artofcomputergam00chri/artofcomputergam00chri.pdf",
+    "https://lostgarden.com/2021-03-13/the-chemistry-of-game-design-2",
+    "https://mitpress.mit.edu/9780262240451/rules-of-play",
+    "https://www.designersnotebook.com/Books/Fundamentals3e/fundamentals3e.htm",
+    "https://ptgmedia.pearsoncmg.com/images/9780321820273/samplepages/0321820274.pdf",
+    "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf",
+    "https://dl.digra.org/index.php/dl/article/view/60"
+  ]
+}

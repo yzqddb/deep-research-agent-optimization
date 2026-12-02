@@ -1,0 +1,41 @@
+{
+  "chapter_id": 4,
+  "chapter_title": "补充性方法之三：分析框架（以 MDA 为代表）",
+  "chapter_goals": [
+    "准确陈述 MDA 三组件与八类美学",
+    "解释描述性与规定性的区别，以及 MDA 为何主要用于分析而非直接指导设计",
+    "补充其他分析性框架与本体（GOP、GameFlow、Zagal/Lindley 分类等）"
+  ],
+  "sections_description": "### 1. MDA 的内容\n- Hunicke、LeBlanc、Zubek（2004，AAAI Workshop on Narrative Intelligence at IAGIS / GDC 相关）\n- Mechanics-Dynamics-Aesthetics 定义与三者关系、设计者与玩家相反方向的视角\n- 八类美学逐条列出：Sensation、Fantasy、Narrative、Challenge、Fellowship、Discovery、Expression、Submission\n**产出形式**：叙述段落 + 八美学表\n\n### 2. 描述性 vs 规定性\n- 原论文自我定位：理解游戏的形式化方法、帮助描述与分析\n- 不提供从目标体验反推具体机制的完备配方\n- 引用 Revisiting MDA 等后续讨论\n**产出形式**：论证段落\n\n### 3. 同类分析框架\n- Game Ontology Project、GameFlow、Zagal 的分类、Lindley 等\n- 这些框架的共同特征与局限\n**产出形式**：短段落 + 对照",
+  "candidate_evidence": [
+    "dd9ee3",
+    "ecf116",
+    "b7f693",
+    "374ab4",
+    "9fa5bc",
+    "63ce9f",
+    "375dea"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:35",
+  "reranked_evidence": [
+    "dd9ee3",
+    "375dea",
+    "b7f693",
+    "374ab4",
+    "9fa5bc",
+    "ecf116",
+    "63ce9f"
+  ],
+  "cited_urls": [
+    "https://users.cs.northwestern.edu/~hunicke/pubs/MDA.pdf",
+    "https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/",
+    "https://www.cs.northwestern.edu/itc/media/hunicke04mda.pdf",
+    "https://www.gamedeveloper.com/design/revisiting-the-mda-framework",
+    "petrilankoski.com",
+    "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+    "https://www.sbgames.org/sbgames2013/proceedings/artedesign/33-dt-paper.pdf",
+    "https://dl.digra.org/index.php/dl/article/download/60/60/57"
+  ]
+}

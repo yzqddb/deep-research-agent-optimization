@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-26T03:49:14",
+  "todos": [
+    {
+      "id": "T1",
+      "content": "Enumerative discovery completed using independent sources (including Gong et al. 2020, Reader & Pan 2023, Hashimoto 2024, Lamare et al., and AAPM TG-211); exact named taxonomies and additional methods captured in stored evidence.",
+      "priority": "high",
+      "status": "completed"
+    },
+    {
+      "id": "T2",
+      "content": "Acquisition evidence collected for event positioning, TOF timing/noise, and scatter/attenuation correction, including CNN/ANN/SVM approaches, Deep-TOF-PET, DL-ToF, Deep-JASC, and U-Net scatter estimation; quantitative claims and evidence limitations recorded.",
+      "priority": "high",
+      "status": "completed"
+    },
+    {
+      "id": "T3",
+      "content": "Reconstruction paradigms and supervised/self-supervised/unsupervised restoration covered, including data-driven, unrolled and model-based approaches, Noise2Noise, Noise2Void, and low-count PET/MRI comparisons.",
+      "priority": "high",
+      "status": "completed"
+    },
+    {
+      "id": "T4",
+      "content": "Respiratory and cardiac motion correction evidence collected, including gating/registration strategies, uExcel OncoFocus and DeepMC bidirectional 3D LSTM.",
+      "priority": "high",
+      "status": "completed"
+    },
+    {
+      "id": "T5",
+      "content": "All six clinical categories researched: segmentation, detection/classification, MTV/TMTV, radiotherapy GTV, internal dosimetry, and radiomics/radiogenomics; quantified studies and limitations captured where supported.",
+      "priority": "high",
+      "status": "completed"
+    },
+    {
+      "id": "T6",
+      "content": "Report generated and reviewed; targeted cutoff/exclusion/citation corrections are being applied before final quality check.",
+      "priority": "high",
+      "status": "in_progress"
+    }
+  ]
+}

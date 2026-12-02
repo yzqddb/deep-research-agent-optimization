@@ -1,0 +1,33 @@
+15 judged task(s) in <HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r1/ms_deepresearch_v2_r1
+--- r1pre (15 tasks, 476 criteria)
+  __all__       n=476   mean=+0.4727
+      outermost=report      n=291   mean=+0.5498  1:164  0:123  -1:4
+      outermost=notes_only  n=7     mean=+0.5714  1:5    0:1    -1:1
+      outermost=bodies_only n=62    mean=+0.1935  1:12   0:50   -1:0
+      outermost=absent      n=116   mean=+0.4224  1:49   0:67   -1:0
+      >>> delivered-but-zero: 123/291 = 42.3%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 49
+  info_recall   n=356   mean=+0.5084
+      outermost=report      n=213   mean=+0.6150  1:131  0:82   -1:0
+      outermost=notes_only  n=6     mean=+0.8333  1:5    0:1    -1:0
+      outermost=bodies_only n=53    mean=+0.2264  1:12   0:41   -1:0
+      outermost=absent      n=84    mean=+0.3929  1:33   0:51   -1:0
+      >>> delivered-but-zero: 82/213 = 38.5%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 33
+  analysis      n=85    mean=+0.2000
+      outermost=report      n=55    mean=+0.2000  1:15   0:36   -1:4
+      outermost=notes_only  n=1     mean=-1.0000  1:0    0:0    -1:1
+      outermost=bodies_only n=9     mean=+0.0000  1:0    0:9    -1:0
+      outermost=absent      n=20    mean=+0.3500  1:7    0:13   -1:0
+      >>> delivered-but-zero: 36/55 = 65.5%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 7
+  presentation  n=35    mean=+0.7714
+      outermost=report      n=23    mean=+0.7826  1:18   0:5    -1:0
+      outermost=absent      n=12    mean=+0.7500  1:9    0:3    -1:0
+      >>> delivered-but-zero: 5/23 = 21.7%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 9
+  strict(all spans in report): n=237   mean=+0.6118  delivered-but-zero=84/237
+  strict+longest-span>=8   n=179   mean=+0.5810  1:108  0:67  (37.4% zero)
+  strict+longest-span>=12  n=145   mean=+0.5862  1:89   0:52  (35.9% zero)
+  strict+longest-span>=16  n=122   mean=+0.5902  1:76   0:42  (34.4% zero)
+wrote <HOST_WORKSPACE>/_analysis/results/criterion_layer_r1pre.json

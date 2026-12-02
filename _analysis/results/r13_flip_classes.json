@@ -1,0 +1,251 @@
+{
+ "post_hoc": true,
+ "hypothesis_generating_only": true,
+ "caveat": "regex class split; in P1/§85 a regex labeller agreed with hand labels only 20.0% (24/120); screening device, not a measurement",
+ "pre_registered_instrument": "r13_judge_stability.py",
+ "sample_matches_design": true,
+ "design_sample_n": 40,
+ "design_idx_missing_from_run1": [],
+ "design_idx_missing_from_run2": [
+  2
+ ],
+ "paired_n": 39,
+ "n_criteria": 2741,
+ "verdict_values": "1 = earned, 0 = not earned, -1 = item mentioned but its supporting sentence cites a BLOCKED reference (run_evaluation.py:75; aggregate_scores.py:39)",
+ "flips_any_verdict_change": 184,
+ "flip_rate_any_verdict_change": 0.0671,
+ "flips_score_moving": 168,
+ "flip_rate_score_moving": 0.0613,
+ "flips_earned_only_0_1": 163,
+ "flip_rate_earned_only_0_1": 0.0595,
+ "criteria_involving_blocked_verdict": 24,
+ "verdict_transitions": {
+  "0->0": 1479,
+  "1->1": 1075,
+  "0->1": 86,
+  "1->0": 77,
+  "0->-1": 9,
+  "1->-1": 3,
+  "-1->-1": 3,
+  "-1->1": 2,
+  "-1->0": 7
+ },
+ "flip_direction": {
+  "earned_to_lost_1to0": 77,
+  "lost_to_earned_0to1": 86
+ },
+ "rows_skipped_missing_score": 0,
+ "class_screen_rule": "expected_flips = n * base_rate at the any-verdict-change rate; excess_flips = flips - expected_flips; unstable_classes are the classes with z >= 2.0 (classes overlap, so their excess counts must not be summed over all eleven)",
+ "unstable_classes": [
+  "entity_name",
+  "enumeration",
+  "structural"
+ ],
+ "explained_excess_flips": 36.36,
+ "explained_share_of_all_flips": 0.1976,
+ "classes": {
+  "structural": {
+   "n": 472,
+   "flips": 55,
+   "rate": 0.1165,
+   "complement_n": 2269,
+   "complement_rate": 0.0569,
+   "ratio": 2.05,
+   "z": 4.71,
+   "expected_flips": 31.68,
+   "excess_flips": 23.32,
+   "share_of_all_flips": 0.1267
+  },
+  "enumeration": {
+   "n": 304,
+   "flips": 30,
+   "rate": 0.0987,
+   "complement_n": 2437,
+   "complement_rate": 0.0632,
+   "ratio": 1.562,
+   "z": 2.33,
+   "expected_flips": 20.41,
+   "excess_flips": 9.59,
+   "share_of_all_flips": 0.0521
+  },
+  "entity_name": {
+   "n": 23,
+   "flips": 5,
+   "rate": 0.2174,
+   "complement_n": 2718,
+   "complement_rate": 0.0659,
+   "ratio": 3.301,
+   "z": 2.89,
+   "expected_flips": 1.54,
+   "excess_flips": 3.46,
+   "share_of_all_flips": 0.0188
+  },
+  "numeric": {
+   "n": 881,
+   "flips": 41,
+   "rate": 0.0465,
+   "complement_n": 1860,
+   "complement_rate": 0.0769,
+   "ratio": 0.605,
+   "z": -2.96,
+   "expected_flips": 59.14,
+   "excess_flips": -18.14,
+   "share_of_all_flips": -0.0986
+  },
+  "unit_percent": {
+   "n": 71,
+   "flips": 2,
+   "rate": 0.0282,
+   "complement_n": 2670,
+   "complement_rate": 0.0682,
+   "ratio": 0.413,
+   "z": -1.33,
+   "expected_flips": 4.77,
+   "excess_flips": -2.77,
+   "share_of_all_flips": -0.015
+  },
+  "temporal": {
+   "n": 261,
+   "flips": 7,
+   "rate": 0.0268,
+   "complement_n": 2480,
+   "complement_rate": 0.0714,
+   "ratio": 0.376,
+   "z": -2.74,
+   "expected_flips": 17.52,
+   "excess_flips": -10.52,
+   "share_of_all_flips": -0.0572
+  },
+  "comparison": {
+   "n": 207,
+   "flips": 19,
+   "rate": 0.0918,
+   "complement_n": 2534,
+   "complement_rate": 0.0651,
+   "ratio": 1.41,
+   "z": 1.47,
+   "expected_flips": 13.9,
+   "excess_flips": 5.1,
+   "share_of_all_flips": 0.0277
+  },
+  "attribution": {
+   "n": 142,
+   "flips": 6,
+   "rate": 0.0423,
+   "complement_n": 2599,
+   "complement_rate": 0.0685,
+   "ratio": 0.617,
+   "z": -1.22,
+   "expected_flips": 9.53,
+   "excess_flips": -3.53,
+   "share_of_all_flips": -0.0192
+  },
+  "negation": {
+   "n": 57,
+   "flips": 5,
+   "rate": 0.0877,
+   "complement_n": 2684,
+   "complement_rate": 0.0667,
+   "ratio": 1.315,
+   "z": 0.63,
+   "expected_flips": 3.83,
+   "excess_flips": 1.17,
+   "share_of_all_flips": 0.0064
+  },
+  "conjunction": {
+   "n": 341,
+   "flips": 20,
+   "rate": 0.0587,
+   "complement_n": 2400,
+   "complement_rate": 0.0683,
+   "ratio": 0.858,
+   "z": -0.67,
+   "expected_flips": 22.89,
+   "excess_flips": -2.89,
+   "share_of_all_flips": -0.0157
+  },
+  "question_form": {
+   "n": 22,
+   "flips": 2,
+   "rate": 0.0909,
+   "complement_n": 2719,
+   "complement_rate": 0.0669,
+   "ratio": 1.358,
+   "z": 0.45,
+   "expected_flips": 1.48,
+   "excess_flips": 0.52,
+   "share_of_all_flips": 0.0028
+  }
+ },
+ "by_dimension": {
+  "info_recall": {
+   "n": 2053,
+   "flips": 125,
+   "rate": 0.0609
+  },
+  "analysis": {
+   "n": 461,
+   "flips": 44,
+   "rate": 0.0954
+  },
+  "presentation": {
+   "n": 227,
+   "flips": 15,
+   "rate": 0.0661
+  }
+ },
+ "structural_within_dimension": {
+  "info_recall": {
+   "structural": {
+    "n": 351,
+    "flips": 44,
+    "rate": 0.1254
+   },
+   "non_structural": {
+    "n": 1702,
+    "flips": 81,
+    "rate": 0.0476
+   }
+  },
+  "analysis": {
+   "structural": {
+    "n": 60,
+    "flips": 7,
+    "rate": 0.1167
+   },
+   "non_structural": {
+    "n": 401,
+    "flips": 37,
+    "rate": 0.0923
+   }
+  },
+  "presentation": {
+   "structural": {
+    "n": 61,
+    "flips": 4,
+    "rate": 0.0656
+   },
+   "non_structural": {
+    "n": 166,
+    "flips": 11,
+    "rate": 0.0663
+   }
+  }
+ },
+ "judge_reasoning": {
+  "flipped": {
+   "n": 184,
+   "mean_r1_reason_len": 101.9,
+   "mean_r1_evidence_len": 109.4,
+   "empty_r1_evidence_share": 0.5,
+   "empty_r1_reason_share": 0.0
+  },
+  "stable": {
+   "n": 2557,
+   "mean_r1_reason_len": 84.5,
+   "mean_r1_evidence_len": 95.7,
+   "empty_r1_evidence_share": 0.5714,
+   "empty_r1_reason_share": 0.0
+  }
+ }
+}

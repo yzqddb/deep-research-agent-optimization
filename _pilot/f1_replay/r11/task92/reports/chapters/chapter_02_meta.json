@@ -1,0 +1,29 @@
+{
+  "chapter_id": 2,
+  "chapter_title": "Hand-crafted Motion Features",
+  "chapter_goals": [
+    "Present the hand-crafted motion-feature family as an explicitly unverified candidate inventory with the four required fields left unfilled where evidence is absent",
+    "Explain what verification would require"
+  ],
+  "sections_description": "### 1. Family of techniques named in the task input\n- 1.1 Spatio-temporal interest points (STIP), gradient/orientation descriptors (HOG, HOF), motion boundary descriptors (MBH), dense trajectories and improved dense trajectories (iDT).\n- 1.2 Trajectory pooling / encoding stage variants listed as leads (Fisher vector, VLAD/netVLAD, bag-of-words, LLC coding, LSTM).\n### 2. Table 1 - Hand-crafted methods survey table\n- Columns Method (with citation), Year, Abstract (Core Technique), Dataset; every cell marked 'not verified' because no independent source could be read.\n### 3. Verification targets\n- Lead anchors: Dalal & Triggs (HOG), Schuldt/Iverson/Laptev (STIP), Weinzaepfel et al. (DenseTraj), Wang et al. iDT and trajectory-pooled features (IEEE TPAMI vol. 40 no. 5, 2018), survey arXiv:1607.02276.\nExpected output form: narrative synthesis plus Table 1 with explicit not-verified cells.",
+  "candidate_evidence": [
+    "8fabc6",
+    "747cd0",
+    "a75c6f",
+    "0996a6"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:19",
+  "reranked_evidence": [
+    "8fabc6",
+    "0996a6",
+    "747cd0",
+    "a75c6f"
+  ],
+  "cited_urls": [
+    "https://arxiv.org/abs/1607.02276",
+    "https://arxiv.org/abs/1704.01916",
+    "https://ieeexplore.ieee.org/document/8050533"
+  ]
+}

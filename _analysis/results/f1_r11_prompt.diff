@@ -1,0 +1,26 @@
+--- ms-agent-r10/projects/deep_research/v2/prompts/reporter/en/gpt5.txt	2026-11-19 20:45:12.000000000 +0800
++++ ms-agent-r11/projects/deep_research/v2/prompts/reporter/en/gpt5.txt	2026-12-01 22:52:41.520068800 +0800
+@@ -88,13 +88,16 @@
+ - **You are encouraged to invoke multiple tools in parallel** when tasks are independent (such as reading multiple pieces of evidence, writing multiple chapters, etc.) for optimal performance.
+   - **Concurrent call example**: Suppose chapters 2, 3, and 4 can be written in parallel. You should call 3 report_generator---prepare_chapter_bundle tools simultaneously in **one response**. After receiving the results from all 3 tools, call 3 report_generator---commit_chapter tools simultaneously in **one response**. This way, only 2 conversation turns are needed to complete 3 chapters.
+ 
+-# Assertion Ledger Protocol (Mandatory)
+-Presence is not assertion. Before you assemble the draft:
+-1. Call report_generator---get_assertion_worklist. It returns a numbered list of the facts already held in the evidence store.
+-2. Every numbered item must appear in the report as an explicit declarative sentence that carries the value, date, name, mechanism or direction, inside the chapter that owns it. A heading, a table cell, a bullet, or a bare mention of the entity is NOT an assertion - the judge reads the sentence, not the table.
+-3. Walk the list chapter by chapter. If an item is missing from that chapter, write the sentence now, using the evidence in that chapter's bundle. Never leave an item unasserted merely because the outline did not mention it.
+-4. If two sources disagree on an item, assert the better-sourced value and record the disagreement with report_generator---commit_conflict.
+-5. Assert only what the evidence supports. An item you cannot support is left out, not hedged into a mention, and never invented.
++# Assertion Ledger Protocol (Mandatory, batched)
++Presence is not assertion. You work the fact list in SMALL BATCHES, never as one long list:
++1. Call report_generator---get_assertion_worklist with count=6 and start=0. It returns at most 6 numbered facts - your entire constraint set for this step.
++2. For each item in the batch, write one explicit declarative sentence that carries the value, date, name, mechanism or direction, inside the chapter that owns it. A heading, a table cell, a bullet, or a bare mention of the entity is NOT an assertion - the judge reads the sentence, not the table.
++3. Immediately after writing the batch's sentences, append one line per item to the file assertion_ledger.md:
++   `<n>. STATED <chapter_id> :: <the sentence you wrote>`
++   or `<n>. OMITTED <one-line reason>`.
++   The ledger is your proof of work; an item with no ledger line is treated as unasserted.
++4. Then call report_generator---get_assertion_worklist again with the `start` value printed in the footer, and repeat until the footer says the list is exhausted. Do not call it with count=0 to fetch everything at once.
++5. An item you cannot support from that chapter's evidence bundle is recorded as OMITTED, never hedged into a mention and never invented. If two sources disagree on an item, assert the better-sourced value and record the disagreement with report_generator---commit_conflict.
+ 
+ # Hard Constraints
+ - Evidence first: NEVER fabricate citations or sources. Every factual statement in the final deliverable must be supported by evidence.

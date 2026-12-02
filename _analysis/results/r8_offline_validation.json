@@ -1,0 +1,108 @@
+{
+  "note": "Offline validation of the rejected r8 note-side value recovery. Produced by _analysis/r8_offline_check.py; no generation arm was run.",
+  "recovery_applied": {
+    "notes_scanned": 3585,
+    "added_lines": 8930,
+    "table_rows_added": 1805,
+    "non_verbatim_after_whitespace_normalisation": 0
+  },
+  "coverage": {
+    "orig30": {
+      "char_budget": 30000,
+      "criteria_with_numbers": 3427,
+      "all_tokens_present": 2500,
+      "all_tokens_rate": 73.0,
+      "any_token_present": 3147,
+      "any_token_rate": 91.8,
+      "claims": 21603,
+      "distinct_numeric_tokens": 9249
+    },
+    "orig60": {
+      "char_budget": 60000,
+      "criteria_with_numbers": 3427,
+      "all_tokens_present": 2557,
+      "all_tokens_rate": 74.6,
+      "any_token_present": 3173,
+      "any_token_rate": 92.6,
+      "claims": 33124,
+      "distinct_numeric_tokens": 11190
+    },
+    "rec30": {
+      "char_budget": 30000,
+      "criteria_with_numbers": 3427,
+      "all_tokens_present": 2477,
+      "all_tokens_rate": 72.3,
+      "any_token_present": 3127,
+      "any_token_rate": 91.2,
+      "claims": 21431,
+      "distinct_numeric_tokens": 9265
+    },
+    "tab30": {
+      "char_budget": 30000,
+      "criteria_with_numbers": 3427,
+      "all_tokens_present": 2498,
+      "all_tokens_rate": 72.9,
+      "any_token_present": 3141,
+      "any_token_rate": 91.7,
+      "claims": 22077,
+      "distinct_numeric_tokens": 9312
+    }
+  },
+  "churn": {
+    "orig30_claims": 21603,
+    "rec30_claims": 21431,
+    "claims_lost": 4769,
+    "claims_gained": 4597,
+    "displaced_pct_of_original": 22.1
+  },
+  "assertion_rate_r7_reports": {
+    "tasks": 132,
+    "mean_claims": 163.7,
+    "numeric_claims": 21590,
+    "asserted": 5861,
+    "assertion_rate": 27.1,
+    "pearson_claims_vs_rate": 0.105,
+    "by_quintile": [
+      {
+        "quintile": 1,
+        "tasks": 26,
+        "mean_claims": 112.7,
+        "numeric_claims": 2925,
+        "asserted": 666,
+        "rate": 22.8
+      },
+      {
+        "quintile": 2,
+        "tasks": 26,
+        "mean_claims": 154.2,
+        "numeric_claims": 4007,
+        "asserted": 1041,
+        "rate": 26.0
+      },
+      {
+        "quintile": 3,
+        "tasks": 26,
+        "mean_claims": 163.8,
+        "numeric_claims": 4259,
+        "asserted": 1250,
+        "rate": 29.3
+      },
+      {
+        "quintile": 4,
+        "tasks": 26,
+        "mean_claims": 174.2,
+        "numeric_claims": 4529,
+        "asserted": 1215,
+        "rate": 26.8
+      },
+      {
+        "quintile": 5,
+        "tasks": 28,
+        "mean_claims": 209.9,
+        "numeric_claims": 5870,
+        "asserted": 1689,
+        "rate": 28.8
+      }
+    ]
+  }
+}

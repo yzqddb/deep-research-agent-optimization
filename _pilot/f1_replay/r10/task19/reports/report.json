@@ -1,0 +1,5 @@
+{
+  "status": "completed",
+  "report_path": "reports/report.md",
+  "summary": "The comprehensive Chinese-language research report on observability vs. monitoring in modern distributed systems has been successfully finalized and saved to `reports/report.md`. The report strictly adheres to the user's requirements, covering fundamental concepts (monitoring vs. observability definitions, Three Pillars, Four Golden Signals), system requirements (data correlation, topology mapping, single source of truth), and a detailed solution comparison table for specified academic (EMMCS, ZerOps4E, FMonE, SmartX MVF, CLAMBS) and industry tools (Prometheus, Jaeger, OpenTelemetry, ELK Stack, Instana, Splunk, Dynatrace, Datadog). All content is grounded in evidence available as of early 2022, explicitly excluding the prohibited IEEE survey article. Conflicts regarding SmartX MVF's open-source status, ZerOps4E's attribution, and terminology variations (Three Pillars vs. MELT) were identified, resolved with conservative, evidence-based reasoning, and documented within the report."
+}

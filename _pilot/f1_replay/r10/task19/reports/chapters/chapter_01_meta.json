@@ -1,0 +1,44 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "监控与可观测性的根本区别",
+  "chapter_goals": [
+    "给出监控与可观测性各自的定义与出处",
+    "阐明\"已知未知\"与\"未知未知\"的核心区分",
+    "说明两者并非严格二分、常被混用的实际情况",
+    "梳理各厂商（Splunk、Dynatrace、IBM、Grafana、Honeycomb、Google Cloud、New Relic）在2021年前后的定义口径"
+  ],
+  "sections_description": "1. 传统监控的定义（Google SRE 第6章）\n   - 监控是持续观察一组预定义指标/输出的活动\n   - 白盒监控与黑盒监控的官方定义\n   - 仪表盘、告警、根因分析、节点等配套术语定义\n2. 可观测性的定义与控制论渊源\n   - 源自控制论：由系统外部输出推断其内部状态的程度\n   - Splunk/Dynatrace/IBM/New Relic/Grafana/Honeycomb 等的公开定义（含时间）\n   - 强调\"调试未预先定义的属性\"、探索式查询\n3. 关键区别：已知未知 vs 未知未知\n   - 监控回答\"我们知道要问的问题\"，可观测性回答\"我们尚未预料到的问题\"\n   - DORA 对两者的正式界定\n4. 非严格二分\n   - \"三个支柱\"提法起源于 Cindy Sridharan 2018 年 O'Reilly 著作第4章\n   - 实践中两词常互换使用；可观测性通常建立在监控之上",
+  "candidate_evidence": [
+    "007e7c",
+    "2a20df",
+    "51859e",
+    "55227a",
+    "e4827c",
+    "c619e0"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:23",
+  "reranked_evidence": [
+    "007e7c",
+    "c619e0",
+    "2a20df",
+    "51859e",
+    "55227a",
+    "e4827c"
+  ],
+  "cited_urls": [
+    "https://sre.google/sre-book/monitoring-distributed-systems/",
+    "https://dora.dev/capabilities/monitoring-and-observability",
+    "https://en.wikipedia.org/wiki/Observability_(software)",
+    "https://www.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html",
+    "https://cloud.google.com/architecture/devops/devops-measurement-monitoring-and-observability",
+    "https://www.ibm.com/topics/observability",
+    "https://www.dynatrace.com/news/blog/what-is-observability-2/",
+    "https://newrelic.com/blog/best-practices/what-is-observability",
+    "https://opentelemetry.io/docs/specs/otel/glossary/",
+    "https://research.google/pubs/pub36356/",
+    "https://www.w3.org/TR/2021/REC-trace-context-1-20211123/",
+    "https://www.dynatrace.com/resources/ebooks/pillars-of-observability"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+ "runs": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r1b/ms_deepresearch_v2_r1b",
+ "tasks": 9,
+ "totals": {
+  "queries": 277,
+  "unique_queries": 277,
+  "rows": 1652,
+  "absent": 132,
+  "absent_named_in_a_query": 0
+ },
+ "per_task": [
+  {
+   "task_id": "task7",
+   "queries": 26,
+   "unique_queries": 26,
+   "rows": 126,
+   "spans": 32,
+   "absent": 13,
+   "absent_in_query": 0
+  },
+  {
+   "task_id": "task1+",
+   "queries": 39,
+   "unique_queries": 39,
+   "rows": 255,
+   "spans": 67,
+   "absent": 18,
+   "absent_in_query": 0
+  },
+  {
+   "task_id": "task51",
+   "queries": 37,
+   "unique_queries": 37,
+   "rows": 244,
+   "spans": 60,
+   "absent": 38,
+   "absent_in_query": 0
+  },
+  {
+   "task_id": "task2+",
+   "queries": 46,
+   "unique_queries": 46,
+   "rows": 267,
+   "spans": 64,
+   "absent": 42,
+   "absent_in_query": 0
+  },
+  {
+   "task_id": "task52",
+   "queries": 22,
+   "unique_queries": 22,
+   "rows": 121,
+   "spans": 7,
+   "absent": 5,
+   "absent_in_query": 0
+  },
+  {
+   "task_id": "task3+",
+   "queries": 29,
+   "unique_queries": 29,
+   "rows": 166,
+   "spans": 26,
+   "absent": 4,
+   "absent_in_query": 0
+  },
+  {
+   "task_id": "task53",
+   "queries": 30,
+   "unique_queries": 30,
+   "rows": 177,
+   "spans": 4,
+   "absent": 2,
+   "absent_in_query": 0
+  },
+  {
+   "task_id": "task4",
+   "queries": 17,
+   "unique_queries": 17,
+   "rows": 120,
+   "spans": 3,
+   "absent": 1,
+   "absent_in_query": 0
+  },
+  {
+   "task_id": "task4+",
+   "queries": 31,
+   "unique_queries": 31,
+   "rows": 176,
+   "spans": 14,
+   "absent": 9,
+   "absent_in_query": 0
+  }
+ ]
+}

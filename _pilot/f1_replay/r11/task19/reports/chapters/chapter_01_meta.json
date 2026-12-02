@@ -1,0 +1,38 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "监控与可观测性的根本区别",
+  "chapter_goals": [
+    "给出监控与可观测性的权威定义（Google SRE、DORA、控制论起源）",
+    "阐明'被动预设阈值告警'与'主动探索未知问题'的本质差异",
+    "说明白盒/黑盒监控以及二者并非严格二分的行业共识"
+  ],
+  "sections_description": "1. 定义的来源与含义\n   - Google SRE Book 第6章对 monitoring 的官方定义及 dashboard/alert/root cause/node 等术语\n   - 可观测性的控制论起源（匈牙利语观察者，Rudolf Kálmán）与软件领域借用\n   - DORA 对 Monitoring 与 Observability 的形式化定义对比\n   预期输出：连贯段落 + 定义对照表\n2. 根本区别的展开\n   - 监控回答'已知问题'（预定义指标/日志），可观测性支持对'未预先定义属性'的主动调试\n   - 白盒 vs 黑盒监控；症状式告警理念\n   - 行业共识：两个术语有时互换使用，并非严格二分\n   预期输出：叙述性综合，引用厂商定义（Grafana/Honeycomb/IBM/Dynatrace/Google Cloud/New Relic）",
+  "candidate_evidence": [
+    "007e7c",
+    "2a20df",
+    "c619e0",
+    "51859e"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:22",
+  "reranked_evidence": [
+    "007e7c",
+    "c619e0",
+    "2a20df",
+    "51859e"
+  ],
+  "cited_urls": [
+    "https://sre.google/sre-book/monitoring-distributed-systems/",
+    "https://dora.dev/capabilities/monitoring-and-observability",
+    "https://en.wikipedia.org/wiki/Observability_(software)",
+    "https://cloud.google.com/architecture/devops/devops-measurement-monitoring-and-observability",
+    "https://www.ibm.com/topics/observability",
+    "https://www.dynatrace.com/news/blog/what-is-observability-2/",
+    "https://newrelic.com/blog/best-practices/what-is-observability",
+    "https://www.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html",
+    "https://www.w3.org/TR/2021/REC-trace-context-1-20211123/",
+    "https://opentelemetry.io/docs/concepts/signals/",
+    "https://opentelemetry.io/docs/specs/otel/glossary/"
+  ]
+}

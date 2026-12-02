@@ -1,0 +1,1048 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-11-26T00:57:56",
+  "notes": {
+    "3c6c41": {
+      "title": "Land value tax (LVT) theory: efficiency, fixed supply, Henry George theorem, and Friedman/Vickrey endorsements",
+      "task_id": "T4",
+      "summary": "Theoretical case for taxing land only: near-zero deadweight loss due to fixed land supply, Henry George theorem, Friedman/Vickrey endorsements, plus documented limits (revenue ceiling, contested fairness).",
+      "sources": [
+        {
+          "url": "https://www.econlib.org/library/Enc/bios/George.html",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Henry_George_theorem",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.progress.org/wiki/tax-land-not-labor",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.maxwell.syr.edu/docs/default-source/research/cpr/property-tax-webinar-series/incidence-efficiency-of-land-value-taxation-2024-11-accessible.pdf",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://capitol.texas.gov/tlodocs/84R/handouts/C0402016042609001/bea2aad8-64fb-4985-a479-4721a2cfb896.PDF",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.scirp.net/journal/paperinformation?paperid=118668",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "land_value_tax",
+        "efficiency",
+        "henry_george_theorem",
+        "theory",
+        "incidence"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T00:39:31"
+    },
+    "3d83f3": {
+      "title": "Danish land-tax quasi-experiment (Nielsson, Wroblewski & Yding 2024): limited capitalization, burden shared with tenants, null effects on development",
+      "task_id": "T4",
+      "summary": "Best modern causal evidence on land-only taxation: efficiency costs appear small, but taxes do not fully capitalize into prices—tenants/future buyers share the burden, and rent-regulated settings make LVT more regressive than theory suggests.",
+      "sources": [
+        {
+          "url": "https://www.maxwell.syr.edu/docs/default-source/research/cpr/property-tax-webinar-series/incidence-efficiency-of-land-value-taxation-2024-11-accessible.pdf",
+          "published_at": "2024-11-01",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "land_value_tax",
+        "empirical",
+        "denmark",
+        "incidence",
+        "capitalization",
+        "regressivity"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T00:39:31"
+    },
+    "f6b195": {
+      "title": "Property tax incidence debate: benefit-tax view vs capital-tax (\"new\") view vs traditional view",
+      "task_id": "T4",
+      "summary": "Unified property tax incidence is contested between the benefit-user-charge view and the distortionary capital-tax (new) view; the efficiency verdict for taxing land+buildings together is model-dependent.",
+      "sources": [
+        {
+          "url": "https://www.lincolninst.edu/publications/articles/who-pays-property-tax",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.policyarchive.org/download/6749",
+          "published_at": "2007-01-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://taxfoundation.org/research/all/state/property-tax-relief-reform-options",
+          "published_at": "2024-11-01",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://journals.law.harvard.edu/jol/2025-02-22/your-house-is-worth-more-than-they-think-the-strange-case-of-property-tax-regressivity",
+          "published_at": "2025-02-22",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "property_tax",
+        "incidence",
+        "new_view",
+        "benefit_view",
+        "capitalization",
+        "unified_tax"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T00:39:31"
+    },
+    "5a3d07": {
+      "title": "Split-rate (differential land/building rates) empirical record: Pittsburgh, Harrisburg, Pennsylvania panels, business formation",
+      "task_id": "T4",
+      "summary": "Split-rate taxation has moderate-strong US evidence (PA panels, Pittsburgh, Harrisburg, McKeesport) of boosting construction, density and business formation, with counter-evidence from Auckland and attribution caveats.",
+      "sources": [
+        {
+          "url": "https://www.chicagofed.org/-/media/publications/chicago-fed-letter/2023/cfl489.pdf",
+          "published_at": "2023-11-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://itep.org/land-value-taxes-how-smart-policy-design-can-advance-progressive-goals",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.progress.org/wiki/split-rate-increases-construction",
+          "published_at": "2026-06-06",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.lincolninst.edu/app/uploads/legacy-files/pubfiles/banzhaf-wp08sb1.pdf",
+          "published_at": "2008-01-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.cga.ct.gov/2003/olrdata/pd/rpt/2003-R-0820.htm",
+          "published_at": "2003-11-18",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://landeconomics.org/lvt-legislation/pennsylvania",
+          "published_at": "2026-10-29",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://progressandpovertyinstitute.org/wp-content/uploads/PALandTaxReport.pdf",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "split_rate",
+        "pittsburgh",
+        "harrisburg",
+        "empirical",
+        "construction",
+        "business_formation",
+        "differential_rates"
+      ],
+      "quality_score": 89,
+      "created_at": "2026-11-26T00:39:31"
+    },
+    "02b0b2": {
+      "title": "Public land ownership context: China land finance, lease premiums vs recurrent tax, Shanghai/Chongqing pilots, HK/Singapore/Canberra comparators",
+      "task_id": "T4",
+      "summary": "Under public land ownership (China, HK, Singapore, Canberra), land value is captured via lump-sum lease premiums; China's five property-related taxes are transaction-weighted, pilots (Shanghai/Chongqing 2011) tax combined property, and a land-only tax conflicts analytically with the state's own ground rent.",
+      "sources": [
+        {
+          "source_tier": "primary",
+          "url": "https://www.lincolninst.edu/publications/articles/chinas-property-tax-reform",
+          "published_at": "2012-04-01"
+        },
+        {
+          "source_tier": "primary",
+          "url": "https://www.lincolninst.edu/app/uploads/legacy-files/pubfiles/collecting-land-value-public-land-leasing_0.pdf",
+          "published_at": "2012-01-01"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.piie.com/research/piie-charts/2024/chinese-local-governments-reliance-land-revenue-drops-property-downturn",
+          "published_at": "2024-01-01"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://english.ckgsb.edu.cn/knowledge/professor_analysis/series-chinas-real-estate-problem-4-land-finance-and-local-government-revenue-structures"
+        },
+        {
+          "source_tier": "official",
+          "url": "https://www.unescap.org/sites/default/files/Day%202%20Session%204_Zheng%20Jian_Land%20lease%20in%20China.pdf",
+          "published_at": "2019-12-01"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://michael-hudson.com/2013/07/china-avoid-the-wests-debt-overhead-a-land-tax-is-needed-to-hold-down-housing-prices",
+          "published_at": "2013-07-01"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.progress.org/wiki/public-land-leasing"
+        }
+      ],
+      "tags": [
+        "china",
+        "public_land_ownership",
+        "leasehold",
+        "land_transfer_fees",
+        "property_tax_pilot",
+        "institutional_context"
+      ],
+      "quality_score": 91,
+      "created_at": "2026-11-26T00:40:45"
+    },
+    "a2244d": {
+      "title": "Building/improvement-only taxation: distortion mechanisms (underinvestment, density, inner-city decay) vs assessment-practicality advantages",
+      "task_id": "T4",
+      "summary": "Buildings-only/improvement-heavy taxation: theory and evidence on underinvestment, density/sprawl effects (conditional), assessment practicality advantages, and depreciating revenue base.",
+      "sources": [
+        {
+          "source_tier": "official",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2014/04/greening-the-property-tax_g17a247b/5jz5pzw9mwzn-en.pdf",
+          "published_at": "2014-04-01"
+        },
+        {
+          "source_tier": "primary",
+          "url": "https://matthewturner.org/ec2410/readings/Breuckner_Kim_ITPF_2003.pdf",
+          "published_at": "2003-01-01"
+        },
+        {
+          "source_tier": "primary",
+          "url": "https://www.nber.org/system/files/chapters/c11350/c11350.pdf",
+          "published_at": "1987-01-01"
+        },
+        {
+          "source_tier": "primary",
+          "url": "https://www.lincolninst.edu/publications/working-papers/property-taxation-residential-density"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.dcpolicycenter.org/publications/land-value-tax"
+        },
+        {
+          "source_tier": "official",
+          "url": "https://www.imf.org/external/pubs/ft/wp/2013/wp13129.pdf",
+          "published_at": "2013-06-01"
+        }
+      ],
+      "tags": [
+        "building_tax",
+        "improvements",
+        "distortion",
+        "sprawl",
+        "density",
+        "assessment_capacity",
+        "revenue"
+      ],
+      "quality_score": 87,
+      "created_at": "2026-11-26T00:40:45"
+    },
+    "da4982": {
+      "title": "赵燕菁《大崛起》“土地财政”的升级与退出：增量/存量分区域渐进过渡 + “先租后售”保障房机制（第一方来源）",
+      "task_id": "T3",
+      "summary": "赵燕菁（厦门大学教授，中国城市规划学会副理事长）在其《大崛起：中国经济的增长与转型》第二章第三节中提出了把城市分为“存量/增量”两部分、渐进开征财产税并以“先租后售”保障房实现土地财政升级与退出的完整机制设计，是本次研究任务所述“增量—存量协同”思路最接近的第一方中文学术/政策来源。",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/692307880_828724",
+          "published_at": "2023-06-29",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.guancha.cn/zhaoyanjing/2022_12_09_670449.shtml",
+          "published_at": "2022-12-09",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "土地财政",
+        "赵燕菁",
+        "先租后售",
+        "财产税",
+        "保障房",
+        "proposal",
+        "primary-source"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T00:42:07"
+    },
+    "668ba6": {
+      "title": "“非普通住房/改善性住房”官方认定依据：容积率低于1.0 或 单套建筑面积超144平方米（国办发〔2005〕26号授权各省标准）",
+      "task_id": "T3",
+      "summary": "中国官方“普通住房/非普通住宅”分类长期以住宅小区建筑容积率1.0（含）以上、单套建筑面积120—144平方米（含）以下、成交价低于同级别土地住房平均交易价格1.2/1.4倍以下三项条件同时满足为准，故“容积率低于1.0 或 单套建筑面积超过144平方米”正是既有的“非普通住宅”界定口径，为提案中“改善性住房”定义提供了独立的法规基础。",
+      "sources": [],
+      "tags": [
+        "非普通住宅",
+        "容积率1.0",
+        "144平方米",
+        "普通住房标准",
+        "official",
+        "definition"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T00:42:07"
+    },
+    "55f68c": {
+      "title": "OECD design evidence: unified recurrent property tax vs split-rate — administration, revaluation, zoning interaction, ambiguous sprawl/equity",
+      "task_id": "T4",
+      "summary": "OECD design guidance: unified recurrent property tax delivers revenue autonomy/stability but ambiguous equity; split-rate boosts building yet sprawl impact unclear and requires separate assessments; binding zoning converts tax advantages into capitalized price increases.",
+      "sources": [
+        {
+          "source_tier": "official",
+          "url": "https://www.oecd.org/en/publications/making-property-tax-reform-happen-in-china_bd0fbae3-en/full-report/component-5.html",
+          "published_at": "2024-06-01"
+        },
+        {
+          "source_tier": "official",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/07/housing-taxation-in-oecd-countries_1ee79763/03dfe007-en.pdf",
+          "published_at": "2022-07-01"
+        },
+        {
+          "source_tier": "official",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2014/04/the-political-economy-of-property-tax-reform_g17a247c/5jz5pzvzv6r7-en.pdf",
+          "published_at": "2014-04-01"
+        }
+      ],
+      "tags": [
+        "oecd",
+        "unified_property_tax",
+        "split_rate",
+        "design",
+        "assessment",
+        "zoning_interaction",
+        "revenue_autonomy"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T00:42:59"
+    },
+    "10c311": {
+      "title": "Classical shifting results: Oates 1969 land-vs-structures incidence; Pollock & Shoup 1977 (+25% capital investment without improvement tax); second-best caveats",
+      "task_id": "T4",
+      "summary": "Canonical incidence results: land taxes capitalize onto owners, building taxes shift forward to purchasers and suppress capital investment (~+25% investment if improvement tax removed, Pollock-Shoup 1977); full improvement exemption still second-best problematic.",
+      "sources": [
+        {
+          "source_tier": "primary",
+          "url": "https://gwern.net/doc/economics/georgism/1969-oates.pdf",
+          "published_at": "1969-01-01"
+        },
+        {
+          "source_tier": "primary",
+          "url": "https://cooperative-individualism.org/shoup-donald_the-effect-of-shifting-the-property-tax-base-1977-feb.pdf",
+          "published_at": "1977-02-01"
+        },
+        {
+          "source_tier": "primary",
+          "url": "https://www.lincolninst.edu/app/uploads/legacy-files/pubfiles/rethinking-property-tax-incentives-for-business-full_0.pdf",
+          "published_at": "2021-06-01"
+        },
+        {
+          "source_tier": "primary",
+          "url": "https://z-y-huang.github.io/assets/pdf/PropertyTax.pdf",
+          "published_at": "2025-11-28"
+        }
+      ],
+      "tags": [
+        "oates_1969",
+        "pollock_shoup",
+        "shifting",
+        "capitalization",
+        "building_tax",
+        "optimal_tax_caveat"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T00:42:59"
+    },
+    "5910db": {
+      "title": "Implementation examples (Victoria, Singapore, Finland, Denmark, PA) and four-regime beneficiary mapping",
+      "task_id": "T4",
+      "summary": "Live land-only (Victoria site-value + VRLT), hybrid (Singapore AV), split-rate (Finland, PA) and unified (OECD/US) implementations with current rates/thresholds, plus mechanism-grounded beneficiary mapping for all four regimes.",
+      "sources": [
+        {
+          "source_tier": "secondary",
+          "url": "https://www.forgeproperty.com.au/en-au/media/stamp-duty-land-tax-2026-victorian-election-melbourne-buyers-investors",
+          "published_at": "2026-01-01"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.forgeproperty.com.au/en-au/media/are-melbourne-property-investments-still-worth-it-despite-victorias-high-land-tax-burden"
+        },
+        {
+          "source_tier": "official",
+          "url": "https://www.oecd.org/en/publications/making-property-tax-reform-happen-in-china_bd0fbae3-en/full-report/component-5.html",
+          "published_at": "2024-06-01"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://landeconomics.org/lvt-legislation/pennsylvania",
+          "published_at": "2026-10-29"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://360fs.com.au/blog/victorian-land-tax-changes-2026-what-melbourne-investors-should-know"
+        }
+      ],
+      "tags": [
+        "international_examples",
+        "victoria_land_tax",
+        "singapore",
+        "finland",
+        "beneficiaries",
+        "synthesis"
+      ],
+      "quality_score": 80,
+      "created_at": "2026-11-26T00:44:00"
+    },
+    "8014be": {
+      "title": "“增量与存量协同”转型方案的完整枚举来源（AI生成报告，非一手权威来源）——八项条款逐条照录",
+      "task_id": "T3",
+      "summary": "本任务所列八项具体条款的唯一完整枚举来源是一份AI生成的“土地财政转型研究报告”（托管于HuggingFace基准数据集），提出“增量与存量协同”方案，含土地出让金转向改善型住房、存量房产税、利润税、先租后售与住房券等全部内容，但该文本无可追溯的人类作者与原始出处，不能视为一手权威来源。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/muset-ai/DeepResearch-Bench-II-Dataset/blob/main/Gemini3-Pro-DeepResearch/idx-1.md",
+          "source_tier": "unknown"
+        }
+      ],
+      "tags": [
+        "增量存量协同",
+        "改善型住房",
+        "利润税",
+        "先租后售",
+        "住房券",
+        "购房券",
+        "AI-generated",
+        "unverified-primary"
+      ],
+      "quality_score": 45,
+      "created_at": "2026-11-26T00:44:09"
+    },
+    "30d522": {
+      "title": "独立佐证①：租赁住房税收优惠的官方依据（2021年第24号公告）与“先租后售/房票”在现实政策中的对应物",
+      "task_id": "T3",
+      "summary": "租赁住房税收优惠在中国已有可核验的官方依据（财税2021年第24号公告：增值税5%减按1.5%、房产税减按4%），“先租后售”的现实对应物是政府回购存量商品房转保租房但尚无租金抵购房款的产权转换条款，“购房券”的现实对应物是征收补偿用的“房票”与各地进城购房补贴，均与提案设想存在实质差异。",
+      "sources": [
+        {
+          "url": "https://www.shui5.cn/article/87/141326.html",
+          "published_at": "2021-07-15",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://shanghai.chinatax.gov.cn/zcwj/rdwd/202109/t460324.html",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://guangdong.chinatax.gov.cn/gdsw/xwzcwj/2022-05/07/7249dcce39034fb5894b4c97787fdb39/files/d2415c8bcfff4db3b98fd647e4765e06.docx",
+          "published_at": "2022-05-07",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.mee.gov.cn/zcwj/gwywj/202107/t20210704_845205.shtml",
+          "published_at": "2021-07-04",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.eeo.com.cn/2024/0111/626503.shtml",
+          "published_at": "2024-01-11",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://jingji.cctv.com/2025/02/01/ARTI3isDZDsIW6sICyt2nhT5250201.shtml",
+          "published_at": "2025-02-01",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_25128996",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "http://news.xinhuanet.com/politics/2016-05/18/c_128993132.htm",
+          "published_at": "2016-05-18",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.waizi.org.cn/rule/37556.html",
+          "published_at": "2016-12-17",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.cls.cn/detail/1153514",
+          "published_at": "2022-10-13",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://cbgc.scol.com.cn/news/4890446",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "租赁住房税收优惠",
+        "公告2021年第24号",
+        "房产税4%",
+        "增值税1.5%",
+        "先租后售",
+        "房票",
+        "购房补贴",
+        "保障性租赁住房",
+        "official"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T00:44:09"
+    },
+    "a71c5e": {
+      "title": "独立佐证②：房地产税/房产税的真实法律与试点状态（2021年人大常委会授权决定、沪深渝试点规则、2026年进展）——证明提案条款并非现行政策",
+      "task_id": "T3",
+      "summary": "独立佐证显示：中国目前对个人自住住房并不普遍征收房产税，2021年全国人大常委会授权的五年期房地产税改革试点因国务院试点办法未印发而从未落地，2026年10月授权已期满；因此提案中的存量房产税、住房券、先租后售等安排均属未实施的设想。",
+      "sources": [
+        {
+          "published_at": "2021-10-23",
+          "source_tier": "official",
+          "url": "http://www.news.cn/politics/2021-10/23/c_1127988515.htm"
+        },
+        {
+          "published_at": "2021-10-23",
+          "source_tier": "official",
+          "url": "https://www.xinhuanet.com/fortune/2021-10/23/c_1127988515.htm"
+        },
+        {
+          "published_at": "2026-07-27",
+          "source_tier": "secondary",
+          "url": "https://m.21jingji.com/article/20260727/herald/f343668eb0ea77126e5dd91cffb6e432.html"
+        },
+        {
+          "published_at": "2026-11-18",
+          "source_tier": "secondary",
+          "url": "https://news.qq.com/rain/a/20261118A0AXKJ00"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://baike.fang.com/baike/item/%E6%88%BF%E4%BA%A7%E7%A8%8E%E8%AF%95%E7%82%B9/2050863"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.boss-young.com/newsDetail?id=21270855-52fd-4293-98ec-08dc0b651319"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://pic.bankofchina.com/bocappd/rareport/202007/P020200727517905196161.pdf"
+        },
+        {
+          "url": "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+          "published_at": "2014-04-14",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.ndrc.gov.cn/wsdwhfz/202403/t20240326_1365255.html",
+          "published_at": "2024-03-26",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "房地产税",
+        "授权决定2021",
+        "试点未落地",
+        "上海试点",
+        "重庆试点",
+        "房产税暂行条例",
+        "status",
+        "not-enacted"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T00:45:07"
+    },
+    "737cfd": {
+      "title": "2021年全国土地出让收入87051亿元及占财政收入的比重（财政部官方口径）",
+      "task_id": "task7",
+      "summary": "财政部官方数据：2021年全国国有土地使用权出让收入87051亿元（+3.5%），相当于全国一般公共预算收入202539亿元的约43.0%、地方一般公共预算本级收入111077亿元的约78.4%。",
+      "sources": [
+        {
+          "url": "http://gks.mof.gov.cn/tongjishuju/202201/t20220128_3785692.htm",
+          "published_at": "2022-01-29",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.mof.gov.cn/jrttts/202201/t20220129_3785852.htm",
+          "published_at": "2022-01-29",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://m.yicai.com/news/101305481.html",
+          "published_at": "2022-01-29",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+          "published_at": "2025-03-23",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "land_finance",
+        "2021",
+        "MOF_official",
+        "ratio"
+      ],
+      "quality_score": 97,
+      "created_at": "2026-11-26T00:46:09"
+    },
+    "a6fce1": {
+      "title": "第一方来源精确校勘：赵燕菁《大崛起》\"土地财政的升级与退出\"存量九条 + 先租后售全套机制（含数字示例）——证实不含\"利润税/住房券/改善型住房\"条款",
+      "task_id": "T3",
+      "summary": "赵燕菁《大崛起》\"土地财政的升级与退出\"给出\"存量渐进征财产税（九条）+增量维持土地财政并推'先租后售'保障房\"的第一方完整方案，但其中并无\"改善型住房转向\"\"利润税\"\"住房券\"等条款，证明任务所列八项条款系混合了其他来源/AI生成内容。",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/692307880_828724",
+          "published_at": "2023-06-29",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.sifl.org.cn/show.asp?id=1482",
+          "published_at": "2014-07-15",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.guancha.cn/zhaoyanjing/2022_12_09_670449.shtml",
+          "published_at": "2022-12-09",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.aisixiang.com/data/184897.html",
+          "published_at": "2026-09-04",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://ghzyj.sh.gov.cn/ddsqzl/2025zxh/zjgd/20251211/4d9bd903fceb453a866d952b6d630301.html",
+          "published_at": "2025-12-06",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.guancha.cn/zhaoyanjing/2026_06_26_821696.shtml",
+          "published_at": "2026-06-26",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://yabook.org/post/10262.html",
+          "published_at": "2023-02-07",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "赵燕菁",
+        "大崛起",
+        "先租后售",
+        "存量增量",
+        "财产税九条",
+        "保障房",
+        "资产担保债券",
+        "first-party",
+        "T3"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T00:49:40"
+    },
+    "21d439": {
+      "title": "真实学术/机构方案要素校勘：童超\"年租制+土地开发金/使用金双轨制\"、范子英宽税基房产税测算、粤开证券六项转型建议——均无\"利润税/住房券\"",
+      "task_id": "T3",
+      "summary": "对中文权威文献的系统检索显示，真实的土地财政转型方案（社科院童超\"年租制/土地开发金与使用金双轨制\"、范子英宽税基房产税测算、粤开证券六项建议、中行研究院利益相关者分析）均不含\"房地产利润税\"\"住房券\"\"土地出让金转向改善型住房\"条款，可据此判定这三项为AI生成内容而非既有政策讨论。",
+      "sources": [
+        {
+          "url": "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+          "published_at": "2014-04-14",
+          "source_tier": "primary"
+        },
+        {
+          "url": "http://www.crfoundation.org/filesCser/201202.pdf",
+          "published_at": "2013-05-02",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+          "published_at": "2025-03-23",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://pic.bankofchina.com/bocappd/rareport/202007/P020200727517905196161.pdf",
+          "published_at": "2020-07-24",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "http://ier.ruc.edu.cn/docs/2026-08/9d170a00d91642deb8864b383f9bbaf1.pdf",
+          "published_at": "2021-11-24",
+          "source_tier": "primary"
+        },
+        {
+          "url": "http://jjckb.xinhuanet.com/20250220/b7bd9890681248eea534f5f90d1f2e02/c.html",
+          "published_at": "2025-02-20",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "童超",
+        "年租制",
+        "土地开发金",
+        "土地使用金",
+        "双轨制",
+        "范子英",
+        "宽税基房产税",
+        "粤开证券",
+        "房地产稳定基金",
+        "要素校勘",
+        "T3"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T00:49:40"
+    },
+    "3bf678": {
+      "title": "综合判定卡：八项条款逐条溯源结果——哪些有第一方来源、哪些仅存在于AI生成文本",
+      "task_id": "T3",
+      "summary": "经逐条溯源校勘，八项条款中\"存量财产税+增量土地财政\"\"先租后售\"\"租赁税收优惠\"有第一方学术或官方依据，而\"土地出让金转向改善型住房\"\"开发利润税\"\"住房券财源化\"三项在所有人类权威来源中均不存在，仅见于AI生成基准文本，故整个八项组合应判定为部分真实的混合方案。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/muset-ai/DeepResearch-Bench-II-Dataset/blob/main/Gemini3-Pro-DeepResearch/idx-1.md",
+          "source_tier": "unknown"
+        },
+        {
+          "url": "https://www.sohu.com/a/692307880_828724",
+          "published_at": "2023-06-29",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+          "published_at": "2014-04-14",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.shui5.cn/article/87/141326.html",
+          "published_at": "2021-07-15",
+          "source_tier": "official"
+        },
+        {
+          "url": "http://www.news.cn/politics/2021-10/23/c_1127988515.htm",
+          "published_at": "2021-10-23",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "synthesis",
+        "真实性校勘",
+        "T3",
+        "混合方案判定",
+        "不可追溯条款",
+        "利润税",
+        "住房券",
+        "改善型住房"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T00:49:59"
+    },
+    "87eeeb": {
+      "title": "量化背景卡：土地财政规模收缩（2021峰值8.7万亿→2024年4.87万亿）、房产税替代测算与政策共识清单",
+      "task_id": "T3",
+      "summary": "量化背景显示：土地出让收入从2021年峰值8.7万亿元降至2024年4.87万亿元（累计降逾44%），宽税基房产税理论上可覆盖地方土转收入的16.7%至100%以上，而2021年人大授权的五年期房地产税试点办法从未印发并于2026年10月期满，构成评估任何\"增量—存量协同\"转型方案的现实约束基线。",
+      "sources": [
+        {
+          "url": "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+          "published_at": "2025-03-23",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "http://www.crfoundation.org/filesCser/201202.pdf",
+          "published_at": "2013-05-02",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pic.bankofchina.com/bocappd/rareport/202007/P020200727517905196161.pdf",
+          "published_at": "2020-07-24",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "http://www.news.cn/politics/2021-10/23/c_1127988515.htm",
+          "published_at": "2021-10-23",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://www.shui5.cn/article/87/141326.html",
+          "published_at": "2021-07-15",
+          "source_tier": "official"
+        },
+        {
+          "url": "http://jjckb.xinhuanet.com/20250220/b7bd9890681248eea534f5f90d1f2e02/c.html",
+          "published_at": "2025-02-20",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.sifl.org.cn/show.asp?id=1482",
+          "published_at": "2014-07-15",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "土地出让收入",
+        "数据",
+        "房产税测算",
+        "授权决定",
+        "24号公告",
+        "房地产稳定基金",
+        "量化背景",
+        "T3"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T00:50:25"
+    },
+    "06a12d": {
+      "title": "1998年全国（地方）土地出让收入507亿元——第一财经引官方数据，与粤开证券分省加总精确吻合",
+      "task_id": "task7",
+      "summary": "1998年全国（地方）土地出让收入为507亿元（官方数据，经第一财经引述），且与粤开证券基于《中国国土资源年鉴》的31省分项加总（恰好507.0亿元）精确互相印证。",
+      "sources": [
+        {
+          "url": "https://www.yicai.com/news/101079337.html",
+          "published_at": "2021-06-10",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.ykzq.com/products/download-new/rpt/2024-02-25/b2edc85fb2d3404194fc697585bf2e2b.pdf",
+          "published_at": "2024-02-25",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://plc.pku.edu.cn",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "土地出让收入",
+        "1998",
+        "507亿",
+        "国土资源年鉴",
+        "基期数据",
+        "task7"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T00:55:23"
+    },
+    "46a96b": {
+      "title": "2008年全国土地出让收入两种口径：国土部合同价款约9600亿元 vs 财政部预算口径10375.28亿元",
+      "task_id": "",
+      "summary": "2008年全国土地出让收入有两个官方口径：国土资源部公报/年鉴的合同价款口径约9600亿元（31省加总9661.8亿元），以及财政部预算报告的\"土地出让及新增建设用地土地有偿使用费收入\"10375.28亿元；两者差异源于合同价款vs实际入库、是否含补缴与新增建设用地费等制度性口径区别。",
+      "sources": [
+        {
+          "url": "https://www.rmlt.com.cn/2014/0425/262145.shtml",
+          "published_at": "2014-04-25",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "http://www.xinhuanet.com/politics/2016-02/16/c_128721680.htm",
+          "published_at": "2016-02-16",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://finance.sina.cn/sa/2009-04-01/detail-ikknscsi7090508.d.html",
+          "published_at": "2009-04-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.sohu.com/a/212665450_807373",
+          "published_at": "2016-01-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.ykzq.com/products/download-new/rpt/2024-02-25/b2edc85fb2d3404194fc697585bf2e2b.pdf",
+          "published_at": "2024-02-25",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "土地出让收入",
+        "2008",
+        "9600亿",
+        "10375.28亿",
+        "口径差异",
+        "终值数据",
+        "task7"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T00:55:23"
+    },
+    "e436e3": {
+      "title": "1998–2008年土地出让收入CAGR计算：主方案34.8%（口径一致），财政部口径替代方案35.8%",
+      "task_id": "task7",
+      "summary": "以口径一致的1998年507亿元与2008年9600亿元（国土部/年鉴口径）计算，1998–2008年土地出让收入CAGR≈34.8%；若终值改用财政部口径10375.28亿元则≈35.8%，但存在口径断裂需披露。",
+      "sources": [
+        {
+          "url": "https://www.yicai.com/news/101079337.html",
+          "published_at": "2021-06-10",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://www.rmlt.com.cn/2014/0425/262145.shtml",
+          "published_at": "2014-04-25",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://finance.sina.cn/sa/2009-04-01/detail-ikknscsi7090508.d.html",
+          "published_at": "2009-04-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.ykzq.com/products/download-new/rpt/2024-02-25/b2edc85fb2d3404194fc697585bf2e2b.pdf",
+          "published_at": "2024-02-25",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "CAGR",
+        "年均增长率",
+        "1998-2008",
+        "计算",
+        "task7"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T00:55:36"
+    },
+    "4bfe45": {
+      "title": "官方交叉验证：刘尚希（财政部）2008–2014年土地出让收入年均增长26.3%；国土部1999–2008累计5.3万亿元",
+      "task_id": "task7",
+      "summary": "财政部所长刘尚希官方文章给出2008–2014年土地出让收入年均增长26.3%，与财政部口径2008年10375.28亿元相互验证；国土部2010年发布1999–2008十年累计5.3万亿元，与本任务计算的十年约35%CAGR序列内部一致。",
+      "sources": [
+        {
+          "published_at": "2015-05-01",
+          "source_tier": "official",
+          "url": "http://www.mof.gov.cn/gkml/diaochayanjiu/201505/t20150501_1226052.htm"
+        },
+        {
+          "published_at": "2016-02-16",
+          "source_tier": "secondary",
+          "url": "http://chinareform.net/plus/view.php?aid=2168"
+        }
+      ],
+      "tags": [
+        "交叉验证",
+        "刘尚希",
+        "26.3%",
+        "5.3万亿",
+        "task7"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T00:55:44"
+    },
+    "56d9b8": {
+      "title": "汇总判定卡：1998–2008年土地出让收入CAGR≈34.8%（507亿→9600亿，国土口径）及口径警示全集",
+      "task_id": "task7",
+      "summary": "按口径一致的国土部/年鉴数据（1998年507亿元→2008年约9600亿元），1998–2008年中国土地出让收入CAGR≈34.8%（十年增约18.9倍）；若2008改用财政部口径10375.28亿元则≈35.8%，两口径差异及2007年前无财政部数据等caveats已完整记录。",
+      "sources": [
+        {
+          "published_at": "2021-06-10",
+          "source_tier": "secondary",
+          "url": "https://www.yicai.com/news/101079337.html"
+        },
+        {
+          "published_at": "2024-02-25",
+          "source_tier": "secondary",
+          "url": "https://www.ykzq.com/products/download-new/rpt/2024-02-25/b2edc85fb2d3404194fc697585bf2e2b.pdf"
+        },
+        {
+          "published_at": "2014-04-25",
+          "source_tier": "secondary",
+          "url": "https://www.rmlt.com.cn/2014/0425/262145.shtml"
+        },
+        {
+          "published_at": "2016-02-16",
+          "source_tier": "secondary",
+          "url": "http://www.xinhuanet.com/politics/2016-02/16/c_128721680.htm"
+        },
+        {
+          "published_at": "2009-04-01",
+          "source_tier": "primary",
+          "url": "https://finance.sina.cn/sa/2009-04-01/detail-ikknscsi7090508.d.html"
+        },
+        {
+          "published_at": "2016-01-01",
+          "source_tier": "primary",
+          "url": "https://www.sohu.com/a/212665450_807373"
+        },
+        {
+          "published_at": "2015-05-01",
+          "source_tier": "official",
+          "url": "http://www.mof.gov.cn/gkml/diaochayanjiu/201505/t20150501_1226052.htm"
+        }
+      ],
+      "tags": [
+        "task7",
+        "最终计算",
+        "CAGR",
+        "1998-2008",
+        "土地出让收入",
+        "口径caveats"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T00:56:06"
+    },
+    "085f8e": {
+      "title": "1998–2008年土地出让收入年度序列（年鉴/公报口径拼接，含2004缺口标注）",
+      "task_id": "task7",
+      "summary": "拼接出1998–2008年中国土地出让收入年度序列（1998:507→1999:514.33→2003:5421.31→2007:11948→2008:~9600亿元），并用地土部\"1999–2008累计5.3万亿\"校验一致，2004年为唯一缺口。",
+      "sources": [
+        {
+          "source_tier": "primary",
+          "url": "https://plc.pku.edu.cn/virtual_attach_file.vsb?afc=GM7lfPUm9sMmG8UkzG8MmQkMzCZM4URPL8rfLmCPUzrfMm90gihFp2hmCIa0n1hRUSyDUSh2U8rVMmUbUlCiU8U8nR-DU8Q7LR6fM4UbU8nFLml4M4MfUNrFLzVfM4UYgjfNQmOeLS8YgjfNQmOep2xbqjTTp1hXptQ0g47PMmv0Lzv4okbw6278c&oid=1637885555&tid=1167&nid=1738&e=.pdf"
+        },
+        {
+          "published_at": "2021-06-10",
+          "source_tier": "secondary",
+          "url": "https://www.yicai.com/news/101079337.html"
+        },
+        {
+          "published_at": "2014-04-25",
+          "source_tier": "secondary",
+          "url": "https://www.rmlt.com.cn/2014/0425/262145.shtml"
+        },
+        {
+          "published_at": "2016-02-16",
+          "source_tier": "secondary",
+          "url": "http://www.xinhuanet.com/politics/2016-02/16/c_128721680.htm"
+        }
+      ],
+      "tags": [
+        "task7",
+        "年度序列",
+        "1998-2008",
+        "年鉴口径"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T00:56:18"
+    }
+  },
+  "analyses": {
+    "6e2c81": {
+      "title": "报告综合框架：历史依赖、政策方案可追溯性与制度比较边界",
+      "task_id": "task7",
+      "summary": "将土地财政转型报告的历史数据、负面机制与政策建议区分为官方事实、来源支持的提案要素和无法独立证实的用户指定设计，避免将设想误写成实施政策。",
+      "based_on_note_ids": [
+        "737cfd",
+        "06a12d",
+        "3bf678",
+        "a6fce1",
+        "21d439",
+        "3c6c41",
+        "a2244d",
+        "f6b195",
+        "5a3d07"
+      ],
+      "tags": [
+        "synthesis",
+        "land_finance",
+        "policy_provenance"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T00:57:56",
+      "path": "evidence/analyses/analysis_6e2c81.md"
+    }
+  }
+}

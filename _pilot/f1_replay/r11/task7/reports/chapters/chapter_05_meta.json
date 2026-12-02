@@ -1,0 +1,41 @@
+{
+  "chapter_id": 5,
+  "chapter_title": "新增房产税收入的用途：先租后售与住房券",
+  "chapter_goals": [
+    "说明按城市类型分流的两类政策方向",
+    "解释'先租后售'住房的定义与运作机制（含数字示例）",
+    "解释'住房券'的定义、现实对应物（房票）与在新框架下的运作",
+    "标注建议性质"
+  ],
+  "sections_description": "### 5.1 两类城市的政策方向\n- 住房存量大的城市：收购/盘活存量商品房改造为保障性租赁住房并执行'先租后售'，减少新建供地。\n- 流动人口多的城市：以'住房券'补贴符合条件家庭的租金或购房首付，并与公共服务准入衔接。\n### 5.2 '先租后售'住房\n- 赵燕菁原创机制设想：50m²成本20万元、月租500元/人、夫妻年租约1.2万元、10年12万元、15年补足差额获完整产权；covered bonds融资；30%商品房/70%保障房配比锚。\n- 现实中无任何省市落地为现行法律政策；现实对应物为政府回购存量商品房转保障性租赁住房（无租金抵购房款条款）。\n### 5.3 '住房券'\n- 现实对应物：征收补偿'房票'与多地进城农民购房补贴，属需求侧补贴工具而非土地财政替代财源。\n- 作为新增房产税收入分配工具的安排未见一手来源，属规范性设计。",
+  "candidate_evidence": [
+    "3bf678",
+    "8014be",
+    "a6fce1",
+    "21d439",
+    "87eeeb",
+    "da4982",
+    "a71c5e"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:59:37",
+  "reranked_evidence": [
+    "a6fce1",
+    "da4982",
+    "30d522",
+    "a71c5e",
+    "3bf678",
+    "87eeeb"
+  ],
+  "cited_urls": [
+    "https://www.sohu.com/a/692307880_828724",
+    "https://www.guancha.cn/zhaoyanjing/2022_12_09_670449.shtml",
+    "http://news.xinhuanet.com/politics/2016-05/18/c_128993132.htm",
+    "https://www.waizi.org.cn/rule/37556.html",
+    "https://www.eeo.com.cn/2024/0111/626503.shtml",
+    "https://jingji.cctv.com/2025-02-01/ARTI3isDZDsIW6sICyt2nhT5250201.shtml",
+    "http://www.news.cn/politics/2021-10/23/c_1127988515.htm",
+    "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf"
+  ]
+}

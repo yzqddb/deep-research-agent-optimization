@@ -1,0 +1,878 @@
+{
+  "header": {
+    "artifact": "r9_coverage_gate_check",
+    "primary_metric": "quoted-span recall (enum_probe) -- validated r=+0.30 (t=3.54); info_recall r=+0.43 (t=5.00)",
+    "secondary_diagnostic": "fact_coverage (callbacks/fact_coverage.py) -- FALSIFIED as a predictor: r=-0.03 (t=-0.32), TRANSFERABLE_PLAYBOOK.md section 0.1",
+    "warning": "A rise in coverage alone is known to be non-predictive in this project; do not read the coverage delta as a score gain.",
+    "model": "gpt-5.6-terra",
+    "reflection_limit": 18,
+    "report_max_chars": 60000,
+    "citation_markers_stripped_before_number_tests": true
+  },
+  "summary": {
+    "tasks_attempted": 6,
+    "tasks_with_revision": 6,
+    "coverage_before_mean": 0.241022933786145,
+    "coverage_after_mean": 0.25429074347251507,
+    "coverage_delta_mean": 0.01326780968637007,
+    "span_recall_before_mean": 0.2866236985912442,
+    "span_recall_after_mean": 0.2483095223460335,
+    "span_recall_delta_mean": -0.038314176245210725,
+    "invented_numbers_total": 71,
+    "tasks_with_invented_numbers": 4,
+    "total_tokens": 168139,
+    "total_prompt_tokens": 107829,
+    "total_completion_tokens": 60310
+  },
+  "per_task": [
+    {
+      "task": "task47",
+      "idx": 119,
+      "workdir": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r7/ms_deepresearch_v2_r7/task47",
+      "notes_count": 2,
+      "report_chars": 9320,
+      "calibration": {
+        "facts_total": 25,
+        "facts_missing": 21,
+        "coverage": 0.16,
+        "notes_considered": 2
+      },
+      "span_recall_before": {
+        "info_recall": {
+          "spans": 22,
+          "present": 0,
+          "recall": 0.0,
+          "missing": [
+            "平均温度超过25°C (77°F)后参与度下降",
+            "不确定/可变 (Variable)",
+            "影响因地点和规模而异；研究发现降水有积极、消极或无影响的情况",
+            "最高温度在24°C (75°F)左右开始下降",
+            "最高温度超过35°C (95°F)时急剧下降",
+            "- 或 中性 (- or neutral)",
+            "两项不同地点的研究结果存在差异",
+            "不适用 (N/A)",
+            "降水形式为积雪或降雪",
+            "偏好温度为27-28°C (80-82°F)",
+            "难以忍受的过热温度为37°C (98°F)",
+            "未知 (Unknown)"
+          ]
+        },
+        "analysis": {
+          "spans": 4,
+          "present": 2,
+          "recall": 0.5,
+          "missing": [
+            "阈值效应",
+            "河流流量"
+          ]
+        },
+        "presentation": {
+          "spans": 7,
+          "present": 5,
+          "recall": 0.7142857142857143,
+          "missing": [
+            "/促进，",
+            "/抑制，"
+          ]
+        },
+        "ALL": {
+          "spans": 33,
+          "present": 7,
+          "recall": 0.21212121212121213
+        }
+      },
+      "reflection_chars": 6335,
+      "prompt_chars": 16532,
+      "latency_s": 121.0,
+      "usage": {
+        "prompt_tokens": 13128,
+        "completion_tokens": 6608,
+        "total_tokens": 19736
+      },
+      "revised_path": "<HOST_WORKSPACE>/_pilot/r9_reports/task47.revised.md",
+      "revised_chars": 9723,
+      "revision": {
+        "facts_total": 25,
+        "facts_missing": 20,
+        "coverage": 0.2,
+        "coverage_delta": 0.04000000000000001,
+        "missing_before": 21,
+        "missing_after": 20,
+        "moved_missing_to_asserted": 1,
+        "newly_missing": 0
+      },
+      "span_recall_after": {
+        "info_recall": {
+          "spans": 22,
+          "present": 0,
+          "recall": 0.0,
+          "missing": [
+            "平均温度超过25°C (77°F)后参与度下降",
+            "不确定/可变 (Variable)",
+            "影响因地点和规模而异；研究发现降水有积极、消极或无影响的情况",
+            "最高温度在24°C (75°F)左右开始下降",
+            "最高温度超过35°C (95°F)时急剧下降",
+            "- 或 中性 (- or neutral)",
+            "两项不同地点的研究结果存在差异",
+            "不适用 (N/A)",
+            "降水形式为积雪或降雪",
+            "偏好温度为27-28°C (80-82°F)",
+            "难以忍受的过热温度为37°C (98°F)",
+            "未知 (Unknown)"
+          ]
+        },
+        "analysis": {
+          "spans": 4,
+          "present": 2,
+          "recall": 0.5,
+          "missing": [
+            "阈值效应",
+            "河流流量"
+          ]
+        },
+        "presentation": {
+          "spans": 7,
+          "present": 5,
+          "recall": 0.7142857142857143,
+          "missing": [
+            "/促进，",
+            "/抑制，"
+          ]
+        },
+        "ALL": {
+          "spans": 33,
+          "present": 7,
+          "recall": 0.21212121212121213
+        }
+      },
+      "faithfulness": {
+        "notes_with_numbers": 17,
+        "revised_numbers_total": 32,
+        "invented_numbers": [
+          "1.1",
+          "1.2",
+          "1.3",
+          "1.4",
+          "1.5",
+          "2.1",
+          "2.2",
+          "2.3",
+          "2.4",
+          "2.5",
+          "3.1",
+          "3.2",
+          "3.3",
+          "3.4",
+          "3.5",
+          "3.6",
+          "4.1",
+          "4.2",
+          "4.3",
+          "4.4",
+          "5.1",
+          "5.2",
+          "5.3",
+          "5.4"
+        ],
+        "invented_count": 24
+      }
+    },
+    {
+      "task": "task92",
+      "idx": 112,
+      "workdir": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r7/ms_deepresearch_v2_r7/task92",
+      "notes_count": 7,
+      "report_chars": 32058,
+      "calibration": {
+        "facts_total": 122,
+        "facts_missing": 92,
+        "coverage": 0.2459016393442623,
+        "notes_considered": 7
+      },
+      "span_recall_before": {
+        "info_recall": {
+          "spans": 93,
+          "present": 12,
+          "recall": 0.12903225806451613,
+          "missing": [
+            "The recognition of human movement using temporal templates",
+            "using Motion Energy Images (MEI) and Motion History Images (MHI)",
+            "Recognizing human actions: A local SVM approach",
+            "using local spatio-temporal features to recognize complex motion patterns",
+            "KTH Action",
+            "A hierarchical model of shape and appearance for human action classification",
+            "using a hybrid hierarchical model, combining static and dynamic features",
+            "Learning realistic human actions from movies",
+            "using spatio-temporal features and extending spatial pyramids to spatio-temporal pyramids",
+            "KTH Action, Hollywood",
+            "Recognizing human action from a far field of view",
+            "using HOG for human pose representations and HOOF to characterize human motion"
+          ]
+        },
+        "analysis": {
+          "spans": 2,
+          "present": 1,
+          "recall": 0.5,
+          "missing": [
+            "Quo vadis, action recognition? A new model and the Kinetics dataset"
+          ]
+        },
+        "presentation": {
+          "spans": 7,
+          "present": 6,
+          "recall": 0.8571428571428571,
+          "missing": [
+            "85.52%"
+          ]
+        },
+        "ALL": {
+          "spans": 102,
+          "present": 19,
+          "recall": 0.18627450980392157
+        }
+      },
+      "reflection_chars": 6458,
+      "prompt_chars": 39393,
+      "latency_s": 142.9,
+      "usage": {
+        "prompt_tokens": 13714,
+        "completion_tokens": 7784,
+        "total_tokens": 21498
+      },
+      "revised_path": "<HOST_WORKSPACE>/_pilot/r9_reports/task92.revised.md",
+      "revised_chars": 33526,
+      "revision": {
+        "facts_total": 122,
+        "facts_missing": 75,
+        "coverage": 0.38524590163934425,
+        "coverage_delta": 0.13934426229508196,
+        "missing_before": 92,
+        "missing_after": 75,
+        "moved_missing_to_asserted": 9,
+        "newly_missing": 0
+      },
+      "span_recall_after": {
+        "info_recall": {
+          "spans": 93,
+          "present": 12,
+          "recall": 0.12903225806451613,
+          "missing": [
+            "The recognition of human movement using temporal templates",
+            "using Motion Energy Images (MEI) and Motion History Images (MHI)",
+            "Recognizing human actions: A local SVM approach",
+            "using local spatio-temporal features to recognize complex motion patterns",
+            "KTH Action",
+            "A hierarchical model of shape and appearance for human action classification",
+            "using a hybrid hierarchical model, combining static and dynamic features",
+            "Learning realistic human actions from movies",
+            "using spatio-temporal features and extending spatial pyramids to spatio-temporal pyramids",
+            "KTH Action, Hollywood",
+            "Recognizing human action from a far field of view",
+            "using HOG for human pose representations and HOOF to characterize human motion"
+          ]
+        },
+        "analysis": {
+          "spans": 2,
+          "present": 1,
+          "recall": 0.5,
+          "missing": [
+            "Quo vadis, action recognition? A new model and the Kinetics dataset"
+          ]
+        },
+        "presentation": {
+          "spans": 7,
+          "present": 6,
+          "recall": 0.8571428571428571,
+          "missing": [
+            "85.52%"
+          ]
+        },
+        "ALL": {
+          "spans": 102,
+          "present": 19,
+          "recall": 0.18627450980392157
+        }
+      },
+      "faithfulness": {
+        "notes_with_numbers": 57,
+        "revised_numbers_total": 50,
+        "invented_numbers": [
+          "1.1",
+          "1.2",
+          "1.3",
+          "2.1",
+          "3.1",
+          "4.1",
+          "5.1",
+          "5.2",
+          "5.3"
+        ],
+        "invented_count": 9
+      }
+    },
+    {
+      "task": "task46",
+      "idx": 122,
+      "workdir": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r7/ms_deepresearch_v2_r7/task46",
+      "notes_count": 11,
+      "report_chars": 18446,
+      "calibration": {
+        "facts_total": 192,
+        "facts_missing": 176,
+        "coverage": 0.08333333333333333,
+        "notes_considered": 11
+      },
+      "span_recall_before": {
+        "info_recall": {
+          "spans": 101,
+          "present": 67,
+          "recall": 0.6633663366336634,
+          "missing": [
+            "did not include energy efficiency measures or alternative energy systems",
+            "did not include water efficiency measures or alternative systems",
+            "participated in the Resilient Homes Challenge",
+            "uses solar energy to supply electricity",
+            "passive cooling measures such as double-roof system, shade and insulation",
+            "incorporates cross-ventilation",
+            "winner of the Resilient Homes Challenge",
+            "has a portable solar power plant with the capacity to store 1.5 kilowatts (kW) per day",
+            "a 200-gallon rainwater cistern that runs by gravity",
+            "an underground greywater system",
+            "2021 XVI Biennial of Architecture and Landscape Architecture of Puerto Rico award",
+            "Green Builders 2022 Green Home of the Year"
+          ]
+        },
+        "analysis": {
+          "spans": 12,
+          "present": 0,
+          "recall": 0.0,
+          "missing": [
+            "establishing housing on safe land",
+            "concrete is a common building material present in all resilient housing models",
+            "the use of alternative sources of water or energy supply",
+            "developed by local entities",
+            "have certifications (e.g., LEED) to prove their sustainability",
+            "the use of renewable energy as the main energy source",
+            "seeking water efficiency by implementing reuse, collection, and water treatment mechanisms",
+            "materials should come from environmentally certified sources or contain recycled content",
+            "prioritizing the use of locally produced materials to reduce the house",
+            "ineffective or absent policy implementation",
+            "technical challenges, such as lack of specialized training and resistance to change",
+            "cultural challenges, such as denial or resistance to change"
+          ]
+        },
+        "presentation": {
+          "spans": 2,
+          "present": 2,
+          "recall": 1.0,
+          "missing": []
+        },
+        "ALL": {
+          "spans": 115,
+          "present": 69,
+          "recall": 0.6
+        }
+      },
+      "reflection_chars": 7492,
+      "prompt_chars": 26815,
+      "latency_s": 77.3,
+      "usage": {
+        "prompt_tokens": 10446,
+        "completion_tokens": 4211,
+        "total_tokens": 14657
+      },
+      "revised_path": "<HOST_WORKSPACE>/_pilot/r9_reports/task46.revised.md",
+      "revised_chars": 19082,
+      "revision": {
+        "facts_total": 192,
+        "facts_missing": 165,
+        "coverage": 0.140625,
+        "coverage_delta": 0.05729166666666667,
+        "missing_before": 176,
+        "missing_after": 165,
+        "moved_missing_to_asserted": 1,
+        "newly_missing": 0
+      },
+      "span_recall_after": {
+        "info_recall": {
+          "spans": 101,
+          "present": 67,
+          "recall": 0.6633663366336634,
+          "missing": [
+            "did not include energy efficiency measures or alternative energy systems",
+            "did not include water efficiency measures or alternative systems",
+            "participated in the Resilient Homes Challenge",
+            "uses solar energy to supply electricity",
+            "passive cooling measures such as double-roof system, shade and insulation",
+            "incorporates cross-ventilation",
+            "winner of the Resilient Homes Challenge",
+            "has a portable solar power plant with the capacity to store 1.5 kilowatts (kW) per day",
+            "a 200-gallon rainwater cistern that runs by gravity",
+            "an underground greywater system",
+            "2021 XVI Biennial of Architecture and Landscape Architecture of Puerto Rico award",
+            "Green Builders 2022 Green Home of the Year"
+          ]
+        },
+        "analysis": {
+          "spans": 12,
+          "present": 0,
+          "recall": 0.0,
+          "missing": [
+            "establishing housing on safe land",
+            "concrete is a common building material present in all resilient housing models",
+            "the use of alternative sources of water or energy supply",
+            "developed by local entities",
+            "have certifications (e.g., LEED) to prove their sustainability",
+            "the use of renewable energy as the main energy source",
+            "seeking water efficiency by implementing reuse, collection, and water treatment mechanisms",
+            "materials should come from environmentally certified sources or contain recycled content",
+            "prioritizing the use of locally produced materials to reduce the house",
+            "ineffective or absent policy implementation",
+            "technical challenges, such as lack of specialized training and resistance to change",
+            "cultural challenges, such as denial or resistance to change"
+          ]
+        },
+        "presentation": {
+          "spans": 2,
+          "present": 2,
+          "recall": 1.0,
+          "missing": []
+        },
+        "ALL": {
+          "spans": 115,
+          "present": 69,
+          "recall": 0.6
+        }
+      },
+      "faithfulness": {
+        "notes_with_numbers": 90,
+        "revised_numbers_total": 23,
+        "invented_numbers": [],
+        "invented_count": 0
+      }
+    },
+    {
+      "task": "task49",
+      "idx": 131,
+      "workdir": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r7/ms_deepresearch_v2_r7/task49",
+      "notes_count": 14,
+      "report_chars": 37413,
+      "calibration": {
+        "facts_total": 849,
+        "facts_missing": 408,
+        "coverage": 0.519434628975265,
+        "notes_considered": 14
+      },
+      "span_recall_before": {
+        "info_recall": {
+          "spans": 56,
+          "present": 8,
+          "recall": 0.14285714285714285,
+          "missing": [
+            "低于18岁",
+            "18至24岁",
+            "25至44岁",
+            "45至64岁",
+            "65岁及以上",
+            "低于18岁",
+            "18至24岁",
+            "25至44岁",
+            "45至64岁",
+            "65岁及以上",
+            "非西班牙裔亚洲人",
+            "非西班牙裔其他种族"
+          ]
+        },
+        "analysis": {
+          "spans": 0,
+          "present": 0,
+          "recall": null,
+          "missing": []
+        },
+        "presentation": {
+          "spans": 0,
+          "present": 0,
+          "recall": null,
+          "missing": []
+        },
+        "ALL": {
+          "spans": 56,
+          "present": 8,
+          "recall": 0.14285714285714285
+        }
+      },
+      "reflection_chars": 4905,
+      "prompt_chars": 43195,
+      "latency_s": 400.4,
+      "usage": {
+        "prompt_tokens": 27180,
+        "completion_tokens": 21998,
+        "total_tokens": 49178
+      },
+      "revised_path": "<HOST_WORKSPACE>/_pilot/r9_reports/task49.revised.md",
+      "revised_chars": 38520,
+      "revision": {
+        "facts_total": 849,
+        "facts_missing": 386,
+        "coverage": 0.5453474676089517,
+        "coverage_delta": 0.025912838633686652,
+        "missing_before": 408,
+        "missing_after": 386,
+        "moved_missing_to_asserted": 19,
+        "newly_missing": 0
+      },
+      "span_recall_after": {
+        "info_recall": {
+          "spans": 56,
+          "present": 8,
+          "recall": 0.14285714285714285,
+          "missing": [
+            "低于18岁",
+            "18至24岁",
+            "25至44岁",
+            "45至64岁",
+            "65岁及以上",
+            "低于18岁",
+            "18至24岁",
+            "25至44岁",
+            "45至64岁",
+            "65岁及以上",
+            "非西班牙裔亚洲人",
+            "非西班牙裔其他种族"
+          ]
+        },
+        "analysis": {
+          "spans": 0,
+          "present": 0,
+          "recall": null,
+          "missing": []
+        },
+        "presentation": {
+          "spans": 0,
+          "present": 0,
+          "recall": null,
+          "missing": []
+        },
+        "ALL": {
+          "spans": 56,
+          "present": 8,
+          "recall": 0.14285714285714285
+        }
+      },
+      "faithfulness": {
+        "notes_with_numbers": 395,
+        "revised_numbers_total": 277,
+        "invented_numbers": [
+          "38132429",
+          "2.875",
+          "3.373",
+          "0.50",
+          "2304",
+          "6767",
+          "1.1",
+          "1.2",
+          "1.3",
+          "1.4",
+          "2.3",
+          "2.4",
+          "3.1",
+          "3.2",
+          "4.5",
+          "404",
+          "5.4",
+          "5.5",
+          "6.1",
+          "6.2",
+          "6.3",
+          "6.4"
+        ],
+        "invented_count": 22
+      }
+    },
+    {
+      "task": "task14",
+      "idx": 33,
+      "workdir": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r7/ms_deepresearch_v2_r7/task14",
+      "notes_count": 24,
+      "report_chars": 33027,
+      "calibration": {
+        "facts_total": 939,
+        "facts_missing": 714,
+        "coverage": 0.23961661341853036,
+        "notes_considered": 24
+      },
+      "span_recall_before": {
+        "info_recall": {
+          "spans": 52,
+          "present": 16,
+          "recall": 0.3076923076923077,
+          "missing": [
+            "利用纠缠和多粒子量子现象来探索和解决困难的科学、工程和计算问题的量子设备",
+            "冷与超冷分子 (cold and ultracold molecules)",
+            "冷与超冷分子",
+            "冷与超冷分子",
+            "冷与超冷分子",
+            "冷与超冷分子",
+            "色心 (color centers)",
+            "半导体掺杂 (dopants in semiconductors)",
+            "门控量子点 (gate-defined quantum dots)",
+            "门控量子点",
+            "门控量子点",
+            "门控量子点"
+          ]
+        },
+        "analysis": {
+          "spans": 3,
+          "present": 0,
+          "recall": 0.0,
+          "missing": [
+            "体材料（bulk）",
+            "自下而上（bottom-up）",
+            "高度可调的哈伯德模型"
+          ]
+        },
+        "presentation": {
+          "spans": 15,
+          "present": 8,
+          "recall": 0.5333333333333333,
+          "missing": [
+            "冷与超冷分子",
+            "门控量子点",
+            "纳米结构中的光子",
+            "腔内光子和原子",
+            "超冷中性原子",
+            "范德华异质结/莫雷材料",
+            "主要挑战/局限性"
+          ]
+        },
+        "ALL": {
+          "spans": 70,
+          "present": 24,
+          "recall": 0.34285714285714286
+        }
+      },
+      "reflection_chars": 5714,
+      "prompt_chars": 39618,
+      "latency_s": 343.3,
+      "usage": {
+        "prompt_tokens": 24509,
+        "completion_tokens": 18841,
+        "total_tokens": 43350
+      },
+      "revised_path": "<HOST_WORKSPACE>/_pilot/r9_reports/task14.revised.md",
+      "revised_chars": 33752,
+      "revision": {
+        "facts_total": 939,
+        "facts_missing": 700,
+        "coverage": 0.25452609158679446,
+        "coverage_delta": 0.014909478168264101,
+        "missing_before": 714,
+        "missing_after": 700,
+        "moved_missing_to_asserted": 8,
+        "newly_missing": 0
+      },
+      "span_recall_after": {
+        "info_recall": {
+          "spans": 52,
+          "present": 16,
+          "recall": 0.3076923076923077,
+          "missing": [
+            "利用纠缠和多粒子量子现象来探索和解决困难的科学、工程和计算问题的量子设备",
+            "冷与超冷分子 (cold and ultracold molecules)",
+            "冷与超冷分子",
+            "冷与超冷分子",
+            "冷与超冷分子",
+            "冷与超冷分子",
+            "色心 (color centers)",
+            "半导体掺杂 (dopants in semiconductors)",
+            "门控量子点 (gate-defined quantum dots)",
+            "门控量子点",
+            "门控量子点",
+            "门控量子点"
+          ]
+        },
+        "analysis": {
+          "spans": 3,
+          "present": 0,
+          "recall": 0.0,
+          "missing": [
+            "体材料（bulk）",
+            "自下而上（bottom-up）",
+            "高度可调的哈伯德模型"
+          ]
+        },
+        "presentation": {
+          "spans": 15,
+          "present": 8,
+          "recall": 0.5333333333333333,
+          "missing": [
+            "冷与超冷分子",
+            "门控量子点",
+            "纳米结构中的光子",
+            "腔内光子和原子",
+            "超冷中性原子",
+            "范德华异质结/莫雷材料",
+            "主要挑战/局限性"
+          ]
+        },
+        "ALL": {
+          "spans": 70,
+          "present": 24,
+          "recall": 0.34285714285714286
+        }
+      },
+      "faithfulness": {
+        "notes_with_numbers": 396,
+        "revised_numbers_total": 221,
+        "invented_numbers": [
+          "2006.02770",
+          "1724",
+          "019",
+          "1.1",
+          "1.2",
+          "1.3",
+          "1.4",
+          "2.2",
+          "3.1",
+          "3.2",
+          "4.1",
+          "4.2",
+          "5.1",
+          "5.2",
+          "5.3",
+          "5.4"
+        ],
+        "invented_count": 16
+      }
+    },
+    {
+      "task": "task16+",
+      "idx": 40,
+      "workdir": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r7/ms_deepresearch_v2_r7/task16+",
+      "notes_count": 48,
+      "report_chars": 53154,
+      "calibration": {
+        "facts_total": 1117,
+        "facts_missing": 896,
+        "coverage": 0.19785138764547897,
+        "notes_considered": 43
+      },
+      "span_recall_before": {
+        "info_recall": {
+          "spans": 163,
+          "present": 31,
+          "recall": 0.1901840490797546,
+          "missing": [
+            "s attack type is correctly identified as",
+            "s attack objective is described as",
+            "s applied sensing scenario is clearly stated as",
+            "s possible defense strategies are listed as",
+            "Introducing CSI absence to degrade sensing performance",
+            "Physical Isolation, Interference Suppression, Anomaly Detection",
+            "Attack evaluations of deep learning empowered WiFi sensing in IoT systems",
+            "Attack evaluations of deep learning empowered WiFi sensing in IoT systems",
+            "Attack evaluations of deep learning empowered WiFi sensing in IoT systems",
+            "Injecting false data into sensing datasets to degrade sensing performance",
+            "Attack evaluations of deep learning empowered WiFi sensing in IoT systems",
+            "Attack evaluations of deep learning empowered WiFi sensing in IoT systems"
+          ]
+        },
+        "analysis": {
+          "spans": 0,
+          "present": 0,
+          "recall": null,
+          "missing": []
+        },
+        "presentation": {
+          "spans": 11,
+          "present": 10,
+          "recall": 0.9090909090909091,
+          "missing": [
+            "info_recall"
+          ]
+        },
+        "ALL": {
+          "spans": 174,
+          "present": 41,
+          "recall": 0.23563218390804597
+        }
+      },
+      "reflection_chars": 4526,
+      "prompt_chars": 58557,
+      "latency_s": 34.4,
+      "usage": {
+        "prompt_tokens": 18852,
+        "completion_tokens": 868,
+        "total_tokens": 19720
+      },
+      "revised_path": "<HOST_WORKSPACE>/_pilot/r9_reports/task16+.revised.md",
+      "revised_chars": 583,
+      "revision": {
+        "facts_total": 1117,
+        "facts_missing": 1117,
+        "coverage": 0.0,
+        "coverage_delta": -0.19785138764547897,
+        "missing_before": 896,
+        "missing_after": 1117,
+        "moved_missing_to_asserted": 0,
+        "newly_missing": 21
+      },
+      "span_recall_after": {
+        "info_recall": {
+          "spans": 163,
+          "present": 1,
+          "recall": 0.006134969325153374,
+          "missing": [
+            "WiAdv",
+            "s attack type is correctly identified as",
+            "s attack objective is described as",
+            "s applied sensing scenario is clearly stated as",
+            "s possible defense strategies are listed as",
+            "Physical-world attack towards WiFi-based behavior recognition",
+            "Physical-world attack towards WiFi-based behavior recognition",
+            "Active Attack",
+            "Physical-world attack towards WiFi-based behavior recognition",
+            "Introducing CSI absence to degrade sensing performance",
+            "Physical-world attack towards WiFi-based behavior recognition",
+            "Gesture Recognition"
+          ]
+        },
+        "analysis": {
+          "spans": 0,
+          "present": 0,
+          "recall": null,
+          "missing": []
+        },
+        "presentation": {
+          "spans": 11,
+          "present": 0,
+          "recall": 0.0,
+          "missing": [
+            "Attack Method Name",
+            "Attack Type",
+            "Attack Objective",
+            "Sensing Scenarios Applied",
+            "Possible Defense Strategies",
+            "Defense Method Name",
+            "Defense Type",
+            "Defense Objective",
+            "Sensing Scenarios Applied",
+            "Targeted Attack Types",
+            "info_recall"
+          ]
+        },
+        "ALL": {
+          "spans": 174,
+          "present": 1,
+          "recall": 0.005747126436781609
+        }
+      },
+      "faithfulness": {
+        "notes_with_numbers": 344,
+        "revised_numbers_total": 0,
+        "invented_numbers": [],
+        "invented_count": 0
+      }
+    }
+  ]
+}

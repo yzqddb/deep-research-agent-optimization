@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-12-01T22:59:45",
+  "conflicts": [
+    {
+      "id": "conflict_f59b5c",
+      "description": "两张诊断卡对并行 searcher 子代理的会话标识书写不一致：note 674e8b（T2）记为 \"task T3, session id ...-searcher_tool-0e54cc69\"，而 note 444eeb（T3）记为 memory 条目 \"deep-research-researcher-searcher_tool-54216135\"。二者描述的是同一次跨会话故障复现（相同的 ok=False / elapsed≈0.08–0.12s / source=tavily_extract 失败签名）。",
+      "evidence_ids": [
+        "674e8b",
+        "444eeb"
+      ],
+      "chapter_id": 5,
+      "resolution": "该差异属标识符层面的书写不一致，不影响\"故障为环境级全局中断\"的核心判定——两卡片在调用次数、返回体形态、耗时区间、根因归属与离线源排查结果上完全一致。已在报告第5.4节明示读者，并建议后续审计以 ms_agent.log 原始记录为准核对具体 session/memory 标识。",
+      "created_at": "2026-12-01T22:59:45"
+    }
+  ]
+}

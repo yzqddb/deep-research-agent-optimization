@@ -1,0 +1,43 @@
+{
+  "chapter_id": 2,
+  "chapter_title": "补充性方法之一：经典游戏设计书籍",
+  "chapter_goals": [
+    "介绍 Chris Crawford、Salen & Zimmerman、Ernest Adams、Adams & Dormans 等代表性著作的主要内容",
+    "说明每本书为何未能成为统一方法论"
+  ],
+  "sections_description": "### 1. 早期奠基：Crawford\n- The Art of Computer Game Design (1984, 1997 网络再版) 的定位与贡献\n- 第 6 章中的八步 Game Design Sequence\n- 局限：面向电子游戏早期语境、非通用可复用体系\n**产出形式**：叙述段落 + 步骤列举\n\n### 2. 理论化路径：Rules of Play\n- Salen & Zimmerman 2003（MIT Press）的核心概念（如 games as rule-based systems、meaningful play、design space 等按笔记所载）\n- 局限：偏理论框架与概念辨析，不提供端到端设计流程\n**产出形式**：叙述段落\n\n### 3. 工程化路径：Fundamentals of Game Design 与 Game Mechanics\n- Ernest Adams（含与 Dormans 合作的版本）教材式知识组织\n- Game Mechanics: Advanced Game Design (2012) 的关注点（内部经济、系统性机制）\n- 局限：教材性质、经验启发式为主，不构成统一方法\n**产出形式**：叙述段落 + 对比小结\n\n### 4. 为何书籍层无法统一方法论\n- 取向差异、抽象层级不同、缺乏共享词汇与验证\n**产出形式**：总结段",
+  "candidate_evidence": [
+    "375dea",
+    "b7f693",
+    "a533b0",
+    "c5f563",
+    "4b9234",
+    "7ff12c",
+    "374ab4",
+    "61a37d"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:30",
+  "reranked_evidence": [
+    "dad6eb",
+    "e20d3d",
+    "a533b0",
+    "c5f563",
+    "61a37d",
+    "374ab4",
+    "b7f693",
+    "4ac114",
+    "7ff12c"
+  ],
+  "cited_urls": [
+    "https://gameactive.org/dist/ACGD.pdf",
+    "https://mitpress.mit.edu/9780262240451/rules-of-play",
+    "https://www.designersnotebook.com/Books/Fundamentals3e/fundamentals3e.htm",
+    "https://ptgmedia.pearsoncmg.com/images/9780321820273/samplepages/0321820274.pdf",
+    "https://dl.digra.org/index.php/dl/article/download/606/606",
+    "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+    "https://dl.digra.org/index.php/dl/article/download/1935/1934",
+    "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey"
+  ]
+}

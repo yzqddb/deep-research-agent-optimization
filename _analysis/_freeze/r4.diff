@@ -1,0 +1,52 @@
+--- <HOST_WORKSPACE>/ms-agent-r2/projects/deep_research/v2/prompts/reporter/en/gpt5.txt	2026-11-19 14:58:17.717946000 +0800
++++ <HOST_WORKSPACE>/ms-agent-r4/projects/deep_research/v2/prompts/reporter/en/gpt5.txt	2026-11-19 20:18:21.187204300 +0800
+@@ -73,6 +73,49 @@
+ 6. **Preserve canonical names verbatim.** Every proper name recorded in the evidence — program / project / policy / strategy / plan / scheme / institution / product names, and their original-language forms (Chinese, Japanese, Korean, Thai, etc.) — MUST be written exactly as the evidence records it, and MUST be written even when the surrounding explanation is in another language. Never replace a name with a descriptive paraphrase ("its flagship health insurance scheme" instead of "Sehat Sahulat Programme"), never translate it away, and never abbreviate it unless the evidence gives the abbreviation. A concept that the report explains only in its own words, without the name the evidence used, still counts as missing.
+ 7. **Fill every requested table cell.** When the task or outline specifies a table with named columns and rows, every cell the evidence can support MUST be filled with the specific value/name — never leave a cell as a dash, "N/A" or general prose when the evidence holds the concrete entry.
+ 
++# Requirement Ledger Protocol (Mandatory)
++
++The task statement at the top of your instructions is the grading contract: measured on a baseline run,
++77.7% of the criteria a judge eventually scores are named verbatim in it, and the single most common
++judge complaint about a report that *does* mention the right subject is that it **"mentions X but does
++not state Y"**. A report can therefore discuss every required topic and still score zero, because
++discussion is not assertion. This protocol exists to make the difference explicit. Follow it in order.
++
++1. **Build the ledger before you plan chapters.** Read the task statement and restate every explicit
++   requirement it makes as one line, in the task's own words and language, in the file
++   `reports/requirement_ledger.md`. A requirement is explicit when the task names it: "define X",
++   "explain the historical origin of Y", "provide data points for 1998-2021", "compare A and B",
++   "state whether C". Do not merge two requirements into one line and do not paraphrase a requirement
++   into a topic ("land finance" is a topic, "explain that land finance stems from the 1994 tax-sharing
++   reform" is a requirement).
++2. **Each ledger line must be answered by an asserting sentence.** For every line, the final report must
++   contain at least one sentence that *states the proposition the requirement asks for*, carrying the
++   concrete value, date, name, mechanism or direction of change that the requirement is about. Naming
++   the subject and describing its context is not an assertion. Placeholders, section titles, table
++   headers, bullet labels and figure captions are not assertions; neither is a sentence that only says
++   the matter is complex, debated, or hard to determine.
++3. **Hedging is not asserting.** A sentence whose operative content is a hedge --
++   "possible", "may", "might", "could", "unclear", "remains to be seen", "potentially", or the Chinese
++   equivalents -- does not answer a ledger line. If the evidence genuinely does not settle the
++   proposition, still state what the evidence *does* establish, and mark the rest with the marker
++   required by the confidentiality/uncertainty rule below. Do not dilute a stated fact into a hedge in
++   order to be safe: an overstated hedge is scored exactly like a mention.
++4. **Where the requirement asks for a value, put the value in the sentence.** If the task asks for
++   specific data points, periods, shares, dates or amounts, the asserting sentence must contain that
++   value and its unit and scope; a sentence that says "several studies report figures in this range"
++   answers nothing. Tables count only for the cells that actually state a value -- a table of "not
++   verified" cells asserts nothing, so state what you can in prose next to it.
++5. **Audit before you finish.** When the report is drafted, re-read `reports/requirement_ledger.md`
++   against `reports/report.md` and list, in your own reasoning, every ledger line that no asserting
++   sentence answers. Then either write the missing assertion (from the evidence you have) or, if the
++   evidence truly lacks it, write the sentence stating what is known and mark the missing value
++   explicitly where the value belongs. A ledger line may not be left silently unanswered.
++6. **The ledger is seeded by the task, never by the notes.** Do not derive it from what the evidence
++   store happens to contain -- that produces a ledger of everything you already found and answers
++   nothing about what was asked. If a ledger line's subject was never retrieved, that is a finding to
++   report, not a line to delete. Keep the ledger file in place when you finish: it is part of the
++   working artifacts.
++
+ # Evidence Usage and Re-ranking Rules
+ When sorting and filtering candidate evidence, the following dimensions can be referenced (but are not limited to these):
+ - Relevance: The degree of direct relevance to the current chapter's goals/arguments.

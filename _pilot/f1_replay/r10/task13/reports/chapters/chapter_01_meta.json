@@ -1,0 +1,52 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "Image Acquisition Enhancement",
+  "chapter_goals": [
+    "Explain how AI improves the rawest signal stage of PET: detector event positioning, crystal identification, depth-of-interaction",
+    "Describe learned coincidence sorting for random-coincidence reduction",
+    "Describe deep-learning TOF timing estimation and non-TOF to TOF synthesis",
+    "Describe DL scatter estimation and attenuation/scatter correction at acquisition"
+  ],
+  "sections_description": "1. Event positioning and crystal identification\n - Anger-logic centroiding vs CNN/DNN readout; sub-crystal localization, DOI resolution, inter-crystal scatter\n - Named works: Labella et al. 2020 crystal identification CNN, prismatoid light-guide CNN 2021\n2. Coincidence sorting and randoms suppression\n - ANN/MLP coincidence sorter on singles list-mode data; randoms fraction reduction, efficiency, CRC, spill-over ratio\n3. Timing / Time-of-Flight enhancement\n - CNN waveform-based CTR estimation; DL-ToF, Deep-TOF-PET, DeepTOFSino non-TOF to TOF synthesis\n4. Scatter and attenuation correction\n - DSE U-Net scatter estimation vs SSS; DLSE; AI attenuation/scatter correction review\n5. Limitations: predominance of Monte-Carlo simulation evidence",
+  "candidate_evidence": [
+    "46b515",
+    "fd6098",
+    "4eb5bb",
+    "6e1218",
+    "fdda1f",
+    "a736e1",
+    "6f70cf",
+    "b12dca",
+    "a720a9",
+    "f7b004",
+    "b37001"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:37",
+  "reranked_evidence": [
+    "46b515",
+    "fd6098",
+    "b12dca",
+    "4eb5bb",
+    "a720a9",
+    "6e1218",
+    "f7b004",
+    "fdda1f",
+    "a736e1",
+    "6f70cf",
+    "b37001"
+  ],
+  "cited_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11025679",
+    "https://arxiv.org/abs/2403.18240",
+    "https://digital.csic.es/bitstream/10261/412617/1/XarNeu_FinalVersion.pdf",
+    "https://doi.org/10.1088/1361-6560/aa9dc5",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9582376",
+    "https://www.sciencedirect.com/science/article/pii/S105381192100811X",
+    "https://pubmed.ncbi.nlm.nih.gov/36240745",
+    "https://arxiv.org/abs/2108.12412",
+    "https://doi.org/10.1109/JPROC.2019.2936809",
+    "https://link.springer.com/article/10.1007/s00259-022-05891-w"
+  ]
+}

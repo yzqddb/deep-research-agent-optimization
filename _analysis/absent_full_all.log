@@ -1,0 +1,13 @@
+=== full 130 baseline, source=all (raw = bodies tree) ===
+--- baseline-full(130)   (source=all, tasks=130)
+    spans=3561   absent=1887  in_at_least_one_corpus=206   in_no_corpus=1681 
+      question     files=130    names_found=205   ( 10.9%)
+      search_plan  files=392    names_found=6     (  0.3%)
+      checklist    files=130    names_found=9     (  0.5%)
+      raw          files=28202  names_found=0     (  0.0%)
+    of the absent names:  10.9% appear in at least one corpus,  89.1% in none (no downstream rule can recover those)
+    wrote <HOST_WORKSPACE>/_analysis/results/absent_by_plan_full_all.json
+
+real	5m27.502s
+user	1m35.351s
+sys	0m14.422s

@@ -1,0 +1,23 @@
+task: 中国地方土地财政模式转型研究报告（截至2021年）
+critical_restriction:
+  must_not_view_or_cite:
+    title: The Local Land Finance Transformation with the Synergy of Increment and Inventory: A Case Study in China
+    authors: [Yuzhe Wu, Huiqiong Zhu, Sheng Zheng]
+    urls:
+      - https://www.mdpi.com/2073-445X/11/9/1529
+      - https://ideas.repec.org/a/gam/jlands/v11y2022i9p1529-d911573.html
+      - https://www.researchgate.net/publication/363532173_The_Local_Land_Finance_Transformation_with_the_Synergy_of_Increment_and_Inventory_A_Case_Study_in_China
+    handling: 研究过程不访问；即使意外出现也忽略且不引用
+coverage:
+  - 土地财政定义及历史渊源
+  - 1998-2021具体数据；2021全国土地出让收入及其占全国、地方一般公共预算收入比例
+  - 1998-2008土地出让收入年均增长率；明确收入单位、口径与计算方法
+  - 增量土地财政不可持续性
+  - 保障性住房供应不足、社会阶层固化、经济泡沫及实体经济挤出效应
+  - 转型核心：土地出让金由普通住房转向改善型住房；存量住房开征房产税
+  - 新增普通商品房利润税；改善型住房定义：容积率低于1.0或建筑面积超过144平方米
+  - 存量房产税对象：第二套普通商品房及改善型住房；租赁住房税收减免
+  - 新增税收用途：分别讨论住房存量大的城市、流动人口多的城市
+  - 解释先租后售住房和住房券及其运作
+  - 四税制表格：对土地征税、对建筑物征税、土地建筑物统一征税、土地建筑物差别税率；优点、缺点、主要受益者
+  - 逐项核对来源原名、数据和报告引文；证据不足之处明示

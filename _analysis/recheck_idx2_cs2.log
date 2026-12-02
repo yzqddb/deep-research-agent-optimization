@@ -1,0 +1,121 @@
+[init] log file: run_eval_idx2_cs2.log
+[init] GPT client initialized
+  - model: gpt-5.6-terra
+  - API URL: http://221.194.188.236/v1/chat/completions
+[info] found 1 valid pairs, start parallel processing (chunk_size=2)...
+[run] processing idx=2, file=idx-2.md, chunk_size=2
+[info] idx=2 Markdown read: length=92887
+[info] idx=2 has 109 rubric items, split into 55 batches
+[info] idx=2 processing batch 1/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98198
+[info] idx=2 processing batch 2/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98323
+[info] idx=2 processing batch 3/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98212
+[info] idx=2 processing batch 4/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98206
+[info] idx=2 processing batch 5/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98291
+[info] idx=2 processing batch 6/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98216
+[info] idx=2 processing batch 7/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98296
+[info] idx=2 processing batch 8/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98167
+[info] idx=2 processing batch 9/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98235
+[info] idx=2 processing batch 10/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98241
+[info] idx=2 processing batch 11/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98122
+[info] idx=2 processing batch 12/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98251
+[info] idx=2 processing batch 13/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98326
+[info] idx=2 processing batch 14/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98203
+[info] idx=2 processing batch 15/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98184
+[info] idx=2 processing batch 16/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98052
+[info] idx=2 processing batch 17/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98124
+[info] idx=2 processing batch 18/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98154
+[info] idx=2 processing batch 19/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98101
+[info] idx=2 processing batch 20/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98188
+[info] idx=2 processing batch 21/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98146
+[info] idx=2 processing batch 22/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98035
+[info] idx=2 processing batch 23/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98131
+[info] idx=2 processing batch 24/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98174
+[info] idx=2 processing batch 25/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98046
+[info] idx=2 processing batch 26/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98127
+[info] idx=2 processing batch 27/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98160
+[info] idx=2 processing batch 28/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98059
+[info] idx=2 processing batch 29/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98150
+[info] idx=2 processing batch 30/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98201
+[info] idx=2 processing batch 31/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98024
+[info] idx=2 processing batch 32/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98114
+[info] idx=2 processing batch 33/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98097
+[info] idx=2 processing batch 34/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98033
+[info] idx=2 processing batch 35/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98083
+[info] idx=2 processing batch 36/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98119
+[info] idx=2 processing batch 37/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98071
+[info] idx=2 processing batch 38/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98099
+[info] idx=2 processing batch 39/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98119
+[info] idx=2 processing batch 40/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98037
+[info] idx=2 processing batch 41/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98121
+[info] idx=2 processing batch 42/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98138
+[info] idx=2 processing batch 43/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98033
+[info] idx=2 processing batch 44/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98340
+[info] idx=2 processing batch 45/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98217
+[info] idx=2 processing batch 46/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98231
+[info] idx=2 processing batch 47/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98316
+[info] idx=2 processing batch 48/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98291
+[info] idx=2 processing batch 49/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98367
+[info] idx=2 processing batch 50/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98225
+[info] idx=2 processing batch 51/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98371
+[info] idx=2 processing batch 52/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98364
+[info] idx=2 processing batch 53/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98188
+[info] idx=2 processing batch 54/55 (2 items)
+[request] model=gpt-5.6-terra, text_length=98162
+[info] idx=2 processing batch 55/55 (1 items)
+[request] model=gpt-5.6-terra, text_length=97993
+[ok] idx=2 finished, total tokens=1410513 (input=1382522, output=27991, thoughts=16498)
+[info] appending results to result_subset_idx2_cs2.jsonl...
+[done] processing completed, results appended to result_subset_idx2_cs2.jsonl

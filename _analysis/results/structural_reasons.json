@@ -1,0 +1,39 @@
+{
+ "total_rows": 3880,
+ "zeros": 2409,
+ "groups": {
+  "structural_zero(span in report)": {
+   "n": 493,
+   "buckets": {
+    "absent_or_not_stated": 252,
+    "other": 38,
+    "has_related_no_assertion": 109,
+    "mention_only": 69,
+    "format": 25
+   },
+   "criteria_with_quoted_literal": 493
+  },
+  "structural_zero(all layers)": {
+   "n": 1409,
+   "buckets": {
+    "absent_or_not_stated": 767,
+    "other": 134,
+    "has_related_no_assertion": 254,
+    "format": 53,
+    "mention_only": 201
+   },
+   "criteria_with_quoted_literal": 1396
+  },
+  "nonstructural_zero(span in report)": {
+   "n": 331,
+   "buckets": {
+    "absent_or_not_stated": 170,
+    "has_related_no_assertion": 115,
+    "mention_only": 24,
+    "format": 2,
+    "other": 20
+   },
+   "criteria_with_quoted_literal": 331
+  }
+ }
+}

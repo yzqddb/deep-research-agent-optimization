@@ -1,0 +1,43 @@
+## 6. 解决方案综合对比表
+
+本章按用户指定的六个字段——解决方案名称、工作范畴、多租户支持、多层监控支持、数据来源、是否开源——对五个学术界方案与八个工业界方案进行统一对比。判定口径如下：**"是"**表示有直接文献或官方文档证据；**"否"**表示有明确的否定证据（如全文检索零命中）或官方明确限定（如 Jaeger 官方定位为单租户设计）；**"N.A."**表示该维度未被方案讨论、不适用于其架构角色，或截至 2022 年初公开信息不足以判定。学术方案的负向判定（EMMCS、ZerOps4E、CLAMBS 的多租户栏）来自对其论文全文的关键词检索（tenant/tenancy 零命中），属于"未报告即不成立"的证据学判断而非功能缺失的绝对断言。
+
+### 6.1 主对比表
+
+| 解决方案名称 | 工作范畴 | 多租户支持 | 多层监控支持 | 数据来源 | 是否开源 |
+|---|---|---|---|---|---|
+| EMMCS | 多云 + 边缘（AWS/Azure/OpenStack 之上的 VM 级 QoS 监控） | N.A.（全文无 tenancy 表述） | N.A.（跨层仅作为相关工作引用，自身未主张分层模型） | 指标（SNMP OID 采集的 VM 资源状态与 QoS 统计；无日志、无追踪） | 否（研究原型，未见公开代码仓库或许可证） |
+| ZerOps4E | 边缘计算环境（Kubernetes/Ceph/物理服务器混合栈的 AIOps 自动化） | N.A.（全文无 tenant/tenancy 命中） | N.A.（唯一"layer"表述指所引第三方工作的 fog layer，自身未主张多层模型） | 指标（bitflow-collector 经 libvirt 采集 VM 资源指标、经 /proc 解析采集物理机指标；无日志、无追踪） | 否（论文未提供代码可用性声明；GitHub 检索无 ZerOps4E 仓库，仅其依赖 Bitflow 生态开源） |
+| FMonE | 雾/边缘计算（基于 Marathon 容器编排器的性能监控与容错支撑） | N.A.（任何已定位来源均未提及多租户） | 是（明确"prepared to monitor infrastructure, platform and service layers"） | 指标（周期性拉取+推送采集；雾计算十方案综述证实无方案采集追踪、FMonE 不在采集日志之列） | 是（GitHub execo-utilities-g5k 仓库；独立综述 Table 2 标注 Open-source = Yes） |
+| SmartX MVF | SDN 使能的多站点云与云原生边缘盒子（跨韩国 GIST、西班牙 NEC、巴西 UFRGS 三地试验台） | 是（租户归因标签：以 Tenant ID/Project ID 为遥测打标签，OpenStack/NFDV 场景验证） | 是（资源层、切片层、流层、工作负载层四层视图；v2 支持 Overlay Underlay Resource-layer/Physical/Virtual/Flow-layer） | 指标 + 日志/包与流分析（Prometheus 抓取与 StatsD 推送指标、NetData 系统指标、Zeek/Bro 网络流量日志、Tstat 流分析、Esper CEP，经 InfluxDB/Kafka/Grafana/Kibana 汇聚） | 部分开源（自述"open-source framework"，≥3 个第一方公开 GitHub 仓库，但无正式 LICENSE 文件） |
+| CLAMBS | 多云应用监控与基准测试即服务（AWS EC2 + Microsoft Azure，非边缘/微服务原生） | N.A.（两版论文均无 tenancy 表述；相近主张为云供应商无关性） | 是（定义性能力：跨 IaaS/PaaS/SaaS 层监控并基准测试分布于各层的数据库、Web 服务器等组件，论文 Table 1 题为"Monitoring across different layers"） | 指标（经 SNMP、SIGAR、HTTP 与自定义 API 采集的 QoS 值，存于 MySQL；含 JMeter 生成的网络延迟/带宽/上下载速率基准指标；无日志、无追踪） | 否（概念验证/原型，任何来源均未给出仓库或许可证） |
+| Prometheus | 云原生/容器化基础设施与服务监控 + 时序数据库（CNCF 毕业项目） | 否（核心服务器原生不支持，需借助 Cortex/Thanos 等外部组件实现） | 是（主机、容器、Kubernetes 对象与服务端点均可由 exporter 分层插桩，配 Alertmanager 告警路由） | 指标（拉取式指标采集，Pushgateway 接收无法拉取端的推送；不含日志与追踪） | 是（Apache 2.0） |
+| Jaeger | 分布式系统的分布式追踪平台（CNCF 毕业项目，源自 Uber，受 Dapper 启发） | 否（官方明确"built for single-tenant with no explicit support for multi-tenancy"，可经 span tag、存储后端隔离或 agent/collector 分离变通） | 是（覆盖微服务调用链及其底层服务拓扑；无分层数据模型的显式主张） | 追踪（Jaeger SDK/OpenTracing 埋点产生 Span；本身不是数据生产者，存储后端可选 Elasticsearch/Cassandra 等） | 是（Apache 2.0） |
+| OpenTelemetry | 跨语言可观测性插桩标准/框架（2019 年由 OpenTracing 与 OpenCensus 合并而来，CNCF） | N.A.（纯生产者+收集器角色，不提供存储后端，租户隔离由所选后端决定） | 是（API/SDK/OTLP/Collector 对 traces、metrics、logs 三大信号统一建模，语义约定覆盖全栈） | 指标 + 日志 + 追踪（Tracing GA；Metrics Stable v1.x；Logs 规范开发中，截至 2022 年初尚未 GA） | 是（Apache 2.0） |
+| ELK Stack（Elastic Stack） | 通用日志/指标/APM 集成观测与分析平台（Elasticsearch + Logstash + Kibana + Beats/Elastic Agent） | 是（Kibana Spaces 提供 UI/对象级逻辑隔离，需叠加 Elasticsearch 索引级 RBAC 才能实现真正的数据隔离） | 是（Beat 覆盖主机、容器、网络、数据库、APM 各层，索引命名体现层级） | 指标 + 日志 + 追踪（日志经 Logstash/Ingest Node 管道解析富化；指标经 Metricbeat/Prometheus 抓取；APM Server 提供事务级追踪） | 否（截至 2022 年初：2021 年 1 月 v7.11 起默认改采 SSPL/Elastic License 双许可，不再属 OSI 开源；8.0 增加 AGPLv3 选项；历史 Apache 2.0 分支仍可获取） |
+| Instana（IBM Instana Observability） | 企业级全栈 APM/可观测性 SaaS 平台（2020 年被 IBM 收购，另有 On-Prem/Government 变体） | 是（以 RBAC 与组织作用域承载多团队/多客户使用；非超大规模 CSP 级硬隔离） | 是（自动发现主机、容器、微服务及中间件/数据库的全栈拓扑，1 秒粒度指标） | 指标 + 日志 + 追踪（AutoTrace 零采样全量追踪；日志摄取关联；1s 粒度指标） | 否（专有 SaaS；Agent 曾在 GitHub 发布源代码，平台整体不开源） |
+| Splunk | 机器数据分析/SIEM 与可观测性集成平台（Splunk Enterprise/Cloud Platform、Observability Cloud、ITSI） | 是（部署/版本相关：Enterprise/Cloud 以 RBAC+按租户索引权限实现，官方实践指南称"Splunk provides appropriate RBAC controls, fully supporting multi-tenancy"；原生 tenant 特性仅限本地部署的 SOAR/Phantom） | 是（基础设施→应用→业务服务链路贯通：Infrastructure Monitoring 管基础设施、APM 管服务、ITSI 管业务服务） | 指标 + 日志 + 追踪（以日志为核心的搜索分析引擎，SPL 查询；APM 提供追踪，Infrastructure Monitoring 提供指标） | 否（专有商业软件） |
+| Dynatrace | 一体化全栈可观测性与安全智能平台（Dynatrace SaaS / Dynatrace Managed 两种交付） | 是（环境级租户隔离，辅以 management zone 与 RBAC 作用域） | 是（OneAgent 单机部署即覆盖主机、容器、进程到代码方法级的全部层栈，Smartscape 实时拓扑） | 指标 + 事件 + 日志 + 追踪（OneAgent 统一采集 MELT；Davis AI 自动根因分析） | 否（专有平台；仅 API/SDK 开放） |
+| Datadog | SaaS 可观测性与安全集成平台（650+ 集成，Infrastructure/APM/Log Management/RUM/Synthetics/Security） | 是（原生父子组织多租户 + RBAC/标签作用域） | 是（基础设施、容器、微服务、前端与合成监控各层统一覆盖） | 指标 + 日志 + 追踪（Agent 采集指标与日志，APM 采集追踪，Unified Service Tagging 跨信号关联） | 否（核心平台专有；Agent 2021 年由 BSD-3 改闭源 BSL 2021，仅旧版可查） |
+
+### 6.2 逐行判定依据说明
+
+**EMMCS**：IJACSA Vol. 10 No. 1（2019, pp. 619–629, DOI 10.14569/IJACSA.2019.0100178）全文核验显示：多租户关键词零命中，判 N.A.；"layer/cross-layer"仅出现在对相关工作 [9]（Zeginis 2013）与 [10]（CLAMS）的引述中，EMMCS 自身贡献是边缘侧 SNMP 的 VM/QoS 监控而非显式的 IaaS/PaaS/SaaS 分层模型，故多层栏亦判 N.A.；遥测仅有每 VM SNMP agent 的资源状态指标与 QoS OID，无日志无追踪；未找到任何公开代码发布，仅为自述早期阶段的研究原型（sysstat 实测显示 MP 的 CPU 与内存开销在每 CSP 10→70 台 VM 扩展时保持极低）。
+
+**ZerOps4E**：IEEE Big Data 2020（2020-12-10, pp. 3470–3475；arXiv:2102.09001v1, 2021-02-12；TU Berlin Kao 团队）全文核验：tenant/tenancy 零命中、multi-layer 零命中（唯一"layer"指被引第三方工作的 fog layer）；遥测为 metrics-only（libvirt 采集 VM 资源指标、/proc 解析采集物理机指标）；论文中仅有的 GitHub 链接全部指向第三方 Bitflow 生态（go-bitflow-collector、bitflow-k8s-operator 等），无 ZerOps4E 专属发布，GitHub 检索亦无匹配仓库，故开源判"否"。
+
+**FMonE**：《FMonE: A Flexible Monitoring Solution at the Edge》（Brandón et al., WCMC 2018）基于 Marathon 编排器（其他满足要求的容器方案亦可），面向雾/边缘的性能监控与容错支撑，集中式且分层的拓扑、周期采集、拉/推双通信模式；多层监控为原文直接主张（infrastructure/platform/service 三层，另实现监控数据过滤）；数据来源仅指标——独立枚举综述（arXiv:2206.07091v2）证实十个雾计算方案无一采集追踪、仅一个采集日志且非 FMonE；多租户在任何已定位来源中均未出现，判 N.A.；开源判"是"，依据 GitHub execo-utilities-g5k 仓库与该综述 Table 2 的 Open-source=Yes 标注（同表列出其优点为模块化、灵活架构、真实试验台，缺点为不自适应、绑定 Marathon；Grid5000 试验台 78 VM 评估显示低开销可扩展）。
+
+**SmartX MVF**：IEEE NetSoft 2017 起源论文明确自述"the proposed open-source framework"，另有 ≥3 个第一方公开仓库佐证，但 GitHub license 字段为空（无正式 LICENSE 文件），故开源栏记"部分开源"并在正文注明这一张力（该矛盾已在冲突记录中备案）；多租户判"是"的依据是其遥测打标签体系中的租户归因（Tenant ID/Project ID，OpenStack 多租户与 NFDV 场景验证）；多层判"是"（README 列 resource/slice/flow/workload 四层，v2 支持 Overlay-based Underlay Resource-layer、Physical Resource-layer、Virtual Resource-layer、Flow-layer）；数据来源横跨指标与日志/包流两类（Prometheus、StatsD、NetData、Suricata/Zeek-Bro、Tstat、Esper、Grafana、Kibana、InfluxDB、Kafka 组合）。
+
+**CLAMBS**：全称 Cross-Layer Multi-Cloud Application Monitoring and Benchmarking as-a-Service（IEEE TCC 2015, vol. 7, pp. 48–61；前身 CLAMS，IEEE SCC 2014, pp. 283–290）；多层判"是"是其定义性能力——跨 IaaS/PaaS/SaaS 层监控并基准测试分布各层的应用组件，论文 Table 1 即题为"Monitoring across different layers"；遥测为 SNMP（含自定义 OID：tomcat 进程 CPU .1.3.6.1.9.1.1.0.0、内存 .1.3.6.1.9.1.1.0.1）、SIGAR、HTTP/自定义 API 采集的 QoS 指标入 MySQL，加 JMeter 基准指标（网络延迟、带宽、上/下载速率，50/100/200 MB 测试文件），无日志无追踪；多租户无任何表述判 N.A.；仅有概念验证原型判"否"。Souza et al. 2018 指出 CLAMBS"lacks capability to monitor microservices at the edge"，佐证其工作范畴限于多云而非边缘微服务。开销实测：管理端 CPU 从 6.25% 升至 10.92%、内存从 177.5 MB 升至 177.85 MB（代理数 5→85，30 分钟运行、1 秒查询间隔），稳定无崩溃。
+
+**Prometheus / Jaeger / OpenTelemetry**（开源组）：三者均为 CNCF 系 Apache 2.0 项目。Prometheus 是拉取式指标 TSDB+告警工具包，多租户非核心原生而需 Cortex/Thanos 外挂，判"否"；Jaeger 是追踪平台（收集器+存储/查询后端+UI，本身不产生数据），官方多租户博文自认单租户设计，判"否"；OpenTelemetry 是插桩标准与数据生产/收集框架而非存储后端，多租户判 N.A.，三信号中截至 2022 年初 Tracing 已 GA、Metrics 已 Stable、Logs 规范尚在开发。
+
+**ELK Stack**：功能上覆盖日志、指标、追踪/APM 三类数据，Kibana Spaces 提供租户化的界面与对象隔离（配合 ES 索引级 RBAC 达成数据隔离），判"是"；开源判"否"是本项目最重要的口径修正——2021 年 1 月 v7.11 起默认许可改为 SSPL/Elastic License，截至 2022 年初已不属 OSI 开源（8.0 补充 AGPLv3 选项，历史 Apache 2.0 分支仍在）。
+
+**Instana / Splunk / Dynatrace / Datadog**（商业组）：四者均为专有集成平台、均覆盖三支柱数据、均判"是"于多租户与多层监控，但机制各异——Instana 靠 RBAC/组织作用域（2020 年并入 IBM，SaaS+On-Prem/Government，零采样全量追踪+1s 指标+自动拓扑）；Splunk 靠 RBAC+按租户索引权限（官方文档称"fully supporting multi-tenancy"，但属部署/版本相关，原生 tenant 特性仅限本地 SOAR/Phantom）；Dynatrace 靠环境级隔离+management zone（OneAgent 单机覆盖全栈 MELT，Davis AI 根因分析，SaaS/Managed 双交付）；Datadog 靠原生父子组织（650+ 集成，Unified Service Tagging；Agent 于 2021 年由 BSD-3 改为闭源 BSL 2021）。
+
+### 6.3 选型解读
+
+表格呈现出清晰的能力—开放性权衡格局。**其一，学术界方案普遍"窄而深"**：EMMCS、ZerOps4E、CLAMBS 三个方案的数据来源全部止步于指标，且均未处理多租户问题；只有面向雾计算分层视角的 FMonE 和脱胎于实验网络基础设施的 SmartX MVF 明确主张多层监控——这印证了第 4 章的判断：学术研究解决的是特定场景的局部监控问题，尚无任何学术方案同时具备三支柱数据、租户隔离与统一关联能力。**其二，工业界开源工具"专而活"**：Prometheus、Jaeger、OpenTelemetry 各自守住单一信号并以 Apache 2.0 保证完全开放，通过组合（OTel 插桩 → Prometheus/Jaeger/后端存储）可以拼出真开源的完整可观测性栈，代价是多租户与关联能力需要自行搭建（Cortex、存储层隔离等）。**其三，商业平台"全而闭"**：四个商业方案在六个维度上几乎全满——三支柱齐备、多层覆盖、租户机制成熟——但全部不开源，且两家（Elastic、Datadog）连历史上最开放的组件都在 2021 年转向了限制性的 SSPL/BSL 许可。对于截至 2022 年初的技术选型而言：若必须完全开源且需求限于指标与追踪，CNCF 组合（Prometheus + Jaeger + OpenTelemetry [+ Grafana/Loki]) 是唯一路径；若需要开箱即用的全栈关联、拓扑与多租户隔离，则只能在 Elastic（source-available）、Splunk、Dynatrace、Datadog、Instana 等商业/准商业平台中选择；学术方案的价值在于思想供给——SmartX MVF 的统一接入与分层视图、ZerOps4E 的策略驱动自动化、CLAMBS 的跨层 QoS 基准方法均已可以在商业平台的产品形态中找到对应物。

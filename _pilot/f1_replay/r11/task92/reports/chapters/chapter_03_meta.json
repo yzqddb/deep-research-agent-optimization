@@ -1,0 +1,31 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "Depth Information-Based Methods on MSRAction3D",
+  "chapter_goals": [
+    "Present the depth/RGB-D method families and the specific MSRAction3D primary-paper leads as unverified candidates",
+    "Record why the MSRAction3D accuracy column cannot be populated, including protocol heterogeneity"
+  ],
+  "sections_description": "### 1. Approach families named in the task input\n- 1.1 Depth-shape descriptors and silhouette/EHI-based representations; RGB-D skeleton representations; 3D depth descriptor and CNN-on-depth approaches.\n### 2. Table 2 - Depth methods survey table\n- Columns Method (with citation), Year, Abstract (Core Technique), Dataset; cells marked 'not verified'.\n### 3. Candidate MSRAction3D rows retained as leads\n- Xia & Aggarwal (action snippets); Ohkubo & Mukai (shape context / EHI); Vemulapalli et al. (spatio-temporal channels, STC); Rahmani & Mian (HOIM); Yang et al. (dynamic temporal projection, DTP); Prest & Deloncle (HPOG); Oreifej & Liu (HOG3D on depth); Zhu et al. (CNN on 3D depth).\n- 3.1 Protocol caveat: cross-validation versus fixed splits differ across papers, so accuracy cells must not be pooled without a caveat.\nExpected output form: narrative synthesis plus Table 2 and a lead-only row list with a protocol caveat.",
+  "candidate_evidence": [
+    "747cd0",
+    "8fabc6",
+    "a75c6f",
+    "0996a6",
+    "d7c690"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:21",
+  "reranked_evidence": [
+    "747cd0",
+    "0996a6",
+    "8fabc6",
+    "d7c690",
+    "a75c6f"
+  ],
+  "cited_urls": [
+    "https://arxiv.org/abs/1607.02276",
+    "https://arxiv.org/abs/1704.01916",
+    "https://ieeexplore.ieee.org/document/8050533"
+  ]
+}

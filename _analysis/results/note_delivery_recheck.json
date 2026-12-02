@@ -1,0 +1,169 @@
+{
+ "probe": "note-side protocol (F1 r11 batched ledger) re-measured judge-free",
+ "pair": {
+  "control": "r10",
+  "treatment": "r11",
+  "cells": [
+   "task7",
+   "task13",
+   "task19",
+   "task47",
+   "task89",
+   "task92"
+  ]
+ },
+ "method": "per rubric criterion: held = its distinctive tokens appear in the cell's notes; undelivered = held but absent from the cell's report. Both arms replayed the SAME r7 workdirs, so the paired delta isolates the writer protocol. Proxy: no judge score, so it also counts paraphrase-earned criteria.",
+ "max_df": 5,
+ "summary": {
+  "lenient": {
+   "by_arm": {
+    "r10": {
+     "held": 278,
+     "undelivered": 8,
+     "share": 0.02877697841726619
+    },
+    "r11": {
+     "held": 278,
+     "undelivered": 9,
+     "share": 0.03237410071942446
+    }
+   },
+   "delta_pp_mean": 0.6531204644412192,
+   "delta_pp_sd": 3.7643629640865517,
+   "n": 6,
+   "tasks_worse": 1,
+   "tasks_better": 1,
+   "mdd80_pp": 4.30548415695832
+  },
+  "strict": {
+   "by_arm": {
+    "r10": {
+     "held": 106,
+     "undelivered": 21,
+     "share": 0.19811320754716982
+    },
+    "r11": {
+     "held": 106,
+     "undelivered": 21,
+     "share": 0.19811320754716982
+    }
+   },
+   "delta_pp_mean": 3.9800588427590706,
+   "delta_pp_sd": 14.1911441922306,
+   "n": 6,
+   "tasks_worse": 2,
+   "tasks_better": 2,
+   "mdd80_pp": 16.231098613942027
+  }
+ },
+ "rows": [
+  {
+   "task": "task7",
+   "criteria": 58,
+   "r10_held": 58,
+   "r10_undelivered": 0,
+   "r10_share": 0.0,
+   "r10_held_strict": 46,
+   "r10_undelivered_strict": 3,
+   "r10_share_strict": 0.06521739130434782,
+   "r11_held": 58,
+   "r11_undelivered": 0,
+   "r11_share": 0.0,
+   "r11_held_strict": 46,
+   "r11_undelivered_strict": 2,
+   "r11_share_strict": 0.043478260869565216,
+   "d_share_pp": 0.0,
+   "d_share_strict_pp": -2.1739130434782608
+  },
+  {
+   "task": "task13",
+   "criteria": 76,
+   "r10_held": 76,
+   "r10_undelivered": 0,
+   "r10_share": 0.0,
+   "r10_held_strict": 23,
+   "r10_undelivered_strict": 11,
+   "r10_share_strict": 0.4782608695652174,
+   "r11_held": 76,
+   "r11_undelivered": 0,
+   "r11_share": 0.0,
+   "r11_held_strict": 23,
+   "r11_undelivered_strict": 8,
+   "r11_share_strict": 0.34782608695652173,
+   "d_share_pp": 0.0,
+   "d_share_strict_pp": -13.043478260869568
+  },
+  {
+   "task": "task19",
+   "criteria": 130,
+   "r10_held": 39,
+   "r10_undelivered": 6,
+   "r10_share": 0.15384615384615385,
+   "r10_held_strict": 19,
+   "r10_undelivered_strict": 6,
+   "r10_share_strict": 0.3157894736842105,
+   "r11_held": 39,
+   "r11_undelivered": 9,
+   "r11_share": 0.23076923076923078,
+   "r11_held_strict": 19,
+   "r11_undelivered_strict": 8,
+   "r11_share_strict": 0.42105263157894735,
+   "d_share_pp": 7.6923076923076925,
+   "d_share_strict_pp": 10.526315789473683
+  },
+  {
+   "task": "task47",
+   "criteria": 59,
+   "r10_held": 26,
+   "r10_undelivered": 0,
+   "r10_share": 0.0,
+   "r10_held_strict": 6,
+   "r10_undelivered_strict": 0,
+   "r10_share_strict": 0.0,
+   "r11_held": 26,
+   "r11_undelivered": 0,
+   "r11_share": 0.0,
+   "r11_held_strict": 6,
+   "r11_undelivered_strict": 0,
+   "r11_share_strict": 0.0,
+   "d_share_pp": 0.0,
+   "d_share_strict_pp": 0.0
+  },
+  {
+   "task": "task89",
+   "criteria": 39,
+   "r10_held": 26,
+   "r10_undelivered": 0,
+   "r10_share": 0.0,
+   "r10_held_strict": 5,
+   "r10_undelivered_strict": 1,
+   "r10_share_strict": 0.2,
+   "r11_held": 26,
+   "r11_undelivered": 0,
+   "r11_share": 0.0,
+   "r11_held_strict": 5,
+   "r11_undelivered_strict": 1,
+   "r11_share_strict": 0.2,
+   "d_share_pp": 0.0,
+   "d_share_strict_pp": 0.0
+  },
+  {
+   "task": "task92",
+   "criteria": 73,
+   "r10_held": 53,
+   "r10_undelivered": 2,
+   "r10_share": 0.03773584905660377,
+   "r10_held_strict": 7,
+   "r10_undelivered_strict": 0,
+   "r10_share_strict": 0.0,
+   "r11_held": 53,
+   "r11_undelivered": 0,
+   "r11_share": 0.0,
+   "r11_held_strict": 7,
+   "r11_undelivered_strict": 2,
+   "r11_share_strict": 0.2857142857142857,
+   "d_share_pp": -3.7735849056603774,
+   "d_share_strict_pp": 28.57142857142857
+  }
+ ]
+}

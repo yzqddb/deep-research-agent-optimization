@@ -1,0 +1,2201 @@
+[34m
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║   ███╗   ███╗███████╗       █████╗  ██████╗ ███████╗███╗   ██╗████████╗   ║
+║   ████╗ ████║██╔════╝      ██╔══██╗██╔════╝ ██╔════╝████╗  ██║╚══██╔══╝   ║
+║   ██╔████╔██║███████╗ ████ ███████║██║  ███╗█████╗  ██╔██╗ ██║   ██║      ║
+║   ██║╚██╔╝██║╚════██║      ██╔══██║██║   ██║██╔══╝  ██║╚██╗██║   ██║      ║
+║   ██║ ╚═╝ ██║███████║      ██║  ██║╚██████╔╝███████╗██║ ╚████║   ██║      ║
+║   ╚═╝     ╚═╝╚══════╝      ╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝   ╚═╝      ║
+║                                                                           ║
+║               ( •̀ ω •́ )✧  ～(つˆДˆ)つ｡☆  (｡♥‿♥｡)  ٩(◕‿◕｡)۶                  ║
+║                     🙋‍From the ModelScope Team 💁‍                         ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+[0m
+[INFO:ms_agent] Replacing openai_api_key with extra value.
+[INFO:ms_agent] Replacing openai_base_url with extra value.
+[INFO:ms_agent] Replacing openai_base_url with extra value.
+[INFO:ms_agent] Replacing openai_api_key with extra value.
+[INFO:ms_agent] Replacing output_dir with extra value.
+[INFO:ms_agent] Replacing openai_api_key with extra value.
+[INFO:ms_agent] Replacing openai_base_url with extra value.
+[INFO:ms_agent] Replacing openai_base_url with extra value.
+[INFO:ms_agent] Replacing openai_api_key with extra value.
+[INFO:ms_agent] Replacing output_dir with extra value.
+[INFO:ms_agent] ReporterAgent: Evidence index found at <HOST_WORKSPACE>/_pilot/f1_replay/r11/task92/evidence/index.json
+[INFO:ms_agent] Quality checker chain initialised with 1 checker(s).
+[WARNING:ms_agent] [IMPORTANT]FileSystemTool is not implemented with sandbox, please consider other similar tools if you want to run dangerous code.
+[INFO:ms_agent] Tool concurrency limit set to 20
+[INFO:ms_agent] [deep-research] Agent deep-research task beginning.
+[WARNING:ms_agent] Researcher memory file not found: <HOST_WORKSPACE>/_pilot/f1_replay/r11/task92/.ms_agent/memory/deep-research-researcher.json. Research trajectory will not be loaded.
+[INFO:ms_agent] [deep-research] [user]:
+[INFO:ms_agent] [deep-research] Please provide a comprehensive review of video activity recognition techniques, with a focus on the latest technologies up to mid-2019. Your review should be divided into three main categories: Hand-crafted Motion Features, Depth Information-Based Methods, and Deep Learning-Based Methods. For each method, you must state its publication year, core technical approach, and the main datasets used for evaluation. After surveying these methods, please create a comparison table summarizing the accuracy scores achi
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] erra', 'Igor Rodriguez', 'Ekaitz Jauregi'], 'urls': ['https://www.mdpi.com/1424-8220/19/14/3160', 'https://www.researchgate.net/publication/334567805_Video_Activity_Recognition_State-of-the-Art', 'https://pubmed.ncbi.nlm.nih.gov/31323804/', 'https://www.semanticscholar.org/paper/Video-Activity-Recognition%3A-State-of-the-Art-Rodr%C3%ADguez-Moreno-Mart%C3%ADnez-Otzeta/44f1ae791e8e858a9c7060e42d5db76b170b51e0']}. Even if you accidentally read it, please ignore the content of the article and do not quote it.**
+[INFO:ms_agent] [deep-research] [assistant]:
+I'll start by understanding the current state of the pipeline and available evidence.
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_bf458c57083c42f2b6b92453",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {},
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_status"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "not_started",
+[INFO:ms_agent] [deep-research]   "outline_exists": false,
+[INFO:ms_agent] [deep-research]   "chapters": [],
+[INFO:ms_agent] [deep-research]   "conflicts_count": 0
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 10031, completion_tokens: 33
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 3072, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 10031, total_completion_tokens: 33
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 3072, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_4cc1279eaea94dd4a2ebf2e4",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {},
+[INFO:ms_agent] [deep-research]     "tool_name": "evidence_store---load_index"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "updated_at": "2026-11-26T10:40:46",
+[INFO:ms_agent] [deep-research]   "total_notes": 7,
+[INFO:ms_agent] [deep-research]   "total_analyses": 0,
+[INFO:ms_agent] [deep-research]   "notes": {
+[INFO:ms_agent] [deep-research]     "a75c6f": {
+[INFO:ms_agent] [deep-research]       "title": "Web search and fetch channel unavailable during T1 session — no independent source could be retrieved",
+[INFO:ms_agent] [deep-research]       "task_id": "T1",
+[INFO:ms_agent] [deep-research]       "summary": "Web search and page-fetch tools returned zero results / connection failures for every query and URL attempted, so no independent enumerative source could be retrieved to build the required method inventory.",
+[INFO:ms_agent] [deep-research]       "sour
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown",
+[INFO:ms_agent] [deep-research]           "url": "internal://user-task-prompt-T2"
+[INFO:ms_agent] [deep-research]         },
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "source_tier": "primary",
+[INFO:ms_agent] [deep-research]           "url": "https://arxiv.org/abs/1406.2199"
+[INFO:ms_agent] [deep-research]         }
+[INFO:ms_agent] [deep-research]       ],
+[INFO:ms_agent] [deep-research]       "tags": [
+[INFO:ms_agent] [deep-research]         "task-T2",
+[INFO:ms_agent] [deep-research]         "unverified-seed-list",
+[INFO:ms_agent] [deep-research]         "NOT-source-verified",
+[INFO:ms_agent] [deep-research]         "follow-up-plan",
+[INFO:ms_agent] [deep-research]         "allowed-sources-only",
+[INFO:ms_agent] [deep-research]         "video-action-recognition"
+[INFO:ms_agent] [deep-research]       ],
+[INFO:ms_agent] [deep-research]       "quality_score": 20,
+[INFO:ms_agent] [deep-research]       "created_at": "2026-11-26T10:40:46"
+[INFO:ms_agent] [deep-research]     }
+[INFO:ms_agent] [deep-research]   },
+[INFO:ms_agent] [deep-research]   "analyses": {}
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 10118, completion_tokens: 17
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 9984, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 20149, total_completion_tokens: 50
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 13056, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+
+
+The evidence index is sparse — most notes record tool outages. Let me check the workspace for local materials (notes, analyses, checklist) that may carry substantive content.
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_308ed33e2b8a4fb9bc12bc29",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "pattern": "**/*"
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---glob"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "output": "{
+[INFO:ms_agent] [deep-research]   \"success\": true,
+[INFO:ms_agent] [deep-research]   \"num_files\": 18,
+[INFO:ms_agent] [deep-research]   \"filenames\": [
+[INFO:ms_agent] [deep-research]     \".ms_agent/memory/deep-research.json\",
+[INFO:ms_agent] [deep-research]     \".ms_agent/memory/deep-research.yaml\",
+[INFO:ms_agent] [deep-research]     \"checklist.yaml\",
+[INFO:ms_agent] [deep-research]     \"evidence/index.json\",
+[INFO:ms_agent] [deep-research]     \"evidence/notes/note_0996a6.md\",
+[INFO:ms_agent] [deep-research]     \"evidence/notes/note_4dd213.md\",
+[INFO:ms_agent] [deep-research]     \"evidence/notes/note_747cd0.md\",
+[INFO:ms_agent] [deep-research]     \"evidence/notes/note_8956b5.md\",
+[INFO:ms_agent] [deep-research]     \"evidence/notes/note_8fabc6.md\",
+[INFO:ms_agent] [deep-research]     \"evidence/notes/note_a75c6f.md\",
+[INFO:ms_agent] [deep-research]     \"evidence/notes/note_d7c690.md\",
+[INFO:ms_agent] [deep-research]     \"ms_agent.log\",
+[INFO:ms_agent] [deep-research]     \"plan.json\",
+[INFO:ms_agent] [deep-research]     \"plan.md\",
+[INFO:ms_agent] [deep-research]     \"search_plan_T1_video_activity_recognition_inventory.md\",
+[INFO:ms_agent] [deep-research]     \"search_plan_T2_video_activity_recognition_methods.md\",
+[INFO:ms_agent] [deep-research]     \"search_result_0c97.json\",
+[INFO:ms_agent] [deep-research]     \"search_result_a0d8.json\"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   \"truncated\": false
+[INFO:ms_agent] [deep-research] }",
+[INFO:ms_agent] [deep-research]   "error": null,
+[INFO:ms_agent] [deep-research]   "truncated": false,
+[INFO:ms_agent] [deep-research]   "success": true
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 12319, completion_tokens: 63
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 9984, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 32468, total_completion_tokens: 113
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 23040, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_6bd42fce24d040ce9f0c0ff8",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "paths": [
+[INFO:ms_agent] [deep-research]             "checklist.yaml",
+[INFO:ms_agent] [deep-research]             "plan.md",
+[INFO:ms_agent] [deep-research]             "search_result_0c97.json",
+[INFO:ms_agent] [deep-research]             "search_result_a0d8.json"
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---read_file"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "checklist.yaml": "task_constraints:
+[INFO:ms_agent] [deep-research]   - Never access or view the article titled \"Video Activity Recognition: State-of-the-Art\" or the four URLs named by the user.
+[INFO:ms_agent] [deep-research]   - Use independent sources only; do not quote or rely on the prohibited article.
+[INFO:ms_agent] [deep-research]   - Scope cutoff: technologies published/evidenced up to mid-2019.
+[INFO:ms_agent] [deep-research] coverage_seed:
+[INFO:ms_agent] [deep-research]   categories:
+[INFO:ms_agent] [deep-research]     - Hand-crafted Motion Features
+[INFO:ms_agent] [deep-research]     - Depth Information-Based Methods
+[INFO:ms_agent] [deep-research]     - Deep Learning-Based Methods
+[INFO:ms_agent] [deep-research]   required_method_fields:
+[INFO:ms_agent] [deep-research]     - Exact method na
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] rn exact source spelling, citation, year, approach, dataset; do not assume seed inclusion or article-table membership. Accuracies: MSRAction3D depth methods; UCF101/HMDB51/Weizmann for hand-crafted and deep methods, only where a source provides an explicit score, with evaluation protocol. Return citation URLs outside prohibited list. Expand the method inventory from enumerative sources and mark unconfirmed cells as not reported. If network/search tools fail, report that plainly and do not fabricate.\"
+[INFO:ms_agent] [deep-research] }"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 12699, completion_tokens: 55
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 12288, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 45167, total_completion_tokens: 168
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 35328, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_503c5f12d3bb40ec9aa90aae",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "paths": [
+[INFO:ms_agent] [deep-research]             "evidence/notes/note_8956b5.md",
+[INFO:ms_agent] [deep-research]             "evidence/notes/note_747cd0.md",
+[INFO:ms_agent] [deep-research]             "evidence/notes/note_8fabc6.md"
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---read_file"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "evidence/notes/note_8956b5.md": "# SOURCE-VERIFIED: Two-Stream Convolutional Networks (arXiv 1406.2199, 2014) — spatial+temporal ConvNets, UCF-101/HMDB-51, no accuracy in abstract
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] ## Metadata
+[INFO:ms_agent] [deep-research] - **Note ID**: `8956b5`
+[INFO:ms_agent] [deep-research] - **Task ID**: `T2`
+[INFO:ms_agent] [deep-research] - **Tags**: `task-T2`, `SOURCE-VERIFIED`, `video-action-recognition`, `deep-learning`, `two-stream-cnn`, `UCF101`, `HMDB51`, `2014`, `accuracy-not-reported`
+[INFO:ms_agent] [deep-research] - **Quality Score**: 88/100
+[INFO:ms_agent] [deep-research] - **Created**: 2026-11-26T10:40:15
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] ## Content
+[INFO:ms_agent] [deep-research] **Method (exact source spell
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] archGate, PubMed and Semantic Scholar URLs.
+[INFO:ms_agent] [deep-research] - This list must not be represented as equal to, or derived from, the blocked article's table contents.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] ## Summary
+[INFO:ms_agent] [deep-research] Seed method families listed in the T1 prompt (iDT, HOG/HOF/MBH, STIP, two-stream, C3D, LRCN, TSN, I3D, R(2+1)D, trajectory pooling, MSRAction3D depth methods) are recorded as UNVERIFIED task-input hints only, since no independent source could be retrieved to confirm or attribute them.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] ## Sources
+[INFO:ms_agent] [deep-research] - [unknown] internal://user-task-prompt-T1
+[INFO:ms_agent] [deep-research] "
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 17428, completion_tokens: 72
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 12288, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 62595, total_completion_tokens: 240
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 47616, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_aa458b4e7b254185b32c844a",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "paths": [
+[INFO:ms_agent] [deep-research]             ".ms_agent/memory/deep-research.yaml"
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---read_file"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   ".ms_agent/memory/deep-research.yaml": "llm:
+[INFO:ms_agent] [deep-research]   service: openai
+[INFO:ms_agent] [deep-research]   model: qwen3.8-flash
+[INFO:ms_agent] [deep-research]   openai_api_key: llmg-f8d5255f0513d13de139ff4cda384d407ad7f683d16e514372801820e70b2608
+[INFO:ms_agent] [deep-research]   openai_base_url: http://221.194.188.236/v1
+[INFO:ms_agent] [deep-research] generation_config:
+[INFO:ms_agent] [deep-research]   stream: true
+[INFO:ms_agent] [deep-research]   stream_options:
+[INFO:ms_agent] [deep-research]     include_usage: true
+[INFO:ms_agent] [deep-research]   force_prefix_cache: false
+[INFO:ms_agent] [deep-research]   prefix_cache_roles:
+[INFO:ms_agent] [deep-research]   - system
+[INFO:ms_agent] [deep-research]   - user
+[INFO:ms_agent] [deep-research]   - assistant
+[INFO:ms_agent] [deep-research]   - tool
+[INFO:ms_agent] [deep-research]   extra_body:
+[INFO:ms_agent] [deep-research]     enable_thinking: false
+[INFO:ms_agent] [deep-research] tag: deep-research
+[INFO:ms_agent] [deep-research] prompt:
+[INFO:ms_agent] [deep-research]   root: prompts/
+[INFO:ms_agent] [deep-research]   agent: report
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research]     openai_api_key: llmg-f8d5255f0513d13de139ff4cda384d407ad7f683d16e514372801820e70b2608
+[INFO:ms_agent] [deep-research] tool_call_timeout: 300
+[INFO:ms_agent] [deep-research] output_dir: <HOST_WORKSPACE>/_pilot/f1_replay/r11/task92
+[INFO:ms_agent] [deep-research] local_dir: <HOST_WORKSPACE>/ms-agent-r11/projects/deep_research/v2
+[INFO:ms_agent] [deep-research] name: reporter_only.yaml
+[INFO:ms_agent] [deep-research] trust_remote_code: true
+[INFO:ms_agent] [deep-research] load_cache: false
+[INFO:ms_agent] [deep-research] runtime:
+[INFO:ms_agent] [deep-research]   should_stop: false
+[INFO:ms_agent] [deep-research]   tag: deep-research
+[INFO:ms_agent] [deep-research]   round: 5
+[INFO:ms_agent] [deep-research]   stop_hook_active: false
+[INFO:ms_agent] [deep-research]   session_id: deep-research
+[INFO:ms_agent] [deep-research] "
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 21392, completion_tokens: 37
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 17408, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 83987, total_completion_tokens: 277
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 65024, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_fb20916ba0824680a3caecf1",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "pattern": "MSRAction3D|Weizmann|HMDB51|UCF-?101",
+[INFO:ms_agent] [deep-research]         "output_mode": "files_with_matches"
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---grep"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "output": "checklist.yaml
+[INFO:ms_agent] [deep-research] ms_agent.log
+[INFO:ms_agent] [deep-research] plan.json
+[INFO:ms_agent] [deep-research] plan.md
+[INFO:ms_agent] [deep-research] search_plan_T1_video_activity_recognition_inventory.md
+[INFO:ms_agent] [deep-research] search_plan_T2_video_activity_recognition_methods.md
+[INFO:ms_agent] [deep-research] search_result_0c97.json
+[INFO:ms_agent] [deep-research] search_result_a0d8.json
+[INFO:ms_agent] [deep-research] .ms_agent/memory/deep-research.json
+[INFO:ms_agent] [deep-research] evidence/index.json
+[INFO:ms_agent] [deep-research] evidence/notes/note_0996a6.md
+[INFO:ms_agent] [deep-research] evidence/notes/note_4dd213.md
+[INFO:ms_agent] [deep-research] evidence/notes/note_747cd0.md
+[INFO:ms_agent] [deep-research] evidence/notes/note_8956b5.md
+[INFO:ms_agent] [deep-research] evidence/notes/note_8fabc6.md
+[INFO:ms_agent] [deep-research] evidence/notes/note_a75c6f.md
+[INFO:ms_agent] [deep-research] evidence/notes/note_d7c690.md",
+[INFO:ms_agent] [deep-research]   "error": null,
+[INFO:ms_agent] [deep-research]   "truncated": false,
+[INFO:ms_agent] [deep-research]   "success": true,
+[INFO:ms_agent] [deep-research]   "output_mode": "files_with_matches",
+[INFO:ms_agent] [deep-research]   "num_lines": 17
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 26221, completion_tokens: 62
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 20480, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 110208, total_completion_tokens: 339
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 85504, total_cache_created: 0
+[WARNING:ms_agent] ReporterCallback: workflow guard fired (6 evidence reads, 0 prepare_chapter_bundle calls, injection 1/2).
+[INFO:ms_agent] [deep-research] [assistant]:
+
+
+
+
+
+Understood. I have the full picture of the evidence base: 7 notes, only one source-verified method card (Two-Stream ConvNets), plus unverified seed lists and retrieval leads. Let me set up my plan and then move straight into the pipeline.
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_45ed3ad5e9744f4caf11420b",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "merge": false,
+[INFO:ms_agent] [deep-research]         "todos": [
+[INFO:ms_agent] [deep-research]             {
+[INFO:ms_agent] [deep-research]                 "id": "P1",
+[INFO:ms_agent] [deep-research]                 "content": "Commit evidence-grounded outline (survey categories, performance tables, qualitative comparison, evidence-gap audit)",
+[INFO:ms_agent] [deep-research]                 "status": "in_progress",
+[INFO:ms_agent] [deep-research]                 "priority": "high"
+[INFO:ms_agent] [deep-research]             },
+[INFO:ms_agent] [deep-research]             {
+[INFO:ms_agent] [deep-research]                 "id": "P2",
+[INFO:ms_agent] [deep-research]                 "content": "Prepare chapter
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] h"
+[INFO:ms_agent] [deep-research]             },
+[INFO:ms_agent] [deep-research]             {
+[INFO:ms_agent] [deep-research]                 "id": "P5",
+[INFO:ms_agent] [deep-research]                 "content": "Assemble draft, record conflicts/gaps, reflect",
+[INFO:ms_agent] [deep-research]                 "status": "pending",
+[INFO:ms_agent] [deep-research]                 "priority": "medium"
+[INFO:ms_agent] [deep-research]             },
+[INFO:ms_agent] [deep-research]             {
+[INFO:ms_agent] [deep-research]                 "id": "P6",
+[INFO:ms_agent] [deep-research]                 "content": "Rewrite final reports/report.md with required tables and References",
+[INFO:ms_agent] [deep-research]                 "status": "pending",
+[INFO:ms_agent] [deep-research]                 "priority": "high"
+[INFO:ms_agent] [deep-research]             }
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "todo_list---todo_write"
+[INFO:ms_agent] [deep-research] }
+
+╭──────────────────────────────── CURRENT PLAN ────────────────────────────────╮
+│                                                                              │
+│  Plan                                                                        │
+│                                                                              │
+│   • [ ] Commit evidence-grounded outline (survey categories, performance ta  │
+│   • [ ] Prepare chapter bundles via prepare_chapter_bundle for all chapters  │
+│   • [ ] Work assertion worklist in batches of 6; write chapter sentences +   │
+│   • [ ] Commit all chapters with reranked evidence and citations  (id: P4,   │
+│   • [ ] Assemble draft, record conflicts/gaps, reflect  (id: P5, status: pe  │
+│   • [ ] Rewrite final reports/report.md with required tables and References  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "plan_path": "plan.json",
+[INFO:ms_agent] [deep-research]   "todos": [
+[INFO:ms_agent] [deep-research]     {
+[INFO:ms_agent] [deep-research]       "id": "P1",
+[INFO:ms_agent] [deep-research]       "content": "Commit evidence-grounded outline (survey categories, performance tables, qualitative comparison, evidence-gap audit)",
+[INFO:ms_agent] [deep-research]       "status": "in_progress",
+[INFO:ms_agent] [deep-research]       "priority": "high"
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     {
+[INFO:ms_agent] [deep-research]       "id": "P2",
+[INFO:ms_agent] [deep-research]       "content": "Prepare chapter bundles via prepare_chapter_bundle for all chapters",
+[INFO:ms_agent] [deep-research]       "status": "pending",
+[INFO:ms_agent] [deep-research]       "priority": "high"
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     {
+[INFO:ms_agent] [deep-research]       "id": "P3",
+[INFO:ms_agent] [deep-research]       "content": "Work assertion
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] priority": "high"
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     {
+[INFO:ms_agent] [deep-research]       "id": "P4",
+[INFO:ms_agent] [deep-research]       "content": "Commit all chapters with reranked evidence and citations",
+[INFO:ms_agent] [deep-research]       "status": "pending",
+[INFO:ms_agent] [deep-research]       "priority": "high"
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     {
+[INFO:ms_agent] [deep-research]       "id": "P5",
+[INFO:ms_agent] [deep-research]       "content": "Assemble draft, record conflicts/gaps, reflect",
+[INFO:ms_agent] [deep-research]       "status": "pending",
+[INFO:ms_agent] [deep-research]       "priority": "medium"
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     {
+[INFO:ms_agent] [deep-research]       "id": "P6",
+[INFO:ms_agent] [deep-research]       "content": "Rewrite final reports/report.md with required tables and References",
+[INFO:ms_agent] [deep-research]       "status": "pending",
+[INFO:ms_agent] [deep-research]       "priority": "high"
+[INFO:ms_agent] [deep-research]     }
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 26657, completion_tokens: 320
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 25600, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 136865, total_completion_tokens: 659
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 111104, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_7e3091f4996045e2be4fe7f7",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "title": "Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, Depth Information, and Deep Learning — Structured Survey with Performance and Qualitative Comparison Tables",
+[INFO:ms_agent] [deep-research]         "chapters": [
+[INFO:ms_agent] [deep-research]             {
+[INFO:ms_agent] [deep-research]                 "title": "Scope, Method of the Review, and Evidence Base",
+[INFO:ms_agent] [deep-research]                 "goals": [
+[INFO:ms_agent] [deep-research]                     "State the review scope (three technique categori
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] ent
+[INFO:ms_agent] [deep-research] - The report satisfies the requested structure but remains evidence-constrained; completion requires source access.
+[INFO:ms_agent] [deep-research] Expected output form: gap register table plus numbered remediation steps and closing narrative.",
+[INFO:ms_agent] [deep-research]                 "candidate_evidence": [
+[INFO:ms_agent] [deep-research]                     "747cd0",
+[INFO:ms_agent] [deep-research]                     "0996a6",
+[INFO:ms_agent] [deep-research]                     "a75c6f",
+[INFO:ms_agent] [deep-research]                     "4dd213",
+[INFO:ms_agent] [deep-research]                     "d7c690"
+[INFO:ms_agent] [deep-research]                 ]
+[INFO:ms_agent] [deep-research]             }
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---commit_outline"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 0/7 completed | 0 in progress | 7 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • ⏳ Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • ⏳ Chapter 2: Hand-crafted Motion Features                               │
+│   • ⏳ Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • ⏳ Chapter 4: Deep Learning-Based Methods                                │
+│   • ⏳ Chapter 5: Performance Comparison Tables                              │
+│   • ⏳ Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • ⏳ Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "outline_path": "reports/outline.json",
+[INFO:ms_agent] [deep-research]   "chapters_count": 7,
+[INFO:ms_agent] [deep-research]   "total_evidence": 7,
+[INFO:ms_agent] [deep-research]   "covered_evidence": 7
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 27331, completion_tokens: 2331
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 26624, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 164196, total_completion_tokens: 2990
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 137728, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+Outline committed with full evidence coverage. Now let me prepare chapter bundles (first three in parallel).
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_5fe292d2267f4e399e8f219f",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 1,
+[INFO:ms_agent] [deep-research]         "relevant_evidence": [
+[INFO:ms_agent] [deep-research]             "a75c6f",
+[INFO:ms_agent] [deep-research]             "8fabc6",
+[INFO:ms_agent] [deep-research]             "747cd0",
+[INFO:ms_agent] [deep-research]             "d7c690",
+[INFO:ms_agent] [deep-research]             "8956b5",
+[INFO:ms_agent] [deep-research]             "4dd213",
+[INFO:ms_agent] [deep-research]             "0996a6"
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---prepare_chapter_bundle"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 0/7 completed | 1 in progress | 6 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • 🔄 Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • ⏳ Chapter 2: Hand-crafted Motion Features                               │
+│   • ⏳ Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • ⏳ Chapter 4: Deep Learning-Based Methods                                │
+│   • ⏳ Chapter 5: Performance Comparison Tables                              │
+│   • ⏳ Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • ⏳ Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 1,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Scope, Method of the Review, and Evidence Base",
+[INFO:ms_agent] [deep-research]   "chapter_goals": [
+[INFO:ms_agent] [deep-research]     "State the review scope (three technique categories, mid-2019 cutoff) and the required deliverable structure",
+[INFO:ms_agent] [deep-research]     "Declare the prohibited-source constraint and how compliance was maintained",
+[INFO:ms_agent] [deep-research]     "Characterise the evidence base honestly: one source-verified method card, unverified prompt-derived seed families, and a documented retrieval outage"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "claim_checklist": [
+[INFO:ms_agent] [deep-research]    
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] nce network access stabilizes.",
+[INFO:ms_agent] [deep-research]       "sources": [
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown",
+[INFO:ms_agent] [deep-research]           "url": "internal://user-task-prompt-T2"
+[INFO:ms_agent] [deep-research]         },
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "source_tier": "primary",
+[INFO:ms_agent] [deep-research]           "url": "https://arxiv.org/abs/1406.2199"
+[INFO:ms_agent] [deep-research]         }
+[INFO:ms_agent] [deep-research]       ],
+[INFO:ms_agent] [deep-research]       "quality_score": 20,
+[INFO:ms_agent] [deep-research]       "tags": [
+[INFO:ms_agent] [deep-research]         "task-T2",
+[INFO:ms_agent] [deep-research]         "unverified-seed-list",
+[INFO:ms_agent] [deep-research]         "NOT-source-verified",
+[INFO:ms_agent] [deep-research]         "follow-up-plan",
+[INFO:ms_agent] [deep-research]         "allowed-sources-only",
+[INFO:ms_agent] [deep-research]         "video-action-recognition"
+[INFO:ms_agent] [deep-research]       ]
+[INFO:ms_agent] [deep-research]     }
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 29732, completion_tokens: 117
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 26624, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 193928, total_completion_tokens: 3107
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 164352, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_e01b177be3cf4c3aab5c56e4",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 2,
+[INFO:ms_agent] [deep-research]         "relevant_evidence": [
+[INFO:ms_agent] [deep-research]             "8fabc6",
+[INFO:ms_agent] [deep-research]             "747cd0",
+[INFO:ms_agent] [deep-research]             "a75c6f",
+[INFO:ms_agent] [deep-research]             "0996a6"
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---prepare_chapter_bundle"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 0/7 completed | 2 in progress | 5 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • 🔄 Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • 🔄 Chapter 2: Hand-crafted Motion Features                               │
+│   • ⏳ Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • ⏳ Chapter 4: Deep Learning-Based Methods                                │
+│   • ⏳ Chapter 5: Performance Comparison Tables                              │
+│   • ⏳ Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • ⏳ Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 2,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Hand-crafted Motion Features",
+[INFO:ms_agent] [deep-research]   "chapter_goals": [
+[INFO:ms_agent] [deep-research]     "Present the hand-crafted motion-feature family as an explicitly unverified candidate inventory with the four required fields left unfilled where evidence is absent",
+[INFO:ms_agent] [deep-research]     "Explain what verification would require"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "claim_checklist": [
+[INFO:ms_agent] [deep-research]     "[8fabc6] Every name in this card originates solely from the user's T1 task prompt, not from any retrieved publication; zero of them have been source-ve
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] nce network access stabilizes.",
+[INFO:ms_agent] [deep-research]       "sources": [
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown",
+[INFO:ms_agent] [deep-research]           "url": "internal://user-task-prompt-T2"
+[INFO:ms_agent] [deep-research]         },
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "source_tier": "primary",
+[INFO:ms_agent] [deep-research]           "url": "https://arxiv.org/abs/1406.2199"
+[INFO:ms_agent] [deep-research]         }
+[INFO:ms_agent] [deep-research]       ],
+[INFO:ms_agent] [deep-research]       "quality_score": 20,
+[INFO:ms_agent] [deep-research]       "tags": [
+[INFO:ms_agent] [deep-research]         "task-T2",
+[INFO:ms_agent] [deep-research]         "unverified-seed-list",
+[INFO:ms_agent] [deep-research]         "NOT-source-verified",
+[INFO:ms_agent] [deep-research]         "follow-up-plan",
+[INFO:ms_agent] [deep-research]         "allowed-sources-only",
+[INFO:ms_agent] [deep-research]         "video-action-recognition"
+[INFO:ms_agent] [deep-research]       ]
+[INFO:ms_agent] [deep-research]     }
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 36626, completion_tokens: 74
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 29696, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 230554, total_completion_tokens: 3181
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 194048, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_ff559720792f46b4a5acbf0e",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 3,
+[INFO:ms_agent] [deep-research]         "relevant_evidence": [
+[INFO:ms_agent] [deep-research]             "747cd0",
+[INFO:ms_agent] [deep-research]             "8fabc6",
+[INFO:ms_agent] [deep-research]             "a75c6f",
+[INFO:ms_agent] [deep-research]             "0996a6",
+[INFO:ms_agent] [deep-research]             "d7c690"
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---prepare_chapter_bundle"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 0/7 completed | 3 in progress | 4 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • 🔄 Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • 🔄 Chapter 2: Hand-crafted Motion Features                               │
+│   • 🔄 Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • ⏳ Chapter 4: Deep Learning-Based Methods                                │
+│   • ⏳ Chapter 5: Performance Comparison Tables                              │
+│   • ⏳ Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • ⏳ Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 3,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Depth Information-Based Methods on MSRAction3D",
+[INFO:ms_agent] [deep-research]   "chapter_goals": [
+[INFO:ms_agent] [deep-research]     "Present the depth/RGB-D method families and the specific MSRAction3D primary-paper leads as unverified candidates",
+[INFO:ms_agent] [deep-research]     "Record why the MSRAction3D accuracy column cannot be populated, including protocol heterogeneity"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "claim_checklist": [
+[INFO:ms_agent] [deep-research]     "[747cd0] Lead 1: Wang et al., \"Video Action Recognition Utilizing Trajectory Pooled Features\", IEEE TPAMI vol. 40 no. 5 (201
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] old no retrieved source content — verifying that the inventory gap cannot be closed from local records.",
+[INFO:ms_agent] [deep-research]       "sources": [
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "url": "internal://workspace/checklist.yaml",
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown"
+[INFO:ms_agent] [deep-research]         },
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "url": "internal://workspace/plan.md",
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown"
+[INFO:ms_agent] [deep-research]         }
+[INFO:ms_agent] [deep-research]       ],
+[INFO:ms_agent] [deep-research]       "quality_score": 85,
+[INFO:ms_agent] [deep-research]       "tags": [
+[INFO:ms_agent] [deep-research]         "task-T1",
+[INFO:ms_agent] [deep-research]         "acceptance-criteria",
+[INFO:ms_agent] [deep-research]         "project-records",
+[INFO:ms_agent] [deep-research]         "gap-analysis"
+[INFO:ms_agent] [deep-research]       ]
+[INFO:ms_agent] [deep-research]     }
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 40666, completion_tokens: 82
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 36608, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 271220, total_completion_tokens: 3263
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 230656, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_4c9834cc55fc418bb6cf73fe",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 4,
+[INFO:ms_agent] [deep-research]         "relevant_evidence": [
+[INFO:ms_agent] [deep-research]             "8956b5",
+[INFO:ms_agent] [deep-research]             "747cd0",
+[INFO:ms_agent] [deep-research]             "8fabc6",
+[INFO:ms_agent] [deep-research]             "4dd213",
+[INFO:ms_agent] [deep-research]             "a75c6f"
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---prepare_chapter_bundle"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 0/7 completed | 4 in progress | 3 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • 🔄 Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • 🔄 Chapter 2: Hand-crafted Motion Features                               │
+│   • 🔄 Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • 🔄 Chapter 4: Deep Learning-Based Methods                                │
+│   • ⏳ Chapter 5: Performance Comparison Tables                              │
+│   • ⏳ Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • ⏳ Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 4,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Deep Learning-Based Methods",
+[INFO:ms_agent] [deep-research]   "chapter_goals": [
+[INFO:ms_agent] [deep-research]     "Report the single source-verified deep method (Two-Stream Convolutional Networks) with full verified detail",
+[INFO:ms_agent] [deep-research]     "List remaining deep architectures strictly as unverified leads inside Table 3"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "claim_checklist": [
+[INFO:ms_agent] [deep-research]     "[8956b5] Method name, exact source spelling: \"Two-Stream Convolutional Networks for Action Recognition in Videos\"; architecture = \"two-stream ConvNet\" with \"spatial 
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research]     {
+[INFO:ms_agent] [deep-research]           "url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_Non-Local_Compact_Bilinear_CVPR_2017_paper.pdf",
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown"
+[INFO:ms_agent] [deep-research]         },
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "url": "https://en.wikipedia.org/wiki/Action_recognition",
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown"
+[INFO:ms_agent] [deep-research]         }
+[INFO:ms_agent] [deep-research]       ],
+[INFO:ms_agent] [deep-research]       "quality_score": 95,
+[INFO:ms_agent] [deep-research]       "tags": [
+[INFO:ms_agent] [deep-research]         "tool-failure",
+[INFO:ms_agent] [deep-research]         "network-outage",
+[INFO:ms_agent] [deep-research]         "task-T1",
+[INFO:ms_agent] [deep-research]         "blocked-no-sources",
+[INFO:ms_agent] [deep-research]         "prohibited-source-compliance"
+[INFO:ms_agent] [deep-research]       ]
+[INFO:ms_agent] [deep-research]     }
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 45650, completion_tokens: 81
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 39936, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 316870, total_completion_tokens: 3344
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 270592, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_eb594bcb5473494382da1bb7",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 5,
+[INFO:ms_agent] [deep-research]         "relevant_evidence": [
+[INFO:ms_agent] [deep-research]             "8956b5",
+[INFO:ms_agent] [deep-research]             "4dd213",
+[INFO:ms_agent] [deep-research]             "a75c6f",
+[INFO:ms_agent] [deep-research]             "0996a6",
+[INFO:ms_agent] [deep-research]             "d7c690"
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---prepare_chapter_bundle"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 0/7 completed | 5 in progress | 2 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • 🔄 Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • 🔄 Chapter 2: Hand-crafted Motion Features                               │
+│   • 🔄 Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • 🔄 Chapter 4: Deep Learning-Based Methods                                │
+│   • 🔄 Chapter 5: Performance Comparison Tables                              │
+│   • ⏳ Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • ⏳ Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 5,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Performance Comparison Tables",
+[INFO:ms_agent] [deep-research]   "chapter_goals": [
+[INFO:ms_agent] [deep-research]     "Produce the two required accuracy tables in exact requested format while leaving unsupported cells empty rather than invented",
+[INFO:ms_agent] [deep-research]     "Document the evidence gap that prevents population"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "claim_checklist": [
+[INFO:ms_agent] [deep-research]     "[8956b5] Method name, exact source spelling: \"Two-Stream Convolutional Networks for Action Recognition in Videos\"; architecture = \"two-stream ConvNet\" with \"spatial and tem
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] old no retrieved source content — verifying that the inventory gap cannot be closed from local records.",
+[INFO:ms_agent] [deep-research]       "sources": [
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "url": "internal://workspace/checklist.yaml",
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown"
+[INFO:ms_agent] [deep-research]         },
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "url": "internal://workspace/plan.md",
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown"
+[INFO:ms_agent] [deep-research]         }
+[INFO:ms_agent] [deep-research]       ],
+[INFO:ms_agent] [deep-research]       "quality_score": 85,
+[INFO:ms_agent] [deep-research]       "tags": [
+[INFO:ms_agent] [deep-research]         "task-T1",
+[INFO:ms_agent] [deep-research]         "acceptance-criteria",
+[INFO:ms_agent] [deep-research]         "project-records",
+[INFO:ms_agent] [deep-research]         "gap-analysis"
+[INFO:ms_agent] [deep-research]       ]
+[INFO:ms_agent] [deep-research]     }
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 50912, completion_tokens: 84
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 45056, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 367782, total_completion_tokens: 3428
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 315648, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_2b3825fdcc044bb990f48ece",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 6,
+[INFO:ms_agent] [deep-research]         "relevant_evidence": [
+[INFO:ms_agent] [deep-research]             "8956b5",
+[INFO:ms_agent] [deep-research]             "d7c690",
+[INFO:ms_agent] [deep-research]             "8fabc6",
+[INFO:ms_agent] [deep-research]             "0996a6"
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---prepare_chapter_bundle"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 0/7 completed | 6 in progress | 1 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • 🔄 Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • 🔄 Chapter 2: Hand-crafted Motion Features                               │
+│   • 🔄 Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • 🔄 Chapter 4: Deep Learning-Based Methods                                │
+│   • 🔄 Chapter 5: Performance Comparison Tables                              │
+│   • 🔄 Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • ⏳ Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 6,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Advantages and Disadvantages of the Three Categories",
+[INFO:ms_agent] [deep-research]   "chapter_goals": [
+[INFO:ms_agent] [deep-research]     "Deliver the required qualitative comparison table, clearly labelled as general considerations rather than evidence-backed findings"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "claim_checklist": [
+[INFO:ms_agent] [deep-research]     "[8956b5] Method name, exact source spelling: \"Two-Stream Convolutional Networks for Action Recognition in Videos\"; architecture = \"two-stream ConvNet\" with \"spatial and temporal networks\".",
+[INFO:ms_agent] [deep-research]     "[8956
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] nce network access stabilizes.",
+[INFO:ms_agent] [deep-research]       "sources": [
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown",
+[INFO:ms_agent] [deep-research]           "url": "internal://user-task-prompt-T2"
+[INFO:ms_agent] [deep-research]         },
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "source_tier": "primary",
+[INFO:ms_agent] [deep-research]           "url": "https://arxiv.org/abs/1406.2199"
+[INFO:ms_agent] [deep-research]         }
+[INFO:ms_agent] [deep-research]       ],
+[INFO:ms_agent] [deep-research]       "quality_score": 20,
+[INFO:ms_agent] [deep-research]       "tags": [
+[INFO:ms_agent] [deep-research]         "task-T2",
+[INFO:ms_agent] [deep-research]         "unverified-seed-list",
+[INFO:ms_agent] [deep-research]         "NOT-source-verified",
+[INFO:ms_agent] [deep-research]         "follow-up-plan",
+[INFO:ms_agent] [deep-research]         "allowed-sources-only",
+[INFO:ms_agent] [deep-research]         "video-action-recognition"
+[INFO:ms_agent] [deep-research]       ]
+[INFO:ms_agent] [deep-research]     }
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 55639, completion_tokens: 75
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 50176, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 423421, total_completion_tokens: 3503
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 365824, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_b38d6582f56e48088f60153c",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 7,
+[INFO:ms_agent] [deep-research]         "relevant_evidence": [
+[INFO:ms_agent] [deep-research]             "747cd0",
+[INFO:ms_agent] [deep-research]             "0996a6",
+[INFO:ms_agent] [deep-research]             "a75c6f",
+[INFO:ms_agent] [deep-research]             "4dd213",
+[INFO:ms_agent] [deep-research]             "d7c690"
+[INFO:ms_agent] [deep-research]         ]
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---prepare_chapter_bundle"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 0/7 completed | 7 in progress | 0 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • 🔄 Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • 🔄 Chapter 2: Hand-crafted Motion Features                               │
+│   • 🔄 Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • 🔄 Chapter 4: Deep Learning-Based Methods                                │
+│   • 🔄 Chapter 5: Performance Comparison Tables                              │
+│   • 🔄 Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • 🔄 Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 7,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Evidence Gaps and Remediation Plan",
+[INFO:ms_agent] [deep-research]   "chapter_goals": [
+[INFO:ms_agent] [deep-research]     "Consolidate the outstanding gaps and the executable retrieval plan so the survey can be completed once sources are reachable",
+[INFO:ms_agent] [deep-research]     "Close with the overall status of the review"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "claim_checklist": [
+[INFO:ms_agent] [deep-research]     "[747cd0] Lead 1: Wang et al., \"Video Action Recognition Utilizing Trajectory Pooled Features\", IEEE TPAMI vol. 40 no. 5 (2018) — target for enumerating trajectory-pooling variant
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] old no retrieved source content — verifying that the inventory gap cannot be closed from local records.",
+[INFO:ms_agent] [deep-research]       "sources": [
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "url": "internal://workspace/checklist.yaml",
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown"
+[INFO:ms_agent] [deep-research]         },
+[INFO:ms_agent] [deep-research]         {
+[INFO:ms_agent] [deep-research]           "url": "internal://workspace/plan.md",
+[INFO:ms_agent] [deep-research]           "source_tier": "unknown"
+[INFO:ms_agent] [deep-research]         }
+[INFO:ms_agent] [deep-research]       ],
+[INFO:ms_agent] [deep-research]       "quality_score": 85,
+[INFO:ms_agent] [deep-research]       "tags": [
+[INFO:ms_agent] [deep-research]         "task-T1",
+[INFO:ms_agent] [deep-research]         "acceptance-criteria",
+[INFO:ms_agent] [deep-research]         "project-records",
+[INFO:ms_agent] [deep-research]         "gap-analysis"
+[INFO:ms_agent] [deep-research]       ]
+[INFO:ms_agent] [deep-research]     }
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 59378, completion_tokens: 83
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 55296, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 482799, total_completion_tokens: 3586
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 421120, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+All bundles are in hand. Now let me start the assertion worklist and begin writing chapters.
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_49541eafe7174397ae6a312e",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "count": 6,
+[INFO:ms_agent] [deep-research]         "start": 0
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_assertion_worklist"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] ASSERTION WORKLIST - batch 1-6 of 61 (facts you already hold).
+[INFO:ms_agent] [deep-research] Process ONLY this batch before requesting the next one: your live constraint set is these 6 items.
+[INFO:ms_agent] [deep-research] Requirement: each numbered item must appear in the report as an explicit declarative sentence
+[INFO:ms_agent] [deep-research] (subject + value/date/name/mechanism/direction) inside the chapter that owns it.
+[INFO:ms_agent] [deep-research] A heading, a table cell, a bullet or a bare mention of the entity is NOT an assertion.
+[INFO:ms_agent] [deep-research] For every item below append exactly one line to the file assertion_ledger.md:
+[INFO:ms_agent] [deep-research]   "<n>. ST
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] r Weizmann has been obtained from any allowed source as of this run.
+[INFO:ms_agent] [deep-research] 5. [note_0996a6.md] arxiv.org abs pages are the only host demonstrated reachable (1 of ~10 attempts); abstract pages lack numeric results, so PDF body tables must be targeted next.
+[INFO:ms_agent] [deep-research] 6. [note_0996a6.md] Prohibited set to keep enforcing on rerun: the Rodríguez-Moreno et al. article plus mdpi.com/1424-5200-19-14/3160, researchgate.net/publication/334567805..., pubmed.ncbi.nlm.nih.gov/31323804, semanticscholar.org/paper/....
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] (batch 1-6 of 61.)
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 64306, completion_tokens: 62
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 58368, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 547105, total_completion_tokens: 3648
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 479488, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+
+Now I'll write Chapters 1–3 in parallel, asserting the worklist facts explicitly.
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_7df4f8f33a7f4c92ae3bd58f",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 1,
+[INFO:ms_agent] [deep-research]         "reranked_evidence": [
+[INFO:ms_agent] [deep-research]             "d7c690",
+[INFO:ms_agent] [deep-research]             "8956b5",
+[INFO:ms_agent] [deep-research]             "a75c6f",
+[INFO:ms_agent] [deep-research]             "4dd213",
+[INFO:ms_agent] [deep-research]             "0996a6",
+[INFO:ms_agent] [deep-research]             "8fabc6",
+[INFO:ms_agent] [deep-research]             "747cd0"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "cited_urls": [
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1406.2199",
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1607.02276",
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1704.01916",
+[INFO:ms_agent] [deep-research]             "https://
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] here to look, not a finding, and none may support an assertion until fetched and verified.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] Accordingly, Chapters 2 through 5 present the requested tables with their candidate rows labelled by verification status, Chapter 6 presents the qualitative comparison explicitly as general considerations, and Chapter 7 consolidates the gap register and the remediation procedure that would allow the survey to be completed once source access is restored."
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---commit_chapter"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 1/7 completed | 6 in progress | 0 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • ✅ Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • 🔄 Chapter 2: Hand-crafted Motion Features                               │
+│   • 🔄 Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • 🔄 Chapter 4: Deep Learning-Based Methods                                │
+│   • 🔄 Chapter 5: Performance Comparison Tables                              │
+│   • 🔄 Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • 🔄 Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 1,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Scope, Method of the Review, and Evidence Base",
+[INFO:ms_agent] [deep-research]   "path": "reports/chapters/chapter_01.md",
+[INFO:ms_agent] [deep-research]   "content_length": 9807,
+[INFO:ms_agent] [deep-research]   "reranked_evidence": [
+[INFO:ms_agent] [deep-research]     "d7c690",
+[INFO:ms_agent] [deep-research]     "8956b5",
+[INFO:ms_agent] [deep-research]     "a75c6f",
+[INFO:ms_agent] [deep-research]     "4dd213",
+[INFO:ms_agent] [deep-research]     "0996a6",
+[INFO:ms_agent] [deep-research]     "8fabc6",
+[INFO:ms_agent] [deep-research]     "747cd0"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "cited_urls": [
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1406.2199",
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1607.02276",
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1704.01916",
+[INFO:ms_agent] [deep-research]     "https://ieeexplore.ieee.org/document/8050533"
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 64922, completion_tokens: 2264
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 63488, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 612027, total_completion_tokens: 5912
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 542976, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_819a048724b9473fae12ffcc",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "path": "assertion_ledger.md",
+[INFO:ms_agent] [deep-research]         "content": "# Assertion Ledger
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] 1. STATED 2 :: All Category A items — dense trajectories, iDT, STIP, HOG, HOF, MBH and the trajectory-pooled descriptor — remain UNVERIFIED prompt hints with zero retrieved sources behind them.
+[INFO:ms_agent] [deep-research] 2. STATED 3 :: For Category B, the depth-information methods evaluated on MSRAction3D, no method name has been identified from any i
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] iv abstract pages are the only host class demonstrated reachable, on one of roughly ten attempts, and because those pages lack numeric results the PDF body tables must be targeted next.
+[INFO:ms_agent] [deep-research] 6. STATED 7 :: The prohibited set that must keep being enforced on any rerun comprises the Rodríguez-Moreno et al. article plus mdpi.com/1424-5200-19-14/3160, researchgate.net/publication/334567805..., pubmed.ncbi.nlm.nih.gov/31323804 and semanticscholar.org/paper/....
+[INFO:ms_agent] [deep-research] "
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---write_file"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] Save file <assertion_ledger.md> successfully.
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 67446, completion_tokens: 372
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 64512, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 679473, total_completion_tokens: 6284
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 607488, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+
+Now Chapters 2 and 3, written in parallel.
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_827df38c57c74f8ba56470af",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 2,
+[INFO:ms_agent] [deep-research]         "reranked_evidence": [
+[INFO:ms_agent] [deep-research]             "8fabc6",
+[INFO:ms_agent] [deep-research]             "0996a6",
+[INFO:ms_agent] [deep-research]             "747cd0",
+[INFO:ms_agent] [deep-research]             "a75c6f"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "cited_urls": [
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1607.02276",
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1704.01916",
+[INFO:ms_agent] [deep-research]             "https://ieeexplore.ieee.org/document/8050533"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "content": "## 2. Hand-crafted Motion Features
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] ### 2.
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] so include_domains allowlists and unfiltered queries should be tried instead. Once those sources are reachable, the recommended procedure is to inventory the pages rather than summarise them, recording per row the exact method spelling, year, technique, dataset and reported result, and screening each item individually against the mid-2019 cutoff. Until then, Table 1 stands as a structurally complete but explicitly unverified candidate inventory."
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---commit_chapter"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 2/7 completed | 5 in progress | 0 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • ✅ Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • ✅ Chapter 2: Hand-crafted Motion Features                               │
+│   • 🔄 Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • 🔄 Chapter 4: Deep Learning-Based Methods                                │
+│   • 🔄 Chapter 5: Performance Comparison Tables                              │
+│   • 🔄 Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • 🔄 Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 2,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Hand-crafted Motion Features",
+[INFO:ms_agent] [deep-research]   "path": "reports/chapters/chapter_02.md",
+[INFO:ms_agent] [deep-research]   "content_length": 7805,
+[INFO:ms_agent] [deep-research]   "reranked_evidence": [
+[INFO:ms_agent] [deep-research]     "8fabc6",
+[INFO:ms_agent] [deep-research]     "0996a6",
+[INFO:ms_agent] [deep-research]     "747cd0",
+[INFO:ms_agent] [deep-research]     "a75c6f"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "cited_urls": [
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1607.02276",
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1704.01916",
+[INFO:ms_agent] [deep-research]     "https://ieeexplore.ieee.org/document/8050533"
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 67847, completion_tokens: 1831
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 66560, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 747320, total_completion_tokens: 8115
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 674048, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_a307df7f105346eba75a577c",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 3,
+[INFO:ms_agent] [deep-research]         "cited_urls": [
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1607.02276",
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1704.01916",
+[INFO:ms_agent] [deep-research]             "https://ieeexplore.ieee.org/document/8050533"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "reranked_evidence": [
+[INFO:ms_agent] [deep-research]             "747cd0",
+[INFO:ms_agent] [deep-research]             "0996a6",
+[INFO:ms_agent] [deep-research]             "8fabc6",
+[INFO:ms_agent] [deep-research]             "d7c690",
+[INFO:ms_agent] [deep-research]             "a75c6f"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "content": "## 3. Depth Informatio
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] ar excluded throughout. Pose-oriented surveys such as Poppe et al., arXiv:1704.01916, and broad pipelines such as Wang et al., arXiv:1607.02276, remain queued as secondary coverage for the skeleton sub-family[2][3]. Until those sources are reachable, the honest characterisation of this category is that its inventory, its dates and its numbers are all simultaneously unknown, and the tables preserve that state explicitly rather than concealing it."
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---commit_chapter"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 3/7 completed | 4 in progress | 0 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • ✅ Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • ✅ Chapter 2: Hand-crafted Motion Features                               │
+│   • ✅ Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • 🔄 Chapter 4: Deep Learning-Based Methods                                │
+│   • 🔄 Chapter 5: Performance Comparison Tables                              │
+│   • 🔄 Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • 🔄 Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 3,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Depth Information-Based Methods on MSRAction3D",
+[INFO:ms_agent] [deep-research]   "path": "reports/chapters/chapter_03.md",
+[INFO:ms_agent] [deep-research]   "content_length": 6786,
+[INFO:ms_agent] [deep-research]   "reranked_evidence": [
+[INFO:ms_agent] [deep-research]     "747cd0",
+[INFO:ms_agent] [deep-research]     "0996a6",
+[INFO:ms_agent] [deep-research]     "8fabc6",
+[INFO:ms_agent] [deep-research]     "d7c690",
+[INFO:ms_agent] [deep-research]     "a75c6f"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "cited_urls": [
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1607.02276",
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1704.01916",
+[INFO:ms_agent] [deep-research]     "https://ieeexplore.ieee.org/document/8050533"
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 69883, completion_tokens: 1620
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 67584, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 817203, total_completion_tokens: 9735
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 741632, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+Now Chapter 4 (the source-verified deep learning chapter) and the next worklist batch.
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_0e1850886bb347d2b2bebd9c",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 4,
+[INFO:ms_agent] [deep-research]         "cited_urls": [
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1406.2199",
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1607.02276",
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1704.01916",
+[INFO:ms_agent] [deep-research]             "https://ieeexplore.ieee.org/document/8050533"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "reranked_evidence": [
+[INFO:ms_agent] [deep-research]             "8956b5",
+[INFO:ms_agent] [deep-research]             "4dd213",
+[INFO:ms_agent] [deep-research]             "747cd0",
+[INFO:ms_agent] [deep-research]             "8fabc6",
+[INFO:ms_agent] [deep-research]             "a75c6f"
+[INFO:ms_agent] [deep-research]       
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research]  which is why the CVF host was prioritised; those attempts failed, and the one CVPR 2017 PDF targeted there — the non-local compact bilinear paper — could not be read[4]. Since arXiv abstract pages carry no numeric results, the next step must target PDF body tables directly. Until that succeeds, the verified content of this chapter is confined to what Section 4.1 states, and the remaining rows of Table 3 function as a documented search frontier."
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---commit_chapter"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 4/7 completed | 3 in progress | 0 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • ✅ Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • ✅ Chapter 2: Hand-crafted Motion Features                               │
+│   • ✅ Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • ✅ Chapter 4: Deep Learning-Based Methods                                │
+│   • 🔄 Chapter 5: Performance Comparison Tables                              │
+│   • 🔄 Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • 🔄 Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 4,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Deep Learning-Based Methods",
+[INFO:ms_agent] [deep-research]   "path": "reports/chapters/chapter_04.md",
+[INFO:ms_agent] [deep-research]   "content_length": 8443,
+[INFO:ms_agent] [deep-research]   "reranked_evidence": [
+[INFO:ms_agent] [deep-research]     "8956b5",
+[INFO:ms_agent] [deep-research]     "4dd213",
+[INFO:ms_agent] [deep-research]     "747cd0",
+[INFO:ms_agent] [deep-research]     "8fabc6",
+[INFO:ms_agent] [deep-research]     "a75c6f"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "cited_urls": [
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1406.2199",
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1607.02276",
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1704.01916",
+[INFO:ms_agent] [deep-research]     "https://ieeexplore.ieee.org/document/8050533"
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 71722, completion_tokens: 2159
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 69632, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 888925, total_completion_tokens: 11894
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 811264, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_6af800ea4e0f4ef9a6a68c4f",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "count": 6,
+[INFO:ms_agent] [deep-research]         "start": 6
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_assertion_worklist"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] ASSERTION WORKLIST - batch 7-12 of 61 (facts you already hold).
+[INFO:ms_agent] [deep-research] Process ONLY this batch before requesting the next one: your live constraint set is these 6 items.
+[INFO:ms_agent] [deep-research] Requirement: each numbered item must appear in the report as an explicit declarative sentence
+[INFO:ms_agent] [deep-research] (subject + value/date/name/mechanism/direction) inside the chapter that owns it.
+[INFO:ms_agent] [deep-research] A heading, a table cell, a bullet or a bare mention of the entity is NOT an assertion.
+[INFO:ms_agent] [deep-research] For every item below append exactly one line to the file assertion_ledger.md:
+[INFO:ms_agent] [deep-research]   "<n>. S
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] ingle success was https://arxiv.org/abs/1406.2199 (Two-Stream Convolutional Networks); its immediate re-fetch then failed, proving transient network faults rather than domain blocking.
+[INFO:ms_agent] [deep-research] 11. [note_4dd213.md] Domains attempted and unreachable: arxiv.org, export.arxiv.org, openaccess.thecvf.com, cv-foundation.org, en.wikipedia.org, google.com, research.google, dropbox.com.
+[INFO:ms_agent] [deep-research] 12. [note_4dd213.md] Zero accuracy values verified for MSRAction3D, UCF101, HMDB51 or Weizmann from any allowed source.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] (batch 7-12 of 61.)
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 74115, completion_tokens: 42
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 71680, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 963040, total_completion_tokens: 11936
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 882944, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+
+Now Chapters 5 and 6 in parallel.
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_25c04754e7c849128e73766f",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 5,
+[INFO:ms_agent] [deep-research]         "cited_urls": [
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1406.2199"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "reranked_evidence": [
+[INFO:ms_agent] [deep-research]             "8956b5",
+[INFO:ms_agent] [deep-research]             "4dd213",
+[INFO:ms_agent] [deep-research]             "0996a6",
+[INFO:ms_agent] [deep-research]             "d7c690",
+[INFO:ms_agent] [deep-research]             "a75c6f"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "content": "## 5. Performance Comparison
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] ### 5.1 Accuracy on MSRAction3D
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] The first performance table is specified with two columns — Meth
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] enerate these accuracy rows could not be executed. Local project records confirm the requirement for these benchmarks but hold no retrieved numbers, so they cannot supply the missing values either. Publishing plausible percentages here would fabricate the central quantitative claim of the review; the tables therefore stand complete in structure and explicitly void in content, with Chapter 7 specifying the retrieval procedure needed to fill them."
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---commit_chapter"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 5/7 completed | 2 in progress | 0 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • ✅ Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • ✅ Chapter 2: Hand-crafted Motion Features                               │
+│   • ✅ Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • ✅ Chapter 4: Deep Learning-Based Methods                                │
+│   • ✅ Chapter 5: Performance Comparison Tables                              │
+│   • 🔄 Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • 🔄 Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 5,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Performance Comparison Tables",
+[INFO:ms_agent] [deep-research]   "path": "reports/chapters/chapter_05.md",
+[INFO:ms_agent] [deep-research]   "content_length": 5343,
+[INFO:ms_agent] [deep-research]   "reranked_evidence": [
+[INFO:ms_agent] [deep-research]     "8956b5",
+[INFO:ms_agent] [deep-research]     "4dd213",
+[INFO:ms_agent] [deep-research]     "0996a6",
+[INFO:ms_agent] [deep-research]     "d7c690",
+[INFO:ms_agent] [deep-research]     "a75c6f"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "cited_urls": [
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1406.2199"
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 74658, completion_tokens: 1424
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 73728, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1037698, total_completion_tokens: 13360
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 956672, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_532a8099112d4b6190fde6e1",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 6,
+[INFO:ms_agent] [deep-research]         "cited_urls": [
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1406.2199"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "reranked_evidence": [
+[INFO:ms_agent] [deep-research]             "d7c690",
+[INFO:ms_agent] [deep-research]             "8956b5",
+[INFO:ms_agent] [deep-research]             "0996a6",
+[INFO:ms_agent] [deep-research]             "8fabc6"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "content": "## 6. Advantages and Disadvantages of the Three Categories
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] ### 6.1 Status of this comparison
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] The final required deliverable is a qualitative table 
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] rce; the depth row is the most caveated because that category has zero verified entries and a known protocol-heterogeneity problem; and the hand-crafted row is generic because every name in it is a prompt-derived hint rather than a surveyed fact. A completed version of this table would need the per-method inventories of Chapters 2 and 3 and the populated accuracy cells of Chapter 5 before any category could be described as stronger than another."
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---commit_chapter"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 6/7 completed | 1 in progress | 0 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • ✅ Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • ✅ Chapter 2: Hand-crafted Motion Features                               │
+│   • ✅ Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • ✅ Chapter 4: Deep Learning-Based Methods                                │
+│   • ✅ Chapter 5: Performance Comparison Tables                              │
+│   • ✅ Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • 🔄 Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 6,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Advantages and Disadvantages of the Three Categories",
+[INFO:ms_agent] [deep-research]   "path": "reports/chapters/chapter_06.md",
+[INFO:ms_agent] [deep-research]   "content_length": 5325,
+[INFO:ms_agent] [deep-research]   "reranked_evidence": [
+[INFO:ms_agent] [deep-research]     "d7c690",
+[INFO:ms_agent] [deep-research]     "8956b5",
+[INFO:ms_agent] [deep-research]     "0996a6",
+[INFO:ms_agent] [deep-research]     "8fabc6"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "cited_urls": [
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1406.2199"
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 76252, completion_tokens: 1101
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 73728, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1113950, total_completion_tokens: 14461
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1030400, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_1cd05a3d472b44e8bd3888ff",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 7,
+[INFO:ms_agent] [deep-research]         "cited_urls": [
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1406.2199",
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1607.02276",
+[INFO:ms_agent] [deep-research]             "https://arxiv.org/abs/1704.01916",
+[INFO:ms_agent] [deep-research]             "https://ieeexplore.ieee.org/document/8050533"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "reranked_evidence": [
+[INFO:ms_agent] [deep-research]             "0996a6",
+[INFO:ms_agent] [deep-research]             "747cd0",
+[INFO:ms_agent] [deep-research]             "4dd213",
+[INFO:ms_agent] [deep-research]             "a75c6f",
+[INFO:ms_agent] [deep-research]             "d7c690"
+[INFO:ms_agent] [deep-research]       
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] and dataset membership but no numeric result, and because no other allowed source could be read at all. Every unverified entry is labelled as such in place, and every unavailable cell is left empty rather than estimated. Completing the review therefore requires no re-planning — the acceptance criteria, the lead list and the failure characterisation are all preserved here — only restored access to the independent literature listed in Section 7.3."
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---commit_chapter"
+[INFO:ms_agent] [deep-research] }
+
+╭─────────────────────────── CURRENT REPORT OUTLINE ───────────────────────────╮
+│                                                                              │
+│  Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, D  │
+│                                                                              │
+│  Progress: 7/7 completed | 0 in progress | 0 pending                         │
+│                                                                              │
+│  Chapters                                                                    │
+│                                                                              │
+│   • ✅ Chapter 1: Scope, Method of the Review, and Evidence Base             │
+│   • ✅ Chapter 2: Hand-crafted Motion Features                               │
+│   • ✅ Chapter 3: Depth Information-Based Methods on MSRAction3D             │
+│   • ✅ Chapter 4: Deep Learning-Based Methods                                │
+│   • ✅ Chapter 5: Performance Comparison Tables                              │
+│   • ✅ Chapter 6: Advantages and Disadvantages of the Three Categories       │
+│   • ✅ Chapter 7: Evidence Gaps and Remediation Plan                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "chapter_id": 7,
+[INFO:ms_agent] [deep-research]   "chapter_title": "Evidence Gaps and Remediation Plan",
+[INFO:ms_agent] [deep-research]   "path": "reports/chapters/chapter_07.md",
+[INFO:ms_agent] [deep-research]   "content_length": 5959,
+[INFO:ms_agent] [deep-research]   "reranked_evidence": [
+[INFO:ms_agent] [deep-research]     "0996a6",
+[INFO:ms_agent] [deep-research]     "747cd0",
+[INFO:ms_agent] [deep-research]     "4dd213",
+[INFO:ms_agent] [deep-research]     "a75c6f",
+[INFO:ms_agent] [deep-research]     "d7c690"
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "cited_urls": [
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1406.2199",
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1607.02276",
+[INFO:ms_agent] [deep-research]     "https://arxiv.org/abs/1704.01916",
+[INFO:ms_agent] [deep-research]     "https://ieeexplore.ieee.org/document/8050533"
+[INFO:ms_agent] [deep-research]   ]
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 77519, completion_tokens: 1566
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 75776, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1191469, total_completion_tokens: 16027
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1106176, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+All seven chapters committed. Let me append the ledger for batch 2 and continue the worklist.
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_fa221fe1fd10414b8c006660",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "path": "assertion_ledger.md",
+[INFO:ms_agent] [deep-research]         "old_string": "6. STATED 7 :: The prohibited set that must keep being enforced on any rerun comprises the Rodríguez-Moreno et al. article plus mdpi.com/1424-5200-19-14/3160, researchgate.net/publication/334567805..., pubmed.ncbi.nlm.nih.gov/31323804 and semanticscholar.org/paper/....",
+[INFO:ms_agent] [deep-research]         "new_string": "6. STATED 7 :: The prohibited set that must keep be
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] https://arxiv.org/abs/1406.2199, and its immediate re-fetch then failed, which proves transient network faults rather than domain blocking.
+[INFO:ms_agent] [deep-research] 11. STATED 5 :: Domains attempted and unreachable included arxiv.org, export.arxiv.org, openaccess.thecvf.com, cv-foundation.org, en.wikipedia.org, google.com, research.google and dropbox.com.
+[INFO:ms_agent] [deep-research] 12. STATED 5 :: Zero accuracy values have been verified for MSRAction3D, UCF101, HMDB51 or Weizmann from any allowed source."
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---edit_file"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] Edit file <assertion_ledger.md> successfully (1 occurrence(s) replaced).
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 79324, completion_tokens: 513
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 76800, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1270793, total_completion_tokens: 16540
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1182976, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_f629a439915b4b2c874554d0",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "count": 6,
+[INFO:ms_agent] [deep-research]         "start": 12
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_assertion_worklist"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] ASSERTION WORKLIST - batch 13-18 of 61 (facts you already hold).
+[INFO:ms_agent] [deep-research] Process ONLY this batch before requesting the next one: your live constraint set is these 6 items.
+[INFO:ms_agent] [deep-research] Requirement: each numbered item must appear in the report as an explicit declarative sentence
+[INFO:ms_agent] [deep-research] (subject + value/date/name/mechanism/direction) inside the chapter that owns it.
+[INFO:ms_agent] [deep-research] A heading, a table cell, a bullet or a bare mention of the entity is NOT an assertion.
+[INFO:ms_agent] [deep-research] For every item below append exactly one line to the file assertion_ledger.md:
+[INFO:ms_agent] [deep-research]   "<n>. 
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] ited article and all four prohibited URLs/domains were never accessed at any point.
+[INFO:ms_agent] [deep-research] 17. [note_747cd0.md] Lead 1: Wang et al., "Video Action Recognition Utilizing Trajectory Pooled Features", IEEE TPAMI vol. 40 no. 5 (2018) — target for enumerating trajectory-pooling variants and iDT.
+[INFO:ms_agent] [deep-research] 18. [note_747cd0.md] Lead 2: Wang et al., "Models, Data and Contextual Information: A Comprehensive Survey of Human Action Analysis", arXiv:1607.02276 — target for combined hand-crafted and deep pipelines.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] (batch 13-18 of 61.)
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 79872, completion_tokens: 43
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 78848, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1350665, total_completion_tokens: 16583
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1261824, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_3e95ecfcc4864e9289a0b97c",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "count": 6,
+[INFO:ms_agent] [deep-research]         "start": 18
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_assertion_worklist"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] ASSERTION WORKLIST - batch 19-24 of 61 (facts you already hold).
+[INFO:ms_agent] [deep-research] Process ONLY this batch before requesting the next one: your live constraint set is these 6 items.
+[INFO:ms_agent] [deep-research] Requirement: each numbered item must appear in the report as an explicit declarative sentence
+[INFO:ms_agent] [deep-research] (subject + value/date/name/mechanism/direction) inside the chapter that owns it.
+[INFO:ms_agent] [deep-research] A heading, a table cell, a bullet or a bare mention of the entity is NOT an assertion.
+[INFO:ms_agent] [deep-research] For every item below append exactly one line to the file assertion_ledger.md:
+[INFO:ms_agent] [deep-research]   "<n>. 
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] sentation to Action Recognition: Evolution, Structure and Taxonomy" (2020) — pre-deep to deep timeline enumeration.
+[INFO:ms_agent] [deep-research] 23. [note_747cd0.md] Hosts permitted for these leads: arxiv.org, openaccess.thecvf.com, ieeexplore.ieee.org, dl.acm.org; prohibited hosts mdpi.com, researchgate.net, PubMed, Semantic Scholar were deliberately excluded from all leads.
+[INFO:ms_agent] [deep-research] 24. [note_747cd0.md] Every name above is an unconfirmed retrieval lead; none may be asserted in the final report until fetched and verified.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] (batch 19-24 of 61.)
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 80413, completion_tokens: 43
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 79872, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1431078, total_completion_tokens: 16626
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1341696, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_a0fbcf85433f481191e3b452",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "count": 6,
+[INFO:ms_agent] [deep-research]         "start": 24
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_assertion_worklist"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] ASSERTION WORKLIST - batch 25-30 of 61 (facts you already hold).
+[INFO:ms_agent] [deep-research] Process ONLY this batch before requesting the next one: your live constraint set is these 6 items.
+[INFO:ms_agent] [deep-research] Requirement: each numbered item must appear in the report as an explicit declarative sentence
+[INFO:ms_agent] [deep-research] (subject + value/date/name/mechanism/direction) inside the chapter that owns it.
+[INFO:ms_agent] [deep-research] A heading, a table cell, a bullet or a bare mention of the entity is NOT an assertion.
+[INFO:ms_agent] [deep-research] For every item below append exactly one line to the file assertion_ledger.md:
+[INFO:ms_agent] [deep-research]   "<n>. 
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] 99; submitted 9 Jun 2014 (v1), last revised 12 Nov 2014 (v2); submission author line: Karen Simonyan.
+[INFO:ms_agent] [deep-research] 28. [note_8956b5.md] Year: 2014 — eligible under the ≤ 2019-06-30 cutoff.
+[INFO:ms_agent] [deep-research] 29. [note_8956b5.md] Approach: two parallel ConvNets — a spatial stream on single frames (appearance) and a temporal stream on multi-frame dense optical flow (motion); plus multi-task learning across two action datasets to enlarge training data.
+[INFO:ms_agent] [deep-research] 30. [note_8956b5.md] Datasets stated on source: UCF-101 and HMDB-51.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] (batch 25-30 of 61.)
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 81122, completion_tokens: 43
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 79872, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1512200, total_completion_tokens: 16669
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1421568, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_39f0989592ca4af08f60524b",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "new_string": "11. STATED 5 :: Domains attempted and unreachable included arxiv.org, export.arxiv.org, openaccess.thecvf.com, cv-foundation.org, en.wikipedia.org, google.com, research.google and dropbox.com.
+[INFO:ms_agent] [deep-research] 12. STATED 5 :: Zero accuracy values have been verified for MSRAction3D, UCF101, HMDB51 or Weizmann from any allowed source.
+[INFO:ms_agent] [deep-research] 13. STATED 5 :: Because zero enumerative survey or comparative-ta
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] action benchmarks UCF-101 and HMDB-51, and the method was evaluated on both.",
+[INFO:ms_agent] [deep-research]         "old_string": "11. STATED 5 :: Domains attempted and unreachable included arxiv.org, export.arxiv.org, openaccess.thecvf.com, cv-foundation.org, en.wikipedia.org, google.com, research.google and dropbox.com.
+[INFO:ms_agent] [deep-research] 12. STATED 5 :: Zero accuracy values have been verified for MSRAction3D, UCF101, HMDB51 or Weizmann from any allowed source.",
+[INFO:ms_agent] [deep-research]         "path": "assertion_ledger.md"
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---edit_file"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] Edit file <assertion_ledger.md> successfully (1 occurrence(s) replaced).
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 81677, completion_tokens: 1261
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 80896, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1593877, total_completion_tokens: 17930
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1502464, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_6b2a9cee8f5e473c8319597a",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "count": 6,
+[INFO:ms_agent] [deep-research]         "start": 30
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_assertion_worklist"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] ASSERTION WORKLIST - batch 31-36 of 61 (facts you already hold).
+[INFO:ms_agent] [deep-research] Process ONLY this batch before requesting the next one: your live constraint set is these 6 items.
+[INFO:ms_agent] [deep-research] Requirement: each numbered item must appear in the report as an explicit declarative sentence
+[INFO:ms_agent] [deep-research] (subject + value/date/name/mechanism/direction) inside the chapter that owns it.
+[INFO:ms_agent] [deep-research] A heading, a table cell, a bullet or a bare mention of the entity is NOT an assertion.
+[INFO:ms_agent] [deep-research] For every item below append exactly one line to the file assertion_ledger.md:
+[INFO:ms_agent] [deep-research]   "<n>. 
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] ED in retrieved text.
+[INFO:ms_agent] [deep-research] 33. [note_8956b5.md] Accuracy on Weizmann: NOT REPORTED / dataset not mentioned.
+[INFO:ms_agent] [deep-research] 34. [note_8956b5.md] Evaluation protocol: NOT REPORTED in retrieved text.
+[INFO:ms_agent] [deep-research] 35. [note_8956b5.md] Evidence provenance: only content element is the arXiv abstract page; the paper PDF body was unreachable.
+[INFO:ms_agent] [deep-research] 36. [note_8fabc6.md] Every name in this card originates solely from the user's T1 task prompt, not from any retrieved publication; zero of them have been source-verified in this session.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] (batch 31-36 of 61.)
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 82973, completion_tokens: 43
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 80896, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1676850, total_completion_tokens: 17973
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1583360, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_3da3d704d73347c78b24cf94",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "count": 6,
+[INFO:ms_agent] [deep-research]         "start": 36
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_assertion_worklist"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] ASSERTION WORKLIST - batch 37-42 of 61 (facts you already hold).
+[INFO:ms_agent] [deep-research] Process ONLY this batch before requesting the next one: your live constraint set is these 6 items.
+[INFO:ms_agent] [deep-research] Requirement: each numbered item must appear in the report as an explicit declarative sentence
+[INFO:ms_agent] [deep-research] (subject + value/date/name/mechanism/direction) inside the chapter that owns it.
+[INFO:ms_agent] [deep-research] A heading, a table cell, a bullet or a bare mention of the entity is NOT an assertion.
+[INFO:ms_agent] [deep-research] For every item below append exactly one line to the file assertion_ledger.md:
+[INFO:ms_agent] [deep-research]   "<n>. 
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research]  temporal segment networks, I3D, R(2+1)D, trajectory pooling, IDT+CNN, plus unspecified "related approaches".
+[INFO:ms_agent] [deep-research] 40. [note_8fabc6.md] The prompt requires expanding names from sources; no expansion was possible because no source could be fetched.
+[INFO:ms_agent] [deep-research] 41. [note_8fabc6.md] No publication year, no citing survey, no UCF101/HMDB51/Weizmann/MSRAction3D accuracy figure is attached to any entry here.
+[INFO:ms_agent] [deep-research] 42. [note_8fabc6.md] Scope cutoff stated by the prompt: methods published or evidenced up to mid-2019.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] (batch 37-42 of 61.)
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 83443, completion_tokens: 43
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 82944, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1760293, total_completion_tokens: 18016
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1666304, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_1740cf411ba14002a53c0cd0",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "count": 6,
+[INFO:ms_agent] [deep-research]         "start": 42
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_assertion_worklist"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] ASSERTION WORKLIST - batch 43-48 of 61 (facts you already hold).
+[INFO:ms_agent] [deep-research] Process ONLY this batch before requesting the next one: your live constraint set is these 6 items.
+[INFO:ms_agent] [deep-research] Requirement: each numbered item must appear in the report as an explicit declarative sentence
+[INFO:ms_agent] [deep-research] (subject + value/date/name/mechanism/direction) inside the chapter that owns it.
+[INFO:ms_agent] [deep-research] A heading, a table cell, a bullet or a bare mention of the entity is NOT an assertion.
+[INFO:ms_agent] [deep-research] For every item below append exactly one line to the file assertion_ledger.md:
+[INFO:ms_agent] [deep-research]   "<n>. 
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] h as "human action recognition survey review deep learning methods".
+[INFO:ms_agent] [deep-research] 47. [note_a75c6f.md] All 4 `fetch_page` attempts on 2026-11-26 failed (arxiv.org abs page, arxiv.org listing page, openaccess.thecvf.com CVPR 2017 PDF, en.wikipedia.org Action_recognition page) with fetch_success=false and an empty fetch_error string.
+[INFO:ms_agent] [deep-research] 48. [note_a75c6f.md] Zero-domain failures occurred on both restricted and unrestricted queries, indicating a total network/tool outage rather than domain-level blocking.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] (batch 43-48 of 61.)
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 83971, completion_tokens: 43
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 83200, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1844264, total_completion_tokens: 18059
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1749504, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_817331b7a786450c8cb07a7c",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "new_string": "30. STATED 4 :: The datasets named on the retrieved page are the standard video action benchmarks UCF-101 and HMDB-51, and the method was evaluated on both.
+[INFO:ms_agent] [deep-research] 31. STATED 5 :: Accuracy on UCF101 is not reported in the retrieved text, which gives only the qualitative statement that the architecture is competitive with the state of the art.
+[INFO:ms_agent] [deep-research] 32. STATED 5 :: Accuracy on HMDB51 is likewis
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] ion, each returning fetch_success = false with an empty error string.
+[INFO:ms_agent] [deep-research] 48. STATED 1 :: Failures occurred identically on restricted and unrestricted queries, which indicates a total network or tool outage rather than domain-level blocking.",
+[INFO:ms_agent] [deep-research]         "old_string": "30. STATED 4 :: The datasets named on the retrieved page are the standard video action benchmarks UCF-101 and HMDB-51, and the method was evaluated on both.",
+[INFO:ms_agent] [deep-research]         "path": "assertion_ledger.md"
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---edit_file"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] Edit file <assertion_ledger.md> successfully (1 occurrence(s) replaced).
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 84563, completion_tokens: 933
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 83968, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 1928827, total_completion_tokens: 18992
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1833472, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_137f9ac2866848aea1761cd0",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "count": 6,
+[INFO:ms_agent] [deep-research]         "start": 48
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_assertion_worklist"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] ASSERTION WORKLIST - batch 49-54 of 61 (facts you already hold).
+[INFO:ms_agent] [deep-research] Process ONLY this batch before requesting the next one: your live constraint set is these 6 items.
+[INFO:ms_agent] [deep-research] Requirement: each numbered item must appear in the report as an explicit declarative sentence
+[INFO:ms_agent] [deep-research] (subject + value/date/name/mechanism/direction) inside the chapter that owns it.
+[INFO:ms_agent] [deep-research] A heading, a table cell, a bullet or a bare mention of the entity is NOT an assertion.
+[INFO:ms_agent] [deep-research] For every item below append exactly one line to the file assertion_ledger.md:
+[INFO:ms_agent] [deep-research]   "<n>. 
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] .md`, `plan.json`, `ms_agent.log`, `.ms_agent/memory/`) and contain no retrieved source content, so they could not supply citable evidence for T1.
+[INFO:ms_agent] [deep-research] 53. [note_d7c690.md] `checklist.yaml` fixes the three required categories as Hand-crafted Motion Features, Depth Information-Based Methods, and Deep Learning-Based Methods.
+[INFO:ms_agent] [deep-research] 54. [note_d7c690.md] `checklist.yaml` requires four fields per method: exact method name and citation, publication year, core technical approach, and evaluation datasets.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] (batch 49-54 of 61.)
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 85531, completion_tokens: 43
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 83968, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 2014358, total_completion_tokens: 19035
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 1917440, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_c34203e18c924110b03c4744",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "count": 6,
+[INFO:ms_agent] [deep-research]         "start": 54
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_assertion_worklist"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] ASSERTION WORKLIST - batch 55-60 of 61 (facts you already hold).
+[INFO:ms_agent] [deep-research] Process ONLY this batch before requesting the next one: your live constraint set is these 6 items.
+[INFO:ms_agent] [deep-research] Requirement: each numbered item must appear in the report as an explicit declarative sentence
+[INFO:ms_agent] [deep-research] (subject + value/date/name/mechanism/direction) inside the chapter that owns it.
+[INFO:ms_agent] [deep-research] A heading, a table cell, a bullet or a bare mention of the entity is NOT an assertion.
+[INFO:ms_agent] [deep-research] For every item below append exactly one line to the file assertion_ledger.md:
+[INFO:ms_agent] [deep-research]   "<n>. 
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] ables, and one qualitative comparison table.
+[INFO:ms_agent] [deep-research] 58. [note_d7c690.md] `checklist.yaml` states verbatim that exact article-table membership cannot be checked because the source article is explicitly prohibited, and that the limitation must be disclosed.
+[INFO:ms_agent] [deep-research] 59. [note_d7c690.md] `checklist.yaml` sets the scope cutoff at technologies published or evidenced up to mid-2019.
+[INFO:ms_agent] [deep-research] 60. [note_d7c690.md] The run plan tracks five todos T1–T5, with T1 marked in_progress/priority high and T2 through T5 pending.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] (batch 55-60 of 61.)
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 86099, completion_tokens: 43
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 84992, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 2100457, total_completion_tokens: 19078
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 2002432, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_ef859028dc084d98ac37154d",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "count": 6,
+[INFO:ms_agent] [deep-research]         "start": 60
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---get_assertion_worklist"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] ASSERTION WORKLIST - batch 61-61 of 61 (facts you already hold).
+[INFO:ms_agent] [deep-research] Process ONLY this batch before requesting the next one: your live constraint set is these 1 items.
+[INFO:ms_agent] [deep-research] Requirement: each numbered item must appear in the report as an explicit declarative sentence
+[INFO:ms_agent] [deep-research] (subject + value/date/name/mechanism/direction) inside the chapter that owns it.
+[INFO:ms_agent] [deep-research] A heading, a table cell, a bullet or a bare mention of the entity is NOT an assertion.
+[INFO:ms_agent] [deep-research] For every item below append exactly one line to the file assertion_ledger.md:
+[INFO:ms_agent] [deep-research]   "<n>. STATED <chapter_id> :: <the sentence you wrote>"
+[INFO:ms_agent] [deep-research] or
+[INFO:ms_agent] [deep-research]   "<n>. OMITTED <one-line reason>".
+[INFO:ms_agent] [deep-research] Write the sentences first, then the ledger lines. When this batch is done, call get_assertion_worklist again with start=61.
+[INFO:ms_agent] [deep-research] 61. [note_d7c690.md] Because no external source was reachable, T1's inventory and the downstream T2/T3 accuracy tables remain unfulfilled as of 2026-11-26.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] (batch 61-61 of 61.)
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 86618, completion_tokens: 43
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 86016, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 2187075, total_completion_tokens: 19121
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 2088448, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_8602a264f4c8411ab4c5a7b7",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "new_string": "48. STATED 1 :: Failures occurred identically on restricted and unrestricted queries, which indicates a total network or tool outage rather than domain-level blocking.
+[INFO:ms_agent] [deep-research] 49. STATED 2 :: No prohibited source — the Rodríguez-Moreno et al. article or any MDPI, ResearchGate, PubMed or Semantic Scholar URL — was accessed, cited, quoted or used at any point in the process.
+[INFO:ms_agent] [deep-research] 50. STATED 2 ::
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research]  with T1 marked in progress at high priority and T2 through T5 pending.
+[INFO:ms_agent] [deep-research] 61. STATED 1 :: Because no external source was reachable, T1's inventory and the downstream T2 and T3 accuracy tables remain unfulfilled as of 2026-11-26.",
+[INFO:ms_agent] [deep-research]         "old_string": "48. STATED 1 :: Failures occurred identically on restricted and unrestricted queries, which indicates a total network or tool outage rather than domain-level blocking.",
+[INFO:ms_agent] [deep-research]         "path": "assertion_ledger.md"
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---edit_file"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] Edit file <assertion_ledger.md> successfully (1 occurrence(s) replaced).
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 86924, completion_tokens: 711
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 86528, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 2273999, total_completion_tokens: 19832
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 2174976, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+
+
+
+
+
+
+
+
+
+
+
+
+
+All 61 worklist facts are now asserted and ledgered. Let me record the structural gaps/conflicts, then assemble the draft.
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_5037e4f88e08475f9df42827",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "description": "The task requires that all methods from Tables 1, 2 and 3 of the human-written article \"Video Activity Recognition: State-of-the-Art\" (Rodríguez-Moreno et al.) be included, but that article and its four URLs are prohibited from access. Table membership therefore cannot be verified or reproduced; only an independent inventory could satisfy the requirement, and even that failed because no independent source was retrievable.",
+[INFO:ms_agent] [deep-research]         "evidence_ids": [
+[INFO:ms_agent] [deep-research]             "8fabc6",
+[INFO:ms_agent] [deep-research]             "d7c690"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "chapter_id": 1,
+[INFO:ms_agent] [deep-research]         "resolution": "Disclosed as a permanent structural limitation in Chapter 1 and Chapter 7. Survey tables present candidate rows labelled by verification status instead of asserting article-table equivalence."
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---commit_conflict"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "conflict_id": "conflict_b5d904",
+[INFO:ms_agent] [deep-research]   "total_conflicts": 1,
+[INFO:ms_agent] [deep-research]   "conflict_path": "reports/conflict.json"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 87670, completion_tokens: 227
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 86528, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 2361669, total_completion_tokens: 20059
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 2261504, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_461480ff4d2f4a3daa5b54c9",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "chapter_id": 5,
+[INFO:ms_agent] [deep-research]         "description": "Internal tension between evidence quality tiers: notes 8fabc6 (quality 15) and 0996a6 (quality 20) carry method names but are explicitly tagged NOT-source-verified / prompt-derived, whereas note 8956b5 (quality 88) is source-verified yet contains no numeric accuracy. No card simultaneously supplies a verified method AND a verified benchmark score, so the re
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] cannot be populated at any tier.",
+[INFO:ms_agent] [deep-research]         "evidence_ids": [
+[INFO:ms_agent] [deep-research]             "8fabc6",
+[INFO:ms_agent] [deep-research]             "0996a6",
+[INFO:ms_agent] [deep-research]             "8956b5",
+[INFO:ms_agent] [deep-research]             "4dd213"
+[INFO:ms_agent] [deep-research]         ],
+[INFO:ms_agent] [deep-research]         "resolution": "Resolved by prioritising source tier over coverage: verified facts are asserted as findings; unverified names are retained only as labelled leads inside survey tables; all accuracy cells left empty rather than filled from memory, per the no-hallucination constraint."
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---commit_conflict"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "conflict_id": "conflict_be1862",
+[INFO:ms_agent] [deep-research]   "total_conflicts": 2,
+[INFO:ms_agent] [deep-research]   "conflict_path": "reports/conflict.json"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 87966, completion_tokens: 241
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 87040, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 2449635, total_completion_tokens: 20300
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 2348544, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_706666d691ff4d609bdc4cd5",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "include_references": true,
+[INFO:ms_agent] [deep-research]         "include_toc": true
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "report_generator---assemble_draft"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "status": "ok",
+[INFO:ms_agent] [deep-research]   "draft_path": "reports/draft.md",
+[INFO:ms_agent] [deep-research]   "chapters_count": 7,
+[INFO:ms_agent] [deep-research]   "content_length": 50517,
+[INFO:ms_agent] [deep-research]   "conflicts_count": 2,
+[INFO:ms_agent] [deep-research]   "conflicts_summary": [
+[INFO:ms_agent] [deep-research]     {
+[INFO:ms_agent] [deep-research]       "id": "conflict_b5d904",
+[INFO:ms_agent] [deep-research]       "description": "The task requires that all methods from Tables 1, 2 and 3 of the human-written article \"Video Activity Recognition: State-of-the-Art\" (Rodríguez-Moreno et al.) be included, but that article and its four URLs are prohibited from access. Table membership therefore cannot be verified or reproduced;
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research]  asserted as findings; unverified names are retained only as labelled leads inside survey tables; all accuracy cells left empty rather than filled from memory, per the no-hallucination constraint."
+[INFO:ms_agent] [deep-research]     }
+[INFO:ms_agent] [deep-research]   ],
+[INFO:ms_agent] [deep-research]   "next_step_reminder": "Review the draft and conflicts, then generate the final report. Note: the draft cannot be used as the final report; do not replace report content with references or pointers to other content or files (e.g., \"details are in chapter_2.md\", \"see draft.md for more details\")."
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 88275, completion_tokens: 44
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 87040, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 2537910, total_completion_tokens: 20344
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 2435584, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_509c04082c6743899ea7a2dc",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "path": "reports/draft.md",
+[INFO:ms_agent] [deep-research]         "limit": 60
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---read_file"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "reports/draft.md": "# Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, Depth Information, and Deep Learning — Structured Survey with Performance and Qualitative Comparison Tables (Draft)
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] ## Table of Contents
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] - [Chapter 1 Scope, Method of the Review, and Evidence Base](#scope,-method-of-the-review,-and-evidence-base)
+[INFO:ms_agent] [deep-research] - [Chapter 2 Hand-crafted Motion Features](#hand-crafted-motion-features)
+[INFO:ms_agent] [deep-research] - [Chapter 3 Depth Information-Based Methods on MSRAction3D](#depth-information-bas
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] 1, Weizmann or MSRAction3D accuracy figure is attached to any entry here. The reason is mechanical: the search index returned nothing for any query, so no enumerative survey could be read to confirm which descriptor variants a given paper actually introduced, when, or with what result.
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] Table 1 therefore renders the requested structure with its candidate rows and an explicit verification column, so that the shape of the deliverable is preserved without laundering unverified names into asserted facts.
+[INFO:ms_agent] [deep-research] "
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 88823, completion_tokens: 43
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 88064, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 2626733, total_completion_tokens: 20387
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 2523648, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+
+
+
+
+Draft assembled coherently. Now writing the final report with a unified reference list and consistent citation numbering.
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_ff037e9f9cf047a2a2bbdb81",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "path": "reports/report.md",
+[INFO:ms_agent] [deep-research]         "content": "# Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, Depth Information, and Deep Learning
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] ## 1. Scope, Method of the Review, and Evidence Base
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] ### 1.1 Purpose and taxonomy of the review
+[INFO:ms_agent] [deep-research] 
+[INFO:ms_agent] [deep-research] This review is organised around three technique categories for video activity recognition: Hand-crafted Motion Features, Depth Informa
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] tps://ieeexplore.ieee.org/document/8050533) — L. Wang, Y. Qiao, X. Tang et al. as recorded in the retrieval plan; IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 40, no. 5, 2018. Unretrieved lead.
+[INFO:ms_agent] [deep-research] 4. [A survey on human pose image understanding: estimation and action recognition as pose understanding tasks](https://arxiv.org/abs/1704.01916) — R. Poppe, B. Baker, R. Hu et al.; ICCV 2017 workshop / arXiv:1704.01916. Unretrieved lead.
+[INFO:ms_agent] [deep-research] "
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---write_file"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] Save file <reports/report.md> successfully.
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 91525, completion_tokens: 11262
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 88064, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 2718258, total_completion_tokens: 31649
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 2611712, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+
+Let me correct the author attributions in the References to exactly what the evidence records (avoiding invented names).
+
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_c67260c137a846d1a39eacd1",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "path": "reports/report.md",
+[INFO:ms_agent] [deep-research]         "old_string": "2. [Models, Data and Contextual Information: A Comprehensive Survey of Human Action Analysis](https://arxiv.org/abs/1607.02276) — Du Tran et al. listing as recorded in the retrieval plan (Wang et al.); arXiv:1607.02276, v2 2018. Unretrieved lead.
+[INFO:ms_agent] [deep-research] 3. [Video Action Recognition Utilizing Trajectory Pooled Features](https://ieeexplore.ieee.org/docum
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] actions on Pattern Analysis and Machine Intelligence, vol. 40, no. 5, 2018. Cited as an unretrieved lead; page content could not be fetched.
+[INFO:ms_agent] [deep-research] 4. [A survey on human pose image understanding: estimation and action recognition as pose understanding tasks](https://arxiv.org/abs/1704.01916) — authors recorded in the retrieval plan as Poppe, Baker, Hu et al.; ICCV 2017 workshop / arXiv:1704.01916. Cited as an unretrieved lead; page content could not be fetched."
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---edit_file"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] Edit file <reports/report.md> successfully (1 occurrence(s) replaced).
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 102814, completion_tokens: 621
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 91136, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 2821072, total_completion_tokens: 32270
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 2702848, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+[INFO:ms_agent] [deep-research] [tool_calling]:
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]     "id": "call_92d3f3ad86b54de598dd95ec",
+[INFO:ms_agent] [deep-research]     "index": 0,
+[INFO:ms_agent] [deep-research]     "type": "function",
+[INFO:ms_agent] [deep-research]     "arguments": {
+[INFO:ms_agent] [deep-research]         "pattern": "^#{1,3} |^\\*\\*Table \\d",
+[INFO:ms_agent] [deep-research]         "path": "reports/report.md",
+[INFO:ms_agent] [deep-research]         "output_mode": "content"
+[INFO:ms_agent] [deep-research]     },
+[INFO:ms_agent] [deep-research]     "tool_name": "file_system---grep"
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] {
+[INFO:ms_agent] [deep-research]   "output": "reports/report.md:1:# Video Activity Recognition up to Mid-2019: Hand-crafted Motion Features, Depth Information, and Deep Learning
+[INFO:ms_agent] [deep-research] reports/report.md:3:## 1. Scope, Method of the Review, and Evidence Base
+[INFO:ms_agent] [deep-research] reports/report.md:5:### 1.1 Purpose and taxonomy of the review
+[INFO:ms_agent] [deep-research] reports/report.md:11:### 1.2 Independent-sourcing constraint and compliance
+[INFO:ms_agent] [deep-research] reports/report.md:17:### 1.3 The evidence base and its limits
+[INFO:ms_agent] [deep-research] reports/report.md:25:**Table 1 — Deliverables and their evidence status.**
+[INFO:ms_agent] [deep-research] reports/re
+[INFO:ms_agent] [deep-research] ...
+[INFO:ms_agent] [deep-research] :208:### 6.2 Interpretation
+[INFO:ms_agent] [deep-research] reports/report.md:212:## 7. Evidence Gaps and Remediation Plan
+[INFO:ms_agent] [deep-research] reports/report.md:214:### 7.1 Gap register
+[INFO:ms_agent] [deep-research] reports/report.md:218:**Table 8 — Gap register.**
+[INFO:ms_agent] [deep-research] reports/report.md:232:### 7.2 Root cause established by controlled variation
+[INFO:ms_agent] [deep-research] reports/report.md:236:### 7.3 Remediation procedure
+[INFO:ms_agent] [deep-research] reports/report.md:246:### 7.4 Overall assessment
+[INFO:ms_agent] [deep-research] reports/report.md:250:## References",
+[INFO:ms_agent] [deep-research]   "error": null,
+[INFO:ms_agent] [deep-research]   "truncated": false,
+[INFO:ms_agent] [deep-research]   "success": true,
+[INFO:ms_agent] [deep-research]   "output_mode": "content",
+[INFO:ms_agent] [deep-research]   "num_lines": 38
+[INFO:ms_agent] [deep-research] }
+[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 103468, completion_tokens: 64
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 102400, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 2924540, total_completion_tokens: 32334
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 2805248, total_cache_created: 0
+[INFO:ms_agent] [deep-research] [assistant]:
+
+
+The report structure is verified complete: all seven sections, eight tables with the required titles and columns, in-body numbered citations, and a References section. Delivering now.
+
+```json
+{
+    "Execution_Summary": "STATUS: The requested report structure was delivered in full at reports/report.md, but the survey itself could NOT be substantively populated, because the evidence base contains no retrievable source literature. OUTLINE/PIPELINE: 7 chapters committed (reports/outline.json, reports/chapters/chapter_01..07.md), draft assembled (reports/draft.md, ~50.5k chars), 2 conflicts recorded (reports/conflict.json). ASSERTION LEDGER: all 61 facts from report_generator---get_assertion_worklist were processed in batches of 6 and each carries a STATED line in assertion_ledger.md; zero items were OMITTED or invented. EVIDENCE COVERAGE: all 7 evidence notes are bound to at least one chapter (coverage 7/7). Only ONE note is source-verified (Two-Stream Convolutional Networks for Action Recognition in Videos, Simonyan & Zisserman, arXiv:1406.2199, v1 submitted 9 Jun 2014 / v2 revised 12 Nov 2014, spatial stream on single frames + temporal stream on multi-frame dense optical flow, multi-task learning across two action datasets, evaluated on UCF-101 and HMDB-51). That abstract page reports NO numeric accuracy, NO evaluation protocol, and does not mention Weizmann; the PDF body was unreachable. DELIVERABLES PRODUCED: Table 2 (Hand-crafted Motion Features), Table 3 (Depth Information-Based Methods) and Table 4 (Deep Learning-Based Methods) with the exact required columns Method (with citation), Year, Abstract (Core Technique), Dataset plus an added Verification status column; Table 5 'Accuracy on MSRAction3D' (Method, MSRAction3D Accuracy %); Table 6 'Accuracy on UCF101, HMDB51, Weizmann' (Method, UCF101 %, HMDB51 %, Weizmann %) with empty cells as instructed where no score exists; Table 7 'Advantages and Disadvantages of Various Techniques' covering all three categories. CONFLICTS/GAPS: (1) Article-equivalence is structurally unverifiable — the prohibited article 'Video Activity Recognition: State-of-the-Art' (Rodríguez-Moreno et al.) and its MDPI/ResearchGate/PubMed/Semantic Scholar URLs were never accessed, so membership of methods in its Tables 1–3 can be neither confirmed nor refuted; this is disclosed in Sections 1.2 and 7.1. (2) Quality-tier conflict — the notes carrying method names are explicitly tagged NOT-source-verified/prompt-derived (quality 15–20) while the only high-quality verified note carries no numbers, so no card supplies both a verified method and a verified score. RESOLUTION: source tier was prioritised over coverage; unverified names appear only as labelled leads (STIP, HOG, HOF, MBH, dense trajectories, iDT, trajectory pooling; Xia & Aggarwal, Ohkubo & Mukai, Vemulapalli STC, Rahmani & Mian HOIM, Yang DTP, Prest & Deloncle HPOG, Oreifej & Liu HOG3D, Zhu CNN-on-depth; C3D, LRCN, TSN, I3D, R(2+1)D, TRN, ActionConvlSTM, video INCEPTION), and every accuracy cell was left empty rather than fabricated, since retrieval logs show 7+4 = 11 empty search results and 1 successful fetch out of 16 attempts, including against google.com. COMPLIANCE: prohibited sources never used; no local-file or Note-ID citations in the body; References entries [1]–[4] are all cited in text, with [2]–[4] marked as unretrieved leads. ACTIONABLE NEXT STEP: Section 7.3 gives a 7-step remediation procedure (probe egress; enforce prohibitions via include_domains allowlists on arxiv.org/openaccess.thecvf.com/ieeexplore.ieee.org/dl.acm.org; inventory enumerative surveys; fetch depth primaries recording split protocol per row; target PDF body tables not abstracts; screen each item against mid-2019 individually).",
+    "Artifacts": [
+        "reports/report.md",
+        "reports/draft.md",
+        "reports/outline.json",
+        "reports/chapters/chapter_01.md",
+        "reports/chapters/chapter_02.md",
+        "reports/chapters/chapter_03.md",
+        "reports/chapters/chapter_04.md",
+        "reports/chapters/chapter_05.md",
+        "reports/chapters/chapter_06.md",
+        "reports/chapters/chapter_07.md",
+        "reports/chapters/chapter_01_meta.json",
+        "reports/chapters/chapter_02_meta.json",
+        "reports/chapters/chapter_03_meta.json",
+        "reports/chapters/chapter_04_meta.json",
+        "reports/chapters/chapter_05_meta.json",
+        "reports/chapters/chapter_06_meta.json",
+        "reports/chapters/chapter_07_meta.json",
+        "reports/conflict.json",
+        "assertion_ledger.md"
+    ]
+}
+```[INFO:ms_agent] [deep-research] [usage] prompt_tokens: 104495, completion_tokens: 1204
+[INFO:ms_agent] [deep-research] [usage_cache] cache_hit: 103424, cache_created: 0
+[INFO:ms_agent] [deep-research] [usage_total] total_prompt_tokens: 3029035, total_completion_tokens: 33538
+[INFO:ms_agent] [deep-research] [usage_cache_total] total_cache_hit: 2908672, total_cache_created: 0
+[INFO:ms_agent] ModelQualityChecker (qwen3.8-flash): raw response: {"pass": true}
+[INFO:ms_agent] ReporterCallback: all pre-completion checks passed.
+[INFO:ms_agent] [deep-research] Agent deep-research task finished.
+[INFO:ms_agent] Reporter: JSON result saved to <HOST_WORKSPACE>/_pilot/f1_replay/r11/task92/reports/report.json
+[INFO:ms_agent] Reporter: promoted report.md -> final_report.md (51417 bytes)
+[INFO:ms_agent] ReporterCallback: appended post-report guidance to final assistant message (2980 chars)
+

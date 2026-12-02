@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-26T10:45:00",
+  "todos": [
+    {
+      "id": "T1",
+      "content": "Attempted independent enumerative-source discovery while enforcing the prohibited-source exclusion. Searcher reports total web-search/fetch failure; no source-based method inventory could be verified. Exact membership in the blocked article cannot be established.",
+      "priority": "high",
+      "status": "completed"
+    },
+    {
+      "id": "T2",
+      "content": "Attempted method-level evidence retrieval. Searcher reports network/search failure; no method/year/approach/dataset claims can be substantiated from independent sources.",
+      "priority": "high",
+      "status": "completed"
+    },
+    {
+      "id": "T3",
+      "content": "Attempted accuracy retrieval for MSRAction3D, UCF101, HMDB51, and Weizmann. No scores or protocols could be verified; do not fabricate or fill tables with guesses.",
+      "priority": "high",
+      "status": "completed"
+    },
+    {
+      "id": "T4",
+      "content": "Qualitative comparison table retained but explicitly marked as general, unverified considerations; do not represent it as evidence-backed.",
+      "priority": "medium",
+      "status": "completed"
+    },
+    {
+      "id": "T5",
+      "content": "Generated and reviewed final_report.md. It preserves requested tables and honestly documents retrieval limitations; report remains an evidence-constrained failure rather than the requested comprehensive survey.",
+      "priority": "high",
+      "status": "completed"
+    }
+  ]
+}

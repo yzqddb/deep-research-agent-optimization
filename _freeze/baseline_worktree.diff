@@ -1,0 +1,253 @@
+diff --git a/.env.example b/.env.example
+index bdee5917..49b837d6 100644
+--- a/.env.example
++++ b/.env.example
+@@ -57,3 +57,10 @@ ANTHROPIC_API_KEY=
+ # [optional] Required only by the built-in web_search tool (Exa), which stays
+ # disabled until a key is present.
+ EXA_API_KEY=
++TAVILY_API_KEY=
++# [optional] When set, the Tavily client uses this proxy gateway instead of
++# api.tavily.com.  Search → {TAVILY_BASE_URL}/api/proxy/search,
++# Extract → {TAVILY_BASE_URL}/api/proxy/extract.  Authentication becomes
++# ``Authorization: Bearer <TAVILY_API_KEY>`` instead of a body field.
++# Leave empty to use the official Tavily API directly.
++TAVILY_BASE_URL=
+\ No newline at end of file
+diff --git a/ms_agent/tools/search/tavily/fetcher.py b/ms_agent/tools/search/tavily/fetcher.py
+index 58e41e63..4e47b1e9 100644
+--- a/ms_agent/tools/search/tavily/fetcher.py
++++ b/ms_agent/tools/search/tavily/fetcher.py
+@@ -11,6 +11,13 @@ logger = get_logger()
+ 
+ TAVILY_EXTRACT_URL = 'https://api.tavily.com/extract'
+ 
++#: When TAVILY_BASE_URL is set (see tavily/search.py), route extract calls
++#: through the same proxy gateway.
++_TAVILY_PROXY_BASE = os.getenv('TAVILY_BASE_URL', '').strip().rstrip('/')
++TAVILY_PROXY_MODE = bool(_TAVILY_PROXY_BASE)
++if TAVILY_PROXY_MODE:
++    TAVILY_EXTRACT_URL = f'{_TAVILY_PROXY_BASE}/api/proxy/extract'
++
+ 
+ class TavilyExtractFetcher:
+     """
+@@ -61,18 +68,24 @@ class TavilyExtractFetcher:
+         if query:
+             body['query'] = query
+             body['chunks_per_source'] = self._chunks_per_source
+-        # Omitted when empty: any api_key in the body overrides the keyless
+-        # header (see TavilySearchRequest.to_api_body).
+-        if self._api_key:
++        if not TAVILY_PROXY_MODE and self._api_key:
+             body['api_key'] = self._api_key
+ 
+         try:
+-            from ms_agent.tools.search.tavily.search import KEYLESS_HEADER
++            if TAVILY_PROXY_MODE:
++                headers = {'Authorization': f'Bearer {self._api_key}'}
++            else:
++                from ms_agent.tools.search.tavily.search import KEYLESS_HEADER
++                headers = dict(KEYLESS_HEADER) if not self._api_key else {}
+             data = post_json(
+                 TAVILY_EXTRACT_URL,
+                 body,
+                 timeout=self._timeout + 30.0,
+-                headers=(dict(KEYLESS_HEADER) if not self._api_key else {}))
++                headers=headers)
++            if TAVILY_PROXY_MODE and isinstance(data, dict):
++                inner = data.get('data')
++                if isinstance(inner, dict) and 'data' in inner:
++                    data = inner['data']
+         except Exception as e:
+             logger.warning(f'Tavily extract failed for {url[:80]}: {e}')
+             return '', {
+@@ -96,4 +109,4 @@ class TavilyExtractFetcher:
+         if failed and not text:
+             err = failed[0].get('error', 'unknown')
+             meta['error'] = err
+-        return text, meta
++        return text, meta
+\ No newline at end of file
+diff --git a/ms_agent/tools/search/tavily/search.py b/ms_agent/tools/search/tavily/search.py
+index 49485ac2..1b1d5510 100644
+--- a/ms_agent/tools/search/tavily/search.py
++++ b/ms_agent/tools/search/tavily/search.py
+@@ -15,6 +15,16 @@ logger = get_logger()
+ 
+ TAVILY_SEARCH_URL = 'https://api.tavily.com/search'
+ 
++#: When set, the Tavily client routes all calls through a proxy gateway instead
++#: of api.tavily.com.  The proxy must speak the Tavily wire protocol: same
++#: request body shape, same response shape (optionally wrapped in
++#: ``{"data": {"data": <tavily_payload>}}`` — both shapes are accepted).
++#: Authentication switches from body ``api_key`` to ``Authorization: Bearer``.
++_TAVILY_PROXY_BASE = os.getenv('TAVILY_BASE_URL', '').strip().rstrip('/')
++TAVILY_PROXY_MODE = bool(_TAVILY_PROXY_BASE)
++if TAVILY_PROXY_MODE:
++    TAVILY_SEARCH_URL = f'{_TAVILY_PROXY_BASE}/api/proxy/search'
++
+ #: Tavily serves /search and /extract without credentials when this header is
+ #: present (https://docs.tavily.com/documentation/keyless). Responses are
+ #: identical to keyed ones — same parameters, same result shape — but the quota
+@@ -52,22 +62,30 @@ class TavilySearch(SearchEngine):
+ 
+     @property
+     def keyless(self) -> bool:
++        if TAVILY_PROXY_MODE:
++            return False
+         return not self._api_key
+ 
+     def _headers(self) -> dict:
++        if TAVILY_PROXY_MODE:
++            return {'Authorization': f'Bearer {self._api_key}'}
+         return dict(KEYLESS_HEADER) if self.keyless else {}
+ 
+     def search(self,
+                search_request: TavilySearchRequest) -> TavilySearchResult:
+-        body = search_request.to_api_body(self._api_key)
+-        # Deliberately unguarded: TavilyHTTPError carries the quota/auth fields
+-        # the tool layer needs to tell the agent WHY a search failed. This used
+-        # to be wrapped in a bare RuntimeError, which erased them.
++        if TAVILY_PROXY_MODE:
++            body = search_request.to_api_body('')
++        else:
++            body = search_request.to_api_body(self._api_key)
+         data = post_json(
+             TAVILY_SEARCH_URL,
+             body,
+             timeout=self._request_timeout,
+             headers=self._headers())
++        if TAVILY_PROXY_MODE and isinstance(data, dict):
++            inner = data.get('data')
++            if isinstance(inner, dict) and 'data' in inner:
++                data = inner['data']
+         safe_args = {k: v for k, v in body.items() if k != 'api_key'}
+         if self._api_key:
+             safe_args['api_key'] = '<redacted>'
+@@ -253,4 +271,4 @@ class TavilySearch(SearchEngine):
+             exact_match=bool(_boolish('exact_match', False)),
+             include_usage=bool(_boolish('include_usage', False)),
+             safe_search=bool(_boolish('safe_search', False)),
+-        )
++        )
+\ No newline at end of file
+diff --git a/projects/deep_research/v2/callbacks/researcher_callback.py b/projects/deep_research/v2/callbacks/researcher_callback.py
+index 1b162f83..578e688b 100644
+--- a/projects/deep_research/v2/callbacks/researcher_callback.py
++++ b/projects/deep_research/v2/callbacks/researcher_callback.py
+@@ -446,19 +446,8 @@ class ResearcherCallback(Callback):
+             return False
+ 
+     async def on_task_end(self, runtime: Runtime, messages: List[Message]):
+-        # --- Step 1: Write task-finished marker ---
+-        try:
+-            os.makedirs(self.output_dir, exist_ok=True)
+-            with open(self._marker_path, 'w') as f:
+-                f.write('')
+-            logger.info(
+-                f'ResearcherCallback: wrote researcher_task_finished marker '
+-                f'at {self._marker_path}')
+-        except Exception as exc:
+-            logger.warning(
+-                f'ResearcherCallback: failed to write marker: {exc}')
+-
+-        # --- Step 2: Best report selection ---
++        # --- Step 1: Best report selection (promote to final_report.md first,
++        # so the finished marker below reflects the actual report state) ---
+         if self.report_selection_enabled:
+             best_source = self._select_best_report()
+             if best_source and best_source != self._report_path:
+@@ -482,7 +471,7 @@ class ResearcherCallback(Callback):
+                 logger.warning('ResearcherCallback: no report file found for '
+                                'best-report selection.')
+ 
+-        # --- Step 3: Format cleanup agent ---
++        # --- Step 2: Format cleanup agent ---
+         if self.report_cleanup_enabled:
+             if os.path.isfile(self._report_path):
+                 logger.info(
+@@ -494,6 +483,25 @@ class ResearcherCallback(Callback):
+                     f'ResearcherCallback: {self.report_filename} not found, '
+                     f'skipping format cleanup.')
+ 
++        # --- Step 3: Write task-finished marker (only when the final report
++        # actually exists; otherwise the batch runner would be misled into
++        # force-reaping an incomplete task) ---
++        if not os.path.isfile(self._report_path):
++            logger.warning(
++                f'ResearcherCallback: {self.report_filename} not found, '
++                f'skipping marker write; task is incomplete.')
++            return
++        try:
++            os.makedirs(self.output_dir, exist_ok=True)
++            with open(self._marker_path, 'w') as f:
++                f.write('')
++            logger.info(
++                f'ResearcherCallback: wrote researcher_task_finished marker '
++                f'at {self._marker_path}')
++        except Exception as exc:
++            logger.warning(
++                f'ResearcherCallback: failed to write marker: {exc}')
++
+     @staticmethod
+     def _read_char_count(path: str) -> int:
+         with open(path, 'r', encoding='utf-8') as f:
+diff --git a/projects/deep_research/v2/eval/dr_bench_runner.py b/projects/deep_research/v2/eval/dr_bench_runner.py
+index add3634e..3e14198d 100644
+--- a/projects/deep_research/v2/eval/dr_bench_runner.py
++++ b/projects/deep_research/v2/eval/dr_bench_runner.py
+@@ -292,6 +292,12 @@ def _run_one_task(
+ 
+     log_path = os.path.join(workdir, 'ms_agent.log')
+     marker_path = os.path.join(workdir, TASK_FINISHED_MARKER)
++    
++    # Clear any stale completion marker left by a previous run. Otherwise the
++    # polling loop below sees it immediately and force-reaps this fresh run
++    # after post_finish_grace_s while the agent is still searching.
++    if os.path.exists(marker_path):
++        os.remove(marker_path)
+ 
+     cmd = [
+         python_executable,
+diff --git a/projects/deep_research/v2/reporter.yaml b/projects/deep_research/v2/reporter.yaml
+index b3fc8120..9c91a935 100644
+--- a/projects/deep_research/v2/reporter.yaml
++++ b/projects/deep_research/v2/reporter.yaml
+@@ -67,12 +67,12 @@ code_file: reporter
+ callbacks:
+   - callbacks/reporter_callback
+ 
+-max_chat_round: 36
++max_chat_round: 48
+ 
+ # Round-aware reminder injected via ReporterCallback.on_generate_response.
+ round_reminder:
+   enabled: true
+-  remind_at_round: 34
++  remind_at_round: 46
+ 
+ self_reflection:
+   enabled: true
+diff --git a/projects/deep_research/v2/researcher.yaml b/projects/deep_research/v2/researcher.yaml
+index 690b3205..8c340404 100644
+--- a/projects/deep_research/v2/researcher.yaml
++++ b/projects/deep_research/v2/researcher.yaml
+@@ -167,5 +167,6 @@ code_file: researcher
+ max_chat_round: 45
+ 
+ tool_call_timeout: 2600
++tool_call_timeout_max: 2600
+ 
+ output_dir: ./output
+diff --git a/projects/deep_research/v2/searcher.yaml b/projects/deep_research/v2/searcher.yaml
+index f295b2b0..7517fceb 100644
+--- a/projects/deep_research/v2/searcher.yaml
++++ b/projects/deep_research/v2/searcher.yaml
+@@ -105,5 +105,6 @@ round_reminder:
+   remind_at_round: 28
+ 
+ tool_call_timeout: 2600
++tool_call_timeout_max: 2600
+ 
+ output_dir: ./output

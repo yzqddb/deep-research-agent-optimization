@@ -1,0 +1,30 @@
+{
+  "chapter_id": 6,
+  "chapter_title": "Qualitative Comparison of the Three Technique Categories",
+  "chapter_goals": [
+    "Produce the final 'Advantages and Disadvantages of Various Techniques' table covering all three categories.",
+    "Ground each entry in considerations supported by the available notes and label anything that is general reasoning rather than sourced fact.",
+    "Close with the overall deliverable status and remediation path."
+  ],
+  "sections_description": "1. Table 6: Advantages and Disadvantages of Various Techniques (Technique Category | Advantages | Disadvantages)\n- Rows: Hand-crafted Motion Features; Depth Information; Deep Learning.\n- Hand-crafted: strong interpretability and modest data needs versus manual design effort and sensitivity to clutter, camera motion and scale; positioned by the verified note as the representation family that deep models sought to generalise.\n- Depth information: illumination invariance and compact geometric/skeleton representation versus dependence on depth sensors, sensor noise and limited RGB texture cues.\n- Deep learning: end-to-end learned representation, multi-stream fusion of appearance and motion, multi-task learning to enlarge training data versus heavy data and compute demands and opacity; the verified record shows even a primary source page may omit numeric results.\n2. Status of these entries\n- Marked as general considerations, not source-verified claims, consistent with the standing instruction not to present them as evidence-backed.\n3. Deliverable status and remediation\n- Structural requirements met; quantitative requirements unmet due to retrieval outage; concrete rerun plan on allowed hosts (arxiv.org, openaccess.thecvf.com, ieeexplore.ieee.org, dl.acm.org) using include_domains allowlists.",
+  "candidate_evidence": [
+    "8956b5",
+    "8fabc6",
+    "747cd0",
+    "d7c690"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:23",
+  "reranked_evidence": [
+    "8956b5",
+    "8fabc6",
+    "747cd0",
+    "d7c690"
+  ],
+  "cited_urls": [
+    "https://arxiv.org/abs/1406.2199",
+    "https://arxiv.org/abs/1607.02276",
+    "https://ieeexplore.ieee.org/document/8050533"
+  ]
+}

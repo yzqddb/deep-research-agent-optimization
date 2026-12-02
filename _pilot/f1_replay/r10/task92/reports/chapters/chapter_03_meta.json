@@ -1,0 +1,27 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "Depth Information-Based Methods",
+  "chapter_goals": [
+    "Present Table 2 for depth/RGB-D methods and Table 4 'Accuracy on MSRAction3D'.",
+    "Identify the candidate MSRAction3D method family names held as unverified leads without asserting them as sourced findings.",
+    "Explain the protocol-heterogeneity caveat that would apply even if scores were obtained."
+  ],
+  "sections_description": "1. Category definition\n- Raw depth shape descriptors, skeleton/joint-trajectory representations, depth-video volumetric representations, CNN-on-depth approaches.\n- Benchmark: MSRAction3D as the standard depth-action dataset named in the task.\n2. Table 2: Depth Information-Based Methods (Method with citation | Year | Abstract (Core Technique) | Dataset)\n- No row can be filled from source-verified evidence; the table is presented empty-by-design with an explicit status column note.\n3. Table 4: Accuracy on MSRAction3D (Method with citation | MSRAction3D Accuracy %)\n- All cells marked not reported; no numeric value may be invented.\n4. Candidate method names recorded as unverified leads\n- Action snippets (Xia & Aggarwal); shape-context / EHI-based (Ohkubo & Mukai); spatio-temporal channels STC (Vemulapalli et al.); HOIM (Rahmani & Mian); dynamic temporal projection DTP (Yang et al.); HOG3D on depth (Oreifej & Liu); CNN 3D-depth (Zhu et al.).\n- Explicit statement: these are retrieval targets pending verification, not findings.\n5. Protocol caveat\n- Cross-validation versus fixed-split protocols differ across papers, so accuracy cells must not be pooled without a caveat.",
+  "candidate_evidence": [
+    "747cd0",
+    "a75c6f",
+    "8fabc6"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:16",
+  "reranked_evidence": [
+    "747cd0",
+    "a75c6f",
+    "8fabc6"
+  ],
+  "cited_urls": [
+    "https://arxiv.org/abs/1607.02276",
+    "https://arxiv.org/abs/1704.01916"
+  ]
+}

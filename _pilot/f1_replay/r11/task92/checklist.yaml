@@ -1,0 +1,28 @@
+task_constraints:
+  - Never access or view the article titled "Video Activity Recognition: State-of-the-Art" or the four URLs named by the user.
+  - Use independent sources only; do not quote or rely on the prohibited article.
+  - Scope cutoff: technologies published/evidenced up to mid-2019.
+coverage_seed:
+  categories:
+    - Hand-crafted Motion Features
+    - Depth Information-Based Methods
+    - Deep Learning-Based Methods
+  required_method_fields:
+    - Exact method name and citation
+    - Publication year
+    - Core technical approach
+    - Evaluation datasets
+  performance_benchmarks:
+    - MSRAction3D accuracy for depth methods
+    - UCF101 accuracy for hand-crafted and deep learning methods
+    - HMDB51 accuracy for hand-crafted and deep learning methods
+    - Weizmann accuracy for hand-crafted and deep learning methods
+  qualitative_comparison:
+    - Advantages by each of the three technique categories
+    - Disadvantages by each of the three technique categories
+  named_methods:
+    note: Exact article-table membership cannot be checked directly because the source article is explicitly prohibited; derive a broad independent-source method inventory and disclose that limitation.
+report_requirements:
+  - Three independent survey tables, one per category, with columns Method (with citation), Year, Abstract (Core Technique), Dataset.
+  - Two performance tables with specified titles and columns.
+  - One qualitative comparison table with specified columns.

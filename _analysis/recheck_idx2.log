@@ -1,0 +1,7 @@
+[1/3] convert ms_deepresearch_v2_r1.jsonl -> report_subset_ms_deepresearch_v2_r1_recheck/ms_deepresearch_v2_r1_recheck/
+   kept idx: [2]
+[2/3] judge subset (chunk_size=8, max_workers=5) -> result_subset_ms_deepresearch_v2_r1_recheck.jsonl
+[3/3] subset scores vs baseline
+idx    total     inforec   analysis  | base_tot  base_inf  delta_tot
+2      no scoreable items
+(metric = fraction of rubric items scored exactly 1; baseline file: result_ms_deepresearch_v2_baseline.jsonl)

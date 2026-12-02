@@ -1,0 +1,29 @@
+{
+  "chapter_id": 2,
+  "chapter_title": "Hand-crafted Motion Features",
+  "chapter_goals": [
+    "Present Table 1 for the hand-crafted motion feature category with the mandated columns.",
+    "Assert the only fully source-verified facts relevant to this lineage and clearly separate them from unverified leads.",
+    "State which descriptor families are expected to populate the category and why they cannot be asserted with citations here."
+  ],
+  "sections_description": "1. Category definition and pre-deep pipeline logic\n- Appearance descriptors vs. motion descriptors vs. trajectory-based pooling.\n- Families named in the task input: HOG, HOF, MBH, STIP, dense trajectories, improved dense trajectories (iDT), trajectory pooling variants.\n2. Table 1: Hand-crafted Motion Features (Method with citation | Year | Abstract (Core Technique) | Dataset)\n- Rows restricted to entries whose name/year/approach/dataset are source-verified.\n- Unverified families listed in a separate clearly-labelled non-assertion annex rather than as table rows.\n3. What the verified evidence does establish about this lineage\n- The Two-Stream note states its aim was to generalise the best performing hand-crafted features within a data-driven learning framework, which locates hand-crafted descriptors as the pre-deep reference point.\n4. Gap statement\n- Insufficient evidence to attribute years, citations or datasets to any individual hand-crafted descriptor.",
+  "candidate_evidence": [
+    "8fabc6",
+    "8956b5",
+    "747cd0"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:15",
+  "reranked_evidence": [
+    "8fabc6",
+    "8956b5",
+    "747cd0"
+  ],
+  "cited_urls": [
+    "https://arxiv.org/abs/1406.2199",
+    "https://arxiv.org/abs/1607.02276",
+    "https://arxiv.org/abs/1704.01916",
+    "https://ieeexplore.ieee.org/document/8050533"
+  ]
+}

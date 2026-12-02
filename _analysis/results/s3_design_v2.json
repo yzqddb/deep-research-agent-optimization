@@ -1,0 +1,416 @@
+{
+  "experiment": "S3 evidence-delivery guarantee (D1), measured judge-free",
+  "amendment": "A1 (2026-12-02): record the free pre-flight, fix the reference",
+  "amends": {
+    "design": "_analysis/results/s3_design.json",
+    "sha16": "bbcad9ab34cc46b7"
+  },
+  "question": "Does an end-to-end evidence-delivery guarantee reduce the per-task share of judge-scored criteria whose distinctive value the agent held (notes or fetched bodies) but never delivered into the report?",
+  "pre_registered": "2026-12-02 (design frozen before the treatment arm existed)",
+  "d1_definition": {
+    "label_origin": "prior-session label; 'evidence-delivery' appears in no _analysis/*.md file. The only literal 'D1' hit is an unrelated report_tool.py bullet at _analysis/R1_experiment_log.md:248.",
+    "pinned_to": "_analysis/TRANSFERABLE_OPTIMIZATIONS.md §9 item 2 (exhaustive-assertion ledger family), with item 3 as the mechanism",
+    "evidence": "notes_only 341 + bodies_only 282 = 623 criteria of 9415 scored = 0.0662 pooled; reproduced here as 0.0662 from rubric_loss_ledger_baseline.json",
+    "operational_definition": "per task i: deliv_i = (notes_only_i + bodies_only_i) / scored_i, over criteria with sc <= 0 (never restricted to sc == 0); cells as built by _analysis/rubric_loss_ledger.py"
+  },
+  "frozen_instruments": {
+    "_analysis/r13_judge_stability.py": "94b872b16ac93e1f",
+    "_analysis/results/r13_design.json": "d1cb62a4d996c62b",
+    "_analysis/rubric_loss_ledger.py": "41c811b1dfcbce32"
+  },
+  "reference": {
+    "label": "s3c_control_replay",
+    "arm": "ms-agent-s3c",
+    "code": "ms-agent-s3c/projects/deep_research/v2/tools/report_tool.py",
+    "config": "ms-agent-s3c/projects/deep_research/v2/reporter_only.yaml",
+    "why": "a replay treatment must be differenced against a replay reference on the SAME frozen workdirs; the shipped arm was produced by the full agent protocol, so its reports differ from a writer-only replay for reasons unrelated to the appendix (this is F1's structure)",
+    "same_workdirs_as_treatment": true
+  },
+  "sanity_reference": {
+    "label": "p0v2_20_shipped",
+    "ledger": "<HOST_WORKSPACE>/_analysis/results/rubric_loss_ledger_p0v2_20.json",
+    "why": "reported alongside as the shipped-protocol level; not the differencing base"
+  },
+  "treatment": {
+    "label": "s3_delivery",
+    "mechanism": "report-stage evidence-delivery guarantee: the writer's payload is augmented with a deterministic appendix built from (a) every numeric markdown-table row in the arm's own fetched bodies, with its source URL, and (b) the arm's notes; the writer must emit an explicit assertion sentence for every value in the appendix.  Carries table shape end-to-end instead of trusting the note step to keep it (TRANSFERABLE_OPTIMIZATIONS.md §9 item 3: 26.0% of fetched pages carry a markdown table vs 1.9% of notes).",
+    "execution": "reporter_only replay on the frozen p0v2_20 workdirs (bodies already on disk): Tavily spend 0.  A fresh searching arm would re-introduce provenance variance the lever does not target.",
+    "forbidden": "never feed the rubric to the writer",
+    "arm": "ms-agent-s3",
+    "report_tool_sha16": "ad70908f5985a9e8"
+  },
+  "round_budget": {
+    "v1_reporter_only_max_chat_round": 48,
+    "v2_reporter_only_max_chat_round": 72,
+    "applies_to": [
+      "ms-agent-s3",
+      "ms-agent-s3c"
+    ],
+    "why": "the appendix adds up to appendix_cap/6 worklist batches to the same 48-round budget; raising it in BOTH arms keeps the comparison paired and stops the treatment from starving"
+  },
+  "appendix_cap": {
+    "shipped": 36,
+    "shipped_incremental_ceiling": 0.0017,
+    "shipped_clears_floor": false,
+    "clearing_caps": []
+  },
+  "reach": {
+    "12": {
+      "bodies_only_covered": [
+        4,
+        337
+      ],
+      "notes_only_covered": [
+        30,
+        340
+      ],
+      "incremental_ceiling": 0.0004,
+      "clears_floor": false,
+      "note": "bodies_only only: the notes_only column is shared by both arms and is not part of the treatment"
+    },
+    "24": {
+      "bodies_only_covered": [
+        7,
+        337
+      ],
+      "notes_only_covered": [
+        41,
+        340
+      ],
+      "incremental_ceiling": 0.0007,
+      "clears_floor": false,
+      "note": "bodies_only only: the notes_only column is shared by both arms and is not part of the treatment"
+    },
+    "36": {
+      "bodies_only_covered": [
+        16,
+        337
+      ],
+      "notes_only_covered": [
+        62,
+        340
+      ],
+      "incremental_ceiling": 0.0017,
+      "clears_floor": false,
+      "note": "bodies_only only: the notes_only column is shared by both arms and is not part of the treatment"
+    },
+    "48": {
+      "bodies_only_covered": [
+        24,
+        337
+      ],
+      "notes_only_covered": [
+        68,
+        340
+      ],
+      "incremental_ceiling": 0.0025,
+      "clears_floor": false,
+      "note": "bodies_only only: the notes_only column is shared by both arms and is not part of the treatment"
+    },
+    "60": {
+      "bodies_only_covered": [
+        24,
+        337
+      ],
+      "notes_only_covered": [
+        78,
+        340
+      ],
+      "incremental_ceiling": 0.0025,
+      "clears_floor": false,
+      "note": "bodies_only only: the notes_only column is shared by both arms and is not part of the treatment"
+    },
+    "96": {
+      "bodies_only_covered": [
+        37,
+        337
+      ],
+      "notes_only_covered": [
+        105,
+        340
+      ],
+      "incremental_ceiling": 0.0039,
+      "clears_floor": false,
+      "note": "bodies_only only: the notes_only column is shared by both arms and is not part of the treatment"
+    },
+    "all": {
+      "bodies_only_covered": [
+        186,
+        337
+      ],
+      "notes_only_covered": [
+        269,
+        340
+      ],
+      "incremental_ceiling": 0.0198,
+      "clears_floor": false,
+      "note": "bodies_only only: the notes_only column is shared by both arms and is not part of the treatment"
+    }
+  },
+  "preflight_source": {
+    "path": "_analysis/results/s3_preflight.json",
+    "sha16": "91162a6154cc6da7",
+    "tasks": 132,
+    "cap_table_source": "_analysis/results/s3_preflight.json"
+  },
+  "preflight_verdict": "underpowered_by_construction",
+  "sample": {
+    "n": 132,
+    "unit": "task index (1-based), paired",
+    "idx": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132
+    ],
+    "full_set": true,
+    "pilot_alternative": {
+      "n": 39,
+      "seed": 20261202,
+      "idx": [
+        2,
+        3,
+        5,
+        9,
+        10,
+        15,
+        20,
+        29,
+        31,
+        34,
+        38,
+        39,
+        40,
+        43,
+        48,
+        50,
+        53,
+        55,
+        57,
+        61,
+        64,
+        69,
+        70,
+        72,
+        73,
+        80,
+        83,
+        84,
+        86,
+        87,
+        88,
+        102,
+        108,
+        110,
+        117,
+        119,
+        122,
+        127,
+        128,
+        132
+      ],
+      "note": "recorded for reference only; substituting it requires a re-freeze. At n=39 the ledger MDD80 is ~0.036 (paired) / ~0.061 (conservative), above the 0.023 floor, so a 39-task arm would violate asset A1's gate"
+    }
+  },
+  "statistic": {
+    "per_task_gain": "gain_i = deliv_i(reference) - deliv_i(treatment); positive = better delivery",
+    "effect": "mean(gain_i) over the paired sample, with a paired-t 95% CI",
+    "primary": "held-but-undelivered share = (notes_only + bodies_only) / scored",
+    "mechanistic_secondary": "bodies_only / scored (did the appendix carry the table shape)",
+    "guard": "earned share = earned / scored must not fall (delivery must not cost credit)",
+    "cell_rule": "zero set is sc <= 0, never sc == 0"
+  },
+  "power": {
+    "n": 132,
+    "sd_ledger_paired_measured": 0.0808,
+    "sd_ledger_null_conservative": 0.147,
+    "sd_ledger_per_arm_ref": 0.104,
+    "sd_ledger_per_arm_other": 0.0965,
+    "mdd80_ledger_paired": 0.0197,
+    "mdd80_ledger_null": 0.0359,
+    "mdd80_judge_pooled_0.0457": 0.0111,
+    "mdd80_judge_macro_0.0654": 0.0159,
+    "tier_n": {
+      "6": {
+        "mdd80_ledger_paired": 0.0924,
+        "mdd80_ledger_null": 0.1682,
+        "credits_at_142_per_task": 852
+      },
+      "12": {
+        "mdd80_ledger_paired": 0.0653,
+        "mdd80_ledger_null": 0.1189,
+        "credits_at_142_per_task": 1704
+      },
+      "39": {
+        "mdd80_ledger_paired": 0.0362,
+        "mdd80_ledger_null": 0.066,
+        "credits_at_142_per_task": 5538
+      },
+      "132": {
+        "mdd80_ledger_paired": 0.0197,
+        "mdd80_ledger_null": 0.0359,
+        "credits_at_142_per_task": 18744
+      }
+    }
+  },
+  "decision_rule": {
+    "floor": 0.023,
+    "ceiling": 0.0662,
+    "ceiling_band_from_item_3": [
+      0.061,
+      0.154
+    ],
+    "sized_on": "sd_ledger_paired_measured (0.0808)",
+    "not_sized_on": "judge sds 0.0457 pooled / 0.0654 macro; they understate this statistic's MDD80 by ~1.8x and would buy an underpowered arm",
+    "ge_ceiling": "delivery_guarantee_at_ceiling (falsifies 'not worth the cost')",
+    "between_floor_and_ceiling": "delivery_guarantee_sized (partial realisation)",
+    "le_floor": "delivery_guarantee_not_detected -> retract the D1 lever",
+    "mdd80_gate": "no positive claim below MDD80; CI excluding zero is necessary, not sufficient",
+    "guard_failed": "delivery_guarantee_net_negative if earned share falls",
+    "preflight_gate": "if no appendix cap whose pooled ceiling clears the pre-registered floor 0.023 exists, the lever cannot satisfy this design and the honest outcome is the recorded falsification, not a paid run"
+  },
+  "pricing": {
+    "replay_0_tavily": {
+      "tavily_credits": 0,
+      "note": "writer + judge model calls only; the D1 lever is handoff shape, not provenance"
+    },
+    "fresh_generation_132": {
+      "per_task_credits": 142,
+      "estimated_credits": 18744,
+      "planning_band": [
+        10560,
+        21780
+      ],
+      "note": "the band RUNBOOK §1/§9 uses for a 132-task arm at 6 workers"
+    },
+    "budget_remaining": 26107
+  }
+}

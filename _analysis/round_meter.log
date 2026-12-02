@@ -1,0 +1,567 @@
+15:43:26 r1rows=14 r2rows=0 r1key=3365 r2key=4952 reserve=126
+15:44:25 r1rows=14 r2rows=0 r1key=3366 r2key=4953 reserve=96
+15:45:24 r1rows=14 r2rows=0 r1key=3367 r2key=4954 reserve=50
+15:46:24 r1rows=14 r2rows=0 r1key=3368 r2key=4955 reserve=30
+15:47:23 r1rows=14 r2rows=0 r1key=3369 r2key=4956 reserve=29
+15:48:22 r1rows=14 r2rows=0 r1key=3370 r2key=4957 reserve=22
+15:49:21 r1rows=14 r2rows=0 r1key=3371 r2key=4958 reserve=11
+15:50:20 r1rows=14 r2rows=0 r1key=3372 r2key=4959 reserve=1
+15:51:19 r1rows=14 r2rows=0 r1key=3373 r2key=4960 reserve=2
+15:52:18 r1rows=14 r2rows=0 r1key=3374 r2key=4961 reserve=0
+15:53:17 r1rows=14 r2rows=0 r1key=3375 r2key=4962 reserve=1
+15:54:15 r1rows=15 r2rows=0 r1key=3376 r2key=4963 reserve=0
+15:55:15 r1rows=15 r2rows=0 r1key=3377 r2key=4964 reserve=0
+15:56:15 r1rows=15 r2rows=0 r1key=3378 r2key=4965 reserve=1
+15:57:14 r1rows=15 r2rows=0 r1key=3379 r2key=4966 reserve=0
+15:58:14 r1rows=15 r2rows=0 r1key=3380 r2key=4967 reserve=1
+15:59:13 r1rows=15 r2rows=0 r1key=3381 r2key=4968 reserve=2
+16:00:13 r1rows=15 r2rows=0 r1key=3382 r2key=4969 reserve=3
+16:01:12 r1rows=15 r2rows=0 r1key=3367 r2key=4968 reserve=4
+16:02:11 r1rows=15 r2rows=0 r1key=3281 r2key=4963 reserve=5
+16:03:11 r1rows=15 r2rows=0 r1key=3224 r2key=4945 reserve=6
+16:04:11 r1rows=15 r2rows=0 r1key=3182 r2key=4944 reserve=7
+16:05:10 r1rows=15 r2rows=0 r1key=3140 r2key=4937 reserve=8
+16:06:09 r1rows=15 r2rows=0 r1key=3096 r2key=4930 reserve=9
+16:07:08 r1rows=15 r2rows=0 r1key=3063 r2key=4923 reserve=10
+16:08:08 r1rows=15 r2rows=0 r1key=3031 r2key=4920 reserve=11
+16:09:07 r1rows=15 r2rows=0 r1key=3008 r2key=4920 reserve=12
+16:10:07 r1rows=15 r2rows=0 r1key=2987 r2key=4905 reserve=13
+16:11:06 r1rows=15 r2rows=0 r1key=2967 r2key=4882 reserve=14
+16:12:05 r1rows=15 r2rows=0 r1key=2958 r2key=4863 reserve=15
+16:13:04 r1rows=15 r2rows=0 r1key=2953 r2key=4849 reserve=16
+16:14:03 r1rows=15 r2rows=0 r1key=2952 r2key=4819 reserve=17
+16:15:02 r1rows=15 r2rows=0 r1key=2936 r2key=4807 reserve=18
+16:16:02 r1rows=15 r2rows=0 r1key=2927 r2key=4802 reserve=19
+16:17:01 r1rows=15 r2rows=0 r1key=2909 r2key=4769 reserve=20
+16:18:00 r1rows=15 r2rows=0 r1key=2891 r2key=4752 reserve=21
+16:18:59 r1rows=15 r2rows=0 r1key=2855 r2key=4708 reserve=21
+16:19:58 r1rows=15 r2rows=0 r1key=2832 r2key=4701 reserve=22
+16:20:58 r1rows=15 r2rows=0 r1key=2830 r2key=4681 reserve=23
+16:21:57 r1rows=15 r2rows=0 r1key=2822 r2key=4669 reserve=24
+16:22:56 r1rows=15 r2rows=0 r1key=2781 r2key=4654 reserve=25
+16:23:55 r1rows=15 r2rows=0 r1key=2762 r2key=4649 reserve=26
+16:24:55 r1rows=15 r2rows=0 r1key=2737 r2key=4636 reserve=27
+16:25:54 r1rows=15 r2rows=0 r1key=2732 r2key=4623 reserve=28
+16:26:53 r1rows=15 r2rows=0 r1key=2728 r2key=4620 reserve=29
+16:27:52 r1rows=15 r2rows=0 r1key=2729 r2key=4621 reserve=30
+16:28:51 r1rows=15 r2rows=0 r1key=2730 r2key=4622 reserve=31
+16:29:50 r1rows=15 r2rows=0 r1key=2731 r2key=4619 reserve=32
+16:30:49 r1rows=15 r2rows=0 r1key=2716 r2key=4606 reserve=33
+16:31:48 r1rows=15 r2rows=0 r1key=2711 r2key=4599 reserve=34
+16:32:47 r1rows=15 r2rows=0 r1key=2698 r2key=4582 reserve=35
+16:33:46 r1rows=15 r2rows=0 r1key=2698 r2key=4579 reserve=36
+16:34:44 r1rows=15 r2rows=0 r1key=2691 r2key=4580 reserve=37
+16:35:43 r1rows=15 r2rows=0 r1key=2672 r2key=4575 reserve=38
+16:36:42 r1rows=15 r2rows=0 r1key=2657 r2key=4564 reserve=39
+16:37:42 r1rows=15 r2rows=0 r1key=2652 r2key=4563 reserve=40
+16:38:40 r1rows=15 r2rows=0 r1key=2653 r2key=4564 reserve=41
+16:39:39 r1rows=15 r2rows=0 r1key=2654 r2key=4565 reserve=42
+16:40:38 r1rows=15 r2rows=0 r1key=2655 r2key=4566 reserve=43
+16:41:37 r1rows=15 r2rows=0 r1key=2656 r2key=4567 reserve=44
+16:42:36 r1rows=15 r2rows=0 r1key=2657 r2key=4568 reserve=45
+16:43:35 r1rows=15 r2rows=0 r1key=2658 r2key=4569 reserve=46
+16:44:33 r1rows=15 r2rows=0 r1key=2659 r2key=4570 reserve=47
+16:45:05 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2660 k2=4571
+16:46:04 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2661 k2=4572
+16:47:03 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2648 k2=4561
+16:48:01 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2583 k2=4538
+16:49:01 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2538 k2=4523
+16:49:59 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2511 k2=4495
+16:50:58 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2476 k2=4476
+16:51:57 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2463 k2=4464
+16:52:56 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2423 k2=4453
+16:53:55 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2390 k2=4448
+16:54:54 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2363 k2=4449
+16:55:52 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2345 k2=4442
+16:56:51 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2330 k2=4437
+16:57:50 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2330 k2=4436
+16:58:49 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2314 k2=4429
+16:59:48 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2309 k2=4420
+17:00:46 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2285 k2=4415
+17:01:46 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2242 k2=4416
+17:02:45 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2207 k2=4413
+17:03:43 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2142 k2=4406
+17:04:42 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2100 k2=4401
+17:05:40 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2072 k2=4396
+17:06:39 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2051 k2=4389
+17:07:38 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2047 k2=4388
+17:08:37 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2048 k2=4384
+17:09:35 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2041 k2=4385
+17:10:34 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2026 k2=4380
+17:11:34 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2019 k2=4378
+17:12:32 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=2011 k2=4370
+17:13:30 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=1994 k2=4371
+17:14:29 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=1980 k2=4368
+17:15:28 r1rows=15 r2rows=0 r1brows=0 r2brows=0 k1=1976 k2=4367
+17:16:27 r1rows=15 r2rows=0 r1brows=0 r2brows=1 k1=1974 k2=4362
+17:17:26 r1rows=15 r2rows=0 r1brows=0 r2brows=1 k1=1974 k2=4361
+17:18:24 r1rows=15 r2rows=0 r1brows=0 r2brows=1 k1=1970 k2=4362
+17:19:24 r1rows=15 r2rows=0 r1brows=0 r2brows=1 k1=1968 k2=4349
+17:20:22 r1rows=15 r2rows=0 r1brows=0 r2brows=1 k1=1964 k2=4336
+17:21:21 r1rows=15 r2rows=0 r1brows=0 r2brows=1 k1=1960 k2=4333
+17:22:19 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1951 k2=4330
+17:23:18 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1951 k2=4321
+17:24:17 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1921 k2=4310
+17:25:16 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1908 k2=4305
+17:26:15 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1906 k2=4298
+17:27:14 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1902 k2=4299
+17:28:12 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1893 k2=4300
+17:29:11 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1888 k2=4301
+17:30:10 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1878 k2=4302
+17:31:09 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1869 k2=4303
+17:32:08 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1863 k2=4304
+17:33:07 r1rows=15 r2rows=0 r1brows=1 r2brows=1 k1=1854 k2=4305
+17:34:05 r1rows=15 r2rows=0 r1brows=2 r2brows=1 k1=1855 k2=4306
+17:35:04 r1rows=15 r2rows=0 r1brows=2 r2brows=2 k1=1850 k2=4307
+17:36:03 r1rows=15 r2rows=0 r1brows=2 r2brows=2 k1=1829 k2=4298
+17:37:02 r1rows=15 r2rows=0 r1brows=2 r2brows=2 k1=1819 k2=4295
+17:38:01 r1rows=15 r2rows=0 r1brows=2 r2brows=2 k1=1792 k2=4294
+17:39:00 r1rows=15 r2rows=0 r1brows=2 r2brows=2 k1=1781 k2=4287
+17:39:59 r1rows=15 r2rows=0 r1brows=2 r2brows=2 k1=1760 k2=4279
+17:40:58 r1rows=15 r2rows=0 r1brows=2 r2brows=2 k1=1759 k2=4280
+17:41:56 r1rows=15 r2rows=0 r1brows=2 r2brows=2 k1=1753 k2=4281
+17:42:55 r1rows=15 r2rows=0 r1brows=2 r2brows=2 k1=1741 k2=4278
+17:43:54 r1rows=15 r2rows=0 r1brows=2 r2brows=3 k1=1735 k2=4279
+17:44:54 r1rows=15 r2rows=0 r1brows=2 r2brows=3 k1=1733 k2=4280
+17:45:52 r1rows=15 r2rows=0 r1brows=2 r2brows=3 k1=1701 k2=4279
+17:46:51 r1rows=15 r2rows=0 r1brows=2 r2brows=3 k1=1697 k2=4280
+17:47:50 r1rows=15 r2rows=0 r1brows=2 r2brows=3 k1=1691 k2=4269
+17:48:49 r1rows=15 r2rows=0 r1brows=2 r2brows=3 k1=1651 k2=4260
+17:49:48 r1rows=15 r2rows=0 r1brows=2 r2brows=3 k1=1636 k2=4251
+17:50:47 r1rows=15 r2rows=0 r1brows=2 r2brows=4 k1=1618 k2=4244
+17:51:46 r1rows=15 r2rows=0 r1brows=2 r2brows=4 k1=1596 k2=4233
+17:52:45 r1rows=15 r2rows=0 r1brows=2 r2brows=4 k1=1557 k2=4228
+17:53:44 r1rows=15 r2rows=0 r1brows=2 r2brows=4 k1=1539 k2=4221
+17:54:43 r1rows=15 r2rows=0 r1brows=2 r2brows=4 k1=1532 k2=4214
+17:55:42 r1rows=15 r2rows=0 r1brows=2 r2brows=4 k1=1529 k2=4215
+17:56:41 r1rows=15 r2rows=0 r1brows=2 r2brows=4 k1=1524 k2=4208
+17:57:40 r1rows=15 r2rows=0 r1brows=2 r2brows=4 k1=1524 k2=4207
+17:58:39 r1rows=15 r2rows=0 r1brows=2 r2brows=4 k1=1525 k2=4207
+17:59:39 r1rows=15 r2rows=0 r1brows=3 r2brows=4 k1=1516 k2=4198
+18:00:37 r1rows=15 r2rows=0 r1brows=3 r2brows=4 k1=1479 k2=4177
+18:01:36 r1rows=15 r2rows=0 r1brows=3 r2brows=4 k1=1471 k2=4164
+18:02:35 r1rows=15 r2rows=0 r1brows=3 r2brows=4 k1=1450 k2=4151
+18:03:34 r1rows=15 r2rows=0 r1brows=3 r2brows=4 k1=1420 k2=4132
+18:04:33 r1rows=15 r2rows=0 r1brows=3 r2brows=4 k1=1358 k2=4115
+18:05:33 r1rows=15 r2rows=0 r1brows=4 r2brows=4 k1=1338 k2=4110
+18:06:32 r1rows=15 r2rows=0 r1brows=4 r2brows=4 k1=1318 k2=4101
+18:07:31 r1rows=15 r2rows=0 r1brows=4 r2brows=4 k1=1318 k2=4098
+18:08:31 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1316 k2=4099
+18:09:30 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1316 k2=4100
+18:10:29 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1302 k2=4095
+18:11:29 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1284 k2=4084
+18:12:29 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1257 k2=4073
+18:13:29 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1248 k2=4072
+18:14:29 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1219 k2=4067
+18:15:29 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1203 k2=4068
+18:16:30 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1201 k2=4069
+18:17:30 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1195 k2=4066
+18:18:29 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1179 k2=4063
+18:19:29 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1178 k2=4062
+18:20:29 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1179 k2=4063
+18:21:28 r1rows=15 r2rows=0 r1brows=5 r2brows=4 k1=1177 k2=4064
+18:22:28 r1rows=15 r2rows=0 r1brows=5 r2brows=5 k1=1173 k2=4065
+18:23:27 r1rows=15 r2rows=0 r1brows=5 r2brows=5 k1=1165 k2=4066
+18:24:27 r1rows=15 r2rows=0 r1brows=5 r2brows=5 k1=1150 k2=4063
+18:25:27 r1rows=15 r2rows=0 r1brows=5 r2brows=5 k1=1147 k2=4060
+18:26:27 r1rows=15 r2rows=0 r1brows=5 r2brows=5 k1=1135 k2=4053
+18:27:27 r1rows=15 r2rows=0 r1brows=5 r2brows=5 k1=1125 k2=4050
+18:28:27 r1rows=15 r2rows=0 r1brows=5 r2brows=5 k1=1108 k2=4047
+18:29:27 r1rows=15 r2rows=0 r1brows=5 r2brows=5 k1=1106 k2=4046
+18:30:27 r1rows=15 r2rows=0 r1brows=5 r2brows=5 k1=1102 k2=4043
+18:31:26 r1rows=15 r2rows=0 r1brows=6 r2brows=5 k1=1101 k2=4044
+18:32:25 r1rows=15 r2rows=0 r1brows=6 r2brows=5 k1=1091 k2=4041
+18:33:25 r1rows=15 r2rows=0 r1brows=6 r2brows=5 k1=1087 k2=4040
+18:34:24 r1rows=15 r2rows=0 r1brows=6 r2brows=5 k1=1081 k2=4037
+18:35:23 r1rows=15 r2rows=0 r1brows=6 r2brows=5 k1=1075 k2=4034
+18:36:23 r1rows=15 r2rows=0 r1brows=6 r2brows=5 k1=1074 k2=4035
+18:37:22 r1rows=15 r2rows=0 r1brows=6 r2brows=5 k1=1048 k2=4036
+18:38:23 r1rows=15 r2rows=0 r1brows=6 r2brows=5 k1=1043 k2=4033
+18:39:23 r1rows=15 r2rows=0 r1brows=6 r2brows=5 k1=1037 k2=4028
+18:40:23 r1rows=15 r2rows=0 r1brows=6 r2brows=5 k1=1028 k2=4025
+18:41:23 r1rows=15 r2rows=0 r1brows=6 r2brows=5 k1=1015 k2=4026
+18:42:23 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=1005 k2=4027
+18:43:23 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=995 k2=4028
+18:44:24 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=990 k2=4029
+18:45:24 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=983 k2=4030
+18:46:24 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=977 k2=4029
+18:47:24 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=975 k2=4016
+18:48:24 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=967 k2=4009
+18:49:25 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=966 k2=4006
+18:50:25 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=957 k2=3997
+18:51:25 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=953 k2=3993
+18:52:25 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=914 k2=3988
+18:53:25 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=900 k2=3988
+18:54:25 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=882 k2=3987
+18:55:26 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=860 k2=3988
+18:56:25 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=851 k2=3989
+18:57:25 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=829 k2=3990
+18:58:26 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=827 k2=3991
+18:59:26 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=822 k2=3992
+19:00:26 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=822 k2=3993
+19:01:26 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=823 k2=3994
+19:02:27 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=824 k2=3995
+19:03:26 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=825 k2=3996
+19:04:26 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=826 k2=3997
+19:05:27 r1rows=15 r2rows=0 r1brows=6 r2brows=6 k1=827 k2=3998
+19:06:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=828 k2=3999
+19:07:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=829 k2=4000
+19:08:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=830 k2=4001
+19:09:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=830 k2=3998
+19:10:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=827 k2=3995
+19:11:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=828 k2=3996
+19:12:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=829 k2=3995
+19:13:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=830 k2=3992
+19:14:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=829 k2=3993
+19:15:28 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=823 k2=3990
+19:16:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=824 k2=3991
+19:17:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=825 k2=3992
+19:18:28 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=826 k2=3993
+19:19:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=819 k2=3986
+19:20:27 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=767 k2=3971
+19:21:28 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=758 k2=3964
+19:22:28 r1rows=15 r2rows=0 r1brows=6 r2brows=7 k1=753 k2=3965
+19:23:28 r1rows=15 r2rows=0 r1brows=7 r2brows=7 k1=745 k2=3958
+19:24:28 r1rows=15 r2rows=0 r1brows=7 r2brows=7 k1=726 k2=3955
+19:25:28 r1rows=15 r2rows=0 r1brows=7 r2brows=7 k1=720 k2=3952
+19:26:28 r1rows=15 r2rows=0 r1brows=7 r2brows=7 k1=715 k2=3951
+19:27:28 r1rows=15 r2rows=0 r1brows=7 r2brows=7 k1=683 k2=3950
+19:28:29 r1rows=15 r2rows=0 r1brows=7 r2brows=7 k1=674 k2=3951
+19:29:29 r1rows=15 r2rows=0 r1brows=7 r2brows=7 k1=662 k2=3950
+19:30:29 r1rows=15 r2rows=0 r1brows=7 r2brows=7 k1=659 k2=3951
+19:31:29 r1rows=15 r2rows=0 r1brows=7 r2brows=7 k1=652 k2=3952
+19:32:29 r1rows=15 r2rows=0 r1brows=7 r2brows=8 k1=648 k2=3953
+19:33:29 r1rows=15 r2rows=0 r1brows=7 r2brows=8 k1=644 k2=3954
+19:34:30 r1rows=15 r2rows=0 r1brows=7 r2brows=8 k1=638 k2=3953
+19:35:30 r1rows=15 r2rows=0 r1brows=7 r2brows=8 k1=622 k2=3940
+19:36:30 r1rows=15 r2rows=0 r1brows=8 r2brows=8 k1=610 k2=3937
+19:37:31 r1rows=15 r2rows=0 r1brows=8 r2brows=8 k1=579 k2=3928
+19:38:31 r1rows=15 r2rows=0 r1brows=8 r2brows=9 k1=578 k2=3919
+19:39:31 r1rows=15 r2rows=0 r1brows=8 r2brows=9 k1=579 k2=3920
+19:40:31 r1rows=15 r2rows=0 r1brows=8 r2brows=9 k1=578 k2=3909
+19:41:31 r1rows=15 r2rows=0 r1brows=8 r2brows=9 k1=579 k2=3906
+19:42:31 r1rows=15 r2rows=0 r1brows=8 r2brows=9 k1=559 k2=3881
+19:43:32 r1rows=15 r2rows=0 r1brows=8 r2brows=9 k1=549 k2=3876
+19:44:32 r1rows=15 r2rows=0 r1brows=8 r2brows=9 k1=540 k2=3869
+19:45:32 r1rows=15 r2rows=0 r1brows=8 r2brows=9 k1=510 k2=3864
+19:46:32 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=507 k2=3853
+19:47:33 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=498 k2=3852
+19:48:33 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=488 k2=3841
+19:49:33 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=469 k2=3840
+19:50:33 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=460 k2=3833
+19:51:33 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=441 k2=3826
+19:52:33 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=408 k2=3819
+19:53:34 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=407 k2=3814
+19:54:34 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=398 k2=3809
+19:55:34 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=399 k2=3804
+19:56:34 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=398 k2=3803
+19:57:35 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=388 k2=3804
+19:58:35 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=385 k2=3805
+19:59:35 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=386 k2=3806
+20:00:35 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=382 k2=3807
+20:01:35 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=377 k2=3808
+20:02:35 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=374 k2=3809
+20:03:41 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=371 k2=3810
+20:04:41 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=372 k2=3811
+20:05:41 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=371 k2=3812
+20:06:41 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=372 k2=3813
+20:07:41 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=373 k2=3814
+20:08:42 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=374 k2=3815
+20:09:42 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=375 k2=3816
+20:10:42 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=376 k2=3817
+20:11:42 r1rows=15 r2rows=0 r1brows=9 r2brows=9 k1=371 k2=3818
+20:12:43 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=372 k2=3819
+20:13:43 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=373 k2=3820
+20:14:43 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=363 k2=3821
+20:15:43 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=361 k2=3822
+20:16:44 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=358 k2=3823
+20:17:44 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=359 k2=3824
+20:18:44 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=360 k2=3825
+20:19:44 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=361 k2=3826
+20:20:44 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=362 k2=3827
+20:21:44 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=363 k2=3828
+20:22:45 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=364 k2=3829
+20:23:45 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=365 k2=3830
+20:24:45 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=366 k2=3831
+20:25:45 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=367 k2=3832
+20:26:45 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=368 k2=3833
+20:27:46 r1rows=15 r2rows=0 r1brows=10 r2brows=9 k1=369 k2=3834
+20:28:46 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=370 k2=3835
+20:29:46 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=371 k2=3836
+20:30:46 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=372 k2=3837
+20:31:47 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=373 k2=3838
+20:32:47 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=374 k2=3839
+20:33:47 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=375 k2=3840
+20:34:47 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=376 k2=3841
+20:35:48 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=377 k2=3842
+20:36:48 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=378 k2=3843
+20:37:48 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=379 k2=3844
+20:38:48 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=380 k2=3845
+20:39:48 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=381 k2=3846
+20:40:48 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=382 k2=3847
+20:41:49 r1rows=15 r2rows=0 r1brows=10 r2brows=10 k1=383 k2=3848
+20:42:49 r1rows=15 r2rows=0 r1brows=11 r2brows=10 k1=384 k2=3849
+20:43:50 r1rows=15 r2rows=0 r1brows=11 r2brows=10 k1=385 k2=3850
+20:44:50 r1rows=15 r2rows=0 r1brows=11 r2brows=10 k1=386 k2=3851
+20:45:50 r1rows=15 r2rows=0 r1brows=11 r2brows=10 k1=387 k2=3852
+20:46:51 r1rows=15 r2rows=0 r1brows=11 r2brows=10 k1=388 k2=3853
+20:47:51 r1rows=15 r2rows=0 r1brows=11 r2brows=10 k1=389 k2=3854
+20:48:51 r1rows=15 r2rows=0 r1brows=11 r2brows=10 k1=390 k2=3855
+20:49:52 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=391 k2=3856
+20:50:52 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=392 k2=3857
+20:51:52 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=393 k2=3858
+20:52:52 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=394 k2=3859
+20:53:52 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=395 k2=3860
+20:54:53 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=396 k2=3861
+20:55:53 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=397 k2=3862
+20:56:53 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=398 k2=3863
+20:57:53 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=399 k2=3864
+20:58:53 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=400 k2=3865
+20:59:54 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=401 k2=3866
+21:00:54 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=402 k2=3867
+21:01:54 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=403 k2=3868
+21:02:54 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=404 k2=3869
+21:03:54 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=405 k2=3870
+21:04:55 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=406 k2=3871
+21:05:55 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=407 k2=3872
+21:06:55 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=408 k2=3873
+21:07:55 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=409 k2=3874
+21:08:56 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=410 k2=3875
+21:09:56 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=411 k2=3876
+21:10:56 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=412 k2=3877
+21:11:56 r1rows=15 r2rows=0 r1brows=11 r2brows=11 k1=413 k2=3878
+21:12:56 r1rows=15 r2rows=0 r1brows=12 r2brows=11 k1=414 k2=3879
+21:13:57 r1rows=15 r2rows=0 r1brows=12 r2brows=11 k1=415 k2=3880
+21:14:57 r1rows=15 r2rows=0 r1brows=12 r2brows=11 k1=416 k2=3881
+21:15:57 r1rows=15 r2rows=0 r1brows=12 r2brows=11 k1=417 k2=3882
+21:16:57 r1rows=15 r2rows=0 r1brows=12 r2brows=11 k1=418 k2=3883
+21:17:57 r1rows=15 r2rows=0 r1brows=12 r2brows=11 k1=419 k2=3884
+21:18:57 r1rows=15 r2rows=0 r1brows=12 r2brows=11 k1=420 k2=3885
+21:19:58 r1rows=15 r2rows=0 r1brows=12 r2brows=11 k1=421 k2=3886
+21:20:58 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=422 k2=3887
+21:21:58 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=423 k2=3888
+21:22:58 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=424 k2=3889
+21:23:58 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=425 k2=3890
+21:24:58 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=426 k2=3891
+21:25:59 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=412 k2=3882
+21:26:59 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=404 k2=3877
+21:27:59 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=402 k2=3870
+21:28:59 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=398 k2=3859
+21:29:59 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=396 k2=3852
+21:30:59 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=392 k2=3841
+21:32:00 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=384 k2=3823
+21:33:00 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=380 k2=3810
+21:34:00 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=372 k2=3807
+21:35:01 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=365 k2=3804
+21:36:01 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=364 k2=3800
+21:37:01 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=363 k2=3795
+21:38:01 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=363 k2=3790
+21:39:01 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=362 k2=3785
+21:40:02 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=360 k2=3784
+21:41:02 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=360 k2=3785
+21:42:02 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=361 k2=3786
+21:43:02 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=362 k2=3785
+21:44:02 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=357 k2=3778
+21:45:03 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=336 k2=3757
+21:46:03 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=332 k2=3738
+21:47:03 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=326 k2=3729
+21:48:03 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=312 k2=3718
+21:49:04 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=308 k2=3705
+21:50:04 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=302 k2=3698
+21:51:04 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=292 k2=3685
+21:52:04 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=286 k2=3683
+21:53:04 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=287 k2=3680
+21:54:05 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=283 k2=3677
+21:55:05 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=284 k2=3676
+21:56:05 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=285 k2=3675
+21:57:05 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=286 k2=3676
+21:58:05 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=287 k2=3677
+21:59:06 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=288 k2=3678
+22:00:06 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=289 k2=3679
+22:01:06 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=290 k2=3680
+22:02:06 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=291 k2=3677
+22:03:06 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=290 k2=3668
+22:04:06 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=291 k2=3665
+22:05:07 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=291 k2=3662
+22:06:07 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=288 k2=3657
+22:07:07 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=282 k2=3652
+22:08:07 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=276 k2=3651
+22:09:07 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=275 k2=3646
+22:10:07 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=269 k2=3637
+22:11:08 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=269 k2=3636
+22:12:08 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=270 k2=3637
+22:13:08 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=271 k2=3638
+22:14:08 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=272 k2=3639
+22:15:08 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=273 k2=3640
+22:16:08 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=273 k2=3635
+22:17:09 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=273 k2=3632
+22:18:09 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=273 k2=3623
+22:19:09 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=274 k2=3622
+22:20:09 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=275 k2=3623
+22:21:09 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=273 k2=3618
+22:22:09 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=274 k2=3619
+22:23:10 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=275 k2=3620
+22:24:10 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=271 k2=3619
+22:25:10 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=251 k2=3614
+22:26:10 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=237 k2=3603
+22:27:10 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=215 k2=3596
+22:28:10 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=187 k2=3589
+22:29:10 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=166 k2=3566
+22:30:11 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=143 k2=3547
+22:31:11 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=131 k2=3536
+22:32:11 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=125 k2=3531
+22:33:11 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=125 k2=3526
+22:34:11 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=124 k2=3523
+22:35:12 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=125 k2=3524
+22:36:12 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=124 k2=3519
+22:37:12 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=125 k2=3520
+22:38:12 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=126 k2=3517
+22:39:12 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=127 k2=3518
+22:40:13 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=128 k2=3519
+22:41:13 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=129 k2=3518
+22:42:13 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=130 k2=3515
+22:43:13 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=131 k2=3516
+22:44:13 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=129 k2=3513
+22:45:13 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=128 k2=3508
+22:46:14 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=127 k2=3507
+22:47:14 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=124 k2=3504
+22:48:14 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=120 k2=3503
+22:49:15 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=112 k2=3500
+22:50:15 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=109 k2=3497
+22:51:15 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=110 k2=3498
+22:52:15 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=111 k2=3499
+22:53:15 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=112 k2=3500
+22:54:15 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=113 k2=3501
+22:55:16 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=114 k2=3502
+22:56:16 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=115 k2=3503
+22:57:16 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=113 k2=3496
+22:58:16 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=112 k2=3489
+22:59:17 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=109 k2=3484
+23:00:17 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=104 k2=3477
+23:01:17 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=99 k2=3472
+23:02:17 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=98 k2=3467
+23:03:17 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=96 k2=3460
+23:04:18 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=92 k2=3459
+23:05:18 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=92 k2=3452
+23:06:18 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=91 k2=3449
+23:07:18 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=88 k2=3442
+23:08:18 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=88 k2=3443
+23:09:19 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=89 k2=3444
+23:10:19 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=90 k2=3445
+23:11:19 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=91 k2=3446
+23:12:19 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=92 k2=3447
+23:13:20 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=93 k2=3448
+23:14:20 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=94 k2=3449
+23:15:20 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=95 k2=3450
+23:16:20 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=96 k2=3451
+23:17:20 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=97 k2=3452
+23:18:21 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=98 k2=3453
+23:19:21 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=99 k2=3454
+23:20:21 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=100 k2=3455
+23:21:21 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=101 k2=3456
+23:22:21 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=102 k2=3457
+23:23:21 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=103 k2=3458
+23:24:22 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=104 k2=3459
+23:25:22 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=105 k2=3460
+23:26:22 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=106 k2=3461
+23:27:22 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=107 k2=3462
+23:28:22 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=108 k2=3463
+23:29:22 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=109 k2=3464
+23:30:22 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=110 k2=3465
+23:31:23 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=111 k2=3466
+23:32:23 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=112 k2=3467
+23:33:23 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=113 k2=3468
+23:34:23 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=114 k2=3469
+23:35:24 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=115 k2=3470
+23:36:24 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=108 k2=3465
+23:37:24 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=103 k2=3462
+23:38:24 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=103 k2=3459
+23:39:24 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=102 k2=3458
+23:40:25 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=89 k2=3449
+23:41:25 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=90 k2=3450
+23:42:25 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=91 k2=3449
+23:43:25 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=92 k2=3446
+23:44:25 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=85 k2=3443
+23:45:25 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=62 k2=3434
+23:46:26 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=45 k2=3423
+23:47:26 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=41 k2=3418
+23:48:26 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=40 k2=3417
+23:49:26 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=38 k2=3414
+23:50:26 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=33 k2=3413
+23:51:27 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=26 k2=3408
+23:52:27 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=27 k2=3409
+23:53:27 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=27 k2=3406
+23:54:27 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=21 k2=3397
+23:55:27 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=13 k2=3388
+23:56:27 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=10 k2=3377
+23:57:28 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=2 k2=3372
+23:58:28 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=1 k2=3363
+23:59:28 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=1 k2=3362
+00:00:28 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=2 k2=3363
+00:01:29 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=2 k2=3358
+00:02:29 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=1 k2=3355
+00:03:29 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=0 k2=3346
+00:04:29 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=0 k2=3331
+00:05:29 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=19 k2=3342
+00:06:29 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=16 k2=3339
+00:07:30 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=10 k2=3334
+00:08:30 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=10 k2=3335
+00:09:30 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=11 k2=3336
+00:10:30 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=12 k2=3337
+00:11:30 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=13 k2=3338
+00:12:30 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=14 k2=3339
+00:13:31 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=15 k2=3340
+00:14:31 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=16 k2=3341
+00:15:31 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=17 k2=3342
+00:16:31 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=18 k2=3343
+00:17:31 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=19 k2=3344
+00:18:32 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=20 k2=3345
+00:19:32 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=21 k2=3346
+00:20:32 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=22 k2=3347
+00:21:32 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=20 k2=3344
+00:22:32 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=21 k2=3345
+00:23:32 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=22 k2=3346
+00:24:33 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=23 k2=3347
+00:25:33 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=24 k2=3348
+00:26:33 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=25 k2=3349
+00:27:33 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=26 k2=3350
+00:28:33 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html> k2=<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+00:29:39 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=28 k2=3352
+00:30:39 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html> k2=<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+00:31:39 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=30 k2=3354
+00:32:40 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=31 k2=3353
+00:33:40 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=32 k2=3354
+00:34:40 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=33 k2=3355
+00:35:40 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=28 k2=3348
+00:36:41 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=27 k2=3343
+00:37:41 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=25 k2=3340
+00:38:41 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=25 k2=3335
+00:39:41 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=26 k2=3334
+00:40:41 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=22 k2=3327
+00:41:42 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=20 k2=3310
+00:42:42 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=21 k2=3311
+00:43:42 r1rows=15 r2rows=0 r1brows=12 r2brows=12 k1=20 k2=3308

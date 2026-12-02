@@ -1,0 +1,41 @@
+scope:
+  cutoff: "2021-06-30"
+  language: "中文"
+  forbidden_sources:
+    title: "Game Design as an Autonomous Research Subject"
+    authors: ["Pedro Pinto Neves", "Nelson Zagalo"]
+    urls:
+      - "https://www.mdpi.com/2078-2489/12/9/367"
+      - "https://research.ulusofona.pt/en/publications/game-design-as-an-autonomous-research-subject-8"
+      - "https://ouci.dntb.gov.ua/en/works/9GaYneK4/"
+      - "http://hdl.handle.net/10437/12451"
+      - "https://www.researchgate.net/publication/354026384_Game_Design_as_an_Autonomous_Research_Subject"
+    rule: "不得访问、引用或使用该文章及其指定链接内容；研究中需避开。"
+coverage:
+  methodology_problem:
+    - "Game Design 与 Game Development 的区别"
+    - "统一核心设计方法缺位的原因"
+  complementary_methods:
+    books:
+      - "Chris Crawford, The Art of Computer Game Design"
+      - "Katie Salen and Eric Zimmerman, Rules of Play"
+      - "Ernest Adams, Fundamentals of Game Design"
+      - "Ernest Adams and Joris Dormans, Game Mechanics: Advanced Game Design"
+    notations_tools:
+      - "Machinations"
+      - "Dan Cook, skill atoms"
+    frameworks:
+      - "MDA: Mechanics, Dynamics, Aesthetics"
+  core_methods:
+    - "Game Design Patterns"
+    - "Christopher Alexander 的模式思想及其对模式语言的启发"
+    - "Staffan Bjork 与 Jussi Holopainen 的贡献及 Patterns in Game Design"
+    - "游戏设计模式未广泛行业采纳的解释"
+  synthesis:
+    - "为何游戏设计核心方法论难以普及和发展"
+verification:
+  - "所有具体名称按来源原文核对，不以泛称代替"
+  - "区分描述性分析框架与规定性设计方法"
+  - "所有事实均有可核验来源，时间不晚于 2021-06-30"
+  - "明确标记证据空白和不确定性"
+  - "禁止来源未被访问、引用或用于论证"

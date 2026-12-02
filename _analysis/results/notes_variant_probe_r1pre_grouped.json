@@ -1,0 +1,1922 @@
+{
+ "census": "_analysis/results/doi_abstention_census_r1pre_grouped.json",
+ "rows_scanned": 451,
+ "candidates": 189,
+ "stages": {
+  "integer_only": 100,
+  "fewer_decimals_1": 76,
+  "absent": 13
+ },
+ "real": 113,
+ "by_dim": {
+  "info_recall": {
+   "integer_only": 81,
+   "fewer_decimals_1": 76,
+   "absent": 11
+  },
+  "analysis": {
+   "integer_only": 19,
+   "absent": 2
+  }
+ },
+ "detail": [],
+ "nonvacuous_integer": 2,
+ "band": {
+  "lower": 13,
+  "mid": 15,
+  "upper": 189,
+  "total_criteria": 3880
+ },
+ "rows": [
+  {
+   "idx": 1,
+   "id": "task7",
+   "dim": "info_recall",
+   "claim": "17.0",
+   "stage": "integer_only",
+   "claim_token": "17.0",
+   "matched": "17",
+   "vacuous": true
+  },
+  {
+   "idx": 1,
+   "id": "task7",
+   "dim": "info_recall",
+   "claim": "21.7",
+   "stage": "integer_only",
+   "claim_token": "21.7",
+   "matched": "21",
+   "vacuous": true
+  },
+  {
+   "idx": 1,
+   "id": "task7",
+   "dim": "info_recall",
+   "claim": "39.8",
+   "stage": "integer_only",
+   "claim_token": "39.8",
+   "matched": "39",
+   "vacuous": true
+  },
+  {
+   "idx": 1,
+   "id": "task7",
+   "dim": "info_recall",
+   "claim": "49.9",
+   "stage": "integer_only",
+   "claim_token": "49.9",
+   "matched": "49",
+   "vacuous": true
+  },
+  {
+   "idx": 1,
+   "id": "task7",
+   "dim": "info_recall",
+   "claim": "8.71",
+   "stage": "fewer_decimals_1",
+   "claim_token": "8.71",
+   "matched": "8.7",
+   "vacuous": false
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "dim": "info_recall",
+   "claim": "114.9",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "dim": "info_recall",
+   "claim": "15.6",
+   "stage": "integer_only",
+   "claim_token": "15.6",
+   "matched": "15",
+   "vacuous": true
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "dim": "info_recall",
+   "claim": "155.6",
+   "stage": "integer_only",
+   "claim_token": "155.6",
+   "matched": "155",
+   "vacuous": false
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "dim": "info_recall",
+   "claim": "1958",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "dim": "info_recall",
+   "claim": "25.6",
+   "stage": "integer_only",
+   "claim_token": "25.6",
+   "matched": "25",
+   "vacuous": true
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "dim": "info_recall",
+   "claim": "31.8",
+   "stage": "integer_only",
+   "claim_token": "31.8",
+   "matched": "31",
+   "vacuous": true
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "dim": "info_recall",
+   "claim": "52.5",
+   "stage": "integer_only",
+   "claim_token": "52.5",
+   "matched": "52",
+   "vacuous": true
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "dim": "info_recall",
+   "claim": "52.7",
+   "stage": "integer_only",
+   "claim_token": "52.7",
+   "matched": "52",
+   "vacuous": true
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "dim": "info_recall",
+   "claim": "59.9",
+   "stage": "integer_only",
+   "claim_token": "59.9",
+   "matched": "59",
+   "vacuous": true
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "dim": "info_recall",
+   "claim": "73.1",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "dim": "info_recall",
+   "claim": "86.7",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "dim": "info_recall",
+   "claim": "17000",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "dim": "info_recall",
+   "claim": "2.25",
+   "stage": "fewer_decimals_1",
+   "claim_token": "2.25",
+   "matched": "2.3",
+   "vacuous": false
+  },
+  {
+   "idx": 5,
+   "id": "task52",
+   "dim": "info_recall",
+   "claim": "100000",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 5,
+   "id": "task52",
+   "dim": "info_recall",
+   "claim": "1966",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 5,
+   "id": "task52",
+   "dim": "info_recall",
+   "claim": "1973",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 5,
+   "id": "task52",
+   "dim": "info_recall",
+   "claim": "1991",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 5,
+   "id": "task52",
+   "dim": "info_recall",
+   "claim": "1991",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 5,
+   "id": "task52",
+   "dim": "info_recall",
+   "claim": "1991",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.74",
+   "stage": "integer_only",
+   "claim_token": "0.74",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.84",
+   "stage": "integer_only",
+   "claim_token": "0.84",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.86",
+   "stage": "integer_only",
+   "claim_token": "0.86",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.86",
+   "stage": "integer_only",
+   "claim_token": "0.86",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.87",
+   "stage": "integer_only",
+   "claim_token": "0.87",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.87",
+   "stage": "integer_only",
+   "claim_token": "0.87",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.88",
+   "stage": "integer_only",
+   "claim_token": "0.88",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.89",
+   "stage": "integer_only",
+   "claim_token": "0.89",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.90",
+   "stage": "integer_only",
+   "claim_token": "0.90",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.90",
+   "stage": "integer_only",
+   "claim_token": "0.90",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.90",
+   "stage": "integer_only",
+   "claim_token": "0.90",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.90",
+   "stage": "integer_only",
+   "claim_token": "0.90",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.90",
+   "stage": "integer_only",
+   "claim_token": "0.90",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.91",
+   "stage": "integer_only",
+   "claim_token": "0.91",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.91",
+   "stage": "integer_only",
+   "claim_token": "0.91",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.91",
+   "stage": "integer_only",
+   "claim_token": "0.91",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.91",
+   "stage": "integer_only",
+   "claim_token": "0.91",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.91",
+   "stage": "integer_only",
+   "claim_token": "0.91",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.91",
+   "stage": "integer_only",
+   "claim_token": "0.91",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.91",
+   "stage": "integer_only",
+   "claim_token": "0.91",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.91",
+   "stage": "integer_only",
+   "claim_token": "0.91",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.91",
+   "stage": "integer_only",
+   "claim_token": "0.91",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.91",
+   "stage": "integer_only",
+   "claim_token": "0.91",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.92",
+   "stage": "integer_only",
+   "claim_token": "0.92",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.92",
+   "stage": "integer_only",
+   "claim_token": "0.92",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.92",
+   "stage": "integer_only",
+   "claim_token": "0.92",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.92",
+   "stage": "integer_only",
+   "claim_token": "0.92",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.92",
+   "stage": "integer_only",
+   "claim_token": "0.92",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.92",
+   "stage": "integer_only",
+   "claim_token": "0.92",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.92",
+   "stage": "integer_only",
+   "claim_token": "0.92",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.92",
+   "stage": "integer_only",
+   "claim_token": "0.92",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.92",
+   "stage": "integer_only",
+   "claim_token": "0.92",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.93",
+   "stage": "integer_only",
+   "claim_token": "0.93",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.93",
+   "stage": "integer_only",
+   "claim_token": "0.93",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.93",
+   "stage": "integer_only",
+   "claim_token": "0.93",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.93",
+   "stage": "integer_only",
+   "claim_token": "0.93",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.93",
+   "stage": "integer_only",
+   "claim_token": "0.93",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.93",
+   "stage": "integer_only",
+   "claim_token": "0.93",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.94",
+   "stage": "integer_only",
+   "claim_token": "0.94",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.94",
+   "stage": "integer_only",
+   "claim_token": "0.94",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.94",
+   "stage": "integer_only",
+   "claim_token": "0.94",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.94",
+   "stage": "integer_only",
+   "claim_token": "0.94",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.94",
+   "stage": "integer_only",
+   "claim_token": "0.94",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.94",
+   "stage": "integer_only",
+   "claim_token": "0.94",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.95",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.95",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.95",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.95",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.95",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.95",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.95",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.95",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.95",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.95",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.95",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.95",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.95",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.95",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.95",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.95",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.95",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.95",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.95",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.95",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.95",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.95",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.96",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.96",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.96",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.96",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.96",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.96",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.96",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.96",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.96",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.96",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.96",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.96",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.96",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.96",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.96",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.96",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.96",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.96",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.96",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.96",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.96",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.96",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.97",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.97",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.97",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.97",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.97",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.97",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.97",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.97",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.97",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.97",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.97",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.97",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.97",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.97",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.98",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.98",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.98",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.98",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.98",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.98",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.99",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.99",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.99",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.99",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.99",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.99",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.99",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.99",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.99",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.99",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.99",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.99",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.99",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.99",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.99",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.99",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.99",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.99",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "0.99",
+   "stage": "fewer_decimals_1",
+   "claim_token": "0.99",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.01",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.01",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.01",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.01",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.01",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.01",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.01",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.01",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.01",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.01",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.01",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.01",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.01",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.01",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.02",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.02",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.02",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.02",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.02",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.02",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.02",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.02",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.02",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.02",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.02",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.02",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.02",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.02",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.02",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.02",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.02",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.02",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.03",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.03",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.03",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.03",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.04",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.04",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.04",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.04",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.04",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.04",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.04",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.04",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.05",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.05",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.05",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.05",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.05",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.05",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.05",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.05",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.05",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.05",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.06",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.06",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.07",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.07",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.08",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.08",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.09",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.09",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.09",
+   "stage": "fewer_decimals_1",
+   "claim_token": "1.09",
+   "matched": "1.0",
+   "vacuous": false
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.10",
+   "stage": "integer_only",
+   "claim_token": "1.10",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.10",
+   "stage": "integer_only",
+   "claim_token": "1.10",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.10",
+   "stage": "integer_only",
+   "claim_token": "1.10",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.10",
+   "stage": "integer_only",
+   "claim_token": "1.10",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.11",
+   "stage": "integer_only",
+   "claim_token": "1.11",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.11",
+   "stage": "integer_only",
+   "claim_token": "1.11",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.11",
+   "stage": "integer_only",
+   "claim_token": "1.11",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.12",
+   "stage": "integer_only",
+   "claim_token": "1.12",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.12",
+   "stage": "integer_only",
+   "claim_token": "1.12",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.12",
+   "stage": "integer_only",
+   "claim_token": "1.12",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.13",
+   "stage": "integer_only",
+   "claim_token": "1.13",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.13",
+   "stage": "integer_only",
+   "claim_token": "1.13",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.13",
+   "stage": "integer_only",
+   "claim_token": "1.13",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.13",
+   "stage": "integer_only",
+   "claim_token": "1.13",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.14",
+   "stage": "integer_only",
+   "claim_token": "1.14",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.15",
+   "stage": "integer_only",
+   "claim_token": "1.15",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.17",
+   "stage": "integer_only",
+   "claim_token": "1.17",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.20",
+   "stage": "integer_only",
+   "claim_token": "1.20",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.20",
+   "stage": "integer_only",
+   "claim_token": "1.20",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.21",
+   "stage": "integer_only",
+   "claim_token": "1.21",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.22",
+   "stage": "integer_only",
+   "claim_token": "1.22",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.24",
+   "stage": "integer_only",
+   "claim_token": "1.24",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.25",
+   "stage": "integer_only",
+   "claim_token": "1.25",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.25",
+   "stage": "integer_only",
+   "claim_token": "1.25",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "dim": "info_recall",
+   "claim": "1.28",
+   "stage": "integer_only",
+   "claim_token": "1.28",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "0.02",
+   "stage": "integer_only",
+   "claim_token": "0.02",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "0.02",
+   "stage": "integer_only",
+   "claim_token": "0.02",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "0.02",
+   "stage": "integer_only",
+   "claim_token": "0.02",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "0.68",
+   "stage": "integer_only",
+   "claim_token": "0.68",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "0.68",
+   "stage": "integer_only",
+   "claim_token": "0.68",
+   "matched": "0",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "1.13",
+   "stage": "integer_only",
+   "claim_token": "1.13",
+   "matched": "1",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "11.39",
+   "stage": "integer_only",
+   "claim_token": "11.39",
+   "matched": "11",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "14.50",
+   "stage": "integer_only",
+   "claim_token": "14.50",
+   "matched": "14",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "17.36",
+   "stage": "integer_only",
+   "claim_token": "17.36",
+   "matched": "17",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "19.03",
+   "stage": "integer_only",
+   "claim_token": "19.03",
+   "matched": "19",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "2.44",
+   "stage": "integer_only",
+   "claim_token": "2.44",
+   "matched": "2",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "2.59",
+   "stage": "integer_only",
+   "claim_token": "2.59",
+   "matched": "2",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "2020.8",
+   "stage": "integer_only",
+   "claim_token": "2020.8",
+   "matched": "2020",
+   "vacuous": false
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "325.15",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "36.16",
+   "stage": "integer_only",
+   "claim_token": "36.16",
+   "matched": "36",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "47.53",
+   "stage": "integer_only",
+   "claim_token": "47.53",
+   "matched": "47",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "48.98",
+   "stage": "absent",
+   "claim_token": "",
+   "matched": "",
+   "vacuous": false
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "5.13",
+   "stage": "integer_only",
+   "claim_token": "5.13",
+   "matched": "5",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "7.48",
+   "stage": "integer_only",
+   "claim_token": "7.48",
+   "matched": "7",
+   "vacuous": true
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "dim": "analysis",
+   "claim": "8.88",
+   "stage": "integer_only",
+   "claim_token": "8.88",
+   "matched": "8",
+   "vacuous": true
+  },
+  {
+   "idx": 10,
+   "id": "task54",
+   "dim": "info_recall",
+   "claim": "29.4",
+   "stage": "integer_only",
+   "claim_token": "29.4",
+   "matched": "29",
+   "vacuous": true
+  },
+  {
+   "idx": 10,
+   "id": "task54",
+   "dim": "analysis",
+   "claim": "29.4",
+   "stage": "integer_only",
+   "claim_token": "29.4",
+   "matched": "29",
+   "vacuous": true
+  }
+ ]
+}

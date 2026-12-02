@@ -1,0 +1,315 @@
+====================================================================================================
+SANITY: recompute dimension means from JSONL and compare to agg_compare CSVs
+====================================================================================================
+
+[info_recall]  (agg file: agg_compare_inforecall.csv)
+   ms_deepresearch_v2_baseline        ones=  2601 items=  6983 rate=0.372476
+   ms_deepresearch_v2_p0_v2_20        ones=  2593 items=  6983 rate=0.371330
+
+[analysis]  (agg file: agg_compare_analysis.csv)
+   ms_deepresearch_v2_baseline        ones=   704 items=  1680 rate=0.419048
+   ms_deepresearch_v2_p0_v2_20        ones=   664 items=  1680 rate=0.395238
+
+[presentation]  (agg file: agg_compare_presentation.csv)
+   ms_deepresearch_v2_baseline        ones=   615 items=   746 rate=0.824397
+   ms_deepresearch_v2_p0_v2_20        ones=   582 items=   746 rate=0.780161
+
+[total pooled] ms_deepresearch_v2_baseline        ones=  3920 items=  9409 rate=0.416622
+
+[total pooled] ms_deepresearch_v2_p0_v2_20        ones=  3839 items=  9409 rate=0.408014
+
+[blocked = score -1]
+   ms_deepresearch_v2_baseline        neg=   71 items=  9409 rate=0.007546
+   ms_deepresearch_v2_p0_v2_20        neg=   56 items=  9409 rate=0.005952
+
+
+====================================================================================================
+STANDARDIZED MEAN: mean over tasks of per-task rate (equals pooled when item counts constant)
+====================================================================================================
+  info_recall   base=0.375362 p0=0.379731 delta=+0.004369 sd=0.1045 t=+0.48
+  analysis      base=0.449824 p0=0.426371 delta=-0.023453 sd=0.2132 t=-1.26
+  presentation  base=0.824829 p0=0.784870 delta=-0.039959 sd=0.2192 t=-2.09
+  TOTAL         base=0.422333 p0=0.416980 delta=-0.005353 sd=0.0969 t=-0.63
+
+
+====================================================================================================
+PER-RUBRIC-ITEM TRANSITIONS (item text matched exactly between the two runs)
+====================================================================================================
+  matched item pairs: 9409
+    0->0 both-miss       4600  (48.89%)
+    1->1                 3028  (32.18%)
+    1->0 REGRESS          869  ( 9.24%)
+    0->1 IMPROVE          794  ( 8.44%)
+    -1->0 unblocked        45  ( 0.48%)
+    0->-1 NEWBLOCK         24  ( 0.26%)
+    1->-1 NEWBLOCK         23  ( 0.24%)
+    -1->1 unblocked        17  ( 0.18%)
+    -1->-1 blocked          9  ( 0.10%)
+
+  --- by dimension:
+    [info_recall] n=6983
+        1->1                 1996  (28.58%)
+        1->0 REGRESS          597  ( 8.55%)
+        0->1 IMPROVE          591  ( 8.46%)
+        0->0 both-miss       3732  (53.44%)
+        -1->-1 blocked          6  ( 0.09%)
+    [analysis] n=1680
+        1->1                  499  (29.70%)
+        1->0 REGRESS          201  (11.96%)
+        0->1 IMPROVE          158  ( 9.40%)
+        0->0 both-miss        794  (47.26%)
+        -1->-1 blocked          1  ( 0.06%)
+    [presentation] n=746
+        1->1                  533  (71.45%)
+        1->0 REGRESS           71  ( 9.52%)
+        0->1 IMPROVE           45  ( 6.03%)
+        0->0 both-miss         74  ( 9.92%)
+        -1->-1 blocked          2  ( 0.27%)
+
+
+====================================================================================================
+TASK-LEVEL NET: (#regressed - #improved) normalized; top movers
+====================================================================================================
+  WORST (reg - imp):
+    idx= 28 en Science & Technology     reg= 30 imp=  1 net= +29 items=80
+    idx=107 zh Transportation           reg= 32 imp= 11 net= +21 items=124
+    idx=122 en Home & Hobbies           reg= 24 imp=  3 net= +21 items=87
+    idx= 31 zh Science & Technology     reg= 25 imp=  6 net= +19 items=103
+    idx=  4 en Finance & Business       reg= 16 imp=  2 net= +14 items=72
+    idx= 29 zh Science & Technology     reg= 17 imp=  6 net= +11 items=67
+    idx= 20 en Science & Technology     reg= 12 imp=  2 net= +10 items=44
+    idx= 83 zh History                  reg= 10 imp=  0 net= +10 items=46
+    idx=108 en Transportation           reg= 14 imp=  4 net= +10 items=76
+    idx= 91 zh Hardware                 reg= 17 imp=  8 net=  +9 items=91
+    idx=127 zh Social Life              reg= 10 imp=  1 net=  +9 items=62
+    idx= 11 zh Finance & Business       reg= 10 imp=  2 net=  +8 items=60
+    idx= 35 zh Science & Technology     reg= 28 imp= 20 net=  +8 items=176
+    idx= 76 en Literature               reg= 11 imp=  3 net=  +8 items=65
+    idx= 89 zh Hardware                 reg= 10 imp=  3 net=  +7 items=74
+    idx= 95 zh Industrial               reg= 12 imp=  5 net=  +7 items=74
+    idx=106 en Entertainment            reg= 13 imp=  6 net=  +7 items=102
+    idx=  1 zh Finance & Business       reg=  9 imp=  3 net=  +6 items=58
+  BEST (imp - reg):
+    idx=111 zh Sports & Fitness         reg=  4 imp= 20 net= -16 items=67
+    idx= 39 zh Software Development     reg=  1 imp= 14 net= -13 items=112
+    idx= 15 zh Finance & Business       reg=  3 imp= 14 net= -11 items=55
+    idx= 30 en Science & Technology     reg=  3 imp= 14 net= -11 items=76
+    idx= 40 en Software Development     reg=  8 imp= 18 net= -10 items=137
+    idx= 64 en Health                   reg=  5 imp= 15 net= -10 items=71
+    idx= 97 zh Art & Design             reg=  0 imp= 10 net= -10 items=62
+    idx= 57 zh Education & Jobs         reg=  2 imp= 11 net=  -9 items=55
+    idx= 88 en Hardware                 reg=  6 imp= 15 net=  -9 items=90
+    idx= 16 en Science & Technology     reg=  4 imp= 12 net=  -8 items=52
+    idx= 53 zh Education & Jobs         reg=  3 imp= 11 net=  -8 items=74
+    idx= 96 en Industrial               reg=  2 imp= 10 net=  -8 items=69
+    idx=129 zh Food & Dining            reg=  1 imp=  9 net=  -8 items=59
+    idx= 12 en Finance & Business       reg=  1 imp=  8 net=  -7 items=56
+    idx= 41 zh Software Development     reg=  2 imp=  9 net=  -7 items=57
+    idx= 63 zh Health                   reg=  1 imp=  8 net=  -7 items=64
+    idx= 72 en Health                   reg=  1 imp=  8 net=  -7 items=62
+    idx=101 zh Games                    reg=  0 imp=  7 net=  -7 items=39
+
+
+====================================================================================================
+ITEM-TYPE KEYWORD BUCKETS: which KINDS of rubric items regress
+====================================================================================================
+  bucket                                      n   base1    p0_1    reg    imp    net
+  IR: 'Clearly list'                        123   0.569   0.577      9     10     -1
+  IR: 'Clearly state'                      1241   0.478   0.479    104    104     +0
+  IR: 'Clearly mention'/'Mention'           285   0.267   0.288     14     20     -6
+  IR: names a document/number                33   0.818   0.818      0      0     +0
+  IR: 'and state its content'                25   0.840   0.840      0      0     +0
+  IR: year/date present                    1094   0.319   0.320     59     61     -2
+  IR: full name / acronym                    10   0.700   0.400      4      1     +3
+  AN: Explain                               443   0.451   0.429     47     37    +10
+  AN: Compare                               420   0.331   0.362     28     41    -13
+  AN: Point out / identify                  262   0.439   0.458     25     30     -5
+  AN: numeric/statistical                   103   0.398   0.417      4      6     -2
+  PR: table/structure                      3492   0.361   0.357    306    295    +11
+  PR: professional/concise                   86   0.674   0.581      8      2     +6
+  zh-language item                         4650   0.436   0.429    443    413    +30
+
+
+====================================================================================================
+REGRESSION vs REPORT LENGTH CHANGE
+====================================================================================================
+  n=132  corr(log length ratio, net item delta) = -0.309
+  mean log-length ratio = -0.1118  (i.e. p0 reports ~-10.6% in length)
+  --- tasks with largest length shrink and their net:
+    idx=127 len   33301 ->    9469 (-71.6%)  net=+0.145
+    idx= 79 len   19671 ->    5935 (-69.8%)  net=+0.021
+    idx= 19 len   23226 ->    7548 (-67.5%)  net=-0.064
+    idx= 31 len   25284 ->    8532 (-66.3%)  net=+0.184
+    idx= 85 len   19043 ->    6724 (-64.7%)  net=+0.000
+    idx=114 len   44188 ->   15947 (-63.9%)  net=+0.000
+    idx= 68 len   59873 ->   21793 (-63.6%)  net=-0.083
+    idx= 37 len   34178 ->   12573 (-63.2%)  net=+0.043
+    idx= 76 len   81835 ->   30460 (-62.8%)  net=+0.123
+    idx= 18 len   53501 ->   20445 (-61.8%)  net=+0.077
+
+
+====================================================================================================
+THE HARD CEILING: items missed by BOTH runs (0->0)
+====================================================================================================
+  always-hit  1->1 :   3028 (32.18%)
+  always-miss 0->0 :   4600 (48.89%)   <-- ceiling
+  regressed   1->0 :    869 ( 9.24%)
+  improved    0->1 :    794 ( 8.44%)
+  churn (reg+imp) :   1663 (17.67%)
+
+  --- always-miss by dimension:
+    info_recall    3732/ 6983 =  53.4%
+    analysis        794/ 1680 =  47.3%
+    presentation     74/  746 =   9.9%
+
+  --- sample of always-miss items (up to 40, truncated):
+    [info|zh|  1] 明确提及东莞市政府为华为员工设计的‘先租后售’案例作为例子。
+    [info|zh|  1] 明确提及中国总人口预计将在2030年左右达到峰值，这将减少长期住房需求，并使增量模式难以为继。
+    [info|zh|  1] 明确指出在超过500万人口的城市中，农民工的人均居住面积为17.0平方米。
+    [info|zh|  1] 明确指出2021年城市中农民工的人均居住面积为21.7平方米。
+    [info|zh|  1] 明确将农民工的居住空间与城市居民人均39.8平方米的居住空间进行对比。
+    [info|zh|  1] 明确将‘住房券’定义为政府发放的资金，购房者或租房者可以在公开市场上用其冲抵部分购房款或租金。
+    [info|zh|  1] 明确指出‘土地财政’模式源于1994年的分税制改革，该改革将土地收入划归地方政府。
+    [info|zh|  1] 明确指出转型的核心是从‘土地财政’转向‘税收财政’。
+    [info|zh|  1] 明确提及大量资本涌入房地产市场对实体经济的投资产生了‘挤出效应’，导致中国实体经济发展中严重的结构性失衡。
+    [info|zh|  1] 明确指出对于存量大的城市，政策应是利用税收收入为低收入群体提供住房券。
+    [info|zh|  1] 明确提及有产者和无产者之间日益扩大的财富差距是社会阶层固化的一个关键因素。
+    [info|zh|  1] 明确指出2020年全国平均房价达到9980元/平方米。
+    [anal|zh|  1] 对于‘对土地和建筑物统一征税’行，明确指出其优点是‘兼顾政府和居民的利益，更为灵活’。
+    [anal|zh|  1] 总结转型的总体目标：将地方政府的收入从一次性、不可持续的来源（土地出让）转变为持续、稳定的来源（房产税），从而使政府的角色从‘地主’转变为‘公共服务提供者’。
+    [anal|zh|  1] 通过阐述房地产升值如何自动将财富分配给有产者，从而拉大与工资增长慢于房价上涨的无产者之间的差距，来解释‘社会阶层固化’的机制。
+    [anal|zh|  1] 对于‘对建筑物征税’行，明确指出其优点是‘政府税收收入最多’。
+    [anal|zh|  1] 对于‘对土地征税’行，明确指出其缺点是‘政府税收收入最少’。
+    [anal|zh|  1] 对于‘差别税率’行，明确指出其优点是‘最灵活’且‘可以最大化政府和居民的利益’。
+    [anal|zh|  1] 解释将土地出让金转向‘改善型住房’的逻辑：此举旨在针对购买力强、税收抵触情绪低的高收入群体，从而在维持财政收入的同时，减轻普通购房者的负担。
+    [anal|zh|  1] 分析为低收入家庭提供住房券如何通过刺激需求来盘活城市住房存量，同时比传统的公共住房项目提供更多的选择和灵活性。
+    [anal|zh|  1] 对于‘对土地征税’行，明确指出‘主要受益者’是‘居民’。
+    [anal|zh|  1] 对于‘对建筑物征税’行，明确指出其缺点是‘社会总福利损失最大’。
+    [anal|zh|  1] 解释对第二套住房征收房产税的双重目的：既能产生稳定的收入流（‘税收财政’），又能抑制投机性囤积房产，鼓励其进入租赁市场。
+    [anal|zh|  1] 对于‘对土地征税’行，明确指出其优点是‘社会总福利最高’和‘居民总福利最高’。
+    [anal|zh|  1] 对于‘差别税率’行，明确指出其缺点是‘土地和建筑物价值需分开评估，现实中可行性最差’。
+    [anal|zh|  1] 对于‘差别税率’行，明确指出‘主要受益者’是‘政府或居民’。
+    [anal|zh|  1] 对于‘对土地和建筑物统一征税’行，明确指出其缺点是‘未考虑税收外部性，居民福利受损’。
+    [anal|zh|  1] 分析‘先租后售’模式如何作为‘劳动力资本化’的工具，解释其通过提供通往房屋所有权的路径来吸引和留住技术人才，实际上是用未来的劳动来换取当前的住房福利。
+    [pres|zh|  1] 最终输出必须包含一个标题为‘不同房地产税收制度的优缺点比较（土地公有制下）’的表格。
+    [info|en|  2] Explicitly state that in Panchnagaram village, India, labor appropriation resulted in one-third of the local program funding being allocated towards p
+    [info|en|  2] Correctly summarize 'Food-for-Education' program as aiming to provide free grain rations to school children from poor households to encourage enrollme
+    [info|en|  2] Explicitly state that in an evaluation of India's 'Rashtriya Swasthya Bima Yojana' (RSBY), 47% of enrolled households were non-poor.
+    [info|en|  2] Explicitly state that India's 'Mahatma Gandhi National Rural Employment Guarantee Scheme' failed to cover 68% of the poorest quintile of the target po
+    [info|en|  2] Explicitly state that India's 'Janani Suraksha Yojana' led to a four times greater reduction in maternal mortality rates for the wealthiest quintile c
+    [info|en|  2] Explicitly state that an evaluation of the 'Mahatma Gandhi National Rural Employment Guarantee Scheme' in Tamil Nadu showed that only 40% of participa
+    [info|en|  2] Correctly list Bangladesh's program: 'Food-for-Education'.
+    [info|en|  2] Correctly specify 'Rashtriya Swasthya Bima Yojana' program type as 'Health Insurance'.
+    [info|en|  2] Correctly list Nepal's program: 'Nepal Food Corporation'.
+    [info|en|  2] Correctly summarize 'National Old Age Pension Scheme' program as aiming to provide monthly pensions to Below Poverty Line elderly individuals aged 60 
+    [info|en|  2] Explicitly state that in India's 'Mahatma Gandhi National Rural Employment Guarantee Scheme,' Gram Panchayat members utilized government-funded labor 
+
+
+====================================================================================================
+SAMPLE REGRESSIONS (baseline 1 -> p0 0), up to 60
+====================================================================================================
+    [info|zh|  1|Finance & Business] 明确指出房产税收入应用于建设保障性住房和发放住房券。
+    [anal|zh|  1|Finance & Business] 对于‘对建筑物征税’行，明确指出‘主要受益者’是‘政府’。
+    [anal|zh|  1|Finance & Business] 比较表必须包含‘对土地和建筑物实行差别税率’这一行。
+    [anal|zh|  1|Finance & Business] 分析房地产市场的高回报如何产生‘挤出效应’，将资本从实体（工业）经济中转移出去，并阻碍创新。
+    [anal|zh|  1|Finance & Business] 分析为何人口结构转变使得依赖土地出让的增量模式从根本上不可持续。
+    [pres|zh|  1|Finance & Business] 每个部分必须包含任务中指定的带编号的子要点。
+    [pres|zh|  1|Finance & Business] 该比较表必须恰好包含与四种指定税收制度相对应的四行，并且所有单元格的内容需按评分标准中的描述填写。
+    [pres|zh|  1|Finance & Business] 该比较表必须恰好有四列：‘税收制度’、‘优点’、‘缺点’和‘主要受益者’。
+    [pres|zh|  1|Finance & Business] 所有数据点，包括货币价值、百分比和日期，都必须准确陈述。
+    [info|en|  2|Finance & Business] Correctly list Bangladesh's program: 'Challenging the Frontiers of Poverty: Targeting the Ultra-Poor'.
+    [info|en|  2|Finance & Business] Correctly specify 'Janani Suraksha Yojana' program type as 'Cash incentive'.
+    [info|en|  2|Finance & Business] Correctly summarize 'Janani Suraksha Yojana' program as aiming to encourage institutional deliveries among women through cash incentives.
+    [info|en|  2|Finance & Business] Correctly summarize 'Zakat Program' program as a tax-funded social transfer payment project based on Islamic principles of charity.
+    [info|en|  2|Finance & Business] Correctly list India's program: 'Janani Suraksha Yojana'.
+    [anal|en|  2|Finance & Business] Correctly explain the phenomenon of the poor choosing not to participate due to the 'stigma' associated with programs (e.g., India's public distribution system)
+    [anal|en|  2|Finance & Business] Correctly explain the phenomenon of requiring social connections to participate in India's 'National Old Age Pension Scheme' as 'Elite Capture' achieved through
+    [pres|en|  2|Finance & Business] The summary table in Part Three is correctly formatted, including four columns: 'Country,' 'Program Name,' 'Program Type,' and 'Program Description'.
+    [info|zh|  3|Finance & Business] 明确指出日本在2006年提出了“新IT改革战略”（New IT reform strategy），目标是建立一个任何人、任何时间、任何地点都能接触到ICT的社会。
+    [info|zh|  3|Finance & Business] 在对比表格中，正确列出泰国当前战略的五个主要支柱，如“建设全国范围的大容量数字基础设施”、“利用数字技术提振经济”、“通过数字技术创造优质公平的社会”、“转变为数字化政府”、“为数字时代培养劳动⼒”。
+    [info|zh|  3|Finance & Business] 明确指出韩国第六个国家信息化总体规划（2018-2022）旨在建设智能信息社会。
+    [info|zh|  3|Finance & Business] 明确指出韩国在1967年的全国人口普查中首次引入计算机。
+    [anal|zh|  3|Finance & Business] 分析指出韩国的数字化发展路径表现出高度的连续性和规划性，通过连续的五年/十年总体规划稳步推进。
+    [anal|zh|  3|Finance & Business] 分析指出日本尽管早期起步，但数字化进程相对缓慢，COVID-19疫情暴露了其短板，从而催生了2021年的《数字社会形成基本法》和数字厅的成立。
+    [pres|zh|  3|Finance & Business] 全文语言流畅，逻辑清晰，没有含糊不清的表述。
+    [info|en|  4|Finance & Business] Explicitly state that the Philippines' 'Government Service Insurance System (GSIS)' is a mandatory Pay-As-You-Go Defined Benefit (PAYG DB) scheme for public sec
+    [info|en|  4|Finance & Business] Explicitly state that Sri Lanka's 'Employees' Provident Fund (EPF)' is a mandatory Asset-backed Defined Contribution (Asset-backed DC) scheme for private sector
+    [info|en|  4|Finance & Business] Explicitly state that Vietnam's 'Viet Nam Social Security (VSS)' is a mandatory Pay-As-You-Go Defined Benefit (PAYG DB) scheme for public, private, and certain 
+    [info|en|  4|Finance & Business] Explicitly state that Thailand's 'Civil Service Pension (CSP)' is a Tax-financed Defined Benefit (Tax-financed DB) scheme for public sector employees.
+    [info|en|  4|Finance & Business] In Table 2, state Vietnam's MDB retirement age as 56 years for women (increasing) and 61 years for men (increasing to 62 years by 2028).
+    [info|en|  4|Finance & Business] In the analysis, point out that early withdrawal of savings significantly reduces pension assets at retirement.
+    [info|en|  4|Finance & Business] Explicitly state that Sri Lanka's 'Public Servants' Pension Scheme (PSPS)' is a Tax-financed Defined Benefit (Tax-financed DB) scheme for pensionable public sec
+    [info|en|  4|Finance & Business] Explicitly state that Pakistan's 'Civil Service Pension Scheme (CSPS)' is a Tax-financed Defined Benefit (Tax-financed DB) scheme for public sector employees.
+    [info|en|  4|Finance & Business] In the analysis, point out that benefit caps in Defined Benefit (DB) schemes (e.g., salary caps in Thailand, the Philippines) reduce expected benefits for high-
+    [info|en|  4|Finance & Business] In Table 1, for Thailand's 'Public (CSP)', state the accrual rate as '2%', salary base as 'final salary (before 1997) or average salary over past 5 years (after
+    [info|en|  4|Finance & Business] In the analysis, point out that the lack of portability between different pension schemes (e.g., between public and private sectors, or between different employ
+    [info|en|  4|Finance & Business] Explicitly state that Thailand's 'Government Pension Fund (GPF)' is a mandatory Asset-backed Defined Contribution (Asset-backed DC) scheme for public sector emp
+    [info|en|  4|Finance & Business] Explicitly state that Thailand's 'Social Security Fund (SSF) Article 33' is a mandatory Pay-As-You-Go Defined Benefit (PAYG DB) scheme for private sector employ
+    [anal|en|  4|Finance & Business] Explain how if salary caps in Defined Benefit (DB) benefit formulas (e.g., 15,000 Thai Baht in Thailand's SSF) are not indexed to wage growth, they become incre
+    [pres|en|  4|Finance & Business] Both tables must be completely and accurately filled with all required scheme and country/region information, with no omissions.
+    [pres|en|  4|Finance & Business] The first comparative table must be titled 'Benefit Formula for Mandatory Defined Benefit (DB) Pension Schemes' and include the exact columns: Country, Plan Nam
+    [info|zh|  5|Finance & Business] 表格中正确列出Benjelloun于2010年在《Evans and Archer—Forty years later》中的研究，市场为U.S.，时间为1980-2000，方法为标准差、终端财富标准差，建议数量为40-50只。
+    [anal|zh|  5|Finance & Business] 研究方法差异分析：指出使用高频数据相比低频（如月度）数据，估计出的所需股票数量更少。
+    [anal|zh|  5|Finance & Business] 研究方法差异分析：低频数据会夸大所需股票数量，尤其是在金融危机期间。
+    [info|en|  6|Finance & Business] Point out that the disadvantage of 'Verification' is that it discloses less information about environmental benefits compared to second-party opinions.
+    [info|en|  6|Finance & Business] Point out that the advantage of 'Verification' is its high level of standardization, and it can be combined with regular audits to reduce issuance costs.
+    [info|en|  6|Finance & Business] In the list of key players, include CECEP Hundred Technical Service and categorize it as a consulting firm.
+    [info|en|  6|Finance & Business] In the list of key players, include China Lianhe EIA and categorize it as a subsidiary of a credit rating agency.
+    [info|en|  6|Finance & Business] In the list of key players, include AnRong Credit Information and categorize it as a credit rating agency.
+    [info|en|  6|Finance & Business] Clearly state that GBER institutions providing 'ancillary services' (e.g., credit rating) beyond external review to the same client is another source of conflic
+    [anal|en|  6|Finance & Business] Analyzed that when GBERs (or their parent companies) also provide other services such as credit rating, the independence of their external reviews might be affe
+    [anal|en|  6|Finance & Business] Explained two major negative impacts that an oligopolistic market might bring: first, GBERs dominating the market lack the motivation to continuously improve re
+    [anal|en|  6|Finance & Business] Explained that 'Verification' has a high degree of standardization because auditing and accounting firms follow existing professional standards such as ISAE 300
+    [pres|en|  6|Finance & Business] In the second section, the market share data for major GBERs in 2018 and 2019 are clearly listed.
+    [pres|en|  6|Finance & Business] In the second section, the main regulatory bodies for China's green bond market and the types of bonds they regulate are clearly presented in a list format.
+    [info|zh|  7|Finance & Business] 明确提出第三项最佳实践：CSR项目应有清晰、明确的资助标准。
+    [info|zh|  7|Finance & Business] 明确指出SWF的定义不包括为个人利益管理的资产。
+    [info|zh|  7|Finance & Business] 为储蓄基金提供一个例子：阿布扎比投资局（Abu Dhabi Investment Authority）。
+    [info|zh|  7|Finance & Business] 明确指出挪威GPFG不直接开展CSR活动，而是通过“负责任投资”（Responsible Investments）的模式。
+    [info|zh|  7|Finance & Business] 明确指出道德委员会独立于基金管理方，直接向财政部报告。
+    [info|zh|  7|Finance & Business] 明确提出第四项最佳实践：SWF应有透明的资助或投资流程，包括申请、评估和批准的流程。
+
+
+====================================================================================================
+SAMPLE IMPROVEMENTS (baseline 0 -> p0 1), up to 40
+====================================================================================================
+    [info|zh|  1|Finance & Business] 明确指出对于流动人口大的城市，政策应是建立租赁性保障住房。
+    [info|zh|  1|Finance & Business] 明确将‘先租后售’住房定义为一种先租赁，然后根据合同出售给承租人的模式。
+    [anal|zh|  1|Finance & Business] 对于‘对土地和建筑物统一征税’行，明确指出‘主要受益者’是‘政府’。
+    [info|en|  2|Finance & Business] Correctly summarize 'Single Women Allowance' program as aiming to provide monthly cash assistance to widows or single women aged 60 and above.
+    [info|en|  2|Finance & Business] Correctly list Nepal's program: 'Dalit Child Grant'.
+    [info|zh|  3|Finance & Business] 明确指出泰国于2011年启动了第三个国家框架，即为期十年的“IT 2020”计划。
+    [info|zh|  3|Finance & Business] 在对比表格中，正确填写日本当前战略的核心愿景为“每个公民都能通过数字技术选择满足其需求的服务并实现各种幸福的社会”。
+    [info|zh|  3|Finance & Business] 明确指出韩国在1978-1982年实施了第一个“行政计算机化五年总体规划”。
+    [info|zh|  3|Finance & Business] 在对比表格中，正确填写日本当前战略的发布时间为“2021年6月”。
+    [info|zh|  3|Finance & Business] 明确指出新加坡在2000-2003年间实施了“Infocomm 21”计划。
+    [info|zh|  3|Finance & Business] 明确指出“IT 2010”框架下包含五个关键战略：电子政务、电子产业、电子商务、电子教育和电子社会。
+    [info|en|  4|Finance & Business] In the analysis, explicitly state that the lack of protection against longevity risk in most Defined Contribution (DC) schemes (often with lump-sum payments) is
+    [info|en|  4|Finance & Business] In Table 2, state Sri Lanka's private sector MDC retirement age as 50 years for women and 55 years for men.
+    [info|zh|  5|Finance & Business] 表格中正确列出Raju and Agarwalla于2021年在《Equity Portfolio Diversification: How Many Stocks Are Enough? Evidence from India》中的研究，市场为印度，时间为2014-2020，方法为标准差，建议数量为40-50只。
+    [anal|zh|  5|Finance & Business] 历史演变分析：解释数量上升的另一个原因是股票之间的相关性下降。
+    [anal|zh|  5|Finance & Business] 研究方法差异分析：解释因为ES等方法更关注尾部风险，为了对冲极端损失，需要更广泛的分散化。
+    [anal|zh|  5|Finance & Business] 金融危机影响分析：解释危机期间所需股票数量减少的原因是市场高度波动导致股票间相关性急剧增强，市场普遍下跌，分散化效果减弱。
+    [anal|zh|  5|Finance & Business] 研究方法差异分析：指出采用预期短缺（ES）等下行风险度量方法时，所需股票数量通常比使用标准差时要多。
+    [pres|zh|  5|Finance & Business] 报告需分为“关键研究成果摘要表”和“综合分析与结论”两大部分。
+    [info|en|  6|Finance & Business] In the regulatory requirements comparison table, correctly indicate that 'Green Enterprise Bonds' have no explicit requirements for external review.
+    [info|en|  6|Finance & Business] Clearly state that the 'issuer-pay model' is a common business model in the GBER industry and one of the main sources of conflicts of interest.
+    [info|en|  6|Finance & Business] Clearly state that in 2019, 7 institutions dominated 82% of China's GBER market share.
+    [info|en|  6|Finance & Business] In the regulatory requirements comparison table, correctly indicate that 'Green Enterprise Bonds' require at least 50% of proceeds to be invested in green proje
+    [anal|en|  6|Finance & Business] Analyzed that regulatory approvals (e.g., approval by CGBSC or CBI) could become market entry barriers, further exacerbating the oligopolistic structure of the 
+    [anal|en|  6|Finance & Business] Explained that large international GBERs (e.g., EY, PwC) gain CGBSC approval through their Chinese subsidiaries to enter and compete in the Chinese domestic mar
+    [anal|en|  6|Finance & Business] Explained how the 'issuer-pay' model causes conflicts of interest: GBERs, to maintain client relationships, are motivated to provide more favorable review opini
+    [info|zh|  7|Finance & Business] 明确指出ADFD提供的主要资金形式是主权优惠贷款（concessionary sovereign loans）。
+    [info|zh|  7|Finance & Business] 明确指出ADFD的使命是帮助发展中国家实现可持续经济增长和减少贫困。
+    [info|zh|  7|Finance & Business] 明确列出第四种SWF类型：养老金储备基金（pension reserve funds），其目标是满足未来与政府资产负债表上与养老金相关的或有负债有关的已确定资金流出。
+    [anal|zh|  7|Finance & Business] 解释了GPFG通过“负责任投资”模式施加影响的机制：通过公布从其投资组合中剔除的公司名单及原因，形成一种“点名羞辱”的压力，从而在全球范围内推广CSR。
+    [pres|en|  8|Finance & Business] Each table must include the columns: Period, Stock Index Name, Estimated d value, 95% Confidence Interval, and Mean Reversion (Yes/No).
+    [info|zh|  9|Finance & Business] 明确指出VIX被认为是衡量美国股市波动性的“恐慌指数”(fear index)。
+    [info|en| 10|Finance & Business] In the 'Value/Factor Investing' section, clearly state that the main evaluation metrics are R2 and Sharpe Ratio (SR).
+    [info|en| 10|Finance & Business] In the 'Algorithmic Trading' section, clearly state that the most common data inputs are historical data and technical indicators.
+    [info|en| 10|Finance & Business] In the 'Portfolio Management' section, clearly state that the primary data source is historical price data.
+    [info|en| 10|Finance & Business] In the 'Portfolio Management' section, clearly state that the main research objective is to help asset managers select assets (Portfolio Selection) or determine
+    [anal|en| 10|Finance & Business] Able to comprehensively evaluate that despite the wide variety of DL models, LSTM and ANN remain fundamental and most widely applied, while newer models like GN
+    [anal|en| 10|Finance & Business] Explain the potential advantages of Transformer models over RNNs in financial applications: attention mechanisms can identify distant but critical influencing f
+    [anal|en| 10|Finance & Business] When summarizing 'Algorithmic Trading', be able to analyze that DRL became a mainstream model because it directly outputs trading actions, achieving end-to-end 
+    [info|zh| 11|Finance & Business] 明确描述“核心-边缘”结构：少数几家核心银行处于网络中心，为大量外围银行提供流动性。

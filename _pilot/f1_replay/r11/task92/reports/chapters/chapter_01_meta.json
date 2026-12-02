@@ -1,0 +1,37 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "Scope, Method of the Review, and Evidence Base",
+  "chapter_goals": [
+    "State the review scope (three technique categories, mid-2019 cutoff) and the required deliverable structure",
+    "Declare the prohibited-source constraint and how compliance was maintained",
+    "Characterise the evidence base honestly: one source-verified method card, unverified prompt-derived seed families, and a documented retrieval outage"
+  ],
+  "sections_description": "### 1. Scope and Deliverables\n- 1.1 Review scope and taxonomy: three categories (Hand-crafted Motion Features, Depth Information-Based Methods, Deep Learning-Based Methods); per-method fields (method + citation, year, core technique, datasets); two performance tables; one qualitative table.\n- 1.2 Independent-sourcing constraint: the named article and its four URLs were never accessed, so table membership cannot be checked against it; disclosure required.\n- 1.3 Evidence base and its limits: only Two-Stream Convolutional Networks is source-verified; all other names are leads or prompt hints; no accuracy figure was retrievable.\nExpected output form: narrative framing plus a short table mapping each required deliverable to its evidence status.",
+  "candidate_evidence": [
+    "a75c6f",
+    "8fabc6",
+    "747cd0",
+    "d7c690",
+    "8956b5",
+    "4dd213",
+    "0996a6"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:17",
+  "reranked_evidence": [
+    "d7c690",
+    "8956b5",
+    "a75c6f",
+    "4dd213",
+    "0996a6",
+    "8fabc6",
+    "747cd0"
+  ],
+  "cited_urls": [
+    "https://arxiv.org/abs/1406.2199",
+    "https://arxiv.org/abs/1607.02276",
+    "https://arxiv.org/abs/1704.01916",
+    "https://ieeexplore.ieee.org/document/8050533"
+  ]
+}

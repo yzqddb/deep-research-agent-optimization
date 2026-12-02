@@ -1,0 +1,26 @@
+{
+  "Execution_Summary": "报告已完成并保存至 reports/report.md（6章 + 摘要 + 参考文献，约16.5k字符）。\n\n【核心结论 — 必须优先阅读】用户要求的定量交付物（七类活动的高温影响方向、具体摄氏温度阈值、降雨/降雪影响方向、帐篷vs房车敏感度差异、东北部与西南部长期气候影响对比）**无法在本轮实现**。原因不是文献缺失，而是执行环境的网络检索能力完全不可用：证据库中仅存的两张卡片均为工具故障诊断记录（note 674e8b / T2、note 444eeb / T3），不含任何主题性研究证据。tavily_search 在 T2 的9次以上调用与 T3 的8次调用中全部返回 count=0（含 'NASA climate change' 等对照查询）；fetch_page 对所有 URL 返回 fetch_success:false，连 example.com 也失败；ms_agent.log 显示耗时仅0.08–0.12秒、source=tavily_extract、ok=False，判定为 Tavily API 密钥无效或额度耗尽的环境级凭证故障。本地亦无替代语料（工作目录仅框架文件，无 PDF/txt/csv/bib；evidence_store 运行前后 total_notes=0）。\n\n【反幻觉处理】依据硬性约束，我**主动拒绝**以模型内部知识填补表格——未编造任何摄氏度阈值、华氏读数换算、弹性系数、作者—年份—DOI 引用或区域量化投影。第3章的关键影响因素总结表按用户指定的列结构完整呈现了全部8行（一般性游览、钓鱼、雪上活动、水上活动、露营-帐篷、露营-房车、自行车、高尔夫）×5字段，每格如实标注 not found — retrieval unavailable，并在正文中明确该语义为『检索不可用、证据状态未知』而非『文献不存在』，二者绝不可混淆。\n\n【实际交付内容】(1) 第2章：故障的日志级诊断认定与离线源排查矩阵；(2) 第3章：逐项可审计的活动×字段覆盖矩阵、专项检索目标落空清单、原定列举型来源与原始单位（NPS访问统计、SAMS雪场数据、bike-share日志、高尔夫回合数、露营地入住率；°F/inch/mm/visits/day/rounds/ski days/trips）；(3) 第4章：将用户的综合分析要求转化为 A–G 七个检索域的待验证问题框架，逐域标注状态为『未回答』；(4) 第5章：反幻觉决策依据与禁阅合规声明；(5) 第6章：带恢复判据的重试路径（以 fetch_page 抓取 example.com 作为冒烟测试）与五级来源优先级排序。\n\n【冲突与不一致】已记录1项（conflict_f59b5c）：两张诊断卡对并行 searcher 子代理的会话标识书写不一致（674e8b 记为 ...-searcher_tool-0e54cc69，444eeb 记为 ...-searcher_tool-54216135）。已在第5.4节说明该差异不影响『故障为全局性』的核心判定，建议以 ms_agent.log 原始记录为准核对。另澄清一项表面矛盾：444eeb 记载 evidence_store total_notes=0，而当前索引为2——两张卡片正是这两次尝试后写入的唯一产物，时序自洽。\n\n【禁阅规则遵守】Wilkins & Horne 系统综述及其四个 URL（journals.plos.org/climate/article?id=10.1371/journal.pclm.0000266、researchgate.net/publication/379537818…、pubs.usgs.gov/publication/70253056、aithor.com/paper-summary/…）全程未被搜索、抓取、引用或转述；因后端始终返回空结果，不存在偶然接触的可能。报告正文与参考文献中均无该综述的标题、作者或链接。报告中出现的唯一提及是在第5.2节陈述排除规则本身，这是合规声明所必需。\n\n【引用链说明】本报告未引用任何外部学术来源，[1][2] 仅指向本次运行自身产出的两份诊断记录（local:ms_agent.log 及本地 memory 转录），已在参考文献中如实标注其性质为工具故障审计材料而非研究证据。\n\n【给用户的行动建议】需运维侧修复 tavily_api_key 或补充额度后重跑。两份既有检索计划（search_plan_T2_*.md 三轮 broad-to-narrow、search_plan_T3_*.md 的 A–G 检索域）可直接复用，无需重新设计。若凭证无法修复，本报告的空白矩阵即为诚实的最终形态——此时不应期待任何数值结论。",
+  "Artifacts": [
+    "reports/report.md",
+    "reports/draft.md",
+    "reports/outline.json",
+    "reports/conflict.json",
+    "reports/chapters/chapter_01.md",
+    "reports/chapters/chapter_02.md",
+    "reports/chapters/chapter_03.md",
+    "reports/chapters/chapter_04.md",
+    "reports/chapters/chapter_05.md",
+    "reports/chapters/chapter_06.md",
+    "reports/chapters/chapter_01_meta.json",
+    "reports/chapters/chapter_02_meta.json",
+    "reports/chapters/chapter_03_meta.json",
+    "reports/chapters/chapter_04_meta.json",
+    "reports/chapters/chapter_05_meta.json",
+    "reports/chapters/chapter_06_meta.json",
+    "evidence/notes/note_674e8b.md",
+    "evidence/notes/note_444eeb.md",
+    "search_plan_T2_weather_outdoor_recreation_us.md",
+    "search_plan_T3_climate_outdoor_recreation_us.md",
+    "checklist.yaml"
+  ]
+}

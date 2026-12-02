@@ -1,0 +1,1306 @@
+{
+ "experiment": "r9 Phase B - fair-representation assertion worklist",
+ "design": "single variable: build_assertion_worklist allocation (filename-prefix truncation -> round-robin over all notes, same max_facts/char_budget/per-note caps)",
+ "score_scale": "integer sum of rubric item scores (all dimensions)",
+ "arms": {
+  "r7": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_r7.jsonl",
+  "v0": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_r9v0.jsonl",
+  "v0b": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_r9v0b.jsonl",
+  "v1": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_r9v1.jsonl"
+ },
+ "noise_floor": {
+  "pairs": [
+   {
+    "task": "task89",
+    "idx": 101,
+    "v0": 21,
+    "v0b": 20,
+    "diff": -1,
+    "abs": 1
+   }
+  ],
+  "per_task_abs": {
+   "task89": 1
+  },
+  "max_abs": 1,
+  "mean_abs": 1.0
+ },
+ "rows": [
+  {
+   "task": "task7",
+   "idx": 1,
+   "notes": 25,
+   "scores": {
+    "r7": 18,
+    "v0": 24,
+    "v0b": null,
+    "v1": 24
+   },
+   "dims": {
+    "r7": {
+     "info_recall": 9,
+     "analysis": 6,
+     "presentation": 3
+    },
+    "v0": {
+     "info_recall": 12,
+     "analysis": 9,
+     "presentation": 3
+    },
+    "v0b": null,
+    "v1": {
+     "info_recall": 9,
+     "analysis": 10,
+     "presentation": 5
+    }
+   },
+   "n_items": {
+    "r7": 58,
+    "v0": 58,
+    "v0b": null,
+    "v1": 58
+   },
+   "deltas": {
+    "v1_minus_v0": 0,
+    "within_noise": true,
+    "noise_floor_used": 1
+   },
+   "worklist": {
+    "before": {
+     "n_notes": 25,
+     "n_notes_with_claims": 25,
+     "facts_available": 227,
+     "facts_listed": 226,
+     "facts_omitted": 1,
+     "notes_reached": 25,
+     "notes_unreached": 0,
+     "text_chars": 33230
+    },
+    "after": {
+     "n_notes": 25,
+     "n_notes_with_claims": 25,
+     "facts_available": 227,
+     "facts_listed": 226,
+     "facts_omitted": 1,
+     "notes_reached": 25,
+     "notes_unreached": 0,
+     "text_chars": 33240
+    },
+    "verify": {
+     "n_notes": 25,
+     "pool_total": 227,
+     "before": {
+      "header_ok": true,
+      "n_items": 226,
+      "numbers_ascending": true,
+      "numbers_contiguous": true,
+      "notes_contiguous": true,
+      "n_note_headers": 25,
+      "notes_with_zero_items": [],
+      "per_note": {
+       "note_02b0b2.md": 7,
+       "note_06a12d.md": 5,
+       "note_085f8e.md": 7,
+       "note_10c311.md": 6,
+       "note_21d439.md": 9,
+       "note_30d522.md": 12,
+       "note_3bf678.md": 11,
+       "note_3c6c41.md": 6,
+       "note_3d83f3.md": 6,
+       "note_46a96b.md": 9,
+       "note_4bfe45.md": 4,
+       "note_55f68c.md": 7,
+       "note_56d9b8.md": 13,
+       "note_5910db.md": 6,
+       "note_5a3d07.md": 10,
+       "note_668ba6.md": 9,
+       "note_737cfd.md": 7,
+       "note_8014be.md": 13,
+       "note_87eeeb.md": 19,
+       "note_a2244d.md": 8,
+       "note_a6fce1.md": 9,
+       "note_a71c5e.md": 11,
+       "note_da4982.md": 14,
+       "note_e436e3.md": 13,
+       "note_f6b195.md": 5
+      },
+      "footer": "(226 facts listed, 1 more omitted.)",
+      "footer_ok": true,
+      "footer_listed": 226,
+      "footer_omitted": 1,
+      "max_minus_min": 225,
+      "notes_reached": 25,
+      "spread_max_min": 15
+     },
+     "after": {
+      "header_ok": true,
+      "n_items": 226,
+      "numbers_ascending": true,
+      "numbers_contiguous": true,
+      "notes_contiguous": true,
+      "n_note_headers": 25,
+      "notes_with_zero_items": [],
+      "per_note": {
+       "note_02b0b2.md": 7,
+       "note_06a12d.md": 5,
+       "note_085f8e.md": 7,
+       "note_10c311.md": 6,
+       "note_21d439.md": 9,
+       "note_30d522.md": 12,
+       "note_3bf678.md": 11,
+       "note_3c6c41.md": 6,
+       "note_3d83f3.md": 6,
+       "note_46a96b.md": 9,
+       "note_4bfe45.md": 4,
+       "note_55f68c.md": 7,
+       "note_56d9b8.md": 13,
+       "note_5910db.md": 6,
+       "note_5a3d07.md": 10,
+       "note_668ba6.md": 9,
+       "note_737cfd.md": 7,
+       "note_8014be.md": 13,
+       "note_87eeeb.md": 18,
+       "note_a2244d.md": 8,
+       "note_a6fce1.md": 9,
+       "note_a71c5e.md": 11,
+       "note_da4982.md": 14,
+       "note_e436e3.md": 13,
+       "note_f6b195.md": 6
+      },
+      "footer": "(226 facts listed, 1 more omitted.)",
+      "footer_ok": true,
+      "footer_listed": 226,
+      "footer_omitted": 1,
+      "max_minus_min": 225,
+      "notes_reached": 25,
+      "spread_max_min": 14
+     },
+     "identical_text": false,
+     "header_same": true,
+     "footer_format_same": true,
+     "pool_per_note": {
+      "note_02b0b2.md": 7,
+      "note_06a12d.md": 5,
+      "note_085f8e.md": 7,
+      "note_10c311.md": 6,
+      "note_21d439.md": 9,
+      "note_30d522.md": 12,
+      "note_3bf678.md": 11,
+      "note_3c6c41.md": 6,
+      "note_3d83f3.md": 6,
+      "note_46a96b.md": 9,
+      "note_4bfe45.md": 4,
+      "note_55f68c.md": 7,
+      "note_56d9b8.md": 13,
+      "note_5910db.md": 6,
+      "note_5a3d07.md": 10,
+      "note_668ba6.md": 9,
+      "note_737cfd.md": 7,
+      "note_8014be.md": 13,
+      "note_87eeeb.md": 19,
+      "note_a2244d.md": 8,
+      "note_a6fce1.md": 9,
+      "note_a71c5e.md": 11,
+      "note_da4982.md": 14,
+      "note_e436e3.md": 13,
+      "note_f6b195.md": 6
+     },
+     "allocation_fair": true,
+     "spread_unexhausted": 0,
+     "notes_unreached_with_claims": [],
+     "all_claims_listed": false,
+     "all_checks_pass": true,
+     "all_structural_checks_pass": true
+    }
+   },
+   "quoted_recall": {
+    "v0": {
+     "info_recall": {
+      "criteria_with_quotes": 12,
+      "spans": 14,
+      "present": 14,
+      "recall": 1.0
+     },
+     "analysis": {
+      "criteria_with_quotes": 22,
+      "spans": 38,
+      "present": 25,
+      "recall": 0.6578947368421053
+     },
+     "presentation": {
+      "criteria_with_quotes": 3,
+      "spans": 5,
+      "present": 2,
+      "recall": 0.4
+     },
+     "ALL": {
+      "criteria_with_quotes": 37,
+      "spans": 57,
+      "present": 41,
+      "recall": 0.7192982456140351
+     },
+     "_missing_n": 16
+    },
+    "v0b": null,
+    "v1": {
+     "info_recall": {
+      "criteria_with_quotes": 12,
+      "spans": 14,
+      "present": 13,
+      "recall": 0.9285714285714286
+     },
+     "analysis": {
+      "criteria_with_quotes": 22,
+      "spans": 38,
+      "present": 25,
+      "recall": 0.6578947368421053
+     },
+     "presentation": {
+      "criteria_with_quotes": 3,
+      "spans": 5,
+      "present": 2,
+      "recall": 0.4
+     },
+     "ALL": {
+      "criteria_with_quotes": 37,
+      "spans": 57,
+      "present": 40,
+      "recall": 0.7017543859649122
+     },
+     "_missing_n": 17
+    }
+   },
+   "flags": [
+    "budget non-binding (pool 227 ~ capacity 226): expected to be immune; V1-V0 = 0"
+   ],
+   "regime_failure": false
+  },
+  {
+   "task": "task13",
+   "idx": 30,
+   "notes": 58,
+   "scores": {
+    "r7": 19,
+    "v0": 34,
+    "v0b": null,
+    "v1": 28
+   },
+   "dims": {
+    "r7": {
+     "info_recall": 11,
+     "analysis": 4,
+     "presentation": 4
+    },
+    "v0": {
+     "info_recall": 23,
+     "analysis": 7,
+     "presentation": 4
+    },
+    "v0b": null,
+    "v1": {
+     "info_recall": 18,
+     "analysis": 5,
+     "presentation": 5
+    }
+   },
+   "n_items": {
+    "r7": 76,
+    "v0": 76,
+    "v0b": null,
+    "v1": 76
+   },
+   "deltas": {
+    "v1_minus_v0": -6,
+    "within_noise": false,
+    "noise_floor_used": 1
+   },
+   "worklist": {
+    "before": {
+     "n_notes": 58,
+     "n_notes_with_claims": 57,
+     "facts_available": 692,
+     "facts_listed": 159,
+     "facts_omitted": 533,
+     "notes_reached": 13,
+     "notes_unreached": 45,
+     "text_chars": 38033
+    },
+    "after": {
+     "n_notes": 58,
+     "n_notes_with_claims": 57,
+     "facts_available": 692,
+     "facts_listed": 151,
+     "facts_omitted": 541,
+     "notes_reached": 57,
+     "notes_unreached": 1,
+     "text_chars": 38018
+    },
+    "verify": {
+     "n_notes": 58,
+     "pool_total": 692,
+     "before": {
+      "header_ok": true,
+      "n_items": 159,
+      "numbers_ascending": true,
+      "numbers_contiguous": true,
+      "notes_contiguous": true,
+      "n_note_headers": 57,
+      "notes_with_zero_items": [
+       "note_46b515.md",
+       "note_4b7cd9.md",
+       "note_4eb5bb.md",
+       "note_505157.md",
+       "note_5103c0.md",
+       "note_52c8e9.md",
+       "note_553134.md",
+       "note_55628a.md",
+       "note_571c0e.md",
+       "note_5ee71f.md",
+       "note_610181.md",
+       "note_6618dd.md",
+       "note_6b2d64.md",
+       "note_6b42ae.md",
+       "note_6e1218.md",
+       "note_6e4c3a.md",
+       "note_6f70cf.md",
+       "note_6fce36.md",
+       "note_73debb.md",
+       "note_796c29.md",
+       "note_85fd00.md",
+       "note_8faf26.md",
+       "note_947e0b.md",
+       "note_9a7759.md",
+       "note_9cdda8.md",
+       "note_a59aa8.md",
+       "note_a720a9.md",
+       "note_a736e1.md",
+       "note_af9b55.md",
+       "note_afad67.md",
+       "note_b12dca.md",
+       "note_b197b3.md",
+       "note_b37001.md",
+       "note_b7cfc8.md",
+       "note_d1d70c.md",
+       "note_d75784.md",
+       "note_d7a9c9.md",
+       "note_d8ff17.md",
+       "note_daa206.md",
+       "note_e115bc.md",
+       "note_f7b004.md",
+       "note_f7c901.md",
+       "note_fd6098.md",
+       "note_fdda1f.md"
+      ],
+      "per_note": {
+       "note_0b282c.md": 20,
+       "note_0c7fa6.md": 15,
+       "note_106d17.md": 12,
+       "note_1e5c7a.md": 7,
+       "note_246e1e.md": 11,
+       "note_25eae6.md": 10,
+       "note_28e02c.md": 13,
+       "note_29f56f.md": 20,
+       "note_343ad1.md": 18,
+       "note_382a04.md": 10,
+       "note_3e3e6f.md": 12,
+       "note_443ac0.md": 10,
+       "note_44b74d.md": 1,
+       "note_46b515.md": 0,
+       "note_4b7cd9.md": 0,
+       "note_4eb5bb.md": 0,
+       "note_505157.md": 0,
+       "note_5103c0.md": 0,
+       "note_52c8e9.md": 0,
+       "note_553134.md": 0,
+       "note_55628a.md": 0,
+       "note_571c0e.md": 0,
+       "note_5ee71f.md": 0,
+       "note_610181.md": 0,
+       "note_6618dd.md": 0,
+       "note_6b2d64.md": 0,
+       "note_6b42ae.md": 0,
+       "note_6e1218.md": 0,
+       "note_6e4c3a.md": 0,
+       "note_6f70cf.md": 0,
+       "note_6fce36.md": 0,
+       "note_73debb.md": 0,
+       "note_796c29.md": 0,
+       "note_85fd00.md": 0,
+       "note_8faf26.md": 0,
+       "note_947e0b.md": 0,
+       "note_9a7759.md": 0,
+       "note_9cdda8.md": 0,
+       "note_a59aa8.md": 0,
+       "note_a720a9.md": 0,
+       "note_a736e1.md": 0,
+       "note_af9b55.md": 0,
+       "note_afad67.md": 0,
+       "note_b12dca.md": 0,
+       "note_b197b3.md": 0,
+       "note_b37001.md": 0,
+       "note_b7cfc8.md": 0,
+       "note_d1d70c.md": 0,
+       "note_d75784.md": 0,
+       "note_d7a9c9.md": 0,
+       "note_d8ff17.md": 0,
+       "note_daa206.md": 0,
+       "note_e115bc.md": 0,
+       "note_f7b004.md": 0,
+       "note_f7c901.md": 0,
+       "note_fd6098.md": 0,
+       "note_fdda1f.md": 0
+      },
+      "footer": "(159 facts listed, 533 more omitted.)",
+      "footer_ok": true,
+      "footer_listed": 159,
+      "footer_omitted": 533,
+      "max_minus_min": 158,
+      "notes_reached": 13,
+      "spread_max_min": 20
+     },
+     "after": {
+      "header_ok": true,
+      "n_items": 151,
+      "numbers_ascending": true,
+      "numbers_contiguous": true,
+      "notes_contiguous": true,
+      "n_note_headers": 57,
+      "notes_with_zero_items": [],
+      "per_note": {
+       "note_0b282c.md": 3,
+       "note_0c7fa6.md": 3,
+       "note_106d17.md": 3,
+       "note_1e5c7a.md": 3,
+       "note_246e1e.md": 3,
+       "note_25eae6.md": 3,
+       "note_28e02c.md": 3,
+       "note_29f56f.md": 3,
+       "note_343ad1.md": 3,
+       "note_382a04.md": 3,
+       "note_3e3e6f.md": 3,
+       "note_443ac0.md": 3,
+       "note_44b74d.md": 3,
+       "note_46b515.md": 3,
+       "note_4b7cd9.md": 3,
+       "note_4eb5bb.md": 3,
+       "note_505157.md": 3,
+       "note_5103c0.md": 3,
+       "note_52c8e9.md": 3,
+       "note_553134.md": 3,
+       "note_55628a.md": 3,
+       "note_571c0e.md": 3,
+       "note_5ee71f.md": 3,
+       "note_610181.md": 3,
+       "note_6618dd.md": 3,
+       "note_6b2d64.md": 3,
+       "note_6b42ae.md": 3,
+       "note_6e1218.md": 3,
+       "note_6e4c3a.md": 3,
+       "note_6f70cf.md": 3,
+       "note_6fce36.md": 3,
+       "note_73debb.md": 3,
+       "note_796c29.md": 3,
+       "note_85fd00.md": 3,
+       "note_8faf26.md": 3,
+       "note_947e0b.md": 3,
+       "note_9a7759.md": 3,
+       "note_9cdda8.md": 2,
+       "note_a59aa8.md": 2,
+       "note_a720a9.md": 2,
+       "note_a736e1.md": 2,
+       "note_af9b55.md": 2,
+       "note_afad67.md": 2,
+       "note_b12dca.md": 2,
+       "note_b197b3.md": 2,
+       "note_b37001.md": 2,
+       "note_b7cfc8.md": 2,
+       "note_d1d70c.md": 2,
+       "note_d75784.md": 2,
+       "note_d7a9c9.md": 2,
+       "note_d8ff17.md": 2,
+       "note_daa206.md": 2,
+       "note_e115bc.md": 2,
+       "note_f7b004.md": 2,
+       "note_f7c901.md": 2,
+       "note_fd6098.md": 2,
+       "note_fdda1f.md": 2
+      },
+      "footer": "(151 facts listed, 541 more omitted.)",
+      "footer_ok": true,
+      "footer_listed": 151,
+      "footer_omitted": 541,
+      "max_minus_min": 150,
+      "notes_reached": 57,
+      "spread_max_min": 1
+     },
+     "identical_text": false,
+     "header_same": true,
+     "footer_format_same": true,
+     "pool_per_note": {
+      "note_0b282c.md": 20,
+      "note_0c7fa6.md": 15,
+      "note_106d17.md": 12,
+      "note_1e5c7a.md": 7,
+      "note_246e1e.md": 11,
+      "note_25eae6.md": 10,
+      "note_28e02c.md": 13,
+      "note_29f56f.md": 20,
+      "note_343ad1.md": 18,
+      "note_382a04.md": 10,
+      "note_3e3e6f.md": 12,
+      "note_443ac0.md": 10,
+      "note_44b74d.md": 10,
+      "note_46b515.md": 8,
+      "note_4b7cd9.md": 8,
+      "note_4eb5bb.md": 15,
+      "note_505157.md": 9,
+      "note_5103c0.md": 12,
+      "note_52c8e9.md": 9,
+      "note_553134.md": 11,
+      "note_55628a.md": 13,
+      "note_571c0e.md": 7,
+      "note_5ee71f.md": 7,
+      "note_610181.md": 16,
+      "note_6618dd.md": 12,
+      "note_6b2d64.md": 13,
+      "note_6b42ae.md": 10,
+      "note_6e1218.md": 13,
+      "note_6e4c3a.md": 14,
+      "note_6f70cf.md": 20,
+      "note_6fce36.md": 15,
+      "note_73debb.md": 16,
+      "note_796c29.md": 6,
+      "note_85fd00.md": 10,
+      "note_8faf26.md": 12,
+      "note_947e0b.md": 16,
+      "note_9a7759.md": 6,
+      "note_9cdda8.md": 12,
+      "note_a59aa8.md": 9,
+      "note_a720a9.md": 16,
+      "note_a736e1.md": 14,
+      "note_af9b55.md": 9,
+      "note_afad67.md": 13,
+      "note_b12dca.md": 13,
+      "note_b197b3.md": 10,
+      "note_b37001.md": 32,
+      "note_b7cfc8.md": 12,
+      "note_d1d70c.md": 9,
+      "note_d75784.md": 11,
+      "note_d7a9c9.md": 6,
+      "note_d8ff17.md": 11,
+      "note_daa206.md": 11,
+      "note_e115bc.md": 22,
+      "note_f7b004.md": 6,
+      "note_f7c901.md": 5,
+      "note_fd6098.md": 12,
+      "note_fdda1f.md": 13
+     },
+     "allocation_fair": true,
+     "spread_unexhausted": 1,
+     "notes_unreached_with_claims": [],
+     "all_claims_listed": false,
+     "all_checks_pass": true,
+     "all_structural_checks_pass": true
+    }
+   },
+   "quoted_recall": {
+    "v0": {
+     "info_recall": {
+      "criteria_with_quotes": 13,
+      "spans": 20,
+      "present": 6,
+      "recall": 0.3
+     },
+     "analysis": {
+      "criteria_with_quotes": 1,
+      "spans": 1,
+      "present": 0,
+      "recall": 0.0
+     },
+     "presentation": {
+      "criteria_with_quotes": 2,
+      "spans": 5,
+      "present": 1,
+      "recall": 0.2
+     },
+     "ALL": {
+      "criteria_with_quotes": 16,
+      "spans": 26,
+      "present": 7,
+      "recall": 0.2692307692307692
+     },
+     "_missing_n": 19
+    },
+    "v0b": null,
+    "v1": {
+     "info_recall": {
+      "criteria_with_quotes": 13,
+      "spans": 20,
+      "present": 5,
+      "recall": 0.25
+     },
+     "analysis": {
+      "criteria_with_quotes": 1,
+      "spans": 1,
+      "present": 0,
+      "recall": 0.0
+     },
+     "presentation": {
+      "criteria_with_quotes": 2,
+      "spans": 5,
+      "present": 1,
+      "recall": 0.2
+     },
+     "ALL": {
+      "criteria_with_quotes": 16,
+      "spans": 26,
+      "present": 6,
+      "recall": 0.23076923076923078
+     },
+     "_missing_n": 20
+    }
+   },
+   "flags": [
+    "REGIME FAILURE (not a clean datapoint): r7 hit max_chat_round 48; V0 promoted from draft.md titled \"(Draft)\"; V0b produced NO report at all after 49 rounds (malformed commit_chapter calls) -> no V0b row and no clean noise-floor pair for this task",
+    "saturation-confounded: the largest worklist change (159->151 listed, 13->57 notes reached) lands on the arm whose reporter was already failing"
+   ],
+   "regime_failure": true
+  },
+  {
+   "task": "task19",
+   "idx": 47,
+   "notes": 30,
+   "scores": {
+    "r7": 59,
+    "v0": 60,
+    "v0b": null,
+    "v1": 60
+   },
+   "dims": {
+    "r7": {
+     "info_recall": 44,
+     "analysis": 9,
+     "presentation": 6
+    },
+    "v0": {
+     "info_recall": 51,
+     "analysis": 5,
+     "presentation": 4
+    },
+    "v0b": null,
+    "v1": {
+     "info_recall": 48,
+     "analysis": 7,
+     "presentation": 5
+    }
+   },
+   "n_items": {
+    "r7": 130,
+    "v0": 130,
+    "v0b": null,
+    "v1": 130
+   },
+   "deltas": {
+    "v1_minus_v0": 0,
+    "within_noise": true,
+    "noise_floor_used": 1
+   },
+   "worklist": {
+    "before": {
+     "n_notes": 30,
+     "n_notes_with_claims": 30,
+     "facts_available": 328,
+     "facts_listed": 145,
+     "facts_omitted": 183,
+     "notes_reached": 11,
+     "notes_unreached": 19,
+     "text_chars": 34372
+    },
+    "after": {
+     "n_notes": 30,
+     "n_notes_with_claims": 30,
+     "facts_available": 328,
+     "facts_listed": 129,
+     "facts_omitted": 199,
+     "notes_reached": 30,
+     "notes_unreached": 0,
+     "text_chars": 34231
+    },
+    "verify": {
+     "n_notes": 30,
+     "pool_total": 328,
+     "before": {
+      "header_ok": true,
+      "n_items": 145,
+      "numbers_ascending": true,
+      "numbers_contiguous": true,
+      "notes_contiguous": true,
+      "n_note_headers": 30,
+      "notes_with_zero_items": [
+       "note_54a30b.md",
+       "note_55227a.md",
+       "note_561cc2.md",
+       "note_63be76.md",
+       "note_724a6e.md",
+       "note_760d33.md",
+       "note_7771f9.md",
+       "note_794723.md",
+       "note_9ccd80.md",
+       "note_b869cc.md",
+       "note_bf2607.md",
+       "note_c619e0.md",
+       "note_cde7f9.md",
+       "note_cfd810.md",
+       "note_df204a.md",
+       "note_dfe5e3.md",
+       "note_e4827c.md",
+       "note_f18be2.md",
+       "note_f3f4b5.md"
+      ],
+      "per_note": {
+       "note_007e7c.md": 26,
+       "note_0a4a02.md": 9,
+       "note_193986.md": 12,
+       "note_2020d3.md": 10,
+       "note_2948ba.md": 8,
+       "note_2a20df.md": 21,
+       "note_30694c.md": 12,
+       "note_33ef95.md": 13,
+       "note_47e508.md": 7,
+       "note_4edebf.md": 7,
+       "note_51859e.md": 20,
+       "note_54a30b.md": 0,
+       "note_55227a.md": 0,
+       "note_561cc2.md": 0,
+       "note_63be76.md": 0,
+       "note_724a6e.md": 0,
+       "note_760d33.md": 0,
+       "note_7771f9.md": 0,
+       "note_794723.md": 0,
+       "note_9ccd80.md": 0,
+       "note_b869cc.md": 0,
+       "note_bf2607.md": 0,
+       "note_c619e0.md": 0,
+       "note_cde7f9.md": 0,
+       "note_cfd810.md": 0,
+       "note_df204a.md": 0,
+       "note_dfe5e3.md": 0,
+       "note_e4827c.md": 0,
+       "note_f18be2.md": 0,
+       "note_f3f4b5.md": 0
+      },
+      "footer": "(145 facts listed, 183 more omitted.)",
+      "footer_ok": true,
+      "footer_listed": 145,
+      "footer_omitted": 183,
+      "max_minus_min": 144,
+      "notes_reached": 11,
+      "spread_max_min": 26
+     },
+     "after": {
+      "header_ok": true,
+      "n_items": 129,
+      "numbers_ascending": true,
+      "numbers_contiguous": true,
+      "notes_contiguous": true,
+      "n_note_headers": 30,
+      "notes_with_zero_items": [],
+      "per_note": {
+       "note_007e7c.md": 5,
+       "note_0a4a02.md": 5,
+       "note_193986.md": 5,
+       "note_2020d3.md": 5,
+       "note_2948ba.md": 5,
+       "note_2a20df.md": 5,
+       "note_30694c.md": 5,
+       "note_33ef95.md": 5,
+       "note_47e508.md": 5,
+       "note_4edebf.md": 4,
+       "note_51859e.md": 4,
+       "note_54a30b.md": 4,
+       "note_55227a.md": 4,
+       "note_561cc2.md": 4,
+       "note_63be76.md": 4,
+       "note_724a6e.md": 4,
+       "note_760d33.md": 4,
+       "note_7771f9.md": 4,
+       "note_794723.md": 4,
+       "note_9ccd80.md": 4,
+       "note_b869cc.md": 4,
+       "note_bf2607.md": 4,
+       "note_c619e0.md": 4,
+       "note_cde7f9.md": 4,
+       "note_cfd810.md": 4,
+       "note_df204a.md": 4,
+       "note_dfe5e3.md": 4,
+       "note_e4827c.md": 4,
+       "note_f18be2.md": 4,
+       "note_f3f4b5.md": 4
+      },
+      "footer": "(129 facts listed, 199 more omitted.)",
+      "footer_ok": true,
+      "footer_listed": 129,
+      "footer_omitted": 199,
+      "max_minus_min": 128,
+      "notes_reached": 30,
+      "spread_max_min": 1
+     },
+     "identical_text": false,
+     "header_same": true,
+     "footer_format_same": true,
+     "pool_per_note": {
+      "note_007e7c.md": 26,
+      "note_0a4a02.md": 9,
+      "note_193986.md": 12,
+      "note_2020d3.md": 10,
+      "note_2948ba.md": 8,
+      "note_2a20df.md": 21,
+      "note_30694c.md": 12,
+      "note_33ef95.md": 13,
+      "note_47e508.md": 7,
+      "note_4edebf.md": 7,
+      "note_51859e.md": 25,
+      "note_54a30b.md": 7,
+      "note_55227a.md": 19,
+      "note_561cc2.md": 7,
+      "note_63be76.md": 15,
+      "note_724a6e.md": 7,
+      "note_760d33.md": 15,
+      "note_7771f9.md": 7,
+      "note_794723.md": 4,
+      "note_9ccd80.md": 10,
+      "note_b869cc.md": 7,
+      "note_bf2607.md": 6,
+      "note_c619e0.md": 15,
+      "note_cde7f9.md": 8,
+      "note_cfd810.md": 7,
+      "note_df204a.md": 7,
+      "note_dfe5e3.md": 8,
+      "note_e4827c.md": 10,
+      "note_f18be2.md": 6,
+      "note_f3f4b5.md": 13
+     },
+     "allocation_fair": true,
+     "spread_unexhausted": 1,
+     "notes_unreached_with_claims": [],
+     "all_claims_listed": false,
+     "all_checks_pass": true,
+     "all_structural_checks_pass": true
+    }
+   },
+   "quoted_recall": {
+    "v0": {
+     "info_recall": {
+      "criteria_with_quotes": 95,
+      "spans": 173,
+      "present": 159,
+      "recall": 0.9190751445086706
+     },
+     "analysis": {
+      "criteria_with_quotes": 10,
+      "spans": 10,
+      "present": 0,
+      "recall": 0.0
+     },
+     "presentation": {
+      "criteria_with_quotes": 2,
+      "spans": 8,
+      "present": 6,
+      "recall": 0.75
+     },
+     "ALL": {
+      "criteria_with_quotes": 107,
+      "spans": 191,
+      "present": 165,
+      "recall": 0.8638743455497382
+     },
+     "_missing_n": 26
+    },
+    "v0b": null,
+    "v1": {
+     "info_recall": {
+      "criteria_with_quotes": 95,
+      "spans": 173,
+      "present": 86,
+      "recall": 0.49710982658959535
+     },
+     "analysis": {
+      "criteria_with_quotes": 10,
+      "spans": 10,
+      "present": 1,
+      "recall": 0.1
+     },
+     "presentation": {
+      "criteria_with_quotes": 2,
+      "spans": 8,
+      "present": 3,
+      "recall": 0.375
+     },
+     "ALL": {
+      "criteria_with_quotes": 107,
+      "spans": 191,
+      "present": 90,
+      "recall": 0.4712041884816754
+     },
+     "_missing_n": 101
+    }
+   },
+   "flags": [
+    "largest relative fact-count cost (-11.0%) with full note coverage (11->30 notes reached); judged total unchanged (60->60) but dims moved info_recall -3, analysis +2, presentation +1"
+   ],
+   "regime_failure": false
+  },
+  {
+   "task": "task89",
+   "idx": 101,
+   "notes": 28,
+   "scores": {
+    "r7": 19,
+    "v0": 21,
+    "v0b": 20,
+    "v1": 25
+   },
+   "dims": {
+    "r7": {
+     "info_recall": 12,
+     "analysis": 2,
+     "presentation": 5
+    },
+    "v0": {
+     "info_recall": 14,
+     "analysis": 2,
+     "presentation": 5
+    },
+    "v0b": {
+     "info_recall": 14,
+     "analysis": 1,
+     "presentation": 5
+    },
+    "v1": {
+     "info_recall": 15,
+     "analysis": 5,
+     "presentation": 5
+    }
+   },
+   "n_items": {
+    "r7": 39,
+    "v0": 39,
+    "v0b": 39,
+    "v1": 39
+   },
+   "deltas": {
+    "v1_minus_v0": 4,
+    "within_noise": false,
+    "noise_floor_used": 1,
+    "v0b_minus_v0": -1
+   },
+   "worklist": {
+    "before": {
+     "n_notes": 28,
+     "n_notes_with_claims": 28,
+     "facts_available": 336,
+     "facts_listed": 142,
+     "facts_omitted": 194,
+     "notes_reached": 13,
+     "notes_unreached": 15,
+     "text_chars": 34712
+    },
+    "after": {
+     "n_notes": 28,
+     "n_notes_with_claims": 28,
+     "facts_available": 336,
+     "facts_listed": 143,
+     "facts_omitted": 193,
+     "notes_reached": 28,
+     "notes_unreached": 0,
+     "text_chars": 34820
+    },
+    "verify": {
+     "n_notes": 28,
+     "pool_total": 336,
+     "before": {
+      "header_ok": true,
+      "n_items": 142,
+      "numbers_ascending": true,
+      "numbers_contiguous": true,
+      "notes_contiguous": true,
+      "n_note_headers": 28,
+      "notes_with_zero_items": [
+       "note_7ff12c.md",
+       "note_89df6c.md",
+       "note_9fa5bc.md",
+       "note_a533b0.md",
+       "note_b7f693.md",
+       "note_c5f563.md",
+       "note_cfd64c.md",
+       "note_d60e40.md",
+       "note_dad6eb.md",
+       "note_db022f.md",
+       "note_dd9ee3.md",
+       "note_e20d3d.md",
+       "note_e65e5f.md",
+       "note_ecf116.md",
+       "note_f84b08.md"
+      ],
+      "per_note": {
+       "note_0aa265.md": 10,
+       "note_0dd308.md": 12,
+       "note_1b073f.md": 10,
+       "note_374ab4.md": 21,
+       "note_375dea.md": 11,
+       "note_432ff5.md": 6,
+       "note_47f1c0.md": 15,
+       "note_4ac114.md": 14,
+       "note_4b9234.md": 9,
+       "note_520794.md": 11,
+       "note_61a37d.md": 10,
+       "note_63ce9f.md": 11,
+       "note_75f75d.md": 2,
+       "note_7ff12c.md": 0,
+       "note_89df6c.md": 0,
+       "note_9fa5bc.md": 0,
+       "note_a533b0.md": 0,
+       "note_b7f693.md": 0,
+       "note_c5f563.md": 0,
+       "note_cfd64c.md": 0,
+       "note_d60e40.md": 0,
+       "note_dad6eb.md": 0,
+       "note_db022f.md": 0,
+       "note_dd9ee3.md": 0,
+       "note_e20d3d.md": 0,
+       "note_e65e5f.md": 0,
+       "note_ecf116.md": 0,
+       "note_f84b08.md": 0
+      },
+      "footer": "(142 facts listed, 194 more omitted.)",
+      "footer_ok": true,
+      "footer_listed": 142,
+      "footer_omitted": 194,
+      "max_minus_min": 141,
+      "notes_reached": 13,
+      "spread_max_min": 21
+     },
+     "after": {
+      "header_ok": true,
+      "n_items": 143,
+      "numbers_ascending": true,
+      "numbers_contiguous": true,
+      "notes_contiguous": true,
+      "n_note_headers": 28,
+      "notes_with_zero_items": [],
+      "per_note": {
+       "note_0aa265.md": 6,
+       "note_0dd308.md": 6,
+       "note_1b073f.md": 6,
+       "note_374ab4.md": 5,
+       "note_375dea.md": 5,
+       "note_432ff5.md": 5,
+       "note_47f1c0.md": 5,
+       "note_4ac114.md": 5,
+       "note_4b9234.md": 5,
+       "note_520794.md": 5,
+       "note_61a37d.md": 5,
+       "note_63ce9f.md": 5,
+       "note_75f75d.md": 5,
+       "note_7ff12c.md": 5,
+       "note_89df6c.md": 5,
+       "note_9fa5bc.md": 5,
+       "note_a533b0.md": 5,
+       "note_b7f693.md": 5,
+       "note_c5f563.md": 5,
+       "note_cfd64c.md": 5,
+       "note_d60e40.md": 5,
+       "note_dad6eb.md": 5,
+       "note_db022f.md": 5,
+       "note_dd9ee3.md": 5,
+       "note_e20d3d.md": 5,
+       "note_e65e5f.md": 5,
+       "note_ecf116.md": 5,
+       "note_f84b08.md": 5
+      },
+      "footer": "(143 facts listed, 193 more omitted.)",
+      "footer_ok": true,
+      "footer_listed": 143,
+      "footer_omitted": 193,
+      "max_minus_min": 142,
+      "notes_reached": 28,
+      "spread_max_min": 1
+     },
+     "identical_text": false,
+     "header_same": true,
+     "footer_format_same": true,
+     "pool_per_note": {
+      "note_0aa265.md": 10,
+      "note_0dd308.md": 12,
+      "note_1b073f.md": 10,
+      "note_374ab4.md": 21,
+      "note_375dea.md": 11,
+      "note_432ff5.md": 6,
+      "note_47f1c0.md": 15,
+      "note_4ac114.md": 14,
+      "note_4b9234.md": 9,
+      "note_520794.md": 11,
+      "note_61a37d.md": 10,
+      "note_63ce9f.md": 11,
+      "note_75f75d.md": 13,
+      "note_7ff12c.md": 10,
+      "note_89df6c.md": 14,
+      "note_9fa5bc.md": 15,
+      "note_a533b0.md": 9,
+      "note_b7f693.md": 18,
+      "note_c5f563.md": 13,
+      "note_cfd64c.md": 14,
+      "note_d60e40.md": 17,
+      "note_dad6eb.md": 11,
+      "note_db022f.md": 14,
+      "note_dd9ee3.md": 5,
+      "note_e20d3d.md": 10,
+      "note_e65e5f.md": 12,
+      "note_ecf116.md": 11,
+      "note_f84b08.md": 10
+     },
+     "allocation_fair": true,
+     "spread_unexhausted": 1,
+     "notes_unreached_with_claims": [],
+     "all_claims_listed": false,
+     "all_checks_pass": true,
+     "all_structural_checks_pass": true
+    }
+   },
+   "quoted_recall": {
+    "v0": {
+     "info_recall": {
+      "criteria_with_quotes": 5,
+      "spans": 8,
+      "present": 6,
+      "recall": 0.75
+     },
+     "analysis": {
+      "criteria_with_quotes": 6,
+      "spans": 7,
+      "present": 2,
+      "recall": 0.2857142857142857
+     },
+     "presentation": {
+      "criteria_with_quotes": 2,
+      "spans": 7,
+      "present": 6,
+      "recall": 0.8571428571428571
+     },
+     "ALL": {
+      "criteria_with_quotes": 13,
+      "spans": 22,
+      "present": 14,
+      "recall": 0.6363636363636364
+     },
+     "_missing_n": 8
+    },
+    "v0b": {
+     "info_recall": {
+      "criteria_with_quotes": 5,
+      "spans": 8,
+      "present": 6,
+      "recall": 0.75
+     },
+     "analysis": {
+      "criteria_with_quotes": 6,
+      "spans": 7,
+      "present": 2,
+      "recall": 0.2857142857142857
+     },
+     "presentation": {
+      "criteria_with_quotes": 2,
+      "spans": 7,
+      "present": 6,
+      "recall": 0.8571428571428571
+     },
+     "ALL": {
+      "criteria_with_quotes": 13,
+      "spans": 22,
+      "present": 14,
+      "recall": 0.6363636363636364
+     },
+     "_missing_n": 8
+    },
+    "v1": {
+     "info_recall": {
+      "criteria_with_quotes": 5,
+      "spans": 8,
+      "present": 6,
+      "recall": 0.75
+     },
+     "analysis": {
+      "criteria_with_quotes": 6,
+      "spans": 7,
+      "present": 2,
+      "recall": 0.2857142857142857
+     },
+     "presentation": {
+      "criteria_with_quotes": 2,
+      "spans": 7,
+      "present": 5,
+      "recall": 0.7142857142857143
+     },
+     "ALL": {
+      "criteria_with_quotes": 13,
+      "spans": 22,
+      "present": 13,
+      "recall": 0.5909090909090909
+     },
+     "_missing_n": 9
+    }
+   },
+   "flags": [
+    "only task with a clean V0b replicate; V1-V0 = +4 > measured floor 1; gain sits in analysis (2->5), not info_recall (14->15)"
+   ],
+   "regime_failure": false
+  }
+ ],
+ "underpowered": "n=4 paired tasks; the minimum detectable difference at this n is much larger than the observed deltas, so every effect below is directional only.",
+ "verdict": {
+  "mechanical": "PASS - fair representation verified: 299/301 notes reached across 10 probed tasks (182/301 before), notes_unreached_with_claims=0 everywhere, byte-identical output when nothing is truncated (task52), total facts 1719->1691 (-1.6%), prompt-visible grammar unchanged.",
+  "judged": "NULL-TO-NEGATIVE at n=4: mean V1-V0 = -0.5 (median 0). 2/4 pairs exactly 0 and within the 1-point floor; task89 +4 (beyond floor); task13 -6 but that arm is a regime failure. Directional only.",
+  "proxy": "quoted-span recall moves the WRONG way and far more than the judged score (V0 0.767 -> V1 0.503); not a usable surrogate. r7 proxy arm void (judge jsonl has no article field).",
+  "recommendation": "Keep as a correctness fix (removes a provable coverage defect at ~-1.6% fact cost). Do NOT justify a large paid run on the claim of a score benefit: this evidence shows none beyond noise."
+ },
+ "infeasibility_of_larger_run_at_this_design": {
+  "underpowered": "n=4; noise floor from a single replicate pair = 1 point; MDD far larger than the observed effects.",
+  "single_shot_treatment": "get_assertion_worklist is called exactly once in 4/7 replay logs and zero times in 2; 9/132 r7 workdirs never call it -> ~93% reachable population, needs stratification on call/no-call.",
+  "regime_failures": "V0b/task13 produced no report (round cap + malformed commit_chapter calls, class A); ~10% of r7 workdirs are class A. At n=4 one dead run removes 25% of the sample and kills the noise floor.",
+  "judge_serialization": "judge_resume.sh writes shared $BT/_judge_slices/tasks_s<N>.jsonl and s<N>.log, so concurrent arms at the same slice number clobber each other (observed: idx 47 silently never judged). Judges must be serialized or use per-arm slice roots.",
+  "judge_cost": "gpt-5.6-terra, workers=1: ~384 s and 140k-460k tokens per task; a 30-task x 2-arm paired design is ~6-10 h of judging before replicates.",
+  "not_comparable_to_r7": "the replay lacks the researcher request JSON and sits ~+7 points above stored r7; only paired V1-V0 deltas are meaningful."
+ },
+ "ceiling_analysis_cs8": {
+  "source": "parent analysis, paired reference result_ms_deepresearch_v2_baseline_cs8.jsonl (same chunk-8 protocol)",
+  "class_A_commit_chapter_typeerror": {
+   "n": 14,
+   "r7_mean": 24.43,
+   "cs8": 22.43,
+   "delta": 2.0,
+   "sd": 4.74,
+   "t": 1.58
+  },
+  "class_B_never_called_worklist": {
+   "n": 8,
+   "r7_mean": 22.62,
+   "cs8": 23.88,
+   "delta": -1.25,
+   "sd": 9.38,
+   "t": -0.38
+  },
+  "class_C_other": {
+   "n": 108,
+   "r7_mean": 28.32,
+   "cs8": 29.13,
+   "delta": -0.81,
+   "t": -0.77
+  },
+  "all": {
+   "n": 130,
+   "delta": -0.53,
+   "t": -0.59
+  },
+  "interpretation": "the raw 4-6 point mean gap was task difficulty, not defect damage; the commit_chapter bug is not by itself a score lever and the V1 ceiling is unproven."
+ }
+}

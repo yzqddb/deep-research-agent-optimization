@@ -1,0 +1,56 @@
+{
+  "chapter_id": 4,
+  "chapter_title": "补充性方法之三：分析框架",
+  "chapter_goals": [
+    "重点介绍 MDA 框架的结构与八种美学",
+    "解释这类框架为何主要用于分析而非直接指导设计（描述性 vs 规定性）"
+  ],
+  "sections_description": "### 4.1 MDA 框架（Hunicke, LeBlanc & Zubek 2004）\n- 三组件 Mechanics/Dynamics/Aesthetics；因果方向 M→D→A；八种美学逐条列出并给出定义（Sensation/Fantasy/Narrative/Challenge/Fellowship/Discovery/Expression/Submission）；示例美学画像 Charades/Quake/The Sims/Final Fantasy\n- 双向路径：研究者由 A 到 M 逆向拆解，设计师由 M 到 A 正向构建；提出三次迭代的调试观\n### 4.2 为什么是描述性而非规定性\n- 定位为连接正式游戏设计与学术游戏研究的桥梁/分析框架；不提供步骤、模板或决策程序\n- 后续 DDE（Walk et al. 2017）扩展本身说明其覆盖面不足\n### 4.3 其他分析型框架\n- Game Ontology Project (Zagal et al. 2005, Lakoff 原型理论)；GameFlow (Sweetser & Wyeth 2005, 基于 Flow 的评价启发式)；Björk & Holopainen 交互中心结构框架；Analog/Discrete Interaction Structures (Randy Smith)；Campbell Hero's Journey 等叙事移植框架\n- 共同点：用于描述、分类与评价已有游戏，而非生成新设计",
+  "candidate_evidence": [
+    "dd9ee3",
+    "ecf116",
+    "374ab4",
+    "4ac114",
+    "9fa5bc",
+    "63ce9f",
+    "432ff5",
+    "375dea",
+    "61a37d",
+    "47f1c0",
+    "db022f",
+    "89df6c",
+    "b7f693"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:06:16",
+  "reranked_evidence": [
+    "dd9ee3",
+    "375dea",
+    "61a37d",
+    "374ab4",
+    "47f1c0",
+    "ecf116",
+    "4ac114",
+    "db022f",
+    "89df6c",
+    "9fa5bc",
+    "63ce9f",
+    "b7f693",
+    "432ff5"
+  ],
+  "cited_urls": [
+    "https://www.cs.northwestern.edu/itc/media/hunicke04mda.pdf",
+    "https://users.cs.northwestern.edu/~hunicke/pubs/MDA.pdf",
+    "https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/",
+    "https://dl.digra.org/index.php/dl/article/download/1935/1934",
+    "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+    "http://press.etc.cmu.edu/index.php/product/game-design-research/",
+    "https://www.gamedeveloper.com/design/revisiting-the-mda-framework",
+    "https://www.sbgames.org/sbgames2013/proceedings/artedesign/33-dt-paper.pdf",
+    "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey",
+    "https://dl.digra.org/index.php/dl/article/download/60/60/57",
+    "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf",
+    "https://www.gbv.de/dms/ilmenau/toc/396957099.PDF"
+  ]
+}

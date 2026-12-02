@@ -1,0 +1,66 @@
+{
+ "label": "r2b",
+ "source": "search_plan",
+ "totals": {
+  "absent": 117,
+  "absent_planned": 0,
+  "absent_unplanned": 117,
+  "spans": 256
+ },
+ "per_task": [
+  {
+   "idx": 1,
+   "task_id": "task7",
+   "plans": 2,
+   "checklist": 0,
+   "absent": 15,
+   "absent_planned": 0,
+   "absent_unplanned": 15
+  },
+  {
+   "idx": 2,
+   "task_id": "task1+",
+   "plans": 5,
+   "checklist": 0,
+   "absent": 19,
+   "absent_planned": 0,
+   "absent_unplanned": 19
+  },
+  {
+   "idx": 3,
+   "task_id": "task51",
+   "plans": 4,
+   "checklist": 0,
+   "absent": 37,
+   "absent_planned": 0,
+   "absent_unplanned": 37
+  },
+  {
+   "idx": 4,
+   "task_id": "task2+",
+   "plans": 3,
+   "checklist": 0,
+   "absent": 40,
+   "absent_planned": 0,
+   "absent_unplanned": 40
+  },
+  {
+   "idx": 5,
+   "task_id": "task52",
+   "plans": 0,
+   "checklist": 0,
+   "absent": 4,
+   "absent_planned": 0,
+   "absent_unplanned": 4
+  },
+  {
+   "idx": 6,
+   "task_id": "task3+",
+   "plans": 5,
+   "checklist": 0,
+   "absent": 2,
+   "absent_planned": 0,
+   "absent_unplanned": 2
+  }
+ ]
+}

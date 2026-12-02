@@ -1,0 +1,57 @@
+{
+  "chapter_id": 4,
+  "chapter_title": "学术界监控/可观测性方案",
+  "chapter_goals": [
+    "逐一核实 EMMCS、ZerOps4E、FMonE、SmartX MVF、CLAMBS 五个学术方案的原名、范畴、数据来源、多租户、多层监控与开源状态",
+    "澄清 SmartX MVF 开源状态的矛盾结论",
+    "补充其他有代表性的雾/边缘监控学术系统"
+  ],
+  "sections_description": "1. EMMCS\n   - IJACSA 2019 提出的边缘/多云监控框架；MP 与 MMS 微服务构成；SNMP 指标采集\n   - 全文核验：无租户相关表述；多层监控仅在相关工作中被提及；截至2022年初未见公开代码\n2. ZerOps4E\n   - arXiv:2102.09001（Bermbach 等，2021-02-16）面向异构边缘基础设施的 AIOps/自愈监控平台\n   - 基于 Bitflow 流处理框架与 Kubernetes；bitflow-collector 经 libvirt 与 /proc 采集高频资源指标\n   - 论文中零次提及租户/多层监控；仅其 Bitflow 依赖开源\n3. FMonE\n   - 边缘计算性能监控框架的定位与数据来源\n4. SmartX MVF\n   - NetSoft 2017 提出的多云测试床可视化框架；按租户标签归因遥测\n   - 一方 GitHub 仓库（Visibility-SmartX-MultiView、OpenStack-MultiView）公开但无 LICENSE 文件\n5. CLAMBS\n   - 云应用监控与基准测试框架；层级覆盖与指标类型\n6. 其他雾/边缘监控系统枚举\n   - PyMon、Prometheus Stack、Osmotic、SCB、Mobile/Sensu、FogMon、Switch、TEEMon、Rule Based 等\n7. 学术方案的共性局限",
+  "candidate_evidence": [
+    "9ccd80",
+    "f3f4b5",
+    "cde7f9",
+    "0a4a02",
+    "193986",
+    "33ef95",
+    "63be76",
+    "30694c",
+    "561cc2",
+    "dfe5e3",
+    "f18be2",
+    "2948ba",
+    "2020d3"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:27",
+  "reranked_evidence": [
+    "2948ba",
+    "9ccd80",
+    "2020d3",
+    "cde7f9",
+    "f3f4b5",
+    "193986",
+    "33ef95",
+    "dfe5e3",
+    "30694c",
+    "561cc2",
+    "f18be2",
+    "63be76",
+    "0a4a02"
+  ],
+  "cited_urls": [
+    "https://thesai.org/Downloads/Volume10No1/Paper_78-EMMCS_An_Edge_Monitoring_Framework.pdf",
+    "https://doi.org/10.14569/IJACSA.2019.0100178",
+    "https://arxiv.org/html/2102.09001",
+    "https://www.semanticscholar.org/paper/Towards-AIOps-in-Edge-Computing-Environments-Becker-Schmidt/7edf23a8341a47f58bb387f387cd36df8695bb8a",
+    "https://github.com/Brandonage/execo-utilities-g5k",
+    "https://arxiv.org/html/2206.07091v2",
+    "https://rajivranjan.net/wp-content/uploads/2015/02/clams2014.pdf",
+    "https://arxiv.org/abs/1502.00206",
+    "https://ieeexplore.ieee.org/document/8004242",
+    "https://www.mdpi.com/2076-3417/9/10/2045",
+    "https://github.com/SmartX-Team/Visibility-SmartX-MultiView",
+    "https://github.com/K-OpenNet/OpenStack-MultiView"
+  ]
+}

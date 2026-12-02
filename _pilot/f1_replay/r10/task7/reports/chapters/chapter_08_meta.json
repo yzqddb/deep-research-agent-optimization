@@ -1,0 +1,46 @@
+{
+  "chapter_id": 8,
+  "chapter_title": "土地公有制下四种房地产税收制度的比较",
+  "chapter_goals": [
+    "构建四行四列比较表：税收制度、优点、缺点、主要受益者",
+    "覆盖对土地征税、对建筑物征税、统一征税与差别税率四种制度并给出理论与实证依据"
+  ],
+  "sections_description": "1. 比较表\n- 四行：对土地征税、对建筑物征税、对土地和建筑物统一征税、对土地和建筑物实行差别税率\n- 四列：税收制度、优点、缺点、主要受益者\n2. 对土地征税\n- 固定供给、近零无谓损失、亨利·乔治定理、弗里曼与维克里支持\n- 丹麦准实验：税负不完全资本化、租户分担、租金管制下更累退\n- 公共土地已预收地租时的重复收费问题\n3. 对建筑物征税\n- 评估便利；抑制投资更新、密度下降与内城衰败、税基折旧\n- Pollock-Shoup 1977：取消改良税资本投资增加约25%\n4. 统一征税\n- 税基广、收入自主与稳定；归宿存在受益观与新课税观之争、公平性有争议\n5. 差别税率\n- 宾州、匹兹堡、哈里斯堡、麦基斯波特证据：促进建设、密度与企业创设\n- 奥克兰反证、双重评估复杂、规划管制使优势资本化为价格上涨",
+  "candidate_evidence": [
+    "3c6c41",
+    "3d83f3",
+    "a2244d",
+    "10c311",
+    "f6b195",
+    "5a3d07",
+    "55f68c",
+    "5910db",
+    "02b0b2",
+    "3bf678",
+    "87eeeb",
+    "668ba6"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:00:34",
+  "reranked_evidence": [
+    "3c6c41",
+    "3d83f3",
+    "a2244d",
+    "10c311",
+    "f6b195",
+    "5a3d07",
+    "55f68c",
+    "5910db",
+    "02b0b2"
+  ],
+  "cited_urls": [
+    "https://www.econlib.org/library/Enc/bios/George.html",
+    "https://www.maxwell.syr.edu/docs/default-source/research/cpr/property-tax-webinar-series/incidence-efficiency-of-land-value-taxation-2024-11-accessible.pdf",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2014/04/greening-the-property-tax_g17a247b/5jz5pzw9mwzn-en.pdf",
+    "https://www.lincolninst.edu/publications/articles/who-pays-property-tax",
+    "https://www.oecd.org/en/publications/making-property-tax-reform-happen-in-china_bd0fbae3-en/full-report/component-5.html",
+    "https://itep.org/land-value-taxes-how-smart-policy-design-can-advance-progressive-goals",
+    "https://www.lincolninst.edu/publications/articles/chinas-property-tax-reform"
+  ]
+}

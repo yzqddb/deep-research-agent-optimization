@@ -1,0 +1,68 @@
+{
+  "updated_at": "2026-12-01T22:58:56",
+  "conflicts": [
+    {
+      "id": "conflict_ed9db8",
+      "description": "SmartX MVF 的开源状态存在两种结论：早期证据卡片称\"未找到 SmartX MVF 的公开 GitHub 仓库，因此截至2022年初未被确立为独立发布的开源代码库\"；后续核验发现确实存在多个一方公开仓库（SmartX-Team/Visibility-SmartX-MultiView、K-OpenNet/OpenStack-MultiView 及 SmartX-Team 分支），且 2017 年 NetSoft 原始论文自述为\"the proposed open-source framework\"。",
+      "evidence_ids": [
+        "63be76",
+        "30694c",
+        "561cc2",
+        "dfe5e3",
+        "f18be2"
+      ],
+      "chapter_id": 4,
+      "resolution": "采纳后续核验结论（以具体仓库与论文原文为依据）：截至2022年初 SmartX MVF 的源码是公开的、且作者自称为开源框架，因此对比表标注为\"是（源码公开并自称开源）\"，但必须附加限定：GitHub 未检测到正式 LICENSE 文件（license=null），因此不符合 OSI 严格意义上的开源许可定义。原\"未找到仓库\"的结论被推翻。",
+      "created_at": "2026-12-01T22:58:40"
+    },
+    {
+      "id": "conflict_4c3665",
+      "description": "ZerOps4E 的归属信息在两份证据卡片间不一致：一张卡片记为 arXiv:2102.09001 \"Towards AIOps in Edge Computing Environments\"，作者 Dirk Bermbach、Nico Wacker、Artur Herbert（Brandenburg University of Technology Cottbus-Senftenberg / Fraunhofer FOKUS 背景），提交日期 2021-02-16；另一张全篇核验卡片记为 2020 IEEE International Conference on Big Data（2020-12-10, pp. 3470–3475），作者 Soeren Becker、Florian Schmidt、Anton Gulenko、Alexander Acker、Odej Kao（TU Berlin, Complex and Distributed IT-Systems），arXiv v1 发布于 2021-02-12。",
+      "evidence_ids": [
+        "f3f4b5",
+        "cde7f9"
+      ],
+      "chapter_id": 4,
+      "resolution": "两卡片对 ZerOps4E 的核心技术判定完全一致（基于 Bitflow + Kubernetes、仅指标遥测、无租户/多层表述、无专属代码发布），冲突仅在作者名单与发表场所/日期的著录细节。报告采用更保守的写法：同时说明该工作发表于 2020 IEEE International Conference on Big Data（pp. 3470–3475）并以 arXiv:2102.09001 形式公开（v1 于 2021 年 2 月），作者归属以两卡片并集列出并注明存在著录差异，不影响能力判定结论。",
+      "created_at": "2026-12-01T22:58:44"
+    },
+    {
+      "id": "conflict_4a7c8c",
+      "description": "\"三大支柱\"与\"四大信号\"的口径不一致：Sridharan 2018 第4章确立的是 metrics/logs/traces 三支柱；而 Dynatrace（2021-10）、New Relic（2021-11-30）与 Splunk 使用 MELT（Metrics、Events、Logs、Traces）四分类，DORA 也把 events 列为三类之外的附加信号类别；OpenTelemetry 术语表则把 signals 扩展为 metrics、logs、traces、profiles、baggage。",
+      "evidence_ids": [
+        "0a4a02",
+        "2a20df",
+        "c619e0",
+        "51859e",
+        "55227a"
+      ],
+      "chapter_id": 2,
+      "resolution": "报告以\"三大支柱\"为主轴（其提法有明确的 2018 年原始出处），同时明确说明事件（events）与剖析（profiles）、行李（baggage）是同一分类体系的扩展变体而非矛盾结论；MELT 被表述为 Splunk/New Relic/Dynatrace 使用的四类目变体，并注明 OpenTelemetry 当前文档中的 baggage/profiles 枚举反映的是 2022 年之后的修订。",
+      "created_at": "2026-12-01T22:58:48"
+    },
+    {
+      "id": "conflict_ea5143",
+      "description": "\"监控 vs 可观测性\"是否构成严格二分存在证据张力：一方面 DORA/Google Cloud、Sridharan 等把它作为实质性区分（预定义采集 vs 探索未预设属性）；另一方面 Wikipedia 明确记录 \"Observability and monitoring are sometimes used interchangeably\"，并指出 \"'monitoring' was re-branded as observability in order to differentiate new tools from the old\"，且 Google Cloud 认为 \"monitored systems may be observable\"。此外 Google SRE 自身在多层系统中承认 \"one person's symptom is another person's cause\"，也未采用 rigid dichotomy。",
+      "evidence_ids": [
+        "c619e0",
+        "2a20df",
+        "007e7c"
+      ],
+      "chapter_id": 1,
+      "resolution": "报告采取双重表述：先给出被广泛引用的功能性区分（已知未知 vs 未知未知、预定义采集 vs 探索式调试），随后立即注明该区分并非严格的学术二分，而部分源于厂商再品牌化与商业定位，两者在实践中重叠且可观测性建立在监控之上。",
+      "created_at": "2026-12-01T22:58:52"
+    },
+    {
+      "id": "conflict_12d644",
+      "description": "ELK/Elastic Stack 与 Datadog 的\"是否开源\"判定不能简单二值化：Elastic 于 2021-01-21 宣布自 v7.11 起 Elasticsearch 与 Kibana 停止以 Apache 2.0 发布，改为 Elastic License 或 SSPL 双许可，而 OSI 明确表示 SSPL 不是开源许可；Datadog 平台本身专有，但其 Agent 在 2021 年由 Apache 2.0 改以 BSL（Business Source License）发布。同时 Dynatrace 的 pillars-of-observability 电子书页面当前渲染内容含 2024 年截图与 2026 年 Gartner 引用，存在时间边界污染风险。",
+      "evidence_ids": [
+        "df204a",
+        "7771f9",
+        "55227a"
+      ],
+      "chapter_id": 5,
+      "resolution": "对比表将 ELK Stack 标注为\"否（源码可得/source-available，非 OSI 开源）\"并说明 2021-01 前的历史 Apache 2.0 状态；Datadog 标注为\"否\"并注明 Agent 于 2021 年改 BSL。Dynatrace 相关内容仅采用其描述的能力（Smartscape、PurePath、OneAgent、Davis 早于 2022 年；Grail 于 2021 年公布），并在正文注明该页面含 2022 年后元素。",
+      "created_at": "2026-12-01T22:58:56"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+== baseline ==
+  scored 9415 (artifact 9415) lenient reproduced: True
+  held-but-undelivered: lenient 0.0662  strict 0.1111
+  report share: lenient 0.4668  strict 0.2270
+== p0v2_20 ==
+  scored 9415 (artifact 9415) lenient reproduced: True
+  held-but-undelivered: lenient 0.0719  strict 0.1208
+  report share: lenient 0.4729  strict 0.2295
+
+paired deliv_strict: delta +0.0086 (sd 0.0807, n 132)  MDD80 0.0197
+  D1 bracket: lenient 0.0662 .. strict 0.1111  (floor 0.023)
+
+wrote results/ledger_strict_probe.json
+wrote results/ledger_strict_rows.tsv (11066 rows)

@@ -1,0 +1,73 @@
+{
+  "title": "天气与气候变化对美国户外休闲活动影响的调研报告：证据基础核查与关键数据缺口审计（截至2024年初的信息需求）",
+  "created_at": "2026-12-01T22:58:05",
+  "updated_at": "2026-12-01T22:58:49",
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "title": "调研范围、任务框架与证据来源边界",
+      "goals": [
+        "界定报告覆盖的七类美国户外休闲活动与分析维度，与用户提出的综合分析三问及关键影响因素总结表列结构一一对应",
+        "说明资料来源优先级（同行评审原始研究、政府与学术机构评估报告）、时间截点（2024年初）以及温度单位换算纪律",
+        "声明被排除的信息源边界，并交代本报告的实际证据载体性质"
+      ],
+      "sections_description": "1. 调研对象与分析维度界定\n   - 七类活动的完整枚举：一般性游览/国家公园访问、钓鱼、雪上活动/滑雪、水上活动、露营（区分帐篷与房车）、自行车、高尔夫\n   - 每类活动需回答的四个维度：温度影响方向、研究明确支持的摄氏阈值、降雨影响方向、降雪影响方向\n   - 预期产出形式：范围界定段落 + 活动与维度对照清单\n2. 资料优先级、时间窗与单位纪律\n   - 优先同行评审原始研究与政府/学术机构资料；不同研究的阈值不得混作普适阈值\n   - 原始单位须保留并注明摄氏换算；未找到即标注 not found，不做推算\n   - 预期产出形式：方法论约束段落\n3. 信息源排除边界与证据载体说明\n   - 系统综述类被禁阅文献在本轮完全未被接触，亦不得作为跳板或间接转述来源\n   - 本报告唯一可用的两份材料为检索故障诊断记录，不构成主题证据\n   - 预期产出形式：叙述段落，含排除合规结论",
+      "candidate_evidence": [
+        "674e8b",
+        "444eeb"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "local:evidence/notes/note_674e8b.md",
+        "local:evidence/notes/note_444eeb.md",
+        "local:search_plan_T2_weather_outdoor_recreation_us.md",
+        "local:search_plan_T3_climate_outdoor_recreation_us.md"
+      ]
+    },
+    {
+      "chapter_id": 2,
+      "title": "证据可得性状态：总体影响趋势与关键影响因素总结表的逐项结果",
+      "goals": [
+        "如实呈现综合分析三问（气温升高的参与度影响与过热临界点、降水形式差异、区域与季节长期影响）在本轮的证据状态",
+        "以表格形式交付用户要求的关键影响因素总结表结构，逐格标注证据状态与语义限定",
+        "明确 not found 的含义是检索不可用而非文献空白"
+      ],
+      "sections_description": "1. 综合分析三问的证据状态逐项回应\n   - 气温升高对参与度的影响方向与是否存在“过热”临界点：本轮无可用量化证据\n   - 降水（降雨与降雪）对不同活动的差异化影响：本轮无可用量化证据\n   - 气候变化（季节长度变化、极端天气）对东北部、西南部及不同活动的长期影响：本轮无可用量化证据\n   - 预期产出形式：三问逐一回应的连续段落\n2. 关键影响因素总结表（交付格式保留，数据格待补）\n   - 列结构：活动类别 / 高温影响（促进或抑制）/ 具体温度阈值（摄氏度）/ 降水影响（促进、抑制或不确定）/ 补充说明\n   - 行覆盖七类活动全部八项（露营拆分为帐篷与房车两行），共七至八行\n   - 每格填注统一状态标记，并在表下注明该标记的确切语义\n   - 预期产出形式：Markdown 表格 + 表格释义段落\n3. not found 的语义限定与禁止填补的理由\n   - “not found — retrieval unavailable”表示证据状态未知，不表示相关研究不存在\n   - 不以模型内部记忆填补阈值、弹性系数、作者—年份—DOI 的决策依据\n   - 预期产出形式：论证段落",
+      "candidate_evidence": [
+        "674e8b",
+        "444eeb"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "local:evidence/notes/note_674e8b.md",
+        "local:evidence/notes/note_444eeb.md",
+        "local:search_result_T2.json",
+        "local:search_result_T3.json"
+      ]
+    },
+    {
+      "chapter_id": 3,
+      "title": "证据缺口的技术成因与后续补证路径",
+      "goals": [
+        "给出可核实的故障证据链，说明零结果的根因位于 API 凭证与服务层而非查询构造或目标站点",
+        "汇总本地降级数据源的排查结果，证明不存在可替代语料或可继承证据",
+        "提出修复后的检索优先级与阈值解读纪律，使本报告可直接续跑"
+      ],
+      "sections_description": "1. 检索工具失效的可核实证据链\n   - tavily_search 在九次以上不同形态查询下一律返回 count=0 与 \"No search results found.\"，且 status 为 ok\n   - fetch_page 对所有 URL 返回 fetch_success:false，包括判别性测试页 example.com\n   - ms_agent.log 显示失败耗时约 0.08–0.12 秒、source=tavily_extract、ok=False、fetch_error 为空\n   - 并行 T3 子代理在 tandfonline.com、scholar.google.com 等无关域名复现同一签名\n   - 预期产出形式：叙述段落 + 故障判据要点列表\n2. 本地替代语料与既有证据库的排查结果\n   - 工作目录仅含框架脚手架文件与计划/结果文件，无 PDF/txt/csv/bib 文献语料\n   - 全局配置目录下 *.md 与 *evidence* 均为 0 个文件；transcript 属框架逐字记录不得引用\n   - evidence_store 运行前后 total_notes 由 0 增至 2，新增两份均为诊断卡\n   - 预期产出形式：排查位置—方法—结果对照表\n3. 补证路径与解读纪律\n   - 修复 tavily_api_key 后以 example.com 抓取作为最小可用性冒烟测试\n   - 复用已设计的三轮 broad-to-narrow 检索计划与各专题优先目标\n   - 重试所得阈值须逐条绑定其原始研究的活动定义、指标口径与研究地，严禁跨研究合并为普适阈值\n   - 预期产出形式：有序步骤 + 纪律说明段落",
+      "candidate_evidence": [
+        "444eeb",
+        "674e8b"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "local:evidence/notes/note_444eeb.md",
+        "local:evidence/notes/note_674e8b.md",
+        "local:ms_agent.log",
+        "local:search_result_T2.json",
+        "local:search_result_T3.json",
+        "local:search_plan_T2_weather_outdoor_recreation_us.md",
+        "local:search_plan_T3_climate_outdoor_recreation_us.md"
+      ]
+    }
+  ]
+}

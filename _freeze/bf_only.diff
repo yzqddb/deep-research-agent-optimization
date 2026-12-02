@@ -1,0 +1,842 @@
+diff --git a/.env.example b/.env.example
+index bdee5917..49b837d6 100644
+--- a/.env.example
++++ b/.env.example
+@@ -57,3 +57,10 @@ ANTHROPIC_API_KEY=
+ # [optional] Required only by the built-in web_search tool (Exa), which stays
+ # disabled until a key is present.
+ EXA_API_KEY=
++TAVILY_API_KEY=
++# [optional] When set, the Tavily client uses this proxy gateway instead of
++# api.tavily.com.  Search → {TAVILY_BASE_URL}/api/proxy/search,
++# Extract → {TAVILY_BASE_URL}/api/proxy/extract.  Authentication becomes
++# ``Authorization: Bearer <TAVILY_API_KEY>`` instead of a body field.
++# Leave empty to use the official Tavily API directly.
++TAVILY_BASE_URL=
+\ No newline at end of file
+diff --git a/ms_agent/tools/search/tavily/fetcher.py b/ms_agent/tools/search/tavily/fetcher.py
+index 58e41e63..43aa541d 100644
+--- a/ms_agent/tools/search/tavily/fetcher.py
++++ b/ms_agent/tools/search/tavily/fetcher.py
+@@ -11,6 +11,13 @@ logger = get_logger()
+ 
+ TAVILY_EXTRACT_URL = 'https://api.tavily.com/extract'
+ 
++#: When TAVILY_BASE_URL is set (see tavily/search.py), route extract calls
++#: through the same proxy gateway.
++_TAVILY_PROXY_BASE = os.getenv('TAVILY_BASE_URL', '').strip().rstrip('/')
++TAVILY_PROXY_MODE = bool(_TAVILY_PROXY_BASE)
++if TAVILY_PROXY_MODE:
++    TAVILY_EXTRACT_URL = f'{_TAVILY_PROXY_BASE}/api/proxy/extract'
++
+ 
+ class TavilyExtractFetcher:
+     """
+@@ -34,7 +41,9 @@ class TavilyExtractFetcher:
+     ):
+         # Keyless is a supported mode here too (Tavily serves /extract without
+         # credentials under the same header as /search); see tavily/search.py.
+-        self._api_key = api_key or os.getenv('TAVILY_API_KEY') or ''
++        from ms_agent.tools.search.tavily.search import \
++            resolve_tavily_api_key
++        self._api_key = resolve_tavily_api_key(api_key)
+         self._extract_depth = extract_depth
+         self._format = format
+         self._timeout = max(1.0, min(60.0, float(timeout)))
+@@ -61,18 +70,24 @@ class TavilyExtractFetcher:
+         if query:
+             body['query'] = query
+             body['chunks_per_source'] = self._chunks_per_source
+-        # Omitted when empty: any api_key in the body overrides the keyless
+-        # header (see TavilySearchRequest.to_api_body).
+-        if self._api_key:
++        if not TAVILY_PROXY_MODE and self._api_key:
+             body['api_key'] = self._api_key
+ 
+         try:
+-            from ms_agent.tools.search.tavily.search import KEYLESS_HEADER
++            if TAVILY_PROXY_MODE:
++                headers = {'Authorization': f'Bearer {self._api_key}'}
++            else:
++                from ms_agent.tools.search.tavily.search import KEYLESS_HEADER
++                headers = dict(KEYLESS_HEADER) if not self._api_key else {}
+             data = post_json(
+                 TAVILY_EXTRACT_URL,
+                 body,
+                 timeout=self._timeout + 30.0,
+-                headers=(dict(KEYLESS_HEADER) if not self._api_key else {}))
++                headers=headers)
++            if TAVILY_PROXY_MODE and isinstance(data, dict):
++                inner = data.get('data')
++                if isinstance(inner, dict) and 'data' in inner:
++                    data = inner['data']
+         except Exception as e:
+             logger.warning(f'Tavily extract failed for {url[:80]}: {e}')
+             return '', {
+@@ -96,4 +111,4 @@ class TavilyExtractFetcher:
+         if failed and not text:
+             err = failed[0].get('error', 'unknown')
+             meta['error'] = err
+-        return text, meta
++        return text, meta
+\ No newline at end of file
+diff --git a/ms_agent/tools/search/tavily/search.py b/ms_agent/tools/search/tavily/search.py
+index 49485ac2..b568f92a 100644
+--- a/ms_agent/tools/search/tavily/search.py
++++ b/ms_agent/tools/search/tavily/search.py
+@@ -15,6 +15,16 @@ logger = get_logger()
+ 
+ TAVILY_SEARCH_URL = 'https://api.tavily.com/search'
+ 
++#: When set, the Tavily client routes all calls through a proxy gateway instead
++#: of api.tavily.com.  The proxy must speak the Tavily wire protocol: same
++#: request body shape, same response shape (optionally wrapped in
++#: ``{"data": {"data": <tavily_payload>}}`` — both shapes are accepted).
++#: Authentication switches from body ``api_key`` to ``Authorization: Bearer``.
++_TAVILY_PROXY_BASE = os.getenv('TAVILY_BASE_URL', '').strip().rstrip('/')
++TAVILY_PROXY_MODE = bool(_TAVILY_PROXY_BASE)
++if TAVILY_PROXY_MODE:
++    TAVILY_SEARCH_URL = f'{_TAVILY_PROXY_BASE}/api/proxy/search'
++
+ #: Tavily serves /search and /extract without credentials when this header is
+ #: present (https://docs.tavily.com/documentation/keyless). Responses are
+ #: identical to keyed ones — same parameters, same result shape — but the quota
+@@ -25,6 +35,35 @@ TAVILY_SEARCH_URL = 'https://api.tavily.com/search'
+ #: always takes precedence when one is available.
+ KEYLESS_HEADER = {'X-Tavily-Access-Mode': 'keyless'}
+ 
++#: Rotatable Tavily key for this checkout.  Read at construction time (once per
++#: searcher sub-agent process) so a long-running arm can be moved to a fresh key
++#: by writing this file -- no runner restart, no re-running in-flight tasks.
++#: Precedence: explicit argument > $TAVILY_API_KEY_FILE > <repo>/.tavily_key >
++#: $TAVILY_API_KEY.
++_TAVILY_KEY_FILE = os.path.join(
++    os.path.dirname(
++        os.path.dirname(
++            os.path.dirname(
++                os.path.dirname(
++                    os.path.dirname(os.path.abspath(__file__)))))), '.tavily_key')
++
++
++def resolve_tavily_api_key(api_key: Optional[str] = None) -> str:
++    """Return the Tavily key to use, preferring the rotatable key file."""
++    if api_key:
++        return api_key
++    for path in (os.getenv('TAVILY_API_KEY_FILE'), _TAVILY_KEY_FILE):
++        if not path:
++            continue
++        try:
++            with open(path, 'r', encoding='utf-8') as fh:
++                key = fh.read().strip()
++        except OSError:
++            continue
++        if key:
++            return key
++    return os.getenv('TAVILY_API_KEY') or ''
++
+ 
+ class TavilySearch(SearchEngine):
+     """
+@@ -47,27 +86,35 @@ class TavilySearch(SearchEngine):
+         # Constructing this used to raise, which WebSearchTool.connect() caught
+         # and turned into "engine unavailable" — the reason an unconfigured
+         # framework silently had no web search at all.
+-        self._api_key = api_key or os.getenv('TAVILY_API_KEY') or ''
++        self._api_key = resolve_tavily_api_key(api_key)
+         self._request_timeout = float(request_timeout)
+ 
+     @property
+     def keyless(self) -> bool:
++        if TAVILY_PROXY_MODE:
++            return False
+         return not self._api_key
+ 
+     def _headers(self) -> dict:
++        if TAVILY_PROXY_MODE:
++            return {'Authorization': f'Bearer {self._api_key}'}
+         return dict(KEYLESS_HEADER) if self.keyless else {}
+ 
+     def search(self,
+                search_request: TavilySearchRequest) -> TavilySearchResult:
+-        body = search_request.to_api_body(self._api_key)
+-        # Deliberately unguarded: TavilyHTTPError carries the quota/auth fields
+-        # the tool layer needs to tell the agent WHY a search failed. This used
+-        # to be wrapped in a bare RuntimeError, which erased them.
++        if TAVILY_PROXY_MODE:
++            body = search_request.to_api_body('')
++        else:
++            body = search_request.to_api_body(self._api_key)
+         data = post_json(
+             TAVILY_SEARCH_URL,
+             body,
+             timeout=self._request_timeout,
+             headers=self._headers())
++        if TAVILY_PROXY_MODE and isinstance(data, dict):
++            inner = data.get('data')
++            if isinstance(inner, dict) and 'data' in inner:
++                data = inner['data']
+         safe_args = {k: v for k, v in body.items() if k != 'api_key'}
+         if self._api_key:
+             safe_args['api_key'] = '<redacted>'
+@@ -253,4 +300,4 @@ class TavilySearch(SearchEngine):
+             exact_match=bool(_boolish('exact_match', False)),
+             include_usage=bool(_boolish('include_usage', False)),
+             safe_search=bool(_boolish('safe_search', False)),
+-        )
++        )
+\ No newline at end of file
+diff --git a/ms_agent/tools/search/websearch_tool.py b/ms_agent/tools/search/websearch_tool.py
+index a0f2e3e4..bc0d5229 100644
+--- a/ms_agent/tools/search/websearch_tool.py
++++ b/ms_agent/tools/search/websearch_tool.py
+@@ -23,6 +23,12 @@ from ms_agent.utils.thread_util import DaemonThreadPoolExecutor
+ 
+ logger = get_logger()
+ 
++
++def _resolve_tavily_key() -> Optional[str]:
++    """Rotatable Tavily key (see ``tavily/search.py::resolve_tavily_api_key``)."""
++    from ms_agent.tools.search.tavily.search import resolve_tavily_api_key
++    return resolve_tavily_api_key()
++
+ MAX_FETCH_CHARS = int(os.getenv('MAX_FETCH_CHARS', 100000))
+ 
+ #: Model-facing budget for one web_search result payload. Matches the historical
+@@ -227,7 +233,7 @@ def get_content_fetcher(fetcher_type: str = 'jina_reader',
+     if fetcher_type == 'tavily_extract':
+         from ms_agent.tools.search.tavily.fetcher import TavilyExtractFetcher
+         return TavilyExtractFetcher(
+-            api_key=kwargs.get('tavily_api_key'),
++            api_key=_resolve_tavily_key() or kwargs.get('tavily_api_key'),
+             extract_depth=str(kwargs.get('tavily_extract_depth', 'advanced')),
+             format=str(kwargs.get('tavily_extract_format', 'markdown')),
+             timeout=float(kwargs.get('timeout', 45.0)),
+@@ -334,7 +340,7 @@ def get_search_engine(engine_type: str,
+     elif engine_type == 'tavily':
+         from ms_agent.tools.search.tavily import TavilySearch
+         return TavilySearch(
+-            api_key=api_key or os.getenv('TAVILY_API_KEY'),
++            api_key=_resolve_tavily_key() or api_key,
+             request_timeout=float(kwargs.get('request_timeout', 120.0)),
+         )
+     else:
+@@ -508,8 +514,8 @@ class WebSearchTool(ToolBase):
+                         or os.getenv('SERPAPI_API_KEY'))
+             if tool_cfg else os.getenv('SERPAPI_API_KEY'),
+             'tavily': (getattr(tool_cfg, 'tavily_api_key', None)
+-                       or os.getenv('TAVILY_API_KEY'))
+-            if tool_cfg else os.getenv('TAVILY_API_KEY'),
++                       or _resolve_tavily_key())
++            if tool_cfg else _resolve_tavily_key(),
+         }
+ 
+         # Tavily search defaults from optional `tavily:` sub-block in YAML
+diff --git a/projects/deep_research/v2/callbacks/reporter_callback.py b/projects/deep_research/v2/callbacks/reporter_callback.py
+index 87d4f58e..7db52530 100644
+--- a/projects/deep_research/v2/callbacks/reporter_callback.py
++++ b/projects/deep_research/v2/callbacks/reporter_callback.py
+@@ -276,6 +276,24 @@ class ReporterCallback(Callback):
+         self._quality_checkers: List[ReportQualityChecker] = (
+             build_quality_checkers(config))
+ 
++        # Workflow guard (deterministic anti-drift for the report pipeline).
++        # Observed failure mode: the reporter burns its whole round budget on
++        # per-note evidence reads (`evidence_store---get_note` in a loop) and
++        # never calls `report_generator---prepare_chapter_bundle`; that also
++        # makes the per-chapter `claim_checklist` inert.
++        guard_cfg = getattr(config, 'workflow_guard', None)
++        self.workflow_guard_enabled: bool = True
++        self.workflow_guard_max_reads: int = 8
++        self.workflow_guard_max_injections: int = 2
++        if guard_cfg is not None:
++            self.workflow_guard_enabled = bool(
++                getattr(guard_cfg, 'enabled', True))
++            self.workflow_guard_max_reads = int(
++                getattr(guard_cfg, 'max_evidence_reads_before_bundle', 8))
++            self.workflow_guard_max_injections = int(
++                getattr(guard_cfg, 'max_injections', 2))
++        self._workflow_guard_injections: int = 0
++
+     @staticmethod
+     def _resolve_lang(config: DictConfig) -> str:
+         """Resolve language code from config.prompt.lang, defaulting to 'en'."""
+@@ -517,6 +535,10 @@ class ReporterCallback(Callback):
+             message: |                        # optional custom reminder text
+               ...
+         """
++        # The workflow guard runs on every model response, so it must not sit
++        # behind the round-reminder early returns below.
++        await self._maybe_inject_workflow_guard(runtime, messages)
++
+         max_chat_round = getattr(self.config, 'max_chat_round', None)
+         if not isinstance(max_chat_round, int):
+             try:
+@@ -576,6 +598,103 @@ class ReporterCallback(Callback):
+         messages.append(
+             Message(role='user', content=reminder_mark + injected + '\n'))
+ 
++    # Evidence-gathering tools the reporter must not loop on instead of using
++    # the chapter-bundle pipeline.
++    _EVIDENCE_READ_TOOLS = frozenset({
++        'get_note',
++        'list_notes',
++        'load_index',
++        'search_notes',
++        'read_file',
++        'glob',
++        'grep',
++        'search_file_content',
++        'read_analysis',
++        'get_analysis',
++    })
++
++    @staticmethod
++    def _count_tool_calls(messages: List[Message]) -> Dict[str, int]:
++        """Count tool invocations by bare tool name across the history."""
++        counts: Dict[str, int] = {}
++        for message in messages:
++            for call in getattr(message, 'tool_calls', None) or []:
++                if isinstance(call, dict):
++                    name = call.get('tool_name') or ''
++                else:
++                    name = getattr(call, 'tool_name', '') or ''
++                if not name:
++                    continue
++                bare = name.split('---')[-1]
++                counts[bare] = counts.get(bare, 0) + 1
++        return counts
++
++    def _workflow_guard_message(self, reads: int, threshold: int) -> str:
++        if self.lang == 'zh':
++            return (
++                f'[工作流守卫] 你已发起 {reads} 次证据读取类工具调用，但还没有调用过 '
++                'report_generator---prepare_chapter_bundle。\n'
++                '章节证据必须通过 prepare_chapter_bundle 获取（它会一次性返回该章'
++                '所需的全部证据内容）；不要用 evidence_store---get_note 逐条读取笔记，'
++                '你的对话轮数有限，逐条读取会在你写出任何章节之前就耗尽预算。\n'
++                f'立即停止逐条读取（每章最多允许 {threshold} 次定点核对），按 '
++                'commit_outline → prepare_chapter_bundle → commit_chapter → '
++                'assemble_draft → 重写 reports/report.md 的顺序推进。')
++        return (
++            f'[WORKFLOW GUARD] You have issued {reads} evidence-reading tool '
++            'calls but have never called '
++            'report_generator---prepare_chapter_bundle.\n'
++            'Chapter evidence MUST be obtained through prepare_chapter_bundle '
++            '(it returns the complete evidence content assembled for that '
++            'chapter). Do not read notes one by one with '
++            'evidence_store---get_note: your conversation-round budget is '
++            'limited, and per-note reading will exhaust it before any chapter '
++            'is written.\n'
++            f'Stop reading now (at most {threshold} spot-checks per chapter '
++            'are allowed) and proceed in the order commit_outline -> '
++            'prepare_chapter_bundle -> commit_chapter -> assemble_draft -> '
++            'rewrite reports/report.md.')
++
++    async def _maybe_inject_workflow_guard(self, runtime: Runtime,
++                                           messages: List[Message]):
++        """Detect evidence-read looping and push the reporter back on protocol.
++
++        This runs on every model response (``on_generate_response``), unlike
++        ``after_tool_call`` which only fires when the agent wants to stop - by
++        then the round budget is already spent.
++        """
++        if not self.workflow_guard_enabled:
++            return
++        if self._workflow_guard_injections >= self.workflow_guard_max_injections:
++            return
++
++        counts = self._count_tool_calls(messages)
++        if counts.get('prepare_chapter_bundle'):
++            return
++
++        reads = sum(counts.get(name, 0) for name in self._EVIDENCE_READ_TOOLS)
++        if reads < self.workflow_guard_max_reads:
++            return
++
++        for message in reversed(messages[-6:]):
++            if (message.role == 'user' and isinstance(message.content, str)
++                    and '[WORKFLOW GUARD]' in message.content):
++                return
++
++        self._workflow_guard_injections += 1
++        logger.warning(
++            'ReporterCallback: workflow guard fired '
++            f'({reads} evidence reads, 0 prepare_chapter_bundle calls, '
++            f'injection {self._workflow_guard_injections}/'
++            f'{self.workflow_guard_max_injections}).')
++        messages.append(
++            Message(
++                role='user',
++                content='\n[WORKFLOW GUARD]\n' +
++                self._workflow_guard_message(reads,
++                                             self.workflow_guard_max_reads) +
++                '\n'))
++
+     async def after_tool_call(self, runtime: Runtime, messages: List[Message]):
+         """Pre-completion quality checks before allowing the reporter to stop.
+ 
+diff --git a/projects/deep_research/v2/callbacks/researcher_callback.py b/projects/deep_research/v2/callbacks/researcher_callback.py
+index 1b162f83..578e688b 100644
+--- a/projects/deep_research/v2/callbacks/researcher_callback.py
++++ b/projects/deep_research/v2/callbacks/researcher_callback.py
+@@ -446,19 +446,8 @@ class ResearcherCallback(Callback):
+             return False
+ 
+     async def on_task_end(self, runtime: Runtime, messages: List[Message]):
+-        # --- Step 1: Write task-finished marker ---
+-        try:
+-            os.makedirs(self.output_dir, exist_ok=True)
+-            with open(self._marker_path, 'w') as f:
+-                f.write('')
+-            logger.info(
+-                f'ResearcherCallback: wrote researcher_task_finished marker '
+-                f'at {self._marker_path}')
+-        except Exception as exc:
+-            logger.warning(
+-                f'ResearcherCallback: failed to write marker: {exc}')
+-
+-        # --- Step 2: Best report selection ---
++        # --- Step 1: Best report selection (promote to final_report.md first,
++        # so the finished marker below reflects the actual report state) ---
+         if self.report_selection_enabled:
+             best_source = self._select_best_report()
+             if best_source and best_source != self._report_path:
+@@ -482,7 +471,7 @@ class ResearcherCallback(Callback):
+                 logger.warning('ResearcherCallback: no report file found for '
+                                'best-report selection.')
+ 
+-        # --- Step 3: Format cleanup agent ---
++        # --- Step 2: Format cleanup agent ---
+         if self.report_cleanup_enabled:
+             if os.path.isfile(self._report_path):
+                 logger.info(
+@@ -494,6 +483,25 @@ class ResearcherCallback(Callback):
+                     f'ResearcherCallback: {self.report_filename} not found, '
+                     f'skipping format cleanup.')
+ 
++        # --- Step 3: Write task-finished marker (only when the final report
++        # actually exists; otherwise the batch runner would be misled into
++        # force-reaping an incomplete task) ---
++        if not os.path.isfile(self._report_path):
++            logger.warning(
++                f'ResearcherCallback: {self.report_filename} not found, '
++                f'skipping marker write; task is incomplete.')
++            return
++        try:
++            os.makedirs(self.output_dir, exist_ok=True)
++            with open(self._marker_path, 'w') as f:
++                f.write('')
++            logger.info(
++                f'ResearcherCallback: wrote researcher_task_finished marker '
++                f'at {self._marker_path}')
++        except Exception as exc:
++            logger.warning(
++                f'ResearcherCallback: failed to write marker: {exc}')
++
+     @staticmethod
+     def _read_char_count(path: str) -> int:
+         with open(path, 'r', encoding='utf-8') as f:
+diff --git a/projects/deep_research/v2/eval/dr_bench_runner.py b/projects/deep_research/v2/eval/dr_bench_runner.py
+index add3634e..3e14198d 100644
+--- a/projects/deep_research/v2/eval/dr_bench_runner.py
++++ b/projects/deep_research/v2/eval/dr_bench_runner.py
+@@ -292,6 +292,12 @@ def _run_one_task(
+ 
+     log_path = os.path.join(workdir, 'ms_agent.log')
+     marker_path = os.path.join(workdir, TASK_FINISHED_MARKER)
++    
++    # Clear any stale completion marker left by a previous run. Otherwise the
++    # polling loop below sees it immediately and force-reaps this fresh run
++    # after post_finish_grace_s while the agent is still searching.
++    if os.path.exists(marker_path):
++        os.remove(marker_path)
+ 
+     cmd = [
+         python_executable,
+diff --git a/projects/deep_research/v2/reporter.yaml b/projects/deep_research/v2/reporter.yaml
+index b3fc8120..91667445 100644
+--- a/projects/deep_research/v2/reporter.yaml
++++ b/projects/deep_research/v2/reporter.yaml
+@@ -67,12 +67,21 @@ code_file: reporter
+ callbacks:
+   - callbacks/reporter_callback
+ 
+-max_chat_round: 36
++max_chat_round: 48
+ 
+ # Round-aware reminder injected via ReporterCallback.on_generate_response.
+ round_reminder:
+   enabled: true
+-  remind_at_round: 34
++  remind_at_round: 46
++
++# Deterministic guard: the reporter must reach the chapter bundle pipeline
++# instead of burning its round budget on per-note evidence reads.
++workflow_guard:
++  # Arm "bf" isolates the bundle-delivery fix: the deterministic guard is part of
++  # the R1 package, so it is switched off here on purpose. Do not turn it on.
++  enabled: false
++  max_evidence_reads_before_bundle: 6
++  max_injections: 2
+ 
+ self_reflection:
+   enabled: true
+diff --git a/projects/deep_research/v2/researcher.yaml b/projects/deep_research/v2/researcher.yaml
+index 690b3205..8c340404 100644
+--- a/projects/deep_research/v2/researcher.yaml
++++ b/projects/deep_research/v2/researcher.yaml
+@@ -167,5 +167,6 @@ code_file: researcher
+ max_chat_round: 45
+ 
+ tool_call_timeout: 2600
++tool_call_timeout_max: 2600
+ 
+ output_dir: ./output
+diff --git a/projects/deep_research/v2/searcher.yaml b/projects/deep_research/v2/searcher.yaml
+index f295b2b0..7517fceb 100644
+--- a/projects/deep_research/v2/searcher.yaml
++++ b/projects/deep_research/v2/searcher.yaml
+@@ -105,5 +105,6 @@ round_reminder:
+   remind_at_round: 28
+ 
+ tool_call_timeout: 2600
++tool_call_timeout_max: 2600
+ 
+ output_dir: ./output
+diff --git a/projects/deep_research/v2/tools/report_tool.py b/projects/deep_research/v2/tools/report_tool.py
+index 924b4980..a0b6a18f 100644
+--- a/projects/deep_research/v2/tools/report_tool.py
++++ b/projects/deep_research/v2/tools/report_tool.py
+@@ -7,7 +7,7 @@ import uuid
+ from typing import Any, Dict, List, Optional
+ 
+ from ms_agent.llm.utils import Tool
+-from ms_agent.tools.base import ToolBase
++from ms_agent.tools.base import SELF_MANAGED_OUTPUT, ToolBase
+ from ms_agent.utils.utils import file_lock, render_markdown_todo
+ 
+ try:
+@@ -24,6 +24,115 @@ def _json_dumps(data: Any) -> str:
+     return json.dumps(data, ensure_ascii=False, indent=2)
+ 
+ 
++# ---------------------------------------------------------------------------
++# Chapter-bundle output bounding (R1/R2 experiment, see RUNBOOK §12).
++#
++# ``ms_agent.tools.tool_manager._truncate_tool_output`` cuts any tool result
++# longer than ``MAX_TOOL_OUTPUT_LEN`` (default 20000 chars) down to the FIRST
++# and LAST 10000 characters and splices an ``Output truncated`` notice into the
++# gap.  The chapter bundle is JSON and used to be ~100 KB (every attached note
++# travelled with its full body), so the cut landed mid-payload -- exactly where
++# ``claim_checklist`` sat.  The writer got the notice "a required coverage list
++# exists" with the list itself removed.
++#
++# Fix: (1) the tool declares ``SELF_MANAGED_OUTPUT`` so the cutter never runs;
++# (2) the coverage list is serialized FIRST, so any head-biased cut keeps it;
++# (3) this module bounds the payload itself, so it stays under the global
++# default anyway.
++# ---------------------------------------------------------------------------
++
++_BUNDLE_CHAR_BUDGET = 40000
++_NOTES_EXCERPT_CHARS = 1200
++_NOTES_EXCERPT_MIN_CHARS = 160
++_CHECKLIST_MAX_ENTRIES = 300
++_CHECKLIST_MAX_CHARS = 10000
++
++_BUNDLE_FIELD_ORDER = (
++    'status',
++    'chapter_id',
++    'chapter_title',
++    'chapter_goals',
++    'claim_checklist',
++    'claim_checklist_note',
++    'claim_checklist_truncated',
++    'evidence_count',
++    'meta_path',
++    'notes_content',
++    'notes_omitted',
++    'notes_omitted_note',
++)
++
++
++def _order_bundle_fields(bundle: Dict[str, Any]) -> Dict[str, Any]:
++    """Serialize the coverage checklist before the bulky evidence payload."""
++    ordered: Dict[str, Any] = {}
++    for key in _BUNDLE_FIELD_ORDER:
++        if key in bundle:
++            ordered[key] = bundle[key]
++    for key, value in bundle.items():
++        if key not in ordered:
++            ordered[key] = value
++    return ordered
++
++
++def _bound_bundle_payload(bundle: Dict[str, Any],
++                          budget: int = _BUNDLE_CHAR_BUDGET) -> Dict[str, Any]:
++    """Keep the chapter bundle under ``budget`` chars, coverage list first.
++
++    The checklist is never dropped before the note excerpts are: the checklist
++    is what the writer is required to satisfy, so it survives as long as it can
++    fit at all.  Evidence is squeezed in the other direction -- first by
++    shortening each card to its ``KEY FACTS`` plus a little context, then by
++    omitting whole cards from the tail (the writer can always fetch them by id).
++
++    The caller's mapping is never modified: lists are copied before trimming.
++    """
++    bundle = dict(bundle)
++    notes = [dict(entry) for entry in (bundle.get('notes_content') or [])]
++    originals = [entry.get('content') or '' for entry in notes]
++
++    def _apply_excerpt(limit: int) -> None:
++        for entry, body in zip(notes, originals):
++            if len(body) > limit:
++                entry['content'] = body[:limit] + ' …[excerpt truncated]'
++            else:
++                entry['content'] = body
++
++    for limit in (_NOTES_EXCERPT_CHARS, 800, 480, 240,
++                  _NOTES_EXCERPT_MIN_CHARS):
++        _apply_excerpt(limit)
++        bundle['notes_content'] = notes
++        if len(_json_dumps(_order_bundle_fields(bundle))) <= budget:
++            break
++
++    omitted: List[str] = []
++    while (len(notes) > 1
++           and len(_json_dumps(_order_bundle_fields(bundle))) > budget):
++        dropped = notes.pop()
++        omitted.append(str(dropped.get('note_id', '?')))
++    bundle['notes_content'] = notes
++
++    if omitted:
++        bundle['notes_omitted'] = omitted
++        bundle['notes_omitted_note'] = (
++            'These notes were left out of this bundle so it stays within the '
++            'tool output budget; fetch the ones you still need with '
++            'evidence_store---get_note (a few targeted reads, not a sweep).')
++
++    checklist = list(bundle.get('claim_checklist') or [])
++    if checklist:
++        bundle['claim_checklist'] = checklist
++        dropped_entries = 0
++        while (checklist
++               and len(_json_dumps(_order_bundle_fields(bundle))) > budget):
++            checklist.pop()
++            dropped_entries += 1
++            if dropped_entries % 25 == 0:
++                bundle['claim_checklist'] = checklist
++        if dropped_entries:
++            bundle['claim_checklist_truncated'] = True
++
++    return _order_bundle_fields(bundle)
+ def _ensure_dir(path: str) -> None:
+     os.makedirs(path, exist_ok=True)
+ 
+@@ -43,6 +152,111 @@ def _write_text(path: str, content: str) -> None:
+         f.write(content)
+ 
+ 
++# The searcher is asked for an uppercase ``## KEY FACTS`` heading, but models
++# drift to ``### Key Facts``, ``## KEY FACTS:`` or ``**KEY FACTS**``; accept all
++# of them (and keep the parse deterministic).
++_KEY_FACTS_HEADING_RE = re.compile(
++    r'^[ \t]*(?:#{1,6}[ \t]*|\*{2}[ \t]*|\*[ \t]*)?KEY[ _]?FACTS[ \t]*:?[ \t]*'
++    r'(?:\*{2}|\*)?[ \t]*$',
++    re.MULTILINE | re.IGNORECASE)
++_CONTENT_HEADING_RE = re.compile(
++    r'^[ \t]*#{1,6}[ \t]*CONTENT[ \t]*:?[ \t]*$', re.MULTILINE | re.IGNORECASE)
++_ANY_HEADING_RE = re.compile(r'^[ \t]*#{1,6}[ \t]+\S', re.MULTILINE)
++_BULLET_RE = re.compile(r'^[ \t]*(?:[-*+]|\d+[.)])[ \t]+(.+?)[ \t]*$')
++# Metadata bullets that are never report claims.
++_METADATA_BULLET_RE = re.compile(
++    r'^(?:note[ _]?id|task[ _]?id|tags?|quality[ _]?score|created|source|'
++    r'sources|summary|contradicts|title)[ \t]*[:：]',
++    re.IGNORECASE)
++
++
++def _is_noise_claim(line: str) -> bool:
++    """Reject structural lines that are section labels, not claims.
++
++    Chinese notes (and drifted English ones) write their body as
++    ``【子标题】`` blocks and ``标题：`` intro lines; those carry no
++    assertable fact but the bullet fallback would otherwise surface them
++    as checklist entries and waste the writer's attention.  Metadata
++    bullets also arrive as ``- **Note ID**: ...``, so emphasis markers are
++    stripped before the metadata test.
++    """
++    if not line:
++        return True
++    if _METADATA_BULLET_RE.match(re.sub(r'[*_`]', '', line).strip()):
++        return True
++    core = line.strip().strip('*_ `')
++    if not core:
++        return True
++    if core[0] in '【[（(':
++        return True
++    if core.endswith(('：', ':')) and not any(ch.isdigit() for ch in core):
++        return True
++    return False
++
++
++def _bullets_in(text: str,
++                max_claims: int,
++                max_chars: int) -> List[str]:
++    """Collect de-duplicated bullet lines from a markdown fragment."""
++    claims: List[str] = []
++    seen = set()
++    for raw_line in text.splitlines():
++        line = raw_line.strip()
++        if not line:
++            continue
++        bullet = _BULLET_RE.match(raw_line)
++        if bullet is not None:
++            line = bullet.group(1).strip()
++        elif line.startswith('#'):
++            continue
++        if not line or line in seen or _is_noise_claim(line):
++            continue
++        seen.add(line)
++        claims.append(line[:max_chars])
++        if len(claims) >= max_claims:
++            break
++    return claims
++
++
++def _extract_key_facts(content: str,
++                       max_claims: int = 200,
++                       max_chars: int = 400) -> List[str]:
++    """Extract the itemized claims of a note's ``## KEY FACTS`` section.
++
++    The evidence-card completeness protocol asks the searcher to end every
++    note with a ``## KEY FACTS`` bullet list of self-contained claims.  This
++    deterministic parser turns that list into a coverage checklist for the
++    report writer, with no extra LLM call.
++
++    Falls back to the bullets of the note's ``## Content`` section when the
++    searcher did not emit a ``KEY FACTS`` section at all (older notes or a
++    non-compliant card), so the checklist still carries signal.  Returns
++    ``[]`` only when the note has neither.
++    """
++    if not content:
++        return []
++
++    match = _KEY_FACTS_HEADING_RE.search(content)
++    if match is not None:
++        tail = content[match.end():]
++        # The section ends at the next heading of any level.
++        stop = _ANY_HEADING_RE.search(tail)
++        if stop is not None:
++            tail = tail[:stop.start()]
++        claims = _bullets_in(tail, max_claims, max_chars)
++        if claims:
++            return claims
++
++    content_match = _CONTENT_HEADING_RE.search(content)
++    if content_match is None:
++        return []
++    tail = content[content_match.end():]
++    stop = _ANY_HEADING_RE.search(tail)
++    if stop is not None:
++        tail = tail[:stop.start()]
++    return _bullets_in(tail, max_claims, max_chars)
++
++
+ def _coerce_chapters_argument(
+         chapters: Any) -> tuple[List[Dict[str, Any]], Optional[str]]:
+     """Normalize `chapters` from the model (list, JSON string, or nested strings)."""
+@@ -168,6 +382,17 @@ class ReportTool(ToolBase):
+ 
+     SERVER_NAME = 'report_generator'
+ 
++    @property
++    def max_output_chars(self) -> float:
++        """The chapter bundle bounds itself (see ``_bound_bundle_payload``).
++
++        Declaring this keeps ``tool_manager._truncate_tool_output`` from
++        splicing an ``Output truncated`` notice into the middle of a JSON
++        payload -- which used to delete the coverage checklist before the
++        writer ever saw it.
++        """
++        return SELF_MANAGED_OUTPUT
++
+     def __init__(self, config, **kwargs):
+         super().__init__(config)
+         tool_cfg = getattr(getattr(config, 'tools'), 'report_generator')
+@@ -849,6 +1074,10 @@ class ReportTool(ToolBase):
+                     meta.get('title', note_data.get('title', '')),
+                     'content':
+                     note_data.get('content', ''),
++                    # Raw markdown is needed to recover the ``## KEY FACTS``
++                    # section; the parsed ``content`` drops every heading.
++                    'raw_content':
++                    note_data.get('raw_content', ''),
+                     'contradicts':
+                     note_data.get('contradicts', ''),
+                     'summary':
+@@ -878,6 +1107,10 @@ class ReportTool(ToolBase):
+                         meta.get('title', note_data.get('title', '')),
+                         'content':
+                         note_data.get('content', ''),
++                        # Raw markdown is needed to recover the ``## KEY FACTS``
++                        # section; the parsed ``content`` drops every heading.
++                        'raw_content':
++                        note_data.get('raw_content', ''),
+                         'contradicts':
+                         note_data.get('contradicts', ''),
+                         'summary':
+@@ -927,6 +1160,45 @@ class ReportTool(ToolBase):
+             'meta_path': os.path.relpath(meta_path, self.output_dir),
+             'notes_content': notes_content,
+         }
++
++        # Deterministic coverage checklist: the union of every attached note's
++        # KEY FACTS claims (falling back to the note's Content bullets).  Keeps
++        # the exhaustive-assertion protocol enforceable without any additional
++        # LLM call.  Bounded by both an entry count and a character budget so a
++        # verbose card set cannot blow up the writer's context.
++        claim_checklist: List[str] = []
++        _seen_claims = set()
++        _checklist_chars = 0
++        for entry in notes_content:
++            note_id = entry.get('note_id', '') or '?'
++            for claim in _extract_key_facts(entry.get('raw_content')
++                                            or entry.get('content') or ''):
++                if claim in _seen_claims:
++                    continue
++                line = f'[{note_id}] {claim}'
++                if (len(claim_checklist) >= _CHECKLIST_MAX_ENTRIES
++                        or _checklist_chars + len(line) > _CHECKLIST_MAX_CHARS):
++                    break
++                _seen_claims.add(claim)
++                claim_checklist.append(line)
++                _checklist_chars += len(line) + 1
++            if len(claim_checklist) >= _CHECKLIST_MAX_ENTRIES or _checklist_chars > _CHECKLIST_MAX_CHARS:
++                break
++        # ``raw_content`` is only needed to recover the KEY FACTS section; it
++        # must not travel inside the writer payload (it would duplicate every
++        # note body).
++        for entry in notes_content:
++            entry.pop('raw_content', None)
++
++        if claim_checklist:
++            out_bundle['claim_checklist'] = claim_checklist
++            out_bundle['claim_checklist_note'] = (
++                'Required coverage list extracted from the attached evidence '
++                'cards. Every entry MUST be asserted explicitly in this '
++                "chapter's body text (as a sentence or table row) before you "
++                'call commit_chapter. If an entry is genuinely out of scope '
++                'for this chapter, say so in your reasoning, but do not '
++                'silently drop it.')
+         skipped: Dict[str, List[str]] = {}
+         if cand_dropped:
+             skipped['outline_candidate_evidence'] = cand_dropped
+@@ -938,7 +1210,8 @@ class ReportTool(ToolBase):
+                 'These ids were ignored (no evidence/notes/note_<id>.md). '
+                 'Update outline candidate_evidence via update_outline if needed.'
+             )
+-        return _json_dumps(out_bundle)
++        return _json_dumps(
++            _bound_bundle_payload(out_bundle))
+ 
+     async def commit_chapter(
+         self,

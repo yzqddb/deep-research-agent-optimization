@@ -1,0 +1,29 @@
+task: AI applications in PET imaging, evidence cutoff early 2024
+prohibited_source:
+  title: "Empowering PET: harnessing deep learning for improved clinical insight"
+  authors: ["Alessia Artesani", "Alessandro Bruno", "Fabrizia Gelardi", "Arturo Chiti"]
+  urls:
+    - "https://eurradiolexp.springeropen.com/articles/10.1186/s41747-023-00413-1"
+    - "https://pubmed.ncbi.nlm.nih.gov/38321340/"
+    - "https://pmc.ncbi.nlm.nih.gov/articles/PMC10847083/"
+    - "https://www.researchgate.net/publication/378034389_Empowering_PET_harnessing_deep_learning_for_improved_clinical_insight"
+coverage_seed:
+  workflow:
+    - event positioning
+    - signal/noise suppression, including time-of-flight (TOF)
+    - scatter correction
+    - image reconstruction: data-driven vs model-driven paradigms
+    - post-processing/restoration: supervised and unsupervised denoising
+    - motion correction: respiratory and cardiac motion
+  clinical:
+    - image segmentation, including tumor/region-of-interest delineation
+    - lesion detection and benign/malignant classification
+    - quantitative analysis: metabolic tumor volume (MTV) and total metabolic tumor volume (TMTV)
+    - radiotherapy planning: gross tumor volume (GTV) delineation
+    - personalized internal dosimetry
+    - radiomics and radiogenomics: imaging-genomic integration for diagnosis/prognosis
+requirements:
+  - Record exact names of methods, architectures, datasets, systems, metrics, units, and reported effect sizes as sources state them.
+  - For each application state objective, AI technique, and demonstrated effect; distinguish validated clinical performance from technical/proof-of-concept results.
+  - Report non-found items explicitly; do not invent effect sizes.
+  - Use only evidence published by early 2024; exclude the prohibited article and every listed URL entirely, including indirect access to its content.

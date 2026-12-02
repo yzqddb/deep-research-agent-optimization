@@ -1,0 +1,25 @@
+{
+  "chapter_id": 5,
+  "chapter_title": "反幻觉处理原则与禁阅清单合规",
+  "chapter_goals": [
+    "解释为何不以模型内置知识填补表格",
+    "确认禁阅综述及其四个 URL 全程未被接触",
+    "说明该排除对下游检索的持续约束"
+  ],
+  "sections_description": "### 1. 拒绝以记忆补写的理由\n- 精确数值易记错量级、单位或适用年份。\n- 作者—年份与 DOI 配对属典型易混淆项，拼凑即构成虚构引文。\n- 基线期与排放情景归属须逐篇确认，误标会把投影伪装成观测事实。\n- 下游报告会将内容当作已核实事实呈现，污染引用链的风险高于收益。\n\n### 2. 禁阅清单执行情况\n- 被排除对象：Wilkins, Emily J. 与 Horne, Lydia 的系统综述及其四个 URL（journals.plos.org/climate/article?id=10.1371/journal.pclm.0000266；researchgate.net/publication/379537818…；pubs.usgs.gov/publication/7053056/pub 形式的 USGS 页面；aithor.com/paper-summary/effects-and-perceptions-of-weather-climate-and-climate-change-on-outdoor-recreation-and-nature-based-tourism-in-the-united-states-a-systematic-review）。\n- 本轮全部查询式与抓取 URL 清单中不含上述地址，亦未用其标题或特征短语作检索词；因后端始终返回空结果，不存在偶然接触可能。\n- 持续约束：即便未来重试，该综述亦不得作为跳板或间接转述来源。",
+  "candidate_evidence": [
+    "674e8b",
+    "444eeb"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:20",
+  "reranked_evidence": [
+    "674e8b",
+    "444eeb"
+  ],
+  "cited_urls": [
+    "local:ms_agent.log",
+    "local:.ms_agent/memory/deep-research-researcher-searcher_tool-0e54cc69.json"
+  ]
+}

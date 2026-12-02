@@ -1,0 +1,25 @@
+{
+  "chapter_id": 4,
+  "chapter_title": "气候变化的区域与长期影响：待验证问题框架",
+  "chapter_goals": [
+    "把用户的综合分析要求转化为结构化待答问题",
+    "标明每个问题的证据支柱与所需来源类型",
+    "避免以内部知识填充任何数字或情景归属"
+  ],
+  "sections_description": "### 1. 跨区域基线与季节适宜日（计划域 A、G）\n- 总体参与与季节长度变化；户外适宜日数指标；无霜期与生长季。\n- 状态：未回答，无来源可用。\n\n### 2. 东北部（计划域 B、C）\n- 冬季/滑雪季与自然雪可靠性；佛蒙特州滑雪运营季投影（Dawson & Scott 系列为原定优先目标）。\n- 秋叶物候、蜱虫、高温露营风险。\n- 状态：未回答。\n\n### 3. 西南部（计划域 D、E）\n- 高温、干旱、水位与水上活动；Lake Mead/Powell 水位与码头关闭（USBR 记录为原定目标）；科罗拉多河径流削减；沙漠型国家公园高温与访客行为。\n- 野火与烟霾导致的步道关闭与入园量下降。\n- 状态：未回答。\n\n### 4. 极端降水与区域差异（计划域 F）\n- NOAA 强降水趋势的区域分解；洪灾事件对园区关闭时长。\n- 状态：未回答。\n\n### 5. 方法论纪律要求\n- 天气短期关联 vs 气候长期归因须区分；数值须原样带单位并标注基线期、排放情景标签（如 RCP2.6/RCP4.5/RCP8.5）、时间窗与地理范围限定语；不得将模式投影表述为观测事实。",
+  "candidate_evidence": [
+    "444eeb",
+    "674e8b"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:18",
+  "reranked_evidence": [
+    "444eeb",
+    "674e8b"
+  ],
+  "cited_urls": [
+    "local:ms_agent.log",
+    "local:.ms_agent/memory/deep-research-researcher-searcher_tool-0e54cc69.json"
+  ]
+}

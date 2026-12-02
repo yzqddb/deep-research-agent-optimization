@@ -1,0 +1,562 @@
+{
+ "rows": "_analysis/results/criterion_layer_baseline.json",
+ "reports": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline",
+ "bucket": "not_stated",
+ "report_cell_rows": 1687,
+ "picked": 415,
+ "buckets_all_rows": {
+  "has_related_no_assertion": 308,
+  "citation": 344,
+  "other": 970,
+  "format": 1016,
+  "not_stated": 1220,
+  "value_wrong": 21,
+  "mention_only": 1
+ },
+ "sample": [
+  {
+   "idx": 1,
+   "task_id": "task7",
+   "dim": "info_recall",
+   "criterion": "明确将‘先租后售’住房定义为一种先租赁，然后根据合同出售给承租人的模式。",
+   "spans": [
+    "先租后售"
+   ],
+   "reason": "文章定义了先入住并缴租、满足条件后按规则分期购买产权的机制，但没有说明根据合同出售给承租人。",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-1.md",
+   "occurrences": [
+    {
+     "shape": "heading",
+     "before": "一\"补人头为主、补砖头为辅\"的组合，与北大—林肯中心研究总结的西欧北欧经验一致：自1970年代末以来需求方补贴已成为许多国家住房补贴的主要支出方式[25]。 #### 6.2 \"",
+     "hit": "先租后售",
+     "after": "\"住房的制度流程 \"先租后售\"指受益人先行入住政府或机构持有的保障性和共有产权住房并按支付能力缴纳租金，在满足一定居住、就业与资格年限后，再按事先规则分期购买部分或全部产权的渐进"
+    },
+    {
+     "shape": "prose",
+     "before": "组合，与北大—林肯中心研究总结的西欧北欧经验一致：自1970年代末以来需求方补贴已成为许多国家住房补贴的主要支出方式[25]。 #### 6.2 \"先租后售\"住房的制度流程 \"",
+     "hit": "先租后售",
+     "after": "\"指受益人先行入住政府或机构持有的保障性和共有产权住房并按支付能力缴纳租金，在满足一定居住、就业与资格年限后，再按事先规则分期购买部分或全部产权的渐进取得机制。在本报告方案中，它与"
+    },
+    {
+     "shape": "prose",
+     "before": "的公共购房基金负责持有物业的公共份额，租户就公共份额缴纳象征性租金，达到年限后按届时评估价增购，退出或不合资格时公共份额回流基金循环使用。 中国虽不存在截至2021年全国统一的\"",
+     "hit": "先租后售",
+     "after": "\"法定制度，但地方规章提供了可直接借鉴的流程模板。厦门市高层次人才住房规则规定：入住并工作满5年方可上市交易，且须按原购房价与市场价差价的55%向政府缴交土地收益；满10年后每多服"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "task_id": "task1+",
+   "dim": "analysis",
+   "criterion": "Correctly categorize the outcome of India's 'Janani Suraksha Yojana,' where the wealthy benefited significantly more than the poor despite geographical targeting, under 'Targeting Errors'.",
+   "spans": [
+    "Janani Suraksha Yojana",
+    "Targeting Errors"
+   ],
+   "reason": "The article discusses JSY non-payment, documentation, parity, education, and distance barriers, but does not state that wealthy groups benefited significantly more than poor groups despite geographical targeting.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-2.md",
+   "occurrences": [
+    {
+     "shape": "prose",
+     "before": "JSY and PMMVY — maternity benefits gated by documents and conditionality **Objective.**",
+     "hit": "Janani Suraksha Yojana",
+     "after": "(2005) pays cash incentives for institutional delivery; PMMVY (2017, under NFSA Section 4"
+    },
+    {
+     "shape": "prose",
+     "before": "PM-JAY utilisation and access barriers through 2023. [27] UNFPA. Concurrent assessment of",
+     "hit": "Janani Suraksha Yojana",
+     "after": ". [28] Peer-reviewed study of JSY uptake and home delivery in Ujjain, *Reproductive Health"
+    }
+   ]
+  },
+  {
+   "idx": 12,
+   "task_id": "task55",
+   "dim": "info_recall",
+   "criterion": "In the 'Feature Enrichment' section, explicitly mention data sources including social media (e.g., StockTwits, Twitter) and news articles.",
+   "spans": [
+    "Feature Enrichment"
+   ],
+   "reason": "The article mentions business news and Wall Street Journal front pages, but it does not mention social-media sources such as StockTwits or Twitter; therefore the requested combination of sources is not explicitly satisfied.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-12.md",
+   "occurrences": []
+  },
+  {
+   "idx": 22,
+   "task_id": "task10",
+   "dim": "info_recall",
+   "criterion": "The table 'Summary of Incentive Policies by Country' includes the country 'Spain', with the policy 'Incentives for vehicle acquisitions (PLAN MOVEA)', and the year 2017.",
+   "spans": [
+    "Summary of Incentive Policies by Country",
+    "Spain",
+    "Incentives for vehicle acquisitions (PLAN MOVEA"
+   ],
+   "reason": "The article discusses Plan MOVES, not Plan MOVEA, and does not state this policy for 2017.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-22.md",
+   "occurrences": [
+    {
+     "shape": "table",
+     "before": "to manufacturer phase-out; California required ZEV supply for model years 2018-2025. | |",
+     "hit": "Spain",
+     "after": "| Plan MOVES (RD 72/2019) | 2019 | Approximately EUR 5,000 vehicle grant plus charging su"
+    },
+    {
+     "shape": "prose",
+     "before": "welve jurisdictions — Germany, France, the Netherlands, the United States, Canada, Italy,",
+     "hit": "Spain",
+     "after": ", Belgium, Portugal, Turkey, Denmark and Switzerland — chosen to span the main design fami"
+    },
+    {
+     "shape": "table",
+     "before": "CO₂ malus until Mar 2020** | D.Lgs 257/2016 infra framework; ZTL/free parking local | | **",
+     "hit": "Spain",
+     "after": "** [15] | Plan MOVES (RD 72/2019, €45m, regionally run): ~€5,000 light-EV grant + mandator"
+    },
+    {
+     "shape": "prose",
+     "before": "anada's brand-new iZEV offered CAD 5,000 as a point-of-sale rebate. Portugal's €3,000 and",
+     "hit": "Spain",
+     "after": "'s ~€5,000 sat lower on the scale, and Spain's was explicitly temporary — Plan MOVES close"
+    },
+    {
+     "shape": "prose",
+     "before": "a point-of-sale rebate. Portugal's €3,000 and Spain's ~€5,000 sat lower on the scale, and",
+     "hit": "Spain",
+     "after": "'s was explicitly temporary — Plan MOVES closed on 31 December 2019 itself, replaced only"
+    },
+    {
+     "shape": "prose",
+     "before": "ral flagship schemes were **subnationally administered** even under national frameworks —",
+     "hit": "Spain",
+     "after": "'s MOVES ran through the autonomous communities, Belgium's vehicle taxation was fully regi"
+    }
+   ]
+  },
+  {
+   "idx": 24,
+   "task_id": "task60",
+   "dim": "info_recall",
+   "criterion": "Clearly state that 'Luna 25' aimed to land on the lunar South Pole with a robotic arm, but ultimately crashed.",
+   "spans": [
+    "Luna 25"
+   ],
+   "reason": "The article states that Luna 25 aimed for a south-polar landing and crashed, but does not mention that it had a robotic arm.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-24.md",
+   "occurrences": [
+    {
+     "shape": "heading",
+     "before": "engineering distinct from the robotic ILRS [24]. ### 3.4 Russia's return and the loss of",
+     "hit": "Luna 25",
+     "after": "Russia's Luna program marked its return to the Moon after nearly fifty years when **Luna"
+    },
+    {
+     "shape": "prose",
+     "before": "a 25 Russia's Luna program marked its return to the Moon after nearly fifty years when **",
+     "hit": "Luna 25",
+     "after": "** launched on 11 August 2023 from Vostochny aboard a Soyuz-2.1b/Fregat, the first Russian"
+    },
+    {
+     "shape": "prose",
+     "before": "of Pontécoulant G — about 400 km short of the intended site — physically confirming that",
+     "hit": "Luna 25",
+     "after": "crashed before any landing attempt was made [4]. The failure was widely attributed in par"
+    },
+    {
+     "shape": "table",
+     "before": "(23 Aug 2023), making India the fourth nation to land on the Moon (completed) [21][4] | |",
+     "hit": "Luna 25",
+     "after": "(2023) | Russia (Roscosmos) | First Russian lunar mission since 1976; crashed on 19 Aug 2"
+    },
+    {
+     "shape": "prose",
+     "before": "analogous Luna-26 relay role depended on an orbiter that had not yet been launched after",
+     "hit": "Luna 25",
+     "after": "'s failure [19][31]. ### 7.3 Near-Side Mare Sites and Specialty Destinations Beyond the"
+    },
+    {
+     "shape": "bullet",
+     "before": "english.news.cn/20231025/197ca42b8ae24ed6b1b4e5fba949fdbc/c.html 4. Space.com — \"Russia's",
+     "hit": "Luna 25",
+     "after": "Moon crash site: LRO photos,\" 31 Aug 2023. https://www.space.com/russia-luna-25-moon-cras"
+    }
+   ]
+  },
+  {
+   "idx": 40,
+   "task_id": "task16+",
+   "dim": "info_recall",
+   "criterion": "The defense type of the method proposed by Zhou et al. in 2019 in 'Adversarial WiFi sensing for privacy preservation of human behaviors' is correctly identified as 'Active Defense'.",
+   "spans": [
+    "Adversarial WiFi sensing for privacy preservation of human behaviors",
+    "Active Defense"
+   ],
+   "reason": "The specified method is not mentioned, so its defense type is not identified.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-40.md",
+   "occurrences": []
+  },
+  {
+   "idx": 47,
+   "task_id": "task19",
+   "dim": "info_recall",
+   "criterion": "在对比表中，正确指出Monasca的‘工作范畴’是‘Cloud’。",
+   "spans": [
+    "工作范畴",
+    "Cloud"
+   ],
+   "reason": "文章的对比表及正文均未提及 Monasca。",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-47.md",
+   "occurrences": [
+    {
+     "shape": "prose",
+     "before": "联、关联上下文、拓扑与依赖映射、统一或单一事实来源、探索式查询、告警、可扩展性以及对云、边缘、容器和多云等环境的支持；第二部分提供一张严格的方案对比矩阵，字段限定为“解决方案名称、",
+     "hit": "工作范畴",
+     "after": "、多租户支持、多层监控支持、数据来源、是否开源”，覆盖学术界项目 EMMCS、ZerOps4E、FMonE、SmartX MVF、CLAMBS，以及工业界方案 Prometheus"
+    },
+    {
+     "shape": "prose",
+     "before": "rometheus、Jaeger、OpenTelemetry、ELK Stack、Instana、Splunk、Dynatrace、Datadog），字段严格限定为：解决方案名称、",
+     "hit": "工作范畴",
+     "after": "、多租户支持、多层监控支持、数据来源、是否开源。所有取值以各方案的原始论文、机构知识库记录、官方文档与代码仓库中**明确陈述**的内容为准，评估对象是方案自身边界内的能力，不假设由"
+    },
+    {
+     "shape": "table",
+     "before": "法相区分。凡公开证据未明确说明的字段一律标注“未明确”，不作推断。取值口径：是 / 否 / 部分 / 不适用 / 未明确。 ### 5.2 方案对比矩阵 | 解决方案名称 |",
+     "hit": "工作范畴",
+     "after": "| 多租户支持 | 多层监控支持 | 数据来源 | 是否开源 | |---|---|---|---|---|---| | EMMCS（Khoudali 等，2019）[16][1"
+    },
+    {
+     "shape": "prose",
+     "before": "[5]，以及 Brave New Geek、LogicMonitor、Dynatrace、OpsRamp/ScienceLogic、VMware Wavefront、Google",
+     "hit": "Cloud",
+     "after": "等厂商与工程实践来源 [6][7][8][9][10][11][12][13]。方案对比部分则基于对各方案原始论文、机构知识库记录、GitHub 仓库与官方产品文档的逐项核验。"
+    },
+    {
+     "shape": "prose",
+     "before": "先行指标，对小窗口（如一分钟）内的 P99 响应时间进行测量可以给出非常早期的预警”[1]。 在实践层面，SRE 建议仪表盘通常应包含这四项信号的一个版本 [1]；Google",
+     "hit": "Cloud",
+     "after": "的数据管道监控最佳实践博客也将四大黄金指标直接应用于数据流水线的健康度量 [10]。 ### 3.4 支柱与黄金指标的关系及反方观点 三大支柱与四大黄金指标并非并列的两套体系"
+    },
+    {
+     "shape": "table",
+     "before": "是（主机代理自动发现并覆盖基础设施→应用→用户体验） | 指标（1 秒粒度）、追踪（100% 采样）、日志、事件 | 否（专有闭源） | | Splunk（Enterprise/",
+     "hit": "Cloud",
+     "after": "）[30][31] | 企业机器数据/日志分析与可观测性（数据中心、云、容器） | 否（单实例无原生多租户，需分开部署实例；Cloud 按客户提供隔离实例） | 是（基础设施/主机"
+    }
+   ]
+  },
+  {
+   "idx": 48,
+   "task_id": "task69",
+   "dim": "info_recall",
+   "criterion": "Under 'Capability Enhancement' advantage, mention acquiring domain knowledge by integrating database tools.",
+   "spans": [
+    "Capability Enhancement"
+   ],
+   "reason": "The Capability Enhancement section discusses retrieval and external evidence, but does not mention acquiring domain knowledge by integrating database tools.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-48.md",
+   "occurrences": [
+    {
+     "shape": "heading",
+     "before": "context, tight interactive loops, strict tail reliability, or low latency [28]. ### 2.1",
+     "hit": "Capability Enhancement",
+     "after": "*Mechanism.* Grounding answers in retrieved evidence, iterating with self-reflection and"
+    }
+   ]
+  },
+  {
+   "idx": 54,
+   "task_id": "task71",
+   "dim": "info_recall",
+   "criterion": "The table must state the research findings by Karim and Mustapha in 2020 in 'Students’ perception on the use of digital mind map to stimulate creativity and critical thinking in ESL writing course' that creativity was scaffolded but agency remained instructor-directed.",
+   "spans": [
+    "Students"
+   ],
+   "reason": "The article does not mention this study or these findings.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-54.md",
+   "occurrences": []
+  },
+  {
+   "idx": 64,
+   "task_id": "task26",
+   "dim": "info_recall",
+   "criterion": "In the research methods comparison table, clearly state that sample accessibility for in vivo isolation (mouse model) is 'High' (for institutions with immunology research capabilities).",
+   "spans": [
+    "High"
+   ],
+   "reason": "The article describes mouse models as controlled but scale-limited; it does not state that sample accessibility is high for institutions with immunology capabilities.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-64.md",
+   "occurrences": [
+    {
+     "shape": "table",
+     "before": "rminally Exhausted (Tex-term) | |---|---|---|---| | **TCF-1** (*Tcf7*) | Low / absent | **",
+     "hit": "High",
+     "after": "** — defining marker; required for self-renewal and PD-1-blockade response [14][15][16] |"
+    },
+    {
+     "shape": "table",
+     "before": "| Moderate-high (with T-bet, drives terminal effector differentiation) | Low [6][16] | **",
+     "hit": "High",
+     "after": "** — Blimp-1^hi defines severe/terminal exhaustion; links to metabolic defect via PD-1/Bli"
+    },
+    {
+     "shape": "table",
+     "before": "with TCF-1 in progenitor-like cells; model-dependent relationship with TCF-1 [8][9][19] |",
+     "hit": "High",
+     "after": "and sustained — master epigenetic programmer; required for Tex formation; drives chromati"
+    },
+    {
+     "shape": "table",
+     "before": "tomizable starting populations; reproducible across batches | | **Mechanistic studies** |",
+     "hit": "High",
+     "after": "est physiological fidelity: authentic tissue niche, antigen kinetics, inflammatory milieu,"
+    }
+   ]
+  },
+  {
+   "idx": 70,
+   "task_id": "task28",
+   "dim": "info_recall",
+   "criterion": "In the \"Medical Device Design\" section, explicitly mention the \"SIMULIA Living Heart\" project, a collaboration between Dassault Systèmes and the U.S. Food and Drug Administration (FDA).",
+   "spans": [
+    "Medical Device Design",
+    "SIMULIA Living Heart"
+   ],
+   "reason": "The section does not mention the SIMULIA Living Heart project or this collaboration.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-70.md",
+   "occurrences": [
+    {
+     "shape": "heading",
+     "before": "ified as adjacent enabling technology rather than a digital-twin claim. ## 3. Part One —",
+     "hit": "Medical Device Design",
+     "after": "### 3.1 FDA's premarket pathway and the first approvals The medical-device sector is wh"
+    }
+   ]
+  },
+  {
+   "idx": 70,
+   "task_id": "task28",
+   "dim": "info_recall",
+   "criterion": "In the \"Personalized Medicine\" section, mention a study developing patient-physician digital twin dyads for oropharyngeal cancer to simulate treatment outcomes.",
+   "spans": [
+    "Personalized Medicine"
+   ],
+   "reason": "The Personalized Medicine section does not mention oropharyngeal cancer or patient-physician digital twin dyads.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-70.md",
+   "occurrences": [
+    {
+     "shape": "heading",
+     "before": "is insufficient to separate deployed services from research prototypes. ## 7. Part One —",
+     "hit": "Personalized Medicine",
+     "after": "### 7.1 Diabetes, kidney disease, and multi-omics screening Three programs illustrate t"
+    }
+   ]
+  },
+  {
+   "idx": 72,
+   "task_id": "task78",
+   "dim": "info_recall",
+   "criterion": "Clearly state that the full name of MDS-PD is “International Parkinson and Movement Disorder Society”.",
+   "spans": [
+    "International Parkinson and Movement Disorder Society"
+   ],
+   "reason": "The report names the International Parkinson and Movement Disorder Society but does not give that as the full name of MDS-PD.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-72.md",
+   "occurrences": [
+    {
+     "shape": "prose",
+     "before": "clusions had aged poorly and their cardinal signs lacked operational definitions [6]. The",
+     "hit": "International Parkinson and Movement Disorder Society",
+     "after": "convened a Task Force on the Definition of Parkinson's Disease, introduced by Berg et al."
+    }
+   ]
+  },
+  {
+   "idx": 92,
+   "task_id": "task35",
+   "dim": "info_recall",
+   "criterion": "In the capability comparison table, clearly state that WaterCress, WMOST possess the 'Average Runoff Assessment' capability under SWM.",
+   "spans": [
+    "Average Runoff Assessment"
+   ],
+   "reason": "WaterCress is marked as possessing average runoff assessment, but WMOST is marked unknown, so the requested pair is not stated.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-92.md",
+   "occurrences": [
+    {
+     "shape": "table",
+     "before": "Infrastructure (GI) | ? | ? | ? | ? | ? | ? | ? | ✓ [18] | ✓ [5] | ? | ? | ✓ [13] | ? | |",
+     "hit": "Average Runoff Assessment",
+     "after": "| ✓ [12] | ✓ [1] | ✓ [4] | ✓ [10] | ? | ? | ? | ✓ [18] | ✓ [5] | ? | ? | ? | ? | | Rainfa"
+    }
+   ]
+  },
+  {
+   "idx": 94,
+   "task_id": "task35+",
+   "dim": "analysis",
+   "criterion": "In the inequality analysis table, for Lukanga WSC: 'Interview Season' difference is 53.8 percentage points, ratio is 4.3.",
+   "spans": [
+    "Interview Season"
+   ],
+   "reason": "The article does not provide the required Lukanga interview-season difference of 53.8 percentage points or ratio of 4.3.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-94.md",
+   "occurrences": []
+  },
+  {
+   "idx": 94,
+   "task_id": "task35+",
+   "dim": "analysis",
+   "criterion": "In the inequality analysis table, for Western WSC: 'Wealth' difference is -31.1 percentage points, ratio is 0.4.",
+   "spans": [
+    "Wealth"
+   ],
+   "reason": "The article does not provide the requested Western WSC wealth difference and ratio. It states that the inequality contrasts were not computed.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-94.md",
+   "occurrences": [
+    {
+     "shape": "prose",
+     "before": "season, and language group. Against the ZDHS 2018 public files, the status is as follows.",
+     "hit": "Wealth",
+     "after": "quintile (HV270/HV271), household size (HV009), water-source type (HV201), and interview"
+    },
+    {
+     "shape": "table",
+     "before": "Required categories absent from public microdata; not tabulated in FR361 [12][14] | | 2 |",
+     "hit": "Wealth",
+     "after": ": richest vs poorest quintile | HV270/HV271 × HV201A | Computable with licensed microdata"
+    },
+    {
+     "shape": "table",
+     "before": "t not published for HV201A | No — requires licensed microdata [8][11][12] | | Household |",
+     "hit": "Wealth",
+     "after": "quintile | Descriptive equity gradients for related indicators | ~57% vs ~3% lowest/highe"
+    }
+   ]
+  },
+  {
+   "idx": 98,
+   "task_id": "task37",
+   "dim": "info_recall",
+   "criterion": "Clearly state that 'Mary Lou Williams: A Keyboard History' included tracks of personal significance to her, such as 'Fandangle' learned from her mother and her own composition 'Roll ‘Em'.",
+   "spans": [
+    "Mary Lou Williams: A Keyboard History",
+    "Fandangle",
+    "Roll"
+   ],
+   "reason": "The article does not mention Mary Lou Williams: A Keyboard History, Fandangle, or Roll ‘Em.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-98.md",
+   "occurrences": []
+  },
+  {
+   "idx": 102,
+   "task_id": "task39+",
+   "dim": "info_recall",
+   "criterion": "In the table, under the 'Psychological and Social Health' category, 'Specific Indicators' should include 'Conduct/pro-social behavior', with the research source as 'Carson et al. in 2016 in \"Systematic review of sedentary behaviour and health indicators in school-aged children and youth: an update\"', and the conclusion as 'Negative Impact'.",
+   "spans": [
+    "Psychological and Social Health",
+    "Specific Indicators",
+    "Conduct/pro-social behavior",
+    "Carson et al. in 2016 in",
+    "and the conclusion as"
+   ],
+   "reason": "The article discusses prosocial behavior, but does not include this indicator with the specified Carson et al. source and negative conclusion.",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-102.md",
+   "occurrences": [
+    {
+     "shape": "bullet",
+     "before": "ss, Injury, and Sedentary Behavior 3. Cognitive Abilities and Brain Structure/Function 4.",
+     "hit": "Psychological and Social Health",
+     "after": ": Positive Effects and IGD Correlates 5. Synthesis: Heterogeneity, Causal Uncertainty, and"
+    },
+    {
+     "shape": "heading",
+     "before": "imitation — association versus causation — is developed further in Section 5. --- ## 4.",
+     "hit": "Psychological and Social Health",
+     "after": ": Positive Effects and IGD Correlates This chapter covers the psychological and social di"
+    }
+   ]
+  },
+  {
+   "idx": 121,
+   "task_id": "task97",
+   "dim": "info_recall",
+   "criterion": "在“相关研究综述”部分，明确引用Jiaoe Hong在2011年发表于《Transportation》的研究 'Transport infrastructure and regional economic growth: Evidence from China'，并指出其发现：在中国（1998-2007年数据），航空运输基础设施的贡献较弱。",
+   "spans": [
+    "相关研究综述",
+    "Transport infrastructure and regional economic growth: Evidence from China"
+   ],
+   "reason": "报告没有提及Hong的研究或航空运输基础设施贡献较弱这一发现。",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-121.md",
+   "occurrences": [
+    {
+     "shape": "bullet",
+     "before": "e of Contents - [Chapter 1 理论框架：机场经济影响的类型与因果关系的分类](#理论框架：机场经济影响的类型与因果关系的分类) - [Chapter 2",
+     "hit": "相关研究综述",
+     "after": "：国际证据与中国证据](#相关研究综述：国际证据与中国证据) - [Chapter 3 案例分析：江苏省2008—2018年GDP与机场旅客吞吐量](#案例分析：江苏省2008—2"
+    },
+    {
+     "shape": "bullet",
+     "before": "hapter 1 理论框架：机场经济影响的类型与因果关系的分类](#理论框架：机场经济影响的类型与因果关系的分类) - [Chapter 2 相关研究综述：国际证据与中国证据](#",
+     "hit": "相关研究综述",
+     "after": "：国际证据与中国证据) - [Chapter 3 案例分析：江苏省2008—2018年GDP与机场旅客吞吐量](#案例分析：江苏省2008—2018年gdp与机场旅客吞吐量) #"
+    },
+    {
+     "shape": "heading",
+     "before": "度须逐研究评级；任何机场—增长命题都应表述为条件性命题，其符号与量级取决于区位、机场等级与产业结构。这三个原则将贯穿第二部分的研究综述和第三部分的江苏案例分析。 ## 第二部分",
+     "hit": "相关研究综述",
+     "after": "：国际证据与中国证据 本部分按\"识别强度\"分层综述2019年6月30日以前公开的主要实证研究：先述国际证据（准实验、工具变量横截面、面板协整/Granger因果、行业与官方综述）"
+    }
+   ]
+  },
+  {
+   "idx": 123,
+   "task_id": "task46+",
+   "dim": "info_recall",
+   "criterion": "明确定义“非常规住房”（Unusual Housing）趋势，指出其为将非典型结构（如集装箱、船屋）用作住宅。",
+   "spans": [
+    "非常规住房"
+   ],
+   "reason": "文章定义并举例了车辆居住、轮上微型屋和集装箱，但没有提及船屋。",
+   "report": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline/idx-123.md",
+   "occurrences": [
+    {
+     "shape": "prose",
+     "before": "### 1.3 五类趋势作为分析透镜而非互斥箱 在上述寄存器之上，本报告使用五种分析型类别组织经验材料：非正规市场动态、附属住宅单元（ADUs）、未经授权改造/加建/变更用途、",
+     "hit": "非常规住房",
+     "after": "实践、以及对土地或公共/私人空间的侵占/占用。需要在一开始就强调：这五类是**观察镜头而非互斥的分类抽屉**。混合案例恰恰证明了这一点——南非后院 dwelling 同时涉及不正规"
+    },
+    {
+     "shape": "prose",
+     "before": "## 2. 第一部分：全球主要住房非正规性趋势的分类、定义与实例 本部分逐一定义并例证五类趋势。每一类都以\"缺陷位于何处\"作为区分标准，并给出跨地区实例；同时强调 ADUs 与",
+     "hit": "非常规住房",
+     "after": "并非天然非法，其归类随法域与时间而变。 ### 2.1 非正规市场动态（Category A） **定义。** 缺陷在于交换环节——出租、出售、分割或经纪——而非建筑本身。诊断"
+    },
+    {
+     "shape": "heading",
+     "before": "件都涉及富裕家庭，说明 C 类跨越收入阶层[10]。德里的住宅改作付费寄宿/旅馆（PG/hostel）用途而不办理转换手续，则是典型的未经授权用途变更[10]。 ### 2.4",
+     "hit": "非常规住房",
+     "after": "实践（Category D） **定义。** 指超出\"独栋或公寓\"常规之外的居住形态或做法：车辆居住、轮上微型屋（THOW）、集装箱、前店后住/职住合一，以及历史上的笼屋/微型格"
+    },
+    {
+     "shape": "prose",
+     "before": "lling\"之外[18][19]。美国联邦与州层面对 RV 的定义要求\"主要用于休闲、露营、旅行或季节性居住而非永久居住\"，正是这一条款把全职车辆居住变成分区违规[18]。结论是：",
+     "hit": "非常规住房",
+     "after": "并非天生非正规，只有在分类否认其居住身份时才转为非正规。 ### 2.5 侵占/占用土地或公共与私人空间（Category E） **定义。** 缺陷在于对他人或公共空间的占有"
+    },
+    {
+     "shape": "table",
+     "before": "| | C 未经授权改造/加建/变更 | 建筑作业或用途 | 埃及加层、土耳其 kaçak、香港 UBW、印度拆除案、德里改 PG | 建筑规范/安全 + 行政不合规 | | D",
+     "hit": "非常规住房",
+     "after": "| 居住形态分类 | Portland 允许 RV/THOW vs Spur/Fresno/GA/BC 限制 | 行政不合规（分类依赖） | | E 侵占/占用空间 | 对土地/"
+    },
+    {
+     "shape": "prose",
+     "before": "机制，但现有可用材料对灾后自建等案例的来源与截止日期核验不足，因此不把它们作为事实依据。美国车辆居住可被视为住房成本压力下的家庭应对方式；但在本报告的证据范围内，相关驱动的论证限于",
+     "hit": "非常规住房",
+     "after": "在不同法域中被如何分类，以及波特兰明确允许部分轮上居所的制度实例[17][18]。就趋势映射而言，适应需求最直接关联 D 类，也可能促使家庭渐进加建（C）或通过非正规租赁（A）获得"
+    }
+   ]
+  }
+ ]
+}

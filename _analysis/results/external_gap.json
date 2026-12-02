@@ -1,0 +1,158 @@
+{
+ "task_universe": 132,
+ "frameworks": [
+  "Doubao-DeepResearch",
+  "GPT-o3-DeepResearch",
+  "Gemini2.5-Pro-DeepResearch",
+  "Gemini3-Pro-DeepResearch",
+  "Grok-DeepSearch",
+  "Perplexity-Research",
+  "Qwen-3-Max-DeepResearch"
+ ],
+ "total_criteria_denominator": 3880,
+ "arms": {
+  "baseline": {
+   "label": "baseline",
+   "dir": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline",
+   "criteria_with_spans": 3880,
+   "cells": [
+    {
+     "K": 4,
+     "strict": false,
+     "denominator": 3880,
+     "we_absent_others_present": 243,
+     "we_present_others_absent": 171,
+     "dims": {
+      "info_recall": 137,
+      "analysis": 39,
+      "presentation": 67
+     },
+     "dims_rev": {
+      "info_recall": 127,
+      "analysis": 42,
+      "presentation": 2
+     }
+    },
+    {
+     "K": 4,
+     "strict": true,
+     "denominator": 3648,
+     "we_absent_others_present": 215,
+     "we_present_others_absent": 150,
+     "dims": {
+      "info_recall": 130,
+      "analysis": 27,
+      "presentation": 58
+     },
+     "dims_rev": {
+      "info_recall": 118,
+      "analysis": 30,
+      "presentation": 2
+     }
+    },
+    {
+     "K": 5,
+     "strict": false,
+     "denominator": 3880,
+     "we_absent_others_present": 182,
+     "we_present_others_absent": 88,
+     "dims": {
+      "info_recall": 107,
+      "analysis": 30,
+      "presentation": 45
+     },
+     "dims_rev": {
+      "info_recall": 68,
+      "analysis": 18,
+      "presentation": 2
+     }
+    },
+    {
+     "K": 5,
+     "strict": true,
+     "denominator": 3648,
+     "we_absent_others_present": 162,
+     "we_present_others_absent": 84,
+     "dims": {
+      "info_recall": 104,
+      "analysis": 18,
+      "presentation": 40
+     },
+     "dims_rev": {
+      "info_recall": 66,
+      "analysis": 16,
+      "presentation": 2
+     }
+    },
+    {
+     "K": 6,
+     "strict": false,
+     "denominator": 3880,
+     "we_absent_others_present": 76,
+     "we_present_others_absent": 46,
+     "dims": {
+      "info_recall": 47,
+      "analysis": 10,
+      "presentation": 19
+     },
+     "dims_rev": {
+      "info_recall": 33,
+      "analysis": 11,
+      "presentation": 2
+     }
+    },
+    {
+     "K": 6,
+     "strict": true,
+     "denominator": 3648,
+     "we_absent_others_present": 75,
+     "we_present_others_absent": 46,
+     "dims": {
+      "info_recall": 47,
+      "analysis": 10,
+      "presentation": 18
+     },
+     "dims_rev": {
+      "info_recall": 33,
+      "analysis": 11,
+      "presentation": 2
+     }
+    },
+    {
+     "K": 7,
+     "strict": false,
+     "denominator": 3880,
+     "we_absent_others_present": 38,
+     "we_present_others_absent": 19,
+     "dims": {
+      "info_recall": 27,
+      "analysis": 4,
+      "presentation": 7
+     },
+     "dims_rev": {
+      "info_recall": 14,
+      "analysis": 4,
+      "presentation": 1
+     }
+    },
+    {
+     "K": 7,
+     "strict": true,
+     "denominator": 3648,
+     "we_absent_others_present": 38,
+     "we_present_others_absent": 19,
+     "dims": {
+      "info_recall": 27,
+      "analysis": 4,
+      "presentation": 7
+     },
+     "dims_rev": {
+      "info_recall": 14,
+      "analysis": 4,
+      "presentation": 1
+     }
+    }
+   ]
+  }
+ }
+}

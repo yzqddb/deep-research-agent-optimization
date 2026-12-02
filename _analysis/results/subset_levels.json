@@ -1,0 +1,149 @@
+{
+  "bench": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II",
+  "subsets": {
+    "comply6": [
+      2,
+      22,
+      43,
+      47,
+      68,
+      78
+    ],
+    "analysis6": [
+      1,
+      2,
+      34,
+      42,
+      94,
+      116
+    ]
+  },
+  "arms": {
+    "baseline": {
+      "all": {
+        "n": 132,
+        "macro": 0.4223
+      },
+      "comply6": {
+        "n": 6,
+        "macro": 0.3704
+      },
+      "analysis6": {
+        "n": 6,
+        "macro": 0.2624
+      }
+    },
+    "base6c": {
+      "all": {
+        "n": 6,
+        "macro": 0.2875
+      },
+      "comply6": {
+        "n": 6,
+        "macro": 0.2875
+      },
+      "analysis6": {
+        "n": 1,
+        "macro": 0.1468
+      }
+    },
+    "r5": {
+      "all": {
+        "n": 6,
+        "macro": 0.3874
+      },
+      "comply6": {
+        "n": 6,
+        "macro": 0.3874
+      },
+      "analysis6": {
+        "n": 1,
+        "macro": 0.1743
+      }
+    },
+    "r6": {
+      "all": {
+        "n": 6,
+        "macro": 0.3491
+      },
+      "comply6": {
+        "n": 6,
+        "macro": 0.3491
+      },
+      "analysis6": {
+        "n": 1,
+        "macro": 0.1927
+      }
+    },
+    "base6a": {
+      "all": {
+        "n": 5,
+        "macro": 0.2674
+      },
+      "comply6": {
+        "n": 1,
+        "macro": 0.1101
+      },
+      "analysis6": {
+        "n": 5,
+        "macro": 0.2674
+      }
+    },
+    "r6a": {
+      "all": {
+        "n": 0,
+        "macro": null
+      },
+      "comply6": {
+        "n": 0,
+        "macro": null
+      },
+      "analysis6": {
+        "n": 0,
+        "macro": null
+      }
+    },
+    "pf": {
+      "all": {
+        "n": 6,
+        "macro": 0.2353
+      },
+      "comply6": {
+        "n": 1,
+        "macro": 0.1193
+      },
+      "analysis6": {
+        "n": 6,
+        "macro": 0.2353
+      }
+    },
+    "p0_v2_20": {
+      "all": {
+        "n": 132,
+        "macro": 0.417
+      },
+      "comply6": {
+        "n": 6,
+        "macro": 0.3411
+      },
+      "analysis6": {
+        "n": 6,
+        "macro": 0.2488
+      }
+    },
+    "p0_v2_20_cs8b": {
+      "all": {
+        "n": 43,
+        "macro": 0.4065
+      },
+      "comply6": {
+        "n": 3,
+        "macro": 0.2751
+      },
+      "analysis6": {
+        "n": 4,
+        "macro": 0.3145
+      }
+    }
+  }
+}

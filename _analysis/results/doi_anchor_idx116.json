@@ -1,0 +1,270 @@
+{
+ "idx": 116,
+ "window": 400,
+ "arms": [
+  {
+   "work": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_pf/ms_deepresearch_v2_pf/task45+",
+   "corpus": {
+    "report": 1,
+    "notes": 26,
+    "bodies": 211
+   },
+   "corpus_dois": 372,
+   "claims": {
+    "Western doctrine": {
+     "report": {
+      "hits": 2,
+      "hits_with_doi": 1,
+      "example_doi": [
+       "10.1109/ACSAT.2015.10"
+      ]
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "verdict": {
+      "total_hits": 2,
+      "hits_with_doi": 1,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "Qur'anic exegesis": {
+     "report": {
+      "hits": 2,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 3,
+      "hits_with_doi": 1,
+      "example_doi": [
+       "10.https://doi.org/10.59075/669m9q25"
+      ]
+     },
+     "bodies": {
+      "hits": 1,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "verdict": {
+      "total_hits": 6,
+      "hits_with_doi": 1,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "19": {
+     "report": {
+      "hits": 123,
+      "hits_with_doi": 8,
+      "example_doi": [
+       "10.4324/9780415249126-M020-1",
+       "10.1109",
+       "10.1109/ACSAT.2015.10"
+      ]
+     },
+     "notes": {
+      "hits": 259,
+      "hits_with_doi": 16,
+      "example_doi": [
+       "10.1109/ACSAT.2015.10",
+       "10.3389/ijph.2022.1604998",
+       "10.http://dx.doi.org/10.32601/ejal.911516"
+      ]
+     },
+     "bodies": {
+      "hits": 9513,
+      "hits_with_doi": 367,
+      "example_doi": [
+       "10.1",
+       "10.3138",
+       "10.4324/9780415249126-M020-1"
+      ]
+     },
+     "verdict": {
+      "total_hits": 9895,
+      "hits_with_doi": 391,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "20": {
+     "report": {
+      "hits": 126,
+      "hits_with_doi": 24,
+      "example_doi": [
+       "10.4324/9780415249126-M020-1",
+       "10.1109/ACSAT",
+       "10.1109/ACSAT.2015.10"
+      ]
+     },
+     "notes": {
+      "hits": 303,
+      "hits_with_doi": 62,
+      "example_doi": [
+       "10.https://doi.org/10.2991/acpch-17.2018.21",
+       "10.1",
+       "10.1109/ACSAT.2015.10"
+      ]
+     },
+     "bodies": {
+      "hits": 9333,
+      "hits_with_doi": 1562,
+      "example_doi": [
+       "10.3366",
+       "10.1017",
+       "10.1353"
+      ]
+     },
+     "verdict": {
+      "total_hits": 9762,
+      "hits_with_doi": 1648,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "793": {
+     "report": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 0,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 26,
+      "hits_with_doi": 4,
+      "example_doi": [
+       "10.1007/978-3-030-92140-8_1",
+       "10.1007/978-3-031-87935-7_5",
+       "10.1016/j.mehy.2010.02.025"
+      ]
+     },
+     "verdict": {
+      "total_hits": 26,
+      "hits_with_doi": 4,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "1957": {
+     "report": {
+      "hits": 6,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 19,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "bodies": {
+      "hits": 445,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.2307/2783265"
+      ]
+     },
+     "verdict": {
+      "total_hits": 470,
+      "hits_with_doi": 3,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "67": {
+     "report": {
+      "hits": 5,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 13,
+      "hits_with_doi": 1,
+      "example_doi": [
+       "10.32601/ejal.911516",
+       "10.36667/tajdid.v29i1.934"
+      ]
+     },
+     "bodies": {
+      "hits": 933,
+      "hits_with_doi": 84,
+      "example_doi": [
+       "10.3366",
+       "10.4324/9780415249126-M020-1",
+       "10.1002/chem.200901867"
+      ]
+     },
+     "verdict": {
+      "total_hits": 951,
+      "hits_with_doi": 85,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "36": {
+     "report": {
+      "hits": 11,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 22,
+      "hits_with_doi": 3,
+      "example_doi": [
+       "10.31436/ijohs.v2i2.172",
+       "10.18502/ijps.v20i2.18206",
+       "10.32601/ejal.911516"
+      ]
+     },
+     "bodies": {
+      "hits": 788,
+      "hits_with_doi": 77,
+      "example_doi": [
+       "10.3366",
+       "10.1016/j.ijpsycho.2004.02.002",
+       "10.1016/S0304-3940(02)00462-7"
+      ]
+     },
+     "verdict": {
+      "total_hits": 821,
+      "hits_with_doi": 80,
+      "label": "documented (DOI near claim)"
+     }
+    },
+    "69": {
+     "report": {
+      "hits": 4,
+      "hits_with_doi": 0,
+      "example_doi": []
+     },
+     "notes": {
+      "hits": 15,
+      "hits_with_doi": 1,
+      "example_doi": [
+       "10.https://doi.org/10.59075/669m9q25"
+      ]
+     },
+     "bodies": {
+      "hits": 732,
+      "hits_with_doi": 67,
+      "example_doi": [
+       "10.1093/oxfordhb/9780199698646.013.11",
+       "10.http://dx.doi.org/10.1098",
+       "10.1109"
+      ]
+     },
+     "verdict": {
+      "total_hits": 751,
+      "hits_with_doi": 68,
+      "label": "documented (DOI near claim)"
+     }
+    }
+   }
+  }
+ ]
+}

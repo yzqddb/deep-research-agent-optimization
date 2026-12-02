@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-11-26T11:18:46",
+  "notes": {
+    "444eeb": {
+      "title": "T3 blocked: web search/fetch backend unavailable (no retrievable evidence)",
+      "task_id": "T3",
+      "summary": "Web search and page-fetch backends (Tavily) returned zero results / fetch failures for every query and URL during this run, so no verifiable evidence could be collected for T3.",
+      "sources": [
+        {
+          "url": "local:ms_agent.log",
+          "source_tier": "unknown",
+          "published_at": "2026-11-26"
+        },
+        {
+          "url": "local:.ms_agent/memory/deep-research-researcher-searcher_tool-0e54cc69.json",
+          "source_tier": "unknown",
+          "published_at": "2026-11-26"
+        }
+      ],
+      "tags": [
+        "infrastructure",
+        "blocker",
+        "tool-failure",
+        "T3"
+      ],
+      "quality_score": 100,
+      "created_at": "2026-11-26T11:18:41"
+    },
+    "674e8b": {
+      "title": "T2 检索中断：web_search 工具全量失效（诊断记录，非研究证据）",
+      "task_id": "T2",
+      "summary": "T2 检索任务因 web_search 工具（Tavily search 与 extract）全量失效而无法获取任何外部证据；本卡片记录完整诊断过程与本地替代语料核查结果，七类活动的证据格子一律记为 not found。",
+      "sources": [],
+      "tags": [
+        "infrastructure-failure",
+        "diagnostic",
+        "no-evidence",
+        "tavily-outage",
+        "T2"
+      ],
+      "quality_score": 0,
+      "created_at": "2026-11-26T11:18:46"
+    }
+  },
+  "analyses": {}
+}

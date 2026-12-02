@@ -1,0 +1,10922 @@
+{
+  "tasks": 132,
+  "caps": {
+    "12": {
+      "bodies_only": [
+        4,
+        337
+      ],
+      "notes_only": [
+        30,
+        340
+      ],
+      "bodies_only_share": 0.0119
+    },
+    "24": {
+      "bodies_only": [
+        7,
+        337
+      ],
+      "notes_only": [
+        41,
+        340
+      ],
+      "bodies_only_share": 0.0208
+    },
+    "36": {
+      "bodies_only": [
+        16,
+        337
+      ],
+      "notes_only": [
+        62,
+        340
+      ],
+      "bodies_only_share": 0.0475
+    },
+    "48": {
+      "bodies_only": [
+        24,
+        337
+      ],
+      "notes_only": [
+        68,
+        340
+      ],
+      "bodies_only_share": 0.0712
+    },
+    "60": {
+      "bodies_only": [
+        24,
+        337
+      ],
+      "notes_only": [
+        78,
+        340
+      ],
+      "bodies_only_share": 0.0712
+    },
+    "96": {
+      "bodies_only": [
+        37,
+        337
+      ],
+      "notes_only": [
+        105,
+        340
+      ],
+      "bodies_only_share": 0.1098
+    },
+    "all": {
+      "bodies_only": [
+        186,
+        337
+      ],
+      "notes_only": [
+        269,
+        340
+      ],
+      "bodies_only_share": 0.5519
+    }
+  },
+  "candidates": {
+    "min": 76,
+    "p50": 1503,
+    "p90": 3160,
+    "max": 12424,
+    "sum": 237285
+  },
+  "numeric_absent_from_notes": {
+    "min": 19,
+    "p50": 431,
+    "p90": 1208,
+    "max": 3273,
+    "sum": 72608
+  },
+  "per_task": [
+    {
+      "idx": 1,
+      "id": "task7",
+      "candidates": 3043,
+      "numeric_absent_from_notes": 512,
+      "body_files": 540,
+      "table_rows": 7655,
+      "numeric_rows": 5011,
+      "unique": 3043,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 2,
+      "id": "task1+",
+      "candidates": 863,
+      "numeric_absent_from_notes": 254,
+      "body_files": 347,
+      "table_rows": 2232,
+      "numeric_rows": 1362,
+      "unique": 863,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            8
+          ],
+          "notes_only": [
+            0,
+            9
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            8
+          ],
+          "notes_only": [
+            0,
+            9
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            8
+          ],
+          "notes_only": [
+            0,
+            9
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            8
+          ],
+          "notes_only": [
+            1,
+            9
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            8
+          ],
+          "notes_only": [
+            1,
+            9
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            8
+          ],
+          "notes_only": [
+            3,
+            9
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            4,
+            8
+          ],
+          "notes_only": [
+            7,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "idx": 3,
+      "id": "task51",
+      "candidates": 331,
+      "numeric_absent_from_notes": 116,
+      "body_files": 261,
+      "table_rows": 654,
+      "numeric_rows": 423,
+      "unique": 331,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 4,
+      "id": "task2+",
+      "candidates": 1968,
+      "numeric_absent_from_notes": 349,
+      "body_files": 553,
+      "table_rows": 5226,
+      "numeric_rows": 3104,
+      "unique": 1968,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "idx": 5,
+      "id": "task52",
+      "candidates": 6684,
+      "numeric_absent_from_notes": 464,
+      "body_files": 230,
+      "table_rows": 8336,
+      "numeric_rows": 7140,
+      "unique": 6684,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 6,
+      "id": "task3+",
+      "candidates": 568,
+      "numeric_absent_from_notes": 183,
+      "body_files": 356,
+      "table_rows": 1785,
+      "numeric_rows": 1051,
+      "unique": 568,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 7,
+      "id": "task53",
+      "candidates": 832,
+      "numeric_absent_from_notes": 139,
+      "body_files": 172,
+      "table_rows": 1659,
+      "numeric_rows": 1018,
+      "unique": 832,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 8,
+      "id": "task4",
+      "candidates": 12424,
+      "numeric_absent_from_notes": 1542,
+      "body_files": 153,
+      "table_rows": 18104,
+      "numeric_rows": 16441,
+      "unique": 12424,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            35
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            2,
+            35
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            6,
+            35
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            12,
+            35
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            12,
+            35
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            13,
+            35
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            35,
+            35
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 9,
+      "id": "task4+",
+      "candidates": 2596,
+      "numeric_absent_from_notes": 352,
+      "body_files": 165,
+      "table_rows": 5030,
+      "numeric_rows": 4174,
+      "unique": 2596,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 10,
+      "id": "task54",
+      "candidates": 4845,
+      "numeric_absent_from_notes": 1492,
+      "body_files": 476,
+      "table_rows": 9890,
+      "numeric_rows": 6759,
+      "unique": 4845,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 11,
+      "id": "task5+",
+      "candidates": 120,
+      "numeric_absent_from_notes": 78,
+      "body_files": 111,
+      "table_rows": 330,
+      "numeric_rows": 137,
+      "unique": 120,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 12,
+      "id": "task55",
+      "candidates": 3754,
+      "numeric_absent_from_notes": 837,
+      "body_files": 436,
+      "table_rows": 6562,
+      "numeric_rows": 4443,
+      "unique": 3754,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 13,
+      "id": "task6+",
+      "candidates": 1037,
+      "numeric_absent_from_notes": 620,
+      "body_files": 246,
+      "table_rows": 2077,
+      "numeric_rows": 1297,
+      "unique": 1037,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            2,
+            9
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            2,
+            9
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            2,
+            9
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            2,
+            9
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            2,
+            9
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            1,
+            2
+          ],
+          "notes_only": [
+            2,
+            9
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            2
+          ],
+          "notes_only": [
+            5,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "idx": 14,
+      "id": "task57",
+      "candidates": 338,
+      "numeric_absent_from_notes": 51,
+      "body_files": 287,
+      "table_rows": 1102,
+      "numeric_rows": 403,
+      "unique": 338,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 15,
+      "id": "task57+",
+      "candidates": 724,
+      "numeric_absent_from_notes": 254,
+      "body_files": 346,
+      "table_rows": 1827,
+      "numeric_rows": 789,
+      "unique": 724,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 16,
+      "id": "task8",
+      "candidates": 3354,
+      "numeric_absent_from_notes": 1991,
+      "body_files": 264,
+      "table_rows": 6319,
+      "numeric_rows": 3774,
+      "unique": 3354,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 17,
+      "id": "task8+",
+      "candidates": 4609,
+      "numeric_absent_from_notes": 2339,
+      "body_files": 389,
+      "table_rows": 11021,
+      "numeric_rows": 6540,
+      "unique": 4609,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            12
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            12
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            12
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            12
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            12
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            12
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            6,
+            12
+          ],
+          "notes_only": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "idx": 18,
+      "id": "task58",
+      "candidates": 2060,
+      "numeric_absent_from_notes": 952,
+      "body_files": 389,
+      "table_rows": 4305,
+      "numeric_rows": 2784,
+      "unique": 2060,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            4,
+            8
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            6,
+            8
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            6,
+            8
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            6,
+            8
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            7,
+            8
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            7,
+            8
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            8,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "idx": 19,
+      "id": "task9",
+      "candidates": 1612,
+      "numeric_absent_from_notes": 539,
+      "body_files": 303,
+      "table_rows": 4013,
+      "numeric_rows": 2261,
+      "unique": 1612,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 20,
+      "id": "task59",
+      "candidates": 359,
+      "numeric_absent_from_notes": 228,
+      "body_files": 164,
+      "table_rows": 1096,
+      "numeric_rows": 457,
+      "unique": 359,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            5
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            5
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            3,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "idx": 21,
+      "id": "task59+",
+      "candidates": 512,
+      "numeric_absent_from_notes": 171,
+      "body_files": 473,
+      "table_rows": 1383,
+      "numeric_rows": 685,
+      "unique": 512,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 22,
+      "id": "task10",
+      "candidates": 779,
+      "numeric_absent_from_notes": 262,
+      "body_files": 168,
+      "table_rows": 1006,
+      "numeric_rows": 805,
+      "unique": 779,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "idx": 23,
+      "id": "task10+",
+      "candidates": 1473,
+      "numeric_absent_from_notes": 283,
+      "body_files": 467,
+      "table_rows": 3480,
+      "numeric_rows": 2200,
+      "unique": 1473,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            2,
+            4
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            2,
+            4
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            2,
+            4
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            2,
+            4
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            2,
+            4
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            2,
+            4
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            4
+          ],
+          "notes_only": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "idx": 24,
+      "id": "task60",
+      "candidates": 3523,
+      "numeric_absent_from_notes": 1221,
+      "body_files": 379,
+      "table_rows": 9730,
+      "numeric_rows": 6055,
+      "unique": 3523,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            4
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            4
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            4
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            4
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            4
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            4
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            4,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "idx": 25,
+      "id": "task11",
+      "candidates": 1778,
+      "numeric_absent_from_notes": 1184,
+      "body_files": 198,
+      "table_rows": 3143,
+      "numeric_rows": 2566,
+      "unique": 1778,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            1,
+            24
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            2,
+            24
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            3,
+            24
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            3,
+            24
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            3,
+            24
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            4,
+            24
+          ],
+          "notes_only": [
+            1,
+            3
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            10,
+            24
+          ],
+          "notes_only": [
+            1,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "idx": 26,
+      "id": "task11+",
+      "candidates": 1687,
+      "numeric_absent_from_notes": 566,
+      "body_files": 290,
+      "table_rows": 3203,
+      "numeric_rows": 2319,
+      "unique": 1687,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 27,
+      "id": "task61",
+      "candidates": 843,
+      "numeric_absent_from_notes": 146,
+      "body_files": 147,
+      "table_rows": 2393,
+      "numeric_rows": 1467,
+      "unique": 843,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            6
+          ],
+          "notes_only": [
+            0,
+            7
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            6
+          ],
+          "notes_only": [
+            0,
+            7
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            6
+          ],
+          "notes_only": [
+            0,
+            7
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            6
+          ],
+          "notes_only": [
+            0,
+            7
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            6
+          ],
+          "notes_only": [
+            0,
+            7
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            6
+          ],
+          "notes_only": [
+            1,
+            7
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            5,
+            6
+          ],
+          "notes_only": [
+            7,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "idx": 28,
+      "id": "task12+",
+      "candidates": 1445,
+      "numeric_absent_from_notes": 120,
+      "body_files": 368,
+      "table_rows": 3429,
+      "numeric_rows": 2148,
+      "unique": 1445,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            2,
+            2
+          ],
+          "notes_only": [
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "idx": 29,
+      "id": "task62",
+      "candidates": 1360,
+      "numeric_absent_from_notes": 430,
+      "body_files": 209,
+      "table_rows": 2181,
+      "numeric_rows": 1713,
+      "unique": 1360,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 30,
+      "id": "task13",
+      "candidates": 2275,
+      "numeric_absent_from_notes": 741,
+      "body_files": 300,
+      "table_rows": 5521,
+      "numeric_rows": 3228,
+      "unique": 2275,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 31,
+      "id": "task13+",
+      "candidates": 1950,
+      "numeric_absent_from_notes": 559,
+      "body_files": 389,
+      "table_rows": 3812,
+      "numeric_rows": 2651,
+      "unique": 1950,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "idx": 32,
+      "id": "task63",
+      "candidates": 960,
+      "numeric_absent_from_notes": 563,
+      "body_files": 254,
+      "table_rows": 4937,
+      "numeric_rows": 3474,
+      "unique": 960,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            2,
+            2
+          ],
+          "notes_only": [
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "idx": 33,
+      "id": "task14",
+      "candidates": 3861,
+      "numeric_absent_from_notes": 2743,
+      "body_files": 506,
+      "table_rows": 10913,
+      "numeric_rows": 4628,
+      "unique": 3861,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 34,
+      "id": "task64",
+      "candidates": 1599,
+      "numeric_absent_from_notes": 716,
+      "body_files": 414,
+      "table_rows": 11180,
+      "numeric_rows": 2691,
+      "unique": 1599,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 35,
+      "id": "task64+",
+      "candidates": 1404,
+      "numeric_absent_from_notes": 460,
+      "body_files": 423,
+      "table_rows": 3536,
+      "numeric_rows": 1996,
+      "unique": 1404,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            6
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            2
+          ],
+          "notes_only": [
+            6,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "idx": 36,
+      "id": "task15",
+      "candidates": 1927,
+      "numeric_absent_from_notes": 193,
+      "body_files": 311,
+      "table_rows": 4115,
+      "numeric_rows": 2616,
+      "unique": 1927,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 37,
+      "id": "task15+",
+      "candidates": 1605,
+      "numeric_absent_from_notes": 885,
+      "body_files": 172,
+      "table_rows": 5214,
+      "numeric_rows": 1936,
+      "unique": 1605,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 38,
+      "id": "task65+",
+      "candidates": 963,
+      "numeric_absent_from_notes": 220,
+      "body_files": 251,
+      "table_rows": 3850,
+      "numeric_rows": 1976,
+      "unique": 963,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            2
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            2
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            2
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            2
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            2
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            2
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "idx": 39,
+      "id": "task16",
+      "candidates": 3023,
+      "numeric_absent_from_notes": 1117,
+      "body_files": 226,
+      "table_rows": 7781,
+      "numeric_rows": 4920,
+      "unique": 3023,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            0,
+            9
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            0,
+            9
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            0,
+            9
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            1,
+            9
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            1,
+            9
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            1,
+            9
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            3
+          ],
+          "notes_only": [
+            9,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "idx": 40,
+      "id": "task16+",
+      "candidates": 2668,
+      "numeric_absent_from_notes": 1258,
+      "body_files": 220,
+      "table_rows": 8971,
+      "numeric_rows": 6642,
+      "unique": 2668,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            2,
+            2
+          ],
+          "notes_only": [
+            3,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "idx": 41,
+      "id": "task17",
+      "candidates": 2120,
+      "numeric_absent_from_notes": 1208,
+      "body_files": 275,
+      "table_rows": 7831,
+      "numeric_rows": 4855,
+      "unique": 2120,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "idx": 42,
+      "id": "task17+",
+      "candidates": 2600,
+      "numeric_absent_from_notes": 535,
+      "body_files": 750,
+      "table_rows": 5826,
+      "numeric_rows": 3115,
+      "unique": 2600,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "idx": 43,
+      "id": "task67",
+      "candidates": 2774,
+      "numeric_absent_from_notes": 1065,
+      "body_files": 306,
+      "table_rows": 9419,
+      "numeric_rows": 5251,
+      "unique": 2774,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            1,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "idx": 44,
+      "id": "task18",
+      "candidates": 1779,
+      "numeric_absent_from_notes": 924,
+      "body_files": 192,
+      "table_rows": 4543,
+      "numeric_rows": 1950,
+      "unique": 1779,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            11
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            11
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            11
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            11
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            11
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            11
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            10,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "idx": 45,
+      "id": "task68",
+      "candidates": 2176,
+      "numeric_absent_from_notes": 1215,
+      "body_files": 347,
+      "table_rows": 6017,
+      "numeric_rows": 3359,
+      "unique": 2176,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 46,
+      "id": "task68+",
+      "candidates": 2434,
+      "numeric_absent_from_notes": 790,
+      "body_files": 335,
+      "table_rows": 6332,
+      "numeric_rows": 3540,
+      "unique": 2434,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 47,
+      "id": "task19",
+      "candidates": 829,
+      "numeric_absent_from_notes": 349,
+      "body_files": 191,
+      "table_rows": 7426,
+      "numeric_rows": 2011,
+      "unique": 829,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            5,
+            5
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "idx": 48,
+      "id": "task69",
+      "candidates": 2075,
+      "numeric_absent_from_notes": 279,
+      "body_files": 235,
+      "table_rows": 4282,
+      "numeric_rows": 2349,
+      "unique": 2075,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "idx": 49,
+      "id": "task20",
+      "candidates": 3042,
+      "numeric_absent_from_notes": 1301,
+      "body_files": 444,
+      "table_rows": 8469,
+      "numeric_rows": 4826,
+      "unique": 3042,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 50,
+      "id": "task20+",
+      "candidates": 2266,
+      "numeric_absent_from_notes": 1249,
+      "body_files": 216,
+      "table_rows": 5357,
+      "numeric_rows": 2496,
+      "unique": 2266,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 51,
+      "id": "task70",
+      "candidates": 4247,
+      "numeric_absent_from_notes": 188,
+      "body_files": 461,
+      "table_rows": 7575,
+      "numeric_rows": 4641,
+      "unique": 4247,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 52,
+      "id": "task21",
+      "candidates": 1352,
+      "numeric_absent_from_notes": 157,
+      "body_files": 276,
+      "table_rows": 3093,
+      "numeric_rows": 1785,
+      "unique": 1352,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 53,
+      "id": "task21+",
+      "candidates": 527,
+      "numeric_absent_from_notes": 68,
+      "body_files": 173,
+      "table_rows": 1023,
+      "numeric_rows": 599,
+      "unique": 527,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 54,
+      "id": "task71",
+      "candidates": 1227,
+      "numeric_absent_from_notes": 545,
+      "body_files": 394,
+      "table_rows": 2843,
+      "numeric_rows": 1837,
+      "unique": 1227,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 55,
+      "id": "task22",
+      "candidates": 2761,
+      "numeric_absent_from_notes": 480,
+      "body_files": 417,
+      "table_rows": 8246,
+      "numeric_rows": 6382,
+      "unique": 2761,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 56,
+      "id": "task72",
+      "candidates": 2383,
+      "numeric_absent_from_notes": 890,
+      "body_files": 449,
+      "table_rows": 4070,
+      "numeric_rows": 2659,
+      "unique": 2383,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 57,
+      "id": "task72+",
+      "candidates": 1106,
+      "numeric_absent_from_notes": 368,
+      "body_files": 522,
+      "table_rows": 2176,
+      "numeric_rows": 1544,
+      "unique": 1106,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 58,
+      "id": "task23",
+      "candidates": 2751,
+      "numeric_absent_from_notes": 493,
+      "body_files": 275,
+      "table_rows": 4485,
+      "numeric_rows": 3415,
+      "unique": 2751,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            17
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            17
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            17
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            17
+          ],
+          "notes_only": [
+            1,
+            4
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            17
+          ],
+          "notes_only": [
+            1,
+            4
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            17
+          ],
+          "notes_only": [
+            1,
+            4
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            5,
+            17
+          ],
+          "notes_only": [
+            1,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "idx": 59,
+      "id": "task23+",
+      "candidates": 1175,
+      "numeric_absent_from_notes": 659,
+      "body_files": 216,
+      "table_rows": 2096,
+      "numeric_rows": 1360,
+      "unique": 1175,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 60,
+      "id": "task24",
+      "candidates": 1104,
+      "numeric_absent_from_notes": 171,
+      "body_files": 400,
+      "table_rows": 2363,
+      "numeric_rows": 1574,
+      "unique": 1104,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 61,
+      "id": "task74",
+      "candidates": 1116,
+      "numeric_absent_from_notes": 397,
+      "body_files": 415,
+      "table_rows": 2323,
+      "numeric_rows": 1660,
+      "unique": 1116,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 62,
+      "id": "task75",
+      "candidates": 690,
+      "numeric_absent_from_notes": 68,
+      "body_files": 249,
+      "table_rows": 2022,
+      "numeric_rows": 1273,
+      "unique": 690,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 63,
+      "id": "task25",
+      "candidates": 2188,
+      "numeric_absent_from_notes": 615,
+      "body_files": 386,
+      "table_rows": 3431,
+      "numeric_rows": 2565,
+      "unique": 2188,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 64,
+      "id": "task26",
+      "candidates": 934,
+      "numeric_absent_from_notes": 442,
+      "body_files": 256,
+      "table_rows": 1714,
+      "numeric_rows": 1250,
+      "unique": 934,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            2
+          ],
+          "notes_only": [
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "idx": 65,
+      "id": "task75+",
+      "candidates": 2512,
+      "numeric_absent_from_notes": 1396,
+      "body_files": 328,
+      "table_rows": 4484,
+      "numeric_rows": 3356,
+      "unique": 2512,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 66,
+      "id": "task76",
+      "candidates": 3095,
+      "numeric_absent_from_notes": 442,
+      "body_files": 328,
+      "table_rows": 4689,
+      "numeric_rows": 3598,
+      "unique": 3095,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 67,
+      "id": "task26+",
+      "candidates": 3328,
+      "numeric_absent_from_notes": 962,
+      "body_files": 453,
+      "table_rows": 5794,
+      "numeric_rows": 4970,
+      "unique": 3328,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 68,
+      "id": "task27+",
+      "candidates": 2686,
+      "numeric_absent_from_notes": 147,
+      "body_files": 184,
+      "table_rows": 3320,
+      "numeric_rows": 2758,
+      "unique": 2686,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            1,
+            12
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            1,
+            12
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            1,
+            12
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            3,
+            12
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            3,
+            12
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            5,
+            12
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "idx": 69,
+      "id": "task27",
+      "candidates": 1503,
+      "numeric_absent_from_notes": 327,
+      "body_files": 374,
+      "table_rows": 3043,
+      "numeric_rows": 2163,
+      "unique": 1503,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 70,
+      "id": "task28",
+      "candidates": 1170,
+      "numeric_absent_from_notes": 576,
+      "body_files": 589,
+      "table_rows": 2511,
+      "numeric_rows": 1361,
+      "unique": 1170,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            5
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            5
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            5
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            5
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            2,
+            5
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            4,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "idx": 71,
+      "id": "task77",
+      "candidates": 1184,
+      "numeric_absent_from_notes": 359,
+      "body_files": 372,
+      "table_rows": 2679,
+      "numeric_rows": 2004,
+      "unique": 1184,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 72,
+      "id": "task78",
+      "candidates": 1192,
+      "numeric_absent_from_notes": 383,
+      "body_files": 192,
+      "table_rows": 3733,
+      "numeric_rows": 2182,
+      "unique": 1192,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 73,
+      "id": "task28+",
+      "candidates": 2925,
+      "numeric_absent_from_notes": 1140,
+      "body_files": 239,
+      "table_rows": 6246,
+      "numeric_rows": 4420,
+      "unique": 2925,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            1,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            2,
+            4
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 74,
+      "id": "task29+",
+      "candidates": 1514,
+      "numeric_absent_from_notes": 289,
+      "body_files": 259,
+      "table_rows": 2944,
+      "numeric_rows": 1956,
+      "unique": 1514,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            6,
+            29
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            6,
+            29
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            6,
+            29
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            6,
+            29
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            9,
+            29
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            11,
+            29
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            2,
+            2
+          ],
+          "notes_only": [
+            28,
+            29
+          ]
+        }
+      }
+    },
+    {
+      "idx": 75,
+      "id": "task29",
+      "candidates": 270,
+      "numeric_absent_from_notes": 164,
+      "body_files": 188,
+      "table_rows": 1944,
+      "numeric_rows": 913,
+      "unique": 270,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 76,
+      "id": "task30",
+      "candidates": 1579,
+      "numeric_absent_from_notes": 239,
+      "body_files": 228,
+      "table_rows": 3054,
+      "numeric_rows": 2083,
+      "unique": 1579,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 77,
+      "id": "task79",
+      "candidates": 229,
+      "numeric_absent_from_notes": 62,
+      "body_files": 259,
+      "table_rows": 734,
+      "numeric_rows": 295,
+      "unique": 229,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 78,
+      "id": "task80+",
+      "candidates": 736,
+      "numeric_absent_from_notes": 238,
+      "body_files": 330,
+      "table_rows": 2145,
+      "numeric_rows": 1088,
+      "unique": 736,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 79,
+      "id": "task80",
+      "candidates": 449,
+      "numeric_absent_from_notes": 221,
+      "body_files": 242,
+      "table_rows": 2588,
+      "numeric_rows": 790,
+      "unique": 449,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 80,
+      "id": "task81",
+      "candidates": 142,
+      "numeric_absent_from_notes": 32,
+      "body_files": 186,
+      "table_rows": 681,
+      "numeric_rows": 370,
+      "unique": 142,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 81,
+      "id": "task31",
+      "candidates": 1479,
+      "numeric_absent_from_notes": 415,
+      "body_files": 396,
+      "table_rows": 3494,
+      "numeric_rows": 2116,
+      "unique": 1479,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 82,
+      "id": "task32",
+      "candidates": 959,
+      "numeric_absent_from_notes": 411,
+      "body_files": 404,
+      "table_rows": 2599,
+      "numeric_rows": 1619,
+      "unique": 959,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            16
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            16
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            5,
+            16
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            5,
+            16
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            5,
+            16
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            6,
+            16
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            12,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "idx": 83,
+      "id": "task81+",
+      "candidates": 355,
+      "numeric_absent_from_notes": 110,
+      "body_files": 279,
+      "table_rows": 1653,
+      "numeric_rows": 559,
+      "unique": 355,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 84,
+      "id": "task82",
+      "candidates": 1151,
+      "numeric_absent_from_notes": 223,
+      "body_files": 249,
+      "table_rows": 3052,
+      "numeric_rows": 2203,
+      "unique": 1151,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 85,
+      "id": "task32+",
+      "candidates": 1198,
+      "numeric_absent_from_notes": 296,
+      "body_files": 248,
+      "table_rows": 3906,
+      "numeric_rows": 1692,
+      "unique": 1198,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 86,
+      "id": "task33+",
+      "candidates": 2759,
+      "numeric_absent_from_notes": 473,
+      "body_files": 363,
+      "table_rows": 6427,
+      "numeric_rows": 4315,
+      "unique": 2759,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 87,
+      "id": "task33",
+      "candidates": 3162,
+      "numeric_absent_from_notes": 870,
+      "body_files": 358,
+      "table_rows": 5978,
+      "numeric_rows": 4683,
+      "unique": 3162,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 88,
+      "id": "task34",
+      "candidates": 351,
+      "numeric_absent_from_notes": 130,
+      "body_files": 277,
+      "table_rows": 845,
+      "numeric_rows": 473,
+      "unique": 351,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            1,
+            15
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            1,
+            15
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            1,
+            15
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            1,
+            15
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            4,
+            15
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            5,
+            15
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            8,
+            15
+          ]
+        }
+      }
+    },
+    {
+      "idx": 89,
+      "id": "task83",
+      "candidates": 372,
+      "numeric_absent_from_notes": 102,
+      "body_files": 230,
+      "table_rows": 1444,
+      "numeric_rows": 907,
+      "unique": 372,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            2,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            2,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            2,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            2,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 90,
+      "id": "task84+",
+      "candidates": 779,
+      "numeric_absent_from_notes": 123,
+      "body_files": 281,
+      "table_rows": 2138,
+      "numeric_rows": 1464,
+      "unique": 779,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            25
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            25
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            25
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            25
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            25
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            25
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            3,
+            25
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "idx": 91,
+      "id": "task84",
+      "candidates": 2550,
+      "numeric_absent_from_notes": 823,
+      "body_files": 446,
+      "table_rows": 9648,
+      "numeric_rows": 7855,
+      "unique": 2550,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            9
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            9
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            2,
+            9
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            2,
+            9
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            3,
+            9
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            3,
+            9
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            8,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "idx": 92,
+      "id": "task35",
+      "candidates": 2524,
+      "numeric_absent_from_notes": 431,
+      "body_files": 658,
+      "table_rows": 11013,
+      "numeric_rows": 7575,
+      "unique": 2524,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            8
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            8
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            8
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            1,
+            8
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            1,
+            8
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            1,
+            8
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            6,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "idx": 93,
+      "id": "task85",
+      "candidates": 2131,
+      "numeric_absent_from_notes": 1132,
+      "body_files": 259,
+      "table_rows": 4700,
+      "numeric_rows": 2859,
+      "unique": 2131,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            3
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            3
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 94,
+      "id": "task35+",
+      "candidates": 1528,
+      "numeric_absent_from_notes": 637,
+      "body_files": 361,
+      "table_rows": 4292,
+      "numeric_rows": 2316,
+      "unique": 1528,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            43
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            43
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            43
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            43
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            43
+          ],
+          "notes_only": [
+            0,
+            5
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            8,
+            43
+          ],
+          "notes_only": [
+            2,
+            5
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            37,
+            43
+          ],
+          "notes_only": [
+            4,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "idx": 95,
+      "id": "task86",
+      "candidates": 1687,
+      "numeric_absent_from_notes": 521,
+      "body_files": 204,
+      "table_rows": 3746,
+      "numeric_rows": 2468,
+      "unique": 1687,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 96,
+      "id": "task36",
+      "candidates": 1709,
+      "numeric_absent_from_notes": 425,
+      "body_files": 460,
+      "table_rows": 4305,
+      "numeric_rows": 2579,
+      "unique": 1709,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 97,
+      "id": "task37+",
+      "candidates": 121,
+      "numeric_absent_from_notes": 30,
+      "body_files": 271,
+      "table_rows": 967,
+      "numeric_rows": 557,
+      "unique": 121,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 98,
+      "id": "task37",
+      "candidates": 439,
+      "numeric_absent_from_notes": 189,
+      "body_files": 220,
+      "table_rows": 1349,
+      "numeric_rows": 1009,
+      "unique": 439,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 99,
+      "id": "task88",
+      "candidates": 884,
+      "numeric_absent_from_notes": 64,
+      "body_files": 205,
+      "table_rows": 1973,
+      "numeric_rows": 1238,
+      "unique": 884,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 100,
+      "id": "task87",
+      "candidates": 523,
+      "numeric_absent_from_notes": 146,
+      "body_files": 314,
+      "table_rows": 1871,
+      "numeric_rows": 791,
+      "unique": 523,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 101,
+      "id": "task89",
+      "candidates": 751,
+      "numeric_absent_from_notes": 446,
+      "body_files": 187,
+      "table_rows": 2102,
+      "numeric_rows": 950,
+      "unique": 751,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 102,
+      "id": "task39+",
+      "candidates": 2885,
+      "numeric_absent_from_notes": 527,
+      "body_files": 355,
+      "table_rows": 5670,
+      "numeric_rows": 4504,
+      "unique": 2885,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 103,
+      "id": "task90",
+      "candidates": 92,
+      "numeric_absent_from_notes": 27,
+      "body_files": 82,
+      "table_rows": 261,
+      "numeric_rows": 110,
+      "unique": 92,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 104,
+      "id": "task40",
+      "candidates": 76,
+      "numeric_absent_from_notes": 19,
+      "body_files": 191,
+      "table_rows": 671,
+      "numeric_rows": 190,
+      "unique": 76,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 105,
+      "id": "task91",
+      "candidates": 3038,
+      "numeric_absent_from_notes": 627,
+      "body_files": 169,
+      "table_rows": 6003,
+      "numeric_rows": 3635,
+      "unique": 3038,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 106,
+      "id": "task41",
+      "candidates": 2045,
+      "numeric_absent_from_notes": 492,
+      "body_files": 174,
+      "table_rows": 4357,
+      "numeric_rows": 2838,
+      "unique": 2045,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            5
+          ],
+          "notes_only": [
+            0,
+            2
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            5,
+            5
+          ],
+          "notes_only": [
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "idx": 107,
+      "id": "task44",
+      "candidates": 614,
+      "numeric_absent_from_notes": 221,
+      "body_files": 148,
+      "table_rows": 2745,
+      "numeric_rows": 2319,
+      "unique": 614,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            37
+          ],
+          "notes_only": [
+            0,
+            8
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            37
+          ],
+          "notes_only": [
+            0,
+            8
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            1,
+            37
+          ],
+          "notes_only": [
+            0,
+            8
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            1,
+            37
+          ],
+          "notes_only": [
+            0,
+            8
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            1,
+            37
+          ],
+          "notes_only": [
+            0,
+            8
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            1,
+            37
+          ],
+          "notes_only": [
+            0,
+            8
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            5,
+            37
+          ],
+          "notes_only": [
+            1,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "idx": 108,
+      "id": "task44+",
+      "candidates": 2303,
+      "numeric_absent_from_notes": 527,
+      "body_files": 140,
+      "table_rows": 4018,
+      "numeric_rows": 3246,
+      "unique": 2303,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            1,
+            18
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            3,
+            18
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            3,
+            18
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            3,
+            18
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            4,
+            18
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            7
+          ],
+          "notes_only": [
+            9,
+            18
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            2,
+            7
+          ],
+          "notes_only": [
+            15,
+            18
+          ]
+        }
+      }
+    },
+    {
+      "idx": 109,
+      "id": "task94",
+      "candidates": 1991,
+      "numeric_absent_from_notes": 494,
+      "body_files": 349,
+      "table_rows": 5191,
+      "numeric_rows": 2997,
+      "unique": 1991,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 110,
+      "id": "task42",
+      "candidates": 2671,
+      "numeric_absent_from_notes": 294,
+      "body_files": 226,
+      "table_rows": 5099,
+      "numeric_rows": 3580,
+      "unique": 2671,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 111,
+      "id": "task42+",
+      "candidates": 3102,
+      "numeric_absent_from_notes": 475,
+      "body_files": 282,
+      "table_rows": 6222,
+      "numeric_rows": 4791,
+      "unique": 3102,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 112,
+      "id": "task92",
+      "candidates": 1534,
+      "numeric_absent_from_notes": 645,
+      "body_files": 204,
+      "table_rows": 2482,
+      "numeric_rows": 1772,
+      "unique": 1534,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            10
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            10
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            10
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            10
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            10
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            10
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            2
+          ],
+          "notes_only": [
+            9,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "idx": 113,
+      "id": "task43",
+      "candidates": 3160,
+      "numeric_absent_from_notes": 1672,
+      "body_files": 426,
+      "table_rows": 8567,
+      "numeric_rows": 4427,
+      "unique": 3160,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 114,
+      "id": "task93",
+      "candidates": 627,
+      "numeric_absent_from_notes": 223,
+      "body_files": 258,
+      "table_rows": 1308,
+      "numeric_rows": 704,
+      "unique": 627,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            3
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            3
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            3
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            3
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            1,
+            3
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            1,
+            4
+          ],
+          "notes_only": [
+            3,
+            3
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            4,
+            4
+          ],
+          "notes_only": [
+            3,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "idx": 115,
+      "id": "task45",
+      "candidates": 407,
+      "numeric_absent_from_notes": 117,
+      "body_files": 93,
+      "table_rows": 1913,
+      "numeric_rows": 838,
+      "unique": 407,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 116,
+      "id": "task45+",
+      "candidates": 926,
+      "numeric_absent_from_notes": 473,
+      "body_files": 348,
+      "table_rows": 3352,
+      "numeric_rows": 1264,
+      "unique": 926,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 117,
+      "id": "task95",
+      "candidates": 322,
+      "numeric_absent_from_notes": 82,
+      "body_files": 194,
+      "table_rows": 921,
+      "numeric_rows": 477,
+      "unique": 322,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 118,
+      "id": "task95+",
+      "candidates": 211,
+      "numeric_absent_from_notes": 36,
+      "body_files": 172,
+      "table_rows": 377,
+      "numeric_rows": 211,
+      "unique": 211,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            3,
+            20
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            7,
+            20
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            18,
+            20
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            18,
+            20
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            18,
+            20
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            20,
+            20
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            20,
+            20
+          ]
+        }
+      }
+    },
+    {
+      "idx": 119,
+      "id": "task47",
+      "candidates": 996,
+      "numeric_absent_from_notes": 457,
+      "body_files": 425,
+      "table_rows": 1720,
+      "numeric_rows": 1159,
+      "unique": 996,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            2
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 120,
+      "id": "task47+",
+      "candidates": 2847,
+      "numeric_absent_from_notes": 1070,
+      "body_files": 273,
+      "table_rows": 4180,
+      "numeric_rows": 3427,
+      "unique": 2847,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            28
+          ],
+          "notes_only": [
+            0,
+            14
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            28
+          ],
+          "notes_only": [
+            0,
+            14
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            28
+          ],
+          "notes_only": [
+            0,
+            14
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            28
+          ],
+          "notes_only": [
+            0,
+            14
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            28
+          ],
+          "notes_only": [
+            0,
+            14
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            28
+          ],
+          "notes_only": [
+            0,
+            14
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            25,
+            28
+          ],
+          "notes_only": [
+            13,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "idx": 121,
+      "id": "task97",
+      "candidates": 7497,
+      "numeric_absent_from_notes": 3273,
+      "body_files": 586,
+      "table_rows": 30732,
+      "numeric_rows": 23849,
+      "unique": 7497,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 122,
+      "id": "task46",
+      "candidates": 423,
+      "numeric_absent_from_notes": 324,
+      "body_files": 411,
+      "table_rows": 878,
+      "numeric_rows": 492,
+      "unique": 423,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            4
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            3,
+            4
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            3,
+            4
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            3,
+            4
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            3,
+            4
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            4,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "idx": 123,
+      "id": "task46+",
+      "candidates": 892,
+      "numeric_absent_from_notes": 209,
+      "body_files": 555,
+      "table_rows": 2170,
+      "numeric_rows": 1236,
+      "unique": 892,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 124,
+      "id": "task96",
+      "candidates": 4608,
+      "numeric_absent_from_notes": 1105,
+      "body_files": 395,
+      "table_rows": 6859,
+      "numeric_rows": 5686,
+      "unique": 4608,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            1,
+            1
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 125,
+      "id": "task50",
+      "candidates": 197,
+      "numeric_absent_from_notes": 45,
+      "body_files": 176,
+      "table_rows": 486,
+      "numeric_rows": 307,
+      "unique": 197,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            3
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            2,
+            3
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            2,
+            3
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            2,
+            3
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            2,
+            3
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            2,
+            3
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "idx": 126,
+      "id": "task50+",
+      "candidates": 1564,
+      "numeric_absent_from_notes": 503,
+      "body_files": 204,
+      "table_rows": 7904,
+      "numeric_rows": 6194,
+      "unique": 1564,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            2,
+            4
+          ],
+          "notes_only": [
+            4,
+            18
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            2,
+            4
+          ],
+          "notes_only": [
+            4,
+            18
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            2,
+            4
+          ],
+          "notes_only": [
+            4,
+            18
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            2,
+            4
+          ],
+          "notes_only": [
+            4,
+            18
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            2,
+            4
+          ],
+          "notes_only": [
+            4,
+            18
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            2,
+            4
+          ],
+          "notes_only": [
+            8,
+            18
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            4,
+            4
+          ],
+          "notes_only": [
+            18,
+            18
+          ]
+        }
+      }
+    },
+    {
+      "idx": 127,
+      "id": "task100",
+      "candidates": 1179,
+      "numeric_absent_from_notes": 330,
+      "body_files": 309,
+      "table_rows": 2382,
+      "numeric_rows": 1562,
+      "unique": 1179,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 128,
+      "id": "task48",
+      "candidates": 2111,
+      "numeric_absent_from_notes": 526,
+      "body_files": 236,
+      "table_rows": 3091,
+      "numeric_rows": 2528,
+      "unique": 2111,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 129,
+      "id": "task98",
+      "candidates": 1222,
+      "numeric_absent_from_notes": 84,
+      "body_files": 137,
+      "table_rows": 2146,
+      "numeric_rows": 1603,
+      "unique": 1222,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "idx": 130,
+      "id": "task98+",
+      "candidates": 314,
+      "numeric_absent_from_notes": 125,
+      "body_files": 96,
+      "table_rows": 721,
+      "numeric_rows": 387,
+      "unique": 314,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            6
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            6
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            2,
+            6
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            2,
+            6
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            2,
+            6
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            2,
+            6
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            2,
+            6
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 131,
+      "id": "task49",
+      "candidates": 1339,
+      "numeric_absent_from_notes": 864,
+      "body_files": 157,
+      "table_rows": 3054,
+      "numeric_rows": 2154,
+      "unique": 1339,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            4
+          ],
+          "notes_only": [
+            0,
+            1
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            4,
+            4
+          ],
+          "notes_only": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "idx": 132,
+      "id": "task99",
+      "candidates": 754,
+      "numeric_absent_from_notes": 182,
+      "body_files": 145,
+      "table_rows": 1439,
+      "numeric_rows": 968,
+      "unique": 754,
+      "coverage": {
+        "12": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "24": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "36": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "48": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "60": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "96": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        },
+        "all": {
+          "bodies_only": [
+            0,
+            0
+          ],
+          "notes_only": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

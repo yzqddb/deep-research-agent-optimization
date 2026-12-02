@@ -1,0 +1,37 @@
+{
+  "chapter_id": 2,
+  "chapter_title": "三大支柱与四大黄金指标",
+  "chapter_goals": [
+    "完整解释 logs/metrics/traces 三大支柱的定义、类型与局限",
+    "交代'三大支柱'提法的出处（Sridharan 2018 Ch.4）与 tracing 的 Dapper 谱系",
+    "完整解释四大黄金指标 latency/traffic/errors/saturation 及 USE 方法",
+    "说明 OpenTelemetry 信号模型与跨信号关联机制"
+  ],
+  "sections_description": "1. 三大支柱\n   - 'Three Pillars of Observability' 提法起源于 Cindy Sridharan 2018 O'Reilly《Distributed Systems Observability》第4章\n   - 各支柱逐一定义：结构化日志/事件、指标类型（counter/gauge/histogram/summary）、分布式追踪（span 数据模型、Dapper 2010 谱系）\n   - Sridharan 的'必要而不充分'告诫\n   预期输出：分小节叙述 + 支柱对照表\n2. 四大黄金指标\n   - latency/traffic/errors/saturation 的官方定义与子定义（尾延迟、成功vs可重试延迟、端到端测量、N+0 饱和告诫）\n   - USE 方法（Utilization/Saturation/Errors）用于资源检查\n   预期输出：四指标表格\n3. 信号模型与关联\n   - OpenTelemetry 将遥测定义为 signals（traces/metrics/logs + baggage/profiles），in-band/out-of-band 传播、context propagation、semantic conventions、W3C Trace Context\n   预期输出：叙述性综合",
+  "candidate_evidence": [
+    "0a4a02",
+    "e4827c",
+    "51859e",
+    "55227a"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:23",
+  "reranked_evidence": [
+    "0a4a02",
+    "e4827c",
+    "51859e",
+    "55227a"
+  ],
+  "cited_urls": [
+    "https://www.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html",
+    "https://research.google/pubs/pub36356/",
+    "https://sre.google/sre-book/monitoring-distributed-systems/",
+    "https://opentelemetry.io/docs/concepts/signals/",
+    "https://opentelemetry.io/docs/specs/otel/glossary/",
+    "https://opentelemetry.io/docs/concepts/signals/traces/",
+    "https://opentelemetry.io/docs/specs/otel/overview/",
+    "https://www.dynatrace.com/resources/ebooks/pillars-of-observability",
+    "https://www.dynatrace.com/news/blog/what-is-observability-2/"
+  ]
+}

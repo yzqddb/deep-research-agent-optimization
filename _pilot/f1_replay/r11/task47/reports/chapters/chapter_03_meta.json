@@ -1,0 +1,30 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "证据缺口的技术成因与后续补证路径",
+  "chapter_goals": [
+    "给出可核实的故障证据链，说明零结果的根因位于 API 凭证与服务层而非查询构造或目标站点",
+    "汇总本地降级数据源的排查结果，证明不存在可替代语料或可继承证据",
+    "提出修复后的检索优先级与阈值解读纪律，使本报告可直接续跑"
+  ],
+  "sections_description": "1. 检索工具失效的可核实证据链\n   - tavily_search 在九次以上不同形态查询下一律返回 count=0 与 \"No search results found.\"，且 status 为 ok\n   - fetch_page 对所有 URL 返回 fetch_success:false，包括判别性测试页 example.com\n   - ms_agent.log 显示失败耗时约 0.08–0.12 秒、source=tavily_extract、ok=False、fetch_error 为空\n   - 并行 T3 子代理在 tandfonline.com、scholar.google.com 等无关域名复现同一签名\n   - 预期产出形式：叙述段落 + 故障判据要点列表\n2. 本地替代语料与既有证据库的排查结果\n   - 工作目录仅含框架脚手架文件与计划/结果文件，无 PDF/txt/csv/bib 文献语料\n   - 全局配置目录下 *.md 与 *evidence* 均为 0 个文件；transcript 属框架逐字记录不得引用\n   - evidence_store 运行前后 total_notes 由 0 增至 2，新增两份均为诊断卡\n   - 预期产出形式：排查位置—方法—结果对照表\n3. 补证路径与解读纪律\n   - 修复 tavily_api_key 后以 example.com 抓取作为最小可用性冒烟测试\n   - 复用已设计的三轮 broad-to-narrow 检索计划与各专题优先目标\n   - 重试所得阈值须逐条绑定其原始研究的活动定义、指标口径与研究地，严禁跨研究合并为普适阈值\n   - 预期产出形式：有序步骤 + 纪律说明段落",
+  "candidate_evidence": [
+    "444eeb",
+    "674e8b"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:15",
+  "reranked_evidence": [
+    "444eeb",
+    "674e8b"
+  ],
+  "cited_urls": [
+    "local:evidence/notes/note_444eeb.md",
+    "local:evidence/notes/note_674e8b.md",
+    "local:ms_agent.log",
+    "local:search_result_T2.json",
+    "local:search_result_T3.json",
+    "local:search_plan_T2_weather_outdoor_recreation_us.md",
+    "local:search_plan_T3_climate_outdoor_recreation_us.md"
+  ]
+}

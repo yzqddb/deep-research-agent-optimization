@@ -1,0 +1,57 @@
+[resume] <HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_baseline_cs8_self.jsonl already holds: 3 5 9 10 15 20 29 31 34 38 39 40 43 48 50 53 55 57 61 64 69 70 72 73 80 83 84 86 87 88 102 108 110 117 119 122 127 128 132
+[resume] to judge: 1 idx (slice=4 workers=1)
+[slice] 1 idx:  2  (tasks rows: 1)
+[init] log file: <HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/_judge_slices/s1.log
+[init] GPT client initialized
+  - model: gpt-5.6-terra
+  - API URL: http://221.194.188.236/v1/chat/completions
+[info] found 1 valid pairs, start parallel processing (chunk_size=8)...
+[run] processing idx=2, file=idx-2.md, chunk_size=8
+[info] idx=2 Markdown read: length=78269
+[info] idx=2 has 109 rubric items, split into 14 batches
+[info] idx=2 processing batch 1/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=84663
+[info] idx=2 processing batch 2/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=84694
+[info] idx=2 processing batch 3/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=84573
+[info] idx=2 processing batch 4/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=84489
+[info] idx=2 processing batch 5/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=84291
+[warn] batch attempt 1/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84291
+[warn] batch attempt 2/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84291
+[warn] batch attempt 3/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84291
+[info] idx=2 processing batch 6/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=84210
+[info] idx=2 processing batch 7/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=84116
+[info] idx=2 processing batch 8/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=84213
+[warn] batch attempt 1/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84213
+[warn] batch attempt 2/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84213
+[warn] batch attempt 3/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84213
+[warn] batch attempt 4/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84213
+[warn] batch attempt 5/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84213
+[warn] batch attempt 6/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84213
+[warn] batch attempt 7/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84213
+[warn] batch attempt 8/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84213
+[warn] batch attempt 9/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=84213
+[warn] batch attempt 10/10 validation failed: rubric_item mismatch or wrong count
+[err] idx=2 batch 8 failed
+[info] appending results to <HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_baseline_cs8_self.jsonl...
+[done] processing completed, results appended to <HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_baseline_cs8_self.jsonl
+[slice 1] appended 1 of 1 idx to result_ms_deepresearch_v2_baseline_cs8_self.jsonl (log: <HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/_judge_slices/s1.log)
+[done] <HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/result_ms_deepresearch_v2_baseline_cs8_self.jsonl now holds 39 distinct idx

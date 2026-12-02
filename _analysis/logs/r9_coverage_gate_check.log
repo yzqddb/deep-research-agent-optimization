@@ -1,0 +1,22 @@
+wrote <HOST_WORKSPACE>/_analysis/results/r9_coverage_gate_check.json
+{
+  "tasks_attempted": 6,
+  "tasks_with_revision": 6,
+  "coverage_before_mean": 0.241022933786145,
+  "coverage_after_mean": 0.25429074347251507,
+  "coverage_delta_mean": 0.01326780968637007,
+  "span_recall_before_mean": 0.2866236985912442,
+  "span_recall_after_mean": 0.2483095223460335,
+  "span_recall_delta_mean": -0.038314176245210725,
+  "invented_numbers_total": 71,
+  "tasks_with_invented_numbers": 4,
+  "total_tokens": 168139,
+  "total_prompt_tokens": 107829,
+  "total_completion_tokens": 60310
+}
+    task47 notes=  2 cov 0.160->0.200 span 0.21212121212121213->0.21212121212121213 invented=24 tok=19736
+    task92 notes=  7 cov 0.246->0.385 span 0.18627450980392157->0.18627450980392157 invented=9 tok=21498
+    task46 notes= 11 cov 0.083->0.141 span 0.6->0.6 invented=0 tok=14657
+    task49 notes= 14 cov 0.519->0.545 span 0.14285714285714285->0.14285714285714285 invented=22 tok=49178
+    task14 notes= 24 cov 0.240->0.255 span 0.34285714285714286->0.34285714285714286 invented=16 tok=43350
+   task16+ notes= 48 cov 0.198->0.000 span 0.23563218390804597->0.005747126436781609 invented=0 tok=19720

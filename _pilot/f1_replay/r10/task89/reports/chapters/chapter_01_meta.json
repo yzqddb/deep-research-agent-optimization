@@ -1,0 +1,42 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "方法论的困境：游戏设计与游戏开发，以及核心方法的空白",
+  "chapter_goals": [
+    "区分 Game Design 与 Game Development 的概念边界",
+    "说明为何游戏设计领域长期缺乏统一、被广泛接受的核心方法论",
+    "汇总原始文献中关于'缺乏共同设计语言/方法碎片化'的诊断"
+  ],
+  "sections_description": "### 1.1 设计与开发的区分\n- 现代计算机游戏是\"技术基底+玩家体验愿景\"的融合（Church 1999），设计、美术、音频、关卡、代码等学科协同；技术基底快速演进，而设计是最不被理解、演进最慢的部分\n- \"The design is the game; without it you would have a CD full of data, but no experience\"\n- Game Developer 杂志(1994–2013)与 GDC/Gamasutra(1997–)以 postmortem 形式记录开发实践，属于开发层面的知识积累\n### 1.2 共同语言的缺失\n- Church: \"The primary inhibitor of design evolution is the lack of a common design vocabulary\"；设计师只能说 fun / not fun\n- Costikyan (1994) \"I Have No Words & I Must Design\" 早五年提出同类诊断\n- 设计词汇本质上局限于单个游戏或类型内，跨类型迁移困难\n### 1.3 方法碎片化的证据\n- Kreimeier 2003 调查设定四条标准（与游戏设计相关、有用、抽象、形式化），只识别出 FADT、400 Rules、Patterns 三个核心方法族 + GDD + Lexicon\n- Lankoski & Holopainen 2017: \"The nature, role and construction of these game design theories remains largely unexplored\"\n- Neil 2012: 设计工具缺乏系统评估；Dormans & Holopainen: 多元而未统一\n- 结论：存在大量补充性方法，但没有统一的端到端规定性核心方法",
+  "candidate_evidence": [
+    "d60e40",
+    "4ac114",
+    "374ab4",
+    "63ce9f",
+    "9fa5bc",
+    "61a37d",
+    "b7f693"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:16",
+  "reranked_evidence": [
+    "d60e40",
+    "cfd64c",
+    "4ac114",
+    "db022f",
+    "63ce9f",
+    "9fa5bc",
+    "374ab4",
+    "61a37d",
+    "b7f693"
+  ],
+  "cited_urls": [
+    "https://www.yumpu.com/en/document/view/24588533/gamasutra-features-formal-abstract-design-tools-071699",
+    "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey",
+    "https://dl.digra.org/index.php/dl/article/download/606/606",
+    "https://www.sbgames.org/sbgames2013/proceedings/artedesign/33-dt-paper.pdf",
+    "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+    "https://dl.digra.org/index.php/dl/article/download/1935/1934",
+    "https://gameactive.org/dist/ACGD.pdf"
+  ]
+}

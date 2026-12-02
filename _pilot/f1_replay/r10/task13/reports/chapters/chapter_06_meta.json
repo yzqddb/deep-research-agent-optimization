@@ -1,0 +1,57 @@
+{
+  "chapter_id": 6,
+  "chapter_title": "Clinical Tasks II: Quantitative Analysis and Radiotherapy Planning",
+  "chapter_goals": [
+    "Describe automated MTV/TMTV quantification and prognostic value",
+    "Describe GTV auto-delineation for radiotherapy and workflow time savings",
+    "Cover clinical deployment and regulatory status"
+  ],
+  "sections_description": "1. TMTV/MTV automation\n - VNET LYSA n=2030 Dice 0.76-0.84 r up to 0.98; PARS REMARC n=301; RECOMIA within inter-observer 85%; cascaded 2D/3D CNN GOYA n=1268 PFS HR 1.87; 3D U-Net pTMTV>=201.2 cm3 PFS HR 3.10 OS HR 6.60\n2. Prognostic/predictive value of automated quantification\n3. Radiotherapy GTV delineation\n - nnU-Net HNC DSC 0.80 vs expert interobserver; Retina U-Net HNC; cervical cancer 13 OAR+3 CTV DSC 0.67-0.93 contouring 82 to 51 min; NRG Oncology Rong 2023; HNC workflow review up to 93% time savings\n4. Clinical deployment / CE-marked & FDA-cleared products (Pionus PAIRE 41% faster ICC 0.91-0.97)",
+  "candidate_evidence": [
+    "28e02c",
+    "796c29",
+    "5103c0",
+    "6b42ae",
+    "af9b55",
+    "d75784",
+    "b7cfc8",
+    "52c8e9",
+    "571c0e",
+    "0c7fa6",
+    "afad67",
+    "505157",
+    "d7a9c9",
+    "d1d70c"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:02:56",
+  "reranked_evidence": [
+    "28e02c",
+    "796c29",
+    "5103c0",
+    "6b42ae",
+    "af9b55",
+    "d75784",
+    "b7cfc8",
+    "52c8e9",
+    "571c0e",
+    "afad67",
+    "0c7fa6",
+    "505157"
+  ],
+  "cited_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8870809",
+    "https://pubmed.ncbi.nlm.nih.gov/35204515",
+    "https://jnm.snmjournals.org/content/62/1/30",
+    "https://doi.org/10.1186/s40644-022-00476-0",
+    "https://doi.org/10.1186/s40658-026-00923-y",
+    "https://doi.org/10.1186/s13550-026-01403-1",
+    "https://jnm.snmjournals.org/content/65/4/623",
+    "https://link.springer.com/article/10.1186/s13014-023-02388-0",
+    "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2023.1119008/full",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10301548",
+    "https://doi.org/10.1016/j.ijrobp.2023.10.033",
+    "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices"
+  ]
+}

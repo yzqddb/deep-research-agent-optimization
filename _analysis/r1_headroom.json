@@ -1,0 +1,3730 @@
+{
+ "total": {
+  "spans": 3820,
+  "in_report": 1192,
+  "notes_only": 141,
+  "nowhere": 2487,
+  "no_notes": 0
+ },
+ "per_dim": {
+  "info_recall": {
+   "spans": 2395,
+   "in_report": 574,
+   "notes_only": 97,
+   "nowhere": 1724,
+   "no_notes": 0
+  },
+  "analysis": {
+   "spans": 726,
+   "in_report": 225,
+   "notes_only": 28,
+   "nowhere": 473,
+   "no_notes": 0
+  },
+  "presentation": {
+   "spans": 699,
+   "in_report": 393,
+   "notes_only": 16,
+   "nowhere": 290,
+   "no_notes": 0
+  }
+ },
+ "per_task": {
+  "1": {
+   "task_id": "task7",
+   "spans": 37,
+   "in_report": 18,
+   "notes_only": 0,
+   "nowhere": 19,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 8,
+     "in_report": 7,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 24,
+     "in_report": 9,
+     "notes_only": 0,
+     "nowhere": 15
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "2": {
+   "task_id": "task1+",
+   "spans": 73,
+   "in_report": 24,
+   "notes_only": 7,
+   "nowhere": 42,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 39,
+     "in_report": 15,
+     "notes_only": 3,
+     "nowhere": 21
+    },
+    "analysis": {
+     "spans": 30,
+     "in_report": 5,
+     "notes_only": 4,
+     "nowhere": 21
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "3": {
+   "task_id": "task51",
+   "spans": 62,
+   "in_report": 15,
+   "notes_only": 3,
+   "nowhere": 44,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 50,
+     "in_report": 10,
+     "notes_only": 3,
+     "nowhere": 37
+    },
+    "analysis": {
+     "spans": 6,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 5
+    },
+    "presentation": {
+     "spans": 6,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "4": {
+   "task_id": "task2+",
+   "spans": 65,
+   "in_report": 16,
+   "notes_only": 0,
+   "nowhere": 49,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 59,
+     "in_report": 13,
+     "notes_only": 0,
+     "nowhere": 46
+    },
+    "analysis": {
+     "spans": 3,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "5": {
+   "task_id": "task52",
+   "spans": 7,
+   "in_report": 2,
+   "notes_only": 0,
+   "nowhere": 5,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 5
+    }
+   }
+  },
+  "6": {
+   "task_id": "task3+",
+   "spans": 28,
+   "in_report": 17,
+   "notes_only": 1,
+   "nowhere": 10,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 14,
+     "in_report": 10,
+     "notes_only": 0,
+     "nowhere": 4
+    },
+    "analysis": {
+     "spans": 6,
+     "in_report": 3,
+     "notes_only": 1,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 8,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 4
+    }
+   }
+  },
+  "7": {
+   "task_id": "task53",
+   "spans": 5,
+   "in_report": 3,
+   "notes_only": 0,
+   "nowhere": 2,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 1,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "8": {
+   "task_id": "task4",
+   "spans": 3,
+   "in_report": 2,
+   "notes_only": 0,
+   "nowhere": 1,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "9": {
+   "task_id": "task4+",
+   "spans": 14,
+   "in_report": 1,
+   "notes_only": 0,
+   "nowhere": 13,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 7,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 6
+    },
+    "presentation": {
+     "spans": 6,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 6
+    }
+   }
+  },
+  "10": {
+   "task_id": "task54",
+   "spans": 36,
+   "in_report": 26,
+   "notes_only": 1,
+   "nowhere": 9,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 24,
+     "in_report": 20,
+     "notes_only": 1,
+     "nowhere": 3
+    },
+    "analysis": {
+     "spans": 6,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 6,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 5
+    }
+   }
+  },
+  "11": {
+   "task_id": "task5+",
+   "spans": 29,
+   "in_report": 15,
+   "notes_only": 0,
+   "nowhere": 14,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 17,
+     "in_report": 7,
+     "notes_only": 0,
+     "nowhere": 10
+    },
+    "analysis": {
+     "spans": 7,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 4
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "12": {
+   "task_id": "task55",
+   "spans": 22,
+   "in_report": 7,
+   "notes_only": 2,
+   "nowhere": 13,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 13,
+     "in_report": 3,
+     "notes_only": 2,
+     "nowhere": 8
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 9,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 5
+    }
+   }
+  },
+  "13": {
+   "task_id": "task6+",
+   "spans": 85,
+   "in_report": 5,
+   "notes_only": 1,
+   "nowhere": 79,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 82,
+     "in_report": 5,
+     "notes_only": 1,
+     "nowhere": 76
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "14": {
+   "task_id": "task57",
+   "spans": 41,
+   "in_report": 8,
+   "notes_only": 2,
+   "nowhere": 31,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 28,
+     "in_report": 5,
+     "notes_only": 1,
+     "nowhere": 22
+    },
+    "analysis": {
+     "spans": 8,
+     "in_report": 1,
+     "notes_only": 1,
+     "nowhere": 6
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "15": {
+   "task_id": "task57+",
+   "spans": 6,
+   "in_report": 2,
+   "notes_only": 0,
+   "nowhere": 4,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 3,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "16": {
+   "task_id": "task8",
+   "spans": 17,
+   "in_report": 11,
+   "notes_only": 0,
+   "nowhere": 6,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 11,
+     "in_report": 8,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "analysis": {
+     "spans": 3,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "17": {
+   "task_id": "task8+",
+   "spans": 7,
+   "in_report": 0,
+   "notes_only": 1,
+   "nowhere": 6,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 0,
+     "notes_only": 1,
+     "nowhere": 6
+    }
+   }
+  },
+  "18": {
+   "task_id": "task58",
+   "spans": 11,
+   "in_report": 3,
+   "notes_only": 2,
+   "nowhere": 6,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 6,
+     "in_report": 1,
+     "notes_only": 2,
+     "nowhere": 3
+    },
+    "analysis": {
+     "spans": 5,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "19": {
+   "task_id": "task9",
+   "spans": 5,
+   "in_report": 4,
+   "notes_only": 0,
+   "nowhere": 1,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "20": {
+   "task_id": "task59",
+   "spans": 12,
+   "in_report": 5,
+   "notes_only": 4,
+   "nowhere": 3,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 4,
+     "in_report": 2,
+     "notes_only": 2,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 4,
+     "in_report": 1,
+     "notes_only": 2,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "21": {
+   "task_id": "task59+",
+   "spans": 10,
+   "in_report": 2,
+   "notes_only": 0,
+   "nowhere": 8,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 4,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "analysis": {
+     "spans": 4,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "22": {
+   "task_id": "task10",
+   "spans": 75,
+   "in_report": 14,
+   "notes_only": 1,
+   "nowhere": 60,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 64,
+     "in_report": 13,
+     "notes_only": 0,
+     "nowhere": 51
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 9,
+     "in_report": 1,
+     "notes_only": 1,
+     "nowhere": 7
+    }
+   }
+  },
+  "23": {
+   "task_id": "task10+",
+   "spans": 5,
+   "in_report": 2,
+   "notes_only": 0,
+   "nowhere": 3,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "24": {
+   "task_id": "task60",
+   "spans": 62,
+   "in_report": 11,
+   "notes_only": 1,
+   "nowhere": 50,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 49,
+     "in_report": 6,
+     "notes_only": 1,
+     "nowhere": 42
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 12,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 8
+    }
+   }
+  },
+  "25": {
+   "task_id": "task11",
+   "spans": 0,
+   "in_report": 0,
+   "notes_only": 0,
+   "nowhere": 0,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "26": {
+   "task_id": "task11+",
+   "spans": 6,
+   "in_report": 6,
+   "notes_only": 0,
+   "nowhere": 0,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 6,
+     "in_report": 6,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "27": {
+   "task_id": "task61",
+   "spans": 9,
+   "in_report": 1,
+   "notes_only": 0,
+   "nowhere": 8,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 9,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 8
+    }
+   }
+  },
+  "28": {
+   "task_id": "task12+",
+   "spans": 12,
+   "in_report": 4,
+   "notes_only": 3,
+   "nowhere": 5,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 1,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 10,
+     "in_report": 3,
+     "notes_only": 3,
+     "nowhere": 4
+    }
+   }
+  },
+  "29": {
+   "task_id": "task62",
+   "spans": 14,
+   "in_report": 0,
+   "notes_only": 0,
+   "nowhere": 14,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 13,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 13
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "30": {
+   "task_id": "task13",
+   "spans": 24,
+   "in_report": 1,
+   "notes_only": 2,
+   "nowhere": 21,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 18,
+     "in_report": 1,
+     "notes_only": 1,
+     "nowhere": 16
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 0,
+     "notes_only": 1,
+     "nowhere": 4
+    }
+   }
+  },
+  "31": {
+   "task_id": "task13+",
+   "spans": 24,
+   "in_report": 15,
+   "notes_only": 1,
+   "nowhere": 8,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 17,
+     "in_report": 10,
+     "notes_only": 1,
+     "nowhere": 6
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 6,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "32": {
+   "task_id": "task63",
+   "spans": 8,
+   "in_report": 7,
+   "notes_only": 0,
+   "nowhere": 1,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 6,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "33": {
+   "task_id": "task14",
+   "spans": 40,
+   "in_report": 9,
+   "notes_only": 2,
+   "nowhere": 29,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 22,
+     "in_report": 2,
+     "notes_only": 1,
+     "nowhere": 19
+    },
+    "analysis": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 15,
+     "in_report": 7,
+     "notes_only": 1,
+     "nowhere": 7
+    }
+   }
+  },
+  "34": {
+   "task_id": "task64",
+   "spans": 28,
+   "in_report": 20,
+   "notes_only": 0,
+   "nowhere": 8,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 14,
+     "in_report": 8,
+     "notes_only": 0,
+     "nowhere": 6
+    },
+    "analysis": {
+     "spans": 9,
+     "in_report": 8,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "35": {
+   "task_id": "task64+",
+   "spans": 10,
+   "in_report": 6,
+   "notes_only": 0,
+   "nowhere": 4,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 8,
+     "in_report": 6,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "36": {
+   "task_id": "task15",
+   "spans": 6,
+   "in_report": 2,
+   "notes_only": 0,
+   "nowhere": 4,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 4,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "37": {
+   "task_id": "task15+",
+   "spans": 55,
+   "in_report": 11,
+   "notes_only": 0,
+   "nowhere": 44,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 37,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 33
+    },
+    "analysis": {
+     "spans": 6,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 6
+    },
+    "presentation": {
+     "spans": 12,
+     "in_report": 7,
+     "notes_only": 0,
+     "nowhere": 5
+    }
+   }
+  },
+  "38": {
+   "task_id": "task65+",
+   "spans": 45,
+   "in_report": 5,
+   "notes_only": 1,
+   "nowhere": 39,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 37,
+     "in_report": 0,
+     "notes_only": 1,
+     "nowhere": 36
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 8,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "39": {
+   "task_id": "task16",
+   "spans": 10,
+   "in_report": 1,
+   "notes_only": 0,
+   "nowhere": 9,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 10,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 9
+    }
+   }
+  },
+  "40": {
+   "task_id": "task16+",
+   "spans": 77,
+   "in_report": 21,
+   "notes_only": 3,
+   "nowhere": 53,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 67,
+     "in_report": 12,
+     "notes_only": 3,
+     "nowhere": 52
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 10,
+     "in_report": 9,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "41": {
+   "task_id": "task17",
+   "spans": 58,
+   "in_report": 28,
+   "notes_only": 0,
+   "nowhere": 30,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 41,
+     "in_report": 18,
+     "notes_only": 0,
+     "nowhere": 23
+    },
+    "analysis": {
+     "spans": 13,
+     "in_report": 6,
+     "notes_only": 0,
+     "nowhere": 7
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "42": {
+   "task_id": "task17+",
+   "spans": 38,
+   "in_report": 12,
+   "notes_only": 3,
+   "nowhere": 23,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 13,
+     "in_report": 0,
+     "notes_only": 2,
+     "nowhere": 11
+    },
+    "analysis": {
+     "spans": 12,
+     "in_report": 2,
+     "notes_only": 1,
+     "nowhere": 9
+    },
+    "presentation": {
+     "spans": 13,
+     "in_report": 10,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "43": {
+   "task_id": "task67",
+   "spans": 103,
+   "in_report": 34,
+   "notes_only": 8,
+   "nowhere": 61,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 84,
+     "in_report": 21,
+     "notes_only": 5,
+     "nowhere": 58
+    },
+    "analysis": {
+     "spans": 14,
+     "in_report": 8,
+     "notes_only": 3,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "44": {
+   "task_id": "task18",
+   "spans": 6,
+   "in_report": 3,
+   "notes_only": 1,
+   "nowhere": 2,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 1,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 4,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "45": {
+   "task_id": "task68",
+   "spans": 2,
+   "in_report": 2,
+   "notes_only": 0,
+   "nowhere": 0,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "46": {
+   "task_id": "task68+",
+   "spans": 51,
+   "in_report": 24,
+   "notes_only": 0,
+   "nowhere": 27,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 35,
+     "in_report": 13,
+     "notes_only": 0,
+     "nowhere": 22
+    },
+    "analysis": {
+     "spans": 3,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 13,
+     "in_report": 10,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "47": {
+   "task_id": "task19",
+   "spans": 33,
+   "in_report": 17,
+   "notes_only": 2,
+   "nowhere": 14,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 15,
+     "in_report": 11,
+     "notes_only": 2,
+     "nowhere": 2
+    },
+    "analysis": {
+     "spans": 10,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 10
+    },
+    "presentation": {
+     "spans": 8,
+     "in_report": 6,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "48": {
+   "task_id": "task69",
+   "spans": 37,
+   "in_report": 16,
+   "notes_only": 2,
+   "nowhere": 19,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 19,
+     "in_report": 6,
+     "notes_only": 1,
+     "nowhere": 12
+    },
+    "analysis": {
+     "spans": 4,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 14,
+     "in_report": 7,
+     "notes_only": 1,
+     "nowhere": 6
+    }
+   }
+  },
+  "49": {
+   "task_id": "task20",
+   "spans": 30,
+   "in_report": 11,
+   "notes_only": 0,
+   "nowhere": 19,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 19,
+     "in_report": 7,
+     "notes_only": 0,
+     "nowhere": 12
+    },
+    "analysis": {
+     "spans": 4,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 5
+    }
+   }
+  },
+  "50": {
+   "task_id": "task20+",
+   "spans": 19,
+   "in_report": 3,
+   "notes_only": 2,
+   "nowhere": 14,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 14,
+     "in_report": 0,
+     "notes_only": 2,
+     "nowhere": 12
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "51": {
+   "task_id": "task70",
+   "spans": 11,
+   "in_report": 11,
+   "notes_only": 0,
+   "nowhere": 0,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 11,
+     "in_report": 11,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "52": {
+   "task_id": "task21",
+   "spans": 16,
+   "in_report": 6,
+   "notes_only": 0,
+   "nowhere": 10,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 3,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "analysis": {
+     "spans": 8,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 5
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "53": {
+   "task_id": "task21+",
+   "spans": 42,
+   "in_report": 6,
+   "notes_only": 0,
+   "nowhere": 36,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 32,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 29
+    },
+    "analysis": {
+     "spans": 8,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 7
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "54": {
+   "task_id": "task71",
+   "spans": 52,
+   "in_report": 34,
+   "notes_only": 1,
+   "nowhere": 17,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 35,
+     "in_report": 21,
+     "notes_only": 0,
+     "nowhere": 14
+    },
+    "analysis": {
+     "spans": 6,
+     "in_report": 2,
+     "notes_only": 1,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 11,
+     "in_report": 11,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "55": {
+   "task_id": "task22",
+   "spans": 12,
+   "in_report": 4,
+   "notes_only": 0,
+   "nowhere": 8,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 6,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "analysis": {
+     "spans": 6,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 5
+    },
+    "presentation": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "56": {
+   "task_id": "task72",
+   "spans": 18,
+   "in_report": 6,
+   "notes_only": 0,
+   "nowhere": 12,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 11,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 11
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "57": {
+   "task_id": "task72+",
+   "spans": 47,
+   "in_report": 11,
+   "notes_only": 0,
+   "nowhere": 36,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 32,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 29
+    },
+    "analysis": {
+     "spans": 6,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 9,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 5
+    }
+   }
+  },
+  "58": {
+   "task_id": "task23",
+   "spans": 6,
+   "in_report": 5,
+   "notes_only": 0,
+   "nowhere": 1,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "59": {
+   "task_id": "task23+",
+   "spans": 44,
+   "in_report": 2,
+   "notes_only": 0,
+   "nowhere": 42,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 23,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 23
+    },
+    "analysis": {
+     "spans": 17,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 15
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 4
+    }
+   }
+  },
+  "60": {
+   "task_id": "task24",
+   "spans": 11,
+   "in_report": 3,
+   "notes_only": 0,
+   "nowhere": 8,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 4,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 5
+    }
+   }
+  },
+  "61": {
+   "task_id": "task74",
+   "spans": 28,
+   "in_report": 6,
+   "notes_only": 0,
+   "nowhere": 22,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 16,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 14
+    },
+    "analysis": {
+     "spans": 8,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 8
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "62": {
+   "task_id": "task75",
+   "spans": 24,
+   "in_report": 1,
+   "notes_only": 0,
+   "nowhere": 23,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 23,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 23
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 1,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "63": {
+   "task_id": "task25",
+   "spans": 0,
+   "in_report": 0,
+   "notes_only": 0,
+   "nowhere": 0,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "64": {
+   "task_id": "task26",
+   "spans": 23,
+   "in_report": 7,
+   "notes_only": 1,
+   "nowhere": 15,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 12,
+     "in_report": 5,
+     "notes_only": 1,
+     "nowhere": 6
+    },
+    "analysis": {
+     "spans": 7,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 5
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 4
+    }
+   }
+  },
+  "65": {
+   "task_id": "task75+",
+   "spans": 3,
+   "in_report": 0,
+   "notes_only": 0,
+   "nowhere": 3,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "66": {
+   "task_id": "task76",
+   "spans": 27,
+   "in_report": 10,
+   "notes_only": 3,
+   "nowhere": 14,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 4,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 4
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 22,
+     "in_report": 10,
+     "notes_only": 3,
+     "nowhere": 9
+    }
+   }
+  },
+  "67": {
+   "task_id": "task26+",
+   "spans": 7,
+   "in_report": 7,
+   "notes_only": 0,
+   "nowhere": 0,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 7,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "68": {
+   "task_id": "task27+",
+   "spans": 69,
+   "in_report": 18,
+   "notes_only": 3,
+   "nowhere": 48,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 59,
+     "in_report": 16,
+     "notes_only": 3,
+     "nowhere": 40
+    },
+    "analysis": {
+     "spans": 10,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 8
+    },
+    "presentation": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "69": {
+   "task_id": "task27",
+   "spans": 13,
+   "in_report": 10,
+   "notes_only": 0,
+   "nowhere": 3,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 6,
+     "in_report": 6,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "70": {
+   "task_id": "task28",
+   "spans": 50,
+   "in_report": 14,
+   "notes_only": 4,
+   "nowhere": 32,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 42,
+     "in_report": 10,
+     "notes_only": 3,
+     "nowhere": 29
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 6,
+     "in_report": 4,
+     "notes_only": 1,
+     "nowhere": 1
+    }
+   }
+  },
+  "71": {
+   "task_id": "task77",
+   "spans": 10,
+   "in_report": 5,
+   "notes_only": 0,
+   "nowhere": 5,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 2,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 4,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "72": {
+   "task_id": "task78",
+   "spans": 17,
+   "in_report": 7,
+   "notes_only": 0,
+   "nowhere": 10,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 8,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "analysis": {
+     "spans": 5,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 4
+    }
+   }
+  },
+  "73": {
+   "task_id": "task28+",
+   "spans": 23,
+   "in_report": 12,
+   "notes_only": 2,
+   "nowhere": 9,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 12,
+     "in_report": 2,
+     "notes_only": 2,
+     "nowhere": 8
+    },
+    "analysis": {
+     "spans": 3,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 8,
+     "in_report": 8,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "74": {
+   "task_id": "task29+",
+   "spans": 45,
+   "in_report": 2,
+   "notes_only": 4,
+   "nowhere": 39,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 36,
+     "in_report": 1,
+     "notes_only": 4,
+     "nowhere": 31
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 7
+    }
+   }
+  },
+  "75": {
+   "task_id": "task29",
+   "spans": 41,
+   "in_report": 18,
+   "notes_only": 0,
+   "nowhere": 23,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 27,
+     "in_report": 8,
+     "notes_only": 0,
+     "nowhere": 19
+    },
+    "analysis": {
+     "spans": 8,
+     "in_report": 6,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 6,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "76": {
+   "task_id": "task30",
+   "spans": 35,
+   "in_report": 16,
+   "notes_only": 4,
+   "nowhere": 15,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 22,
+     "in_report": 11,
+     "notes_only": 3,
+     "nowhere": 8
+    },
+    "analysis": {
+     "spans": 11,
+     "in_report": 5,
+     "notes_only": 1,
+     "nowhere": 5
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "77": {
+   "task_id": "task79",
+   "spans": 23,
+   "in_report": 8,
+   "notes_only": 3,
+   "nowhere": 12,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 12,
+     "in_report": 3,
+     "notes_only": 2,
+     "nowhere": 7
+    },
+    "analysis": {
+     "spans": 7,
+     "in_report": 1,
+     "notes_only": 1,
+     "nowhere": 5
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "78": {
+   "task_id": "task80+",
+   "spans": 45,
+   "in_report": 13,
+   "notes_only": 3,
+   "nowhere": 29,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 21,
+     "in_report": 7,
+     "notes_only": 1,
+     "nowhere": 13
+    },
+    "analysis": {
+     "spans": 21,
+     "in_report": 6,
+     "notes_only": 2,
+     "nowhere": 13
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "79": {
+   "task_id": "task80",
+   "spans": 19,
+   "in_report": 5,
+   "notes_only": 0,
+   "nowhere": 14,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 6,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 5
+    },
+    "analysis": {
+     "spans": 10,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 6
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "80": {
+   "task_id": "task81",
+   "spans": 34,
+   "in_report": 7,
+   "notes_only": 1,
+   "nowhere": 26,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 17,
+     "in_report": 5,
+     "notes_only": 1,
+     "nowhere": 11
+    },
+    "analysis": {
+     "spans": 15,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 13
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "81": {
+   "task_id": "task31",
+   "spans": 55,
+   "in_report": 7,
+   "notes_only": 4,
+   "nowhere": 44,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 42,
+     "in_report": 1,
+     "notes_only": 4,
+     "nowhere": 37
+    },
+    "analysis": {
+     "spans": 6,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 6
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 6,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "82": {
+   "task_id": "task32",
+   "spans": 14,
+   "in_report": 1,
+   "notes_only": 1,
+   "nowhere": 12,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 4,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 4
+    },
+    "analysis": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 1,
+     "notes_only": 1,
+     "nowhere": 5
+    }
+   }
+  },
+  "83": {
+   "task_id": "task81+",
+   "spans": 24,
+   "in_report": 11,
+   "notes_only": 0,
+   "nowhere": 13,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 15,
+     "in_report": 7,
+     "notes_only": 0,
+     "nowhere": 8
+    },
+    "analysis": {
+     "spans": 9,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 5
+    },
+    "presentation": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "84": {
+   "task_id": "task82",
+   "spans": 17,
+   "in_report": 10,
+   "notes_only": 2,
+   "nowhere": 5,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 9,
+     "in_report": 5,
+     "notes_only": 1,
+     "nowhere": 3
+    },
+    "analysis": {
+     "spans": 4,
+     "in_report": 1,
+     "notes_only": 1,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "85": {
+   "task_id": "task32+",
+   "spans": 17,
+   "in_report": 6,
+   "notes_only": 1,
+   "nowhere": 10,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "analysis": {
+     "spans": 11,
+     "in_report": 2,
+     "notes_only": 1,
+     "nowhere": 8
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "86": {
+   "task_id": "task33+",
+   "spans": 48,
+   "in_report": 9,
+   "notes_only": 1,
+   "nowhere": 38,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 42,
+     "in_report": 6,
+     "notes_only": 1,
+     "nowhere": 35
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 6,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "87": {
+   "task_id": "task33",
+   "spans": 11,
+   "in_report": 8,
+   "notes_only": 0,
+   "nowhere": 3,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 5,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "88": {
+   "task_id": "task34",
+   "spans": 41,
+   "in_report": 7,
+   "notes_only": 1,
+   "nowhere": 33,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 27,
+     "in_report": 0,
+     "notes_only": 1,
+     "nowhere": 26
+    },
+    "analysis": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 11,
+     "in_report": 7,
+     "notes_only": 0,
+     "nowhere": 4
+    }
+   }
+  },
+  "89": {
+   "task_id": "task83",
+   "spans": 9,
+   "in_report": 4,
+   "notes_only": 0,
+   "nowhere": 5,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "90": {
+   "task_id": "task84+",
+   "spans": 4,
+   "in_report": 2,
+   "notes_only": 0,
+   "nowhere": 2,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "91": {
+   "task_id": "task84",
+   "spans": 61,
+   "in_report": 2,
+   "notes_only": 1,
+   "nowhere": 58,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 58,
+     "in_report": 0,
+     "notes_only": 1,
+     "nowhere": 57
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "92": {
+   "task_id": "task35",
+   "spans": 40,
+   "in_report": 18,
+   "notes_only": 1,
+   "nowhere": 21,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 30,
+     "in_report": 12,
+     "notes_only": 1,
+     "nowhere": 17
+    },
+    "analysis": {
+     "spans": 3,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "93": {
+   "task_id": "task85",
+   "spans": 2,
+   "in_report": 2,
+   "notes_only": 0,
+   "nowhere": 0,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "94": {
+   "task_id": "task35+",
+   "spans": 9,
+   "in_report": 4,
+   "notes_only": 0,
+   "nowhere": 5,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 6,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "95": {
+   "task_id": "task86",
+   "spans": 80,
+   "in_report": 21,
+   "notes_only": 0,
+   "nowhere": 59,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 55,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 50
+    },
+    "analysis": {
+     "spans": 13,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 9
+    },
+    "presentation": {
+     "spans": 12,
+     "in_report": 12,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "96": {
+   "task_id": "task36",
+   "spans": 62,
+   "in_report": 15,
+   "notes_only": 3,
+   "nowhere": 44,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 44,
+     "in_report": 14,
+     "notes_only": 3,
+     "nowhere": 27
+    },
+    "analysis": {
+     "spans": 9,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 8
+    },
+    "presentation": {
+     "spans": 9,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 9
+    }
+   }
+  },
+  "97": {
+   "task_id": "task37+",
+   "spans": 28,
+   "in_report": 5,
+   "notes_only": 0,
+   "nowhere": 23,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 9,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 8
+    },
+    "analysis": {
+     "spans": 15,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 15
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "98": {
+   "task_id": "task37",
+   "spans": 74,
+   "in_report": 37,
+   "notes_only": 1,
+   "nowhere": 36,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 41,
+     "in_report": 22,
+     "notes_only": 1,
+     "nowhere": 18
+    },
+    "analysis": {
+     "spans": 28,
+     "in_report": 11,
+     "notes_only": 0,
+     "nowhere": 17
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "99": {
+   "task_id": "task88",
+   "spans": 30,
+   "in_report": 9,
+   "notes_only": 0,
+   "nowhere": 21,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 16,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 12
+    },
+    "analysis": {
+     "spans": 14,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 9
+    },
+    "presentation": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "100": {
+   "task_id": "task87",
+   "spans": 30,
+   "in_report": 5,
+   "notes_only": 8,
+   "nowhere": 17,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 12,
+     "in_report": 2,
+     "notes_only": 3,
+     "nowhere": 7
+    },
+    "analysis": {
+     "spans": 11,
+     "in_report": 2,
+     "notes_only": 3,
+     "nowhere": 6
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 1,
+     "notes_only": 2,
+     "nowhere": 4
+    }
+   }
+  },
+  "101": {
+   "task_id": "task89",
+   "spans": 20,
+   "in_report": 12,
+   "notes_only": 1,
+   "nowhere": 7,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 7,
+     "in_report": 4,
+     "notes_only": 1,
+     "nowhere": 2
+    },
+    "analysis": {
+     "spans": 7,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 5
+    },
+    "presentation": {
+     "spans": 6,
+     "in_report": 6,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "102": {
+   "task_id": "task39+",
+   "spans": 68,
+   "in_report": 20,
+   "notes_only": 3,
+   "nowhere": 45,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 55,
+     "in_report": 10,
+     "notes_only": 3,
+     "nowhere": 42
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 11,
+     "in_report": 9,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "103": {
+   "task_id": "task90",
+   "spans": 22,
+   "in_report": 12,
+   "notes_only": 0,
+   "nowhere": 10,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 10,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 6
+    },
+    "analysis": {
+     "spans": 9,
+     "in_report": 6,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "104": {
+   "task_id": "task40",
+   "spans": 32,
+   "in_report": 4,
+   "notes_only": 3,
+   "nowhere": 25,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 9,
+     "in_report": 0,
+     "notes_only": 1,
+     "nowhere": 8
+    },
+    "analysis": {
+     "spans": 21,
+     "in_report": 4,
+     "notes_only": 2,
+     "nowhere": 15
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "105": {
+   "task_id": "task91",
+   "spans": 13,
+   "in_report": 6,
+   "notes_only": 0,
+   "nowhere": 7,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 9,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 5
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "106": {
+   "task_id": "task41",
+   "spans": 57,
+   "in_report": 20,
+   "notes_only": 5,
+   "nowhere": 32,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 30,
+     "in_report": 10,
+     "notes_only": 3,
+     "nowhere": 17
+    },
+    "analysis": {
+     "spans": 16,
+     "in_report": 4,
+     "notes_only": 1,
+     "nowhere": 11
+    },
+    "presentation": {
+     "spans": 11,
+     "in_report": 6,
+     "notes_only": 1,
+     "nowhere": 4
+    }
+   }
+  },
+  "107": {
+   "task_id": "task44",
+   "spans": 4,
+   "in_report": 2,
+   "notes_only": 0,
+   "nowhere": 2,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "108": {
+   "task_id": "task44+",
+   "spans": 2,
+   "in_report": 1,
+   "notes_only": 0,
+   "nowhere": 1,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "109": {
+   "task_id": "task94",
+   "spans": 3,
+   "in_report": 0,
+   "notes_only": 0,
+   "nowhere": 3,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "110": {
+   "task_id": "task42",
+   "spans": 7,
+   "in_report": 1,
+   "notes_only": 0,
+   "nowhere": 6,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 5,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 4
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "111": {
+   "task_id": "task42+",
+   "spans": 33,
+   "in_report": 0,
+   "notes_only": 0,
+   "nowhere": 33,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 25,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 25
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 8,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 8
+    }
+   }
+  },
+  "112": {
+   "task_id": "task92",
+   "spans": 79,
+   "in_report": 7,
+   "notes_only": 8,
+   "nowhere": 64,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 72,
+     "in_report": 5,
+     "notes_only": 8,
+     "nowhere": 59
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 5
+    }
+   }
+  },
+  "113": {
+   "task_id": "task43",
+   "spans": 2,
+   "in_report": 0,
+   "notes_only": 0,
+   "nowhere": 2,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "presentation": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "114": {
+   "task_id": "task93",
+   "spans": 29,
+   "in_report": 20,
+   "notes_only": 0,
+   "nowhere": 9,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 12,
+     "in_report": 9,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "analysis": {
+     "spans": 6,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 11,
+     "in_report": 8,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "115": {
+   "task_id": "task45",
+   "spans": 34,
+   "in_report": 5,
+   "notes_only": 0,
+   "nowhere": 29,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 20,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 19
+    },
+    "analysis": {
+     "spans": 9,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 9
+    },
+    "presentation": {
+     "spans": 5,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "116": {
+   "task_id": "task45+",
+   "spans": 54,
+   "in_report": 9,
+   "notes_only": 3,
+   "nowhere": 42,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 29,
+     "in_report": 4,
+     "notes_only": 2,
+     "nowhere": 23
+    },
+    "analysis": {
+     "spans": 22,
+     "in_report": 5,
+     "notes_only": 1,
+     "nowhere": 16
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "117": {
+   "task_id": "task95",
+   "spans": 35,
+   "in_report": 9,
+   "notes_only": 0,
+   "nowhere": 26,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 12,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 7
+    },
+    "analysis": {
+     "spans": 16,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 12
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 7
+    }
+   }
+  },
+  "118": {
+   "task_id": "task95+",
+   "spans": 30,
+   "in_report": 15,
+   "notes_only": 1,
+   "nowhere": 14,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 12,
+     "in_report": 6,
+     "notes_only": 1,
+     "nowhere": 5
+    },
+    "analysis": {
+     "spans": 14,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 9
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "119": {
+   "task_id": "task47",
+   "spans": 29,
+   "in_report": 5,
+   "notes_only": 0,
+   "nowhere": 24,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 18,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 18
+    },
+    "analysis": {
+     "spans": 4,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 7,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 3
+    }
+   }
+  },
+  "120": {
+   "task_id": "task47+",
+   "spans": 6,
+   "in_report": 3,
+   "notes_only": 0,
+   "nowhere": 3,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 3,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "121": {
+   "task_id": "task97",
+   "spans": 29,
+   "in_report": 13,
+   "notes_only": 3,
+   "nowhere": 13,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 16,
+     "in_report": 6,
+     "notes_only": 3,
+     "nowhere": 7
+    },
+    "analysis": {
+     "spans": 9,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 5
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "122": {
+   "task_id": "task46",
+   "spans": 54,
+   "in_report": 11,
+   "notes_only": 0,
+   "nowhere": 43,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 40,
+     "in_report": 9,
+     "notes_only": 0,
+     "nowhere": 31
+    },
+    "analysis": {
+     "spans": 12,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 12
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "123": {
+   "task_id": "task46+",
+   "spans": 52,
+   "in_report": 11,
+   "notes_only": 0,
+   "nowhere": 41,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 39,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 34
+    },
+    "analysis": {
+     "spans": 11,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 6
+    },
+    "presentation": {
+     "spans": 2,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "124": {
+   "task_id": "task96",
+   "spans": 43,
+   "in_report": 15,
+   "notes_only": 2,
+   "nowhere": 26,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 39,
+     "in_report": 11,
+     "notes_only": 2,
+     "nowhere": 26
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 3,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "125": {
+   "task_id": "task50",
+   "spans": 12,
+   "in_report": 7,
+   "notes_only": 0,
+   "nowhere": 5,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 2,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 2
+    },
+    "presentation": {
+     "spans": 9,
+     "in_report": 7,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "126": {
+   "task_id": "task50+",
+   "spans": 30,
+   "in_report": 5,
+   "notes_only": 0,
+   "nowhere": 25,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 20,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 20
+    },
+    "analysis": {
+     "spans": 6,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "127": {
+   "task_id": "task100",
+   "spans": 28,
+   "in_report": 12,
+   "notes_only": 0,
+   "nowhere": 16,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 16,
+     "in_report": 7,
+     "notes_only": 0,
+     "nowhere": 9
+    },
+    "analysis": {
+     "spans": 8,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 5
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 2
+    }
+   }
+  },
+  "128": {
+   "task_id": "task48",
+   "spans": 10,
+   "in_report": 6,
+   "notes_only": 0,
+   "nowhere": 4,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 6,
+     "in_report": 2,
+     "notes_only": 0,
+     "nowhere": 4
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 4,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "129": {
+   "task_id": "task98",
+   "spans": 37,
+   "in_report": 37,
+   "notes_only": 0,
+   "nowhere": 0,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 18,
+     "in_report": 18,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "analysis": {
+     "spans": 11,
+     "in_report": 11,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 8,
+     "in_report": 8,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "130": {
+   "task_id": "task98+",
+   "spans": 14,
+   "in_report": 6,
+   "notes_only": 1,
+   "nowhere": 7,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 8,
+     "in_report": 5,
+     "notes_only": 0,
+     "nowhere": 3
+    },
+    "analysis": {
+     "spans": 5,
+     "in_report": 1,
+     "notes_only": 1,
+     "nowhere": 3
+    },
+    "presentation": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  },
+  "131": {
+   "task_id": "task49",
+   "spans": 32,
+   "in_report": 5,
+   "notes_only": 1,
+   "nowhere": 26,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 32,
+     "in_report": 5,
+     "notes_only": 1,
+     "nowhere": 26
+    },
+    "analysis": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 0,
+     "in_report": 0,
+     "notes_only": 0,
+     "nowhere": 0
+    }
+   }
+  },
+  "132": {
+   "task_id": "task99",
+   "spans": 7,
+   "in_report": 4,
+   "notes_only": 1,
+   "nowhere": 2,
+   "no_notes": 0,
+   "dims": {
+    "info_recall": {
+     "spans": 2,
+     "in_report": 1,
+     "notes_only": 0,
+     "nowhere": 1
+    },
+    "analysis": {
+     "spans": 1,
+     "in_report": 0,
+     "notes_only": 1,
+     "nowhere": 0
+    },
+    "presentation": {
+     "spans": 4,
+     "in_report": 3,
+     "notes_only": 0,
+     "nowhere": 1
+    }
+   }
+  }
+ }
+}

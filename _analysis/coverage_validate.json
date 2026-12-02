@@ -1,0 +1,4786 @@
+{
+  "baseline": {
+    "summary": {
+      "n_tasks_ok": 132,
+      "n_errors": 0,
+      "coverage_mean": 0.16530543230674064,
+      "coverage_min": 0.005405405405405406,
+      "coverage_max": 0.4239290989660266,
+      "score_mean": 0.4223333539759728,
+      "pearson_r": -0.0019881745872688543,
+      "pearson_t": -0.02266872285504667,
+      "facts_total_sum": 118861,
+      "facts_missing_sum": 99971
+    },
+    "rows": [
+      {
+        "idx": 1,
+        "task_id": "task7",
+        "report_source": "reports/report.md",
+        "report_chars": 20871,
+        "coverage": 0.24633431085043989,
+        "facts_total": 682,
+        "facts_missing": 514,
+        "notes_considered": 24,
+        "notes_selected": 24,
+        "score_total": 0.3793103448275862,
+        "score_items": 58,
+        "score_dims": {
+          "info_recall": 0.3076923076923077,
+          "analysis": 0.34615384615384615,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 2,
+        "task_id": "task1+",
+        "report_source": "reports/report.md",
+        "report_chars": 78269,
+        "coverage": 0.1544754571703561,
+        "facts_total": 2078,
+        "facts_missing": 1757,
+        "notes_considered": 67,
+        "notes_selected": 68,
+        "score_total": 0.1834862385321101,
+        "score_items": 109,
+        "score_dims": {
+          "info_recall": 0.13793103448275862,
+          "analysis": 0.23529411764705882,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 3,
+        "task_id": "task51",
+        "report_source": "reports/report.md",
+        "report_chars": 24971,
+        "coverage": 0.18865030674846625,
+        "facts_total": 652,
+        "facts_missing": 529,
+        "notes_considered": 17,
+        "notes_selected": 17,
+        "score_total": 0.3373493975903614,
+        "score_items": 83,
+        "score_dims": {
+          "info_recall": 0.2898550724637681,
+          "analysis": 0.375,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 4,
+        "task_id": "task2+",
+        "report_source": "reports/report.md",
+        "report_chars": 61093,
+        "coverage": 0.39898624185372916,
+        "facts_total": 1381,
+        "facts_missing": 830,
+        "notes_considered": 30,
+        "notes_selected": 30,
+        "score_total": 0.4027777777777778,
+        "score_items": 72,
+        "score_dims": {
+          "info_recall": 0.37735849056603776,
+          "analysis": 0.18181818181818182,
+          "presentation": 0.875
+        }
+      },
+      {
+        "idx": 5,
+        "task_id": "task52",
+        "report_source": "reports/report.md",
+        "report_chars": 22408,
+        "coverage": 0.11025886864813039,
+        "facts_total": 1043,
+        "facts_missing": 928,
+        "notes_considered": 25,
+        "notes_selected": 25,
+        "score_total": 0.20833333333333334,
+        "score_items": 48,
+        "score_dims": {
+          "info_recall": 0.043478260869565216,
+          "analysis": 0.3,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 6,
+        "task_id": "task3+",
+        "report_source": "reports/report.md",
+        "report_chars": 58568,
+        "coverage": 0.25211097708082025,
+        "facts_total": 829,
+        "facts_missing": 620,
+        "notes_considered": 31,
+        "notes_selected": 31,
+        "score_total": 0.686046511627907,
+        "score_items": 86,
+        "score_dims": {
+          "info_recall": 0.6875,
+          "analysis": 0.5384615384615384,
+          "presentation": 0.8888888888888888
+        }
+      },
+      {
+        "idx": 7,
+        "task_id": "task53",
+        "report_source": "reports/report.md",
+        "report_chars": 19119,
+        "coverage": 0.07646176911544228,
+        "facts_total": 667,
+        "facts_missing": 616,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.7066666666666667,
+        "score_items": 75,
+        "score_dims": {
+          "info_recall": 0.8166666666666667,
+          "analysis": 0.0,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 8,
+        "task_id": "task4",
+        "report_source": "reports/report.md",
+        "report_chars": 34713,
+        "coverage": 0.10333333333333333,
+        "facts_total": 600,
+        "facts_missing": 538,
+        "notes_considered": 13,
+        "notes_selected": 13,
+        "score_total": 0.1111111111111111,
+        "score_items": 72,
+        "score_dims": {
+          "info_recall": 0.05454545454545454,
+          "analysis": 0.0,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 9,
+        "task_id": "task4+",
+        "report_source": "final_report.md",
+        "report_chars": 14223,
+        "coverage": 0.027642276422764227,
+        "facts_total": 615,
+        "facts_missing": 598,
+        "notes_considered": 18,
+        "notes_selected": 18,
+        "score_total": 0.6984126984126984,
+        "score_items": 63,
+        "score_dims": {
+          "info_recall": 0.9230769230769231,
+          "analysis": 0.5609756097560976,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 10,
+        "task_id": "task54",
+        "report_source": "reports/report.md",
+        "report_chars": 65689,
+        "coverage": 0.15202108963093147,
+        "facts_total": 1138,
+        "facts_missing": 965,
+        "notes_considered": 40,
+        "notes_selected": 40,
+        "score_total": 0.5223880597014925,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.5909090909090909,
+          "analysis": 0.23529411764705882,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 11,
+        "task_id": "task5+",
+        "report_source": "reports/report.md",
+        "report_chars": 17570,
+        "coverage": 0.1301518438177874,
+        "facts_total": 461,
+        "facts_missing": 401,
+        "notes_considered": 19,
+        "notes_selected": 19,
+        "score_total": 0.8,
+        "score_items": 60,
+        "score_dims": {
+          "info_recall": 0.7608695652173914,
+          "analysis": 0.875,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 12,
+        "task_id": "task55",
+        "report_source": "reports/report.md",
+        "report_chars": 78801,
+        "coverage": 0.1438188494492044,
+        "facts_total": 1634,
+        "facts_missing": 1399,
+        "notes_considered": 37,
+        "notes_selected": 37,
+        "score_total": 0.6428571428571429,
+        "score_items": 56,
+        "score_dims": {
+          "info_recall": 0.7441860465116279,
+          "analysis": 0.14285714285714285,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 13,
+        "task_id": "task6+",
+        "report_source": "reports/report.md",
+        "report_chars": 22042,
+        "coverage": 0.09508460918614021,
+        "facts_total": 1241,
+        "facts_missing": 1123,
+        "notes_considered": 35,
+        "notes_selected": 35,
+        "score_total": 0.4330708661417323,
+        "score_items": 127,
+        "score_dims": {
+          "info_recall": 0.4,
+          "analysis": 0.6666666666666666,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 14,
+        "task_id": "task57",
+        "report_source": "reports/report.md",
+        "report_chars": 51016,
+        "coverage": 0.328719723183391,
+        "facts_total": 578,
+        "facts_missing": 388,
+        "notes_considered": 27,
+        "notes_selected": 27,
+        "score_total": 0.5660377358490566,
+        "score_items": 53,
+        "score_dims": {
+          "info_recall": 0.6176470588235294,
+          "analysis": 0.35714285714285715,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 15,
+        "task_id": "task57+",
+        "report_source": "reports/report.md",
+        "report_chars": 26612,
+        "coverage": 0.1859052247873633,
+        "facts_total": 823,
+        "facts_missing": 670,
+        "notes_considered": 40,
+        "notes_selected": 40,
+        "score_total": 0.5818181818181818,
+        "score_items": 55,
+        "score_dims": {
+          "info_recall": 0.6285714285714286,
+          "analysis": 0.3333333333333333,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 16,
+        "task_id": "task8",
+        "report_source": "reports/report.md",
+        "report_chars": 52384,
+        "coverage": 0.11992945326278659,
+        "facts_total": 567,
+        "facts_missing": 499,
+        "notes_considered": 24,
+        "notes_selected": 24,
+        "score_total": 0.4230769230769231,
+        "score_items": 52,
+        "score_dims": {
+          "info_recall": 0.35135135135135137,
+          "analysis": 0.5833333333333334,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 17,
+        "task_id": "task8+",
+        "report_source": "reports/report.md",
+        "report_chars": 37534,
+        "coverage": 0.22497704315886133,
+        "facts_total": 1089,
+        "facts_missing": 844,
+        "notes_considered": 45,
+        "notes_selected": 45,
+        "score_total": 0.3111111111111111,
+        "score_items": 90,
+        "score_dims": {
+          "info_recall": 0.2857142857142857,
+          "analysis": 0.125,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 18,
+        "task_id": "task58",
+        "report_source": "reports/report.md",
+        "report_chars": 53506,
+        "coverage": 0.15910898965791567,
+        "facts_total": 1257,
+        "facts_missing": 1057,
+        "notes_considered": 35,
+        "notes_selected": 35,
+        "score_total": 0.4307692307692308,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.38,
+          "analysis": 0.45454545454545453,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 19,
+        "task_id": "task9",
+        "report_source": "reports/report.md",
+        "report_chars": 23557,
+        "coverage": 0.14587332053742802,
+        "facts_total": 521,
+        "facts_missing": 445,
+        "notes_considered": 22,
+        "notes_selected": 22,
+        "score_total": 0.425531914893617,
+        "score_items": 47,
+        "score_dims": {
+          "info_recall": 0.3225806451612903,
+          "analysis": 0.45454545454545453,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 20,
+        "task_id": "task59",
+        "report_source": "final_report.md",
+        "report_chars": 59428,
+        "coverage": 0.0951417004048583,
+        "facts_total": 988,
+        "facts_missing": 894,
+        "notes_considered": 28,
+        "notes_selected": 29,
+        "score_total": 0.7954545454545454,
+        "score_items": 44,
+        "score_dims": {
+          "info_recall": 0.8387096774193549,
+          "analysis": 0.5555555555555556,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 21,
+        "task_id": "task59+",
+        "report_source": "reports/report.md",
+        "report_chars": 24154,
+        "coverage": 0.09684684684684684,
+        "facts_total": 888,
+        "facts_missing": 802,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.6981132075471698,
+        "score_items": 53,
+        "score_dims": {
+          "info_recall": 0.6153846153846154,
+          "analysis": 0.9,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 22,
+        "task_id": "task10",
+        "report_source": "reports/report.md",
+        "report_chars": 42721,
+        "coverage": 0.16801853997682503,
+        "facts_total": 863,
+        "facts_missing": 718,
+        "notes_considered": 22,
+        "notes_selected": 22,
+        "score_total": 0.2,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.0,
+          "analysis": 0.5384615384615384,
+          "presentation": 0.8571428571428571
+        }
+      },
+      {
+        "idx": 23,
+        "task_id": "task10+",
+        "report_source": "reports/report.md",
+        "report_chars": 22537,
+        "coverage": 0.16691068814055637,
+        "facts_total": 683,
+        "facts_missing": 569,
+        "notes_considered": 22,
+        "notes_selected": 22,
+        "score_total": 0.29333333333333333,
+        "score_items": 75,
+        "score_dims": {
+          "info_recall": 0.2,
+          "analysis": 0.6,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 24,
+        "task_id": "task60",
+        "report_source": "reports/report.md",
+        "report_chars": 58043,
+        "coverage": 0.23892267593397046,
+        "facts_total": 1151,
+        "facts_missing": 876,
+        "notes_considered": 39,
+        "notes_selected": 39,
+        "score_total": 0.3541666666666667,
+        "score_items": 96,
+        "score_dims": {
+          "info_recall": 0.28378378378378377,
+          "analysis": 0.5333333333333333,
+          "presentation": 0.7142857142857143
+        }
+      },
+      {
+        "idx": 25,
+        "task_id": "task11",
+        "report_source": "reports/report.md",
+        "report_chars": 18645,
+        "coverage": 0.057651991614255764,
+        "facts_total": 954,
+        "facts_missing": 899,
+        "notes_considered": 23,
+        "notes_selected": 23,
+        "score_total": 0.0392156862745098,
+        "score_items": 102,
+        "score_dims": {
+          "info_recall": 0.0,
+          "analysis": 0.0,
+          "presentation": 0.5714285714285714
+        }
+      },
+      {
+        "idx": 26,
+        "task_id": "task11+",
+        "report_source": "reports/report.md",
+        "report_chars": 59154,
+        "coverage": 0.21085594989561587,
+        "facts_total": 958,
+        "facts_missing": 756,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.45454545454545453,
+        "score_items": 66,
+        "score_dims": {
+          "info_recall": 0.3958333333333333,
+          "analysis": 0.3,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 27,
+        "task_id": "task61",
+        "report_source": "reports/report.md",
+        "report_chars": 22928,
+        "coverage": 0.20238095238095238,
+        "facts_total": 588,
+        "facts_missing": 469,
+        "notes_considered": 16,
+        "notes_selected": 16,
+        "score_total": 0.15384615384615385,
+        "score_items": 78,
+        "score_dims": {
+          "info_recall": 0.12244897959183673,
+          "analysis": 0.08333333333333333,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 28,
+        "task_id": "task12+",
+        "report_source": "reports/report.md",
+        "report_chars": 69275,
+        "coverage": 0.14996342355523043,
+        "facts_total": 1367,
+        "facts_missing": 1162,
+        "notes_considered": 31,
+        "notes_selected": 31,
+        "score_total": 0.6375,
+        "score_items": 80,
+        "score_dims": {
+          "info_recall": 0.6896551724137931,
+          "analysis": 0.5294117647058824,
+          "presentation": 0.4
+        }
+      },
+      {
+        "idx": 29,
+        "task_id": "task62",
+        "report_source": "reports/report.md",
+        "report_chars": 27799,
+        "coverage": 0.1932282545242265,
+        "facts_total": 1713,
+        "facts_missing": 1382,
+        "notes_considered": 41,
+        "notes_selected": 41,
+        "score_total": 0.44776119402985076,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.41509433962264153,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 30,
+        "task_id": "task13",
+        "report_source": "reports/report.md",
+        "report_chars": 13761,
+        "coverage": 0.016724336793540944,
+        "facts_total": 1734,
+        "facts_missing": 1705,
+        "notes_considered": 38,
+        "notes_selected": 0,
+        "score_total": 0.23684210526315788,
+        "score_items": 76,
+        "score_dims": {
+          "info_recall": 0.1206896551724138,
+          "analysis": 0.5384615384615384,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 31,
+        "task_id": "task13+",
+        "report_source": "reports/report.md",
+        "report_chars": 25355,
+        "coverage": 0.18304431599229287,
+        "facts_total": 519,
+        "facts_missing": 424,
+        "notes_considered": 16,
+        "notes_selected": 16,
+        "score_total": 0.6213592233009708,
+        "score_items": 103,
+        "score_dims": {
+          "info_recall": 0.611764705882353,
+          "analysis": 0.75,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 32,
+        "task_id": "task63",
+        "report_source": "reports/report.md",
+        "report_chars": 41529,
+        "coverage": 0.21468926553672316,
+        "facts_total": 1239,
+        "facts_missing": 973,
+        "notes_considered": 23,
+        "notes_selected": 23,
+        "score_total": 0.1792452830188679,
+        "score_items": 106,
+        "score_dims": {
+          "info_recall": 0.1111111111111111,
+          "analysis": 0.3,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 33,
+        "task_id": "task14",
+        "report_source": "reports/report.md",
+        "report_chars": 31066,
+        "coverage": 0.25302663438256656,
+        "facts_total": 826,
+        "facts_missing": 617,
+        "notes_considered": 40,
+        "notes_selected": 40,
+        "score_total": 0.3561643835616438,
+        "score_items": 73,
+        "score_dims": {
+          "info_recall": 0.2807017543859649,
+          "analysis": 0.7,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 34,
+        "task_id": "task64",
+        "report_source": "reports/report.md",
+        "report_chars": 35537,
+        "coverage": 0.13825757575757575,
+        "facts_total": 528,
+        "facts_missing": 455,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.5340909090909091,
+        "score_items": 88,
+        "score_dims": {
+          "info_recall": 0.6101694915254238,
+          "analysis": 0.19047619047619047,
+          "presentation": 0.875
+        }
+      },
+      {
+        "idx": 35,
+        "task_id": "task64+",
+        "report_source": "final_report.md",
+        "report_chars": 11267,
+        "coverage": 0.06153846153846154,
+        "facts_total": 780,
+        "facts_missing": 732,
+        "notes_considered": 25,
+        "notes_selected": 25,
+        "score_total": 0.39204545454545453,
+        "score_items": 176,
+        "score_dims": {
+          "info_recall": 0.33544303797468356,
+          "analysis": 0.8333333333333334,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 36,
+        "task_id": "task15",
+        "report_source": "reports/report.md",
+        "report_chars": 57034,
+        "coverage": 0.4239290989660266,
+        "facts_total": 677,
+        "facts_missing": 390,
+        "notes_considered": 22,
+        "notes_selected": 22,
+        "score_total": 0.7288135593220338,
+        "score_items": 59,
+        "score_dims": {
+          "info_recall": 0.782608695652174,
+          "analysis": 0.14285714285714285,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 37,
+        "task_id": "task15+",
+        "report_source": "reports/report.md",
+        "report_chars": 36490,
+        "coverage": 0.22784810126582278,
+        "facts_total": 1185,
+        "facts_missing": 915,
+        "notes_considered": 30,
+        "notes_selected": 30,
+        "score_total": 0.5652173913043478,
+        "score_items": 46,
+        "score_dims": {
+          "info_recall": 0.4838709677419355,
+          "analysis": 0.5555555555555556,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 38,
+        "task_id": "task65+",
+        "report_source": "reports/report.md",
+        "report_chars": 44487,
+        "coverage": 0.22022838499184338,
+        "facts_total": 613,
+        "facts_missing": 478,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.34782608695652173,
+        "score_items": 92,
+        "score_dims": {
+          "info_recall": 0.26582278481012656,
+          "analysis": 0.8333333333333334,
+          "presentation": 0.8571428571428571
+        }
+      },
+      {
+        "idx": 39,
+        "task_id": "task16",
+        "report_source": "reports/report.md",
+        "report_chars": 27223,
+        "coverage": 0.2052161976664379,
+        "facts_total": 1457,
+        "facts_missing": 1158,
+        "notes_considered": 35,
+        "notes_selected": 35,
+        "score_total": 0.13392857142857142,
+        "score_items": 112,
+        "score_dims": {
+          "info_recall": 0.08247422680412371,
+          "analysis": 0.4444444444444444,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 40,
+        "task_id": "task16+",
+        "report_source": "reports/report.md",
+        "report_chars": 49600,
+        "coverage": 0.14195583596214512,
+        "facts_total": 634,
+        "facts_missing": 544,
+        "notes_considered": 24,
+        "notes_selected": 24,
+        "score_total": 0.19708029197080293,
+        "score_items": 137,
+        "score_dims": {
+          "info_recall": 0.144,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 41,
+        "task_id": "task17",
+        "report_source": "reports/report.md",
+        "report_chars": 24325,
+        "coverage": 0.3690773067331671,
+        "facts_total": 401,
+        "facts_missing": 253,
+        "notes_considered": 22,
+        "notes_selected": 22,
+        "score_total": 0.5087719298245614,
+        "score_items": 57,
+        "score_dims": {
+          "info_recall": 0.5,
+          "analysis": 0.3333333333333333,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 42,
+        "task_id": "task17+",
+        "report_source": "reports/report.md",
+        "report_chars": 48600,
+        "coverage": 0.1991991991991992,
+        "facts_total": 999,
+        "facts_missing": 800,
+        "notes_considered": 49,
+        "notes_selected": 49,
+        "score_total": 0.22666666666666666,
+        "score_items": 75,
+        "score_dims": {
+          "info_recall": 0.10638297872340426,
+          "analysis": 0.38095238095238093,
+          "presentation": 0.5714285714285714
+        }
+      },
+      {
+        "idx": 43,
+        "task_id": "task67",
+        "report_source": "reports/report.md",
+        "report_chars": 21085,
+        "coverage": 0.171875,
+        "facts_total": 512,
+        "facts_missing": 424,
+        "notes_considered": 23,
+        "notes_selected": 23,
+        "score_total": 0.6413043478260869,
+        "score_items": 92,
+        "score_dims": {
+          "info_recall": 0.618421052631579,
+          "analysis": 0.6363636363636364,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 44,
+        "task_id": "task18",
+        "report_source": "reports/report.md",
+        "report_chars": 50373,
+        "coverage": 0.07865168539325842,
+        "facts_total": 801,
+        "facts_missing": 738,
+        "notes_considered": 30,
+        "notes_selected": 30,
+        "score_total": 0.64,
+        "score_items": 50,
+        "score_dims": {
+          "info_recall": 0.6216216216216216,
+          "analysis": 0.6,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 45,
+        "task_id": "task68",
+        "report_source": "reports/report.md",
+        "report_chars": 17859,
+        "coverage": 0.14759036144578314,
+        "facts_total": 664,
+        "facts_missing": 566,
+        "notes_considered": 19,
+        "notes_selected": 19,
+        "score_total": 0.3404255319148936,
+        "score_items": 47,
+        "score_dims": {
+          "info_recall": 0.28125,
+          "analysis": 0.5,
+          "presentation": 0.4
+        }
+      },
+      {
+        "idx": 46,
+        "task_id": "task68+",
+        "report_source": "reports/report.md",
+        "report_chars": 35877,
+        "coverage": 0.24934383202099739,
+        "facts_total": 381,
+        "facts_missing": 286,
+        "notes_considered": 16,
+        "notes_selected": 16,
+        "score_total": 0.5185185185185185,
+        "score_items": 54,
+        "score_dims": {
+          "info_recall": 0.4473684210526316,
+          "analysis": 0.5555555555555556,
+          "presentation": 0.8571428571428571
+        }
+      },
+      {
+        "idx": 47,
+        "task_id": "task19",
+        "report_source": "reports/report.md",
+        "report_chars": 21356,
+        "coverage": 0.13013698630136986,
+        "facts_total": 438,
+        "facts_missing": 381,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.5307692307692308,
+        "score_items": 130,
+        "score_dims": {
+          "info_recall": 0.46846846846846846,
+          "analysis": 0.8333333333333334,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 48,
+        "task_id": "task69",
+        "report_source": "reports/report.md",
+        "report_chars": 44477,
+        "coverage": 0.17611159546643418,
+        "facts_total": 1147,
+        "facts_missing": 945,
+        "notes_considered": 44,
+        "notes_selected": 0,
+        "score_total": 0.2857142857142857,
+        "score_items": 70,
+        "score_dims": {
+          "info_recall": 0.1111111111111111,
+          "analysis": 0.8,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 49,
+        "task_id": "task20",
+        "report_source": "reports/report.md",
+        "report_chars": 25143,
+        "coverage": 0.169150521609538,
+        "facts_total": 1342,
+        "facts_missing": 1115,
+        "notes_considered": 27,
+        "notes_selected": 27,
+        "score_total": 0.7215189873417721,
+        "score_items": 79,
+        "score_dims": {
+          "info_recall": 0.6610169491525424,
+          "analysis": 0.8461538461538461,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 50,
+        "task_id": "task20+",
+        "report_source": "reports/report.md",
+        "report_chars": 35190,
+        "coverage": 0.22524752475247525,
+        "facts_total": 404,
+        "facts_missing": 313,
+        "notes_considered": 17,
+        "notes_selected": 17,
+        "score_total": 0.42857142857142855,
+        "score_items": 56,
+        "score_dims": {
+          "info_recall": 0.3684210526315789,
+          "analysis": 0.38461538461538464,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 51,
+        "task_id": "task70",
+        "report_source": "reports/report.md",
+        "report_chars": 20881,
+        "coverage": 0.134,
+        "facts_total": 500,
+        "facts_missing": 433,
+        "notes_considered": 31,
+        "notes_selected": 31,
+        "score_total": 0.7222222222222222,
+        "score_items": 126,
+        "score_dims": {
+          "info_recall": 0.7207207207207207,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 52,
+        "task_id": "task21",
+        "report_source": "reports/report.md",
+        "report_chars": 51280,
+        "coverage": 0.0683371298405467,
+        "facts_total": 878,
+        "facts_missing": 818,
+        "notes_considered": 35,
+        "notes_selected": 35,
+        "score_total": 0.4727272727272727,
+        "score_items": 55,
+        "score_dims": {
+          "info_recall": 0.34285714285714286,
+          "analysis": 0.6428571428571429,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 53,
+        "task_id": "task21+",
+        "report_source": "reports/report.md",
+        "report_chars": 26823,
+        "coverage": 0.18009478672985782,
+        "facts_total": 422,
+        "facts_missing": 346,
+        "notes_considered": 20,
+        "notes_selected": 20,
+        "score_total": 0.20270270270270271,
+        "score_items": 74,
+        "score_dims": {
+          "info_recall": 0.11864406779661017,
+          "analysis": 0.125,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 54,
+        "task_id": "task71",
+        "report_source": "reports/report.md",
+        "report_chars": 38717,
+        "coverage": 0.16337285902503293,
+        "facts_total": 759,
+        "facts_missing": 635,
+        "notes_considered": 27,
+        "notes_selected": 27,
+        "score_total": 0.22058823529411764,
+        "score_items": 68,
+        "score_dims": {
+          "info_recall": 0.061224489795918366,
+          "analysis": 0.36363636363636365,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 55,
+        "task_id": "task22",
+        "report_source": "reports/report.md",
+        "report_chars": 33693,
+        "coverage": 0.07412060301507538,
+        "facts_total": 796,
+        "facts_missing": 737,
+        "notes_considered": 22,
+        "notes_selected": 22,
+        "score_total": 0.5918367346938775,
+        "score_items": 49,
+        "score_dims": {
+          "info_recall": 0.5833333333333334,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 56,
+        "task_id": "task72",
+        "report_source": "reports/report.md",
+        "report_chars": 58806,
+        "coverage": 0.2392086330935252,
+        "facts_total": 556,
+        "facts_missing": 423,
+        "notes_considered": 21,
+        "notes_selected": 21,
+        "score_total": 0.08571428571428572,
+        "score_items": 70,
+        "score_dims": {
+          "info_recall": 0.0,
+          "analysis": 0.375,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 57,
+        "task_id": "task72+",
+        "report_source": "reports/report.md",
+        "report_chars": 22535,
+        "coverage": 0.09736842105263158,
+        "facts_total": 760,
+        "facts_missing": 686,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.34545454545454546,
+        "score_items": 55,
+        "score_dims": {
+          "info_recall": 0.1282051282051282,
+          "analysis": 0.9,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 58,
+        "task_id": "task23",
+        "report_source": "reports/report.md",
+        "report_chars": 52110,
+        "coverage": 0.26022304832713755,
+        "facts_total": 807,
+        "facts_missing": 597,
+        "notes_considered": 33,
+        "notes_selected": 33,
+        "score_total": 0.1349206349206349,
+        "score_items": 126,
+        "score_dims": {
+          "info_recall": 0.0,
+          "analysis": 0.5909090909090909,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 59,
+        "task_id": "task23+",
+        "report_source": "reports/report.md",
+        "report_chars": 22066,
+        "coverage": 0.11599297012302284,
+        "facts_total": 569,
+        "facts_missing": 503,
+        "notes_considered": 23,
+        "notes_selected": 23,
+        "score_total": 0.2878787878787879,
+        "score_items": 66,
+        "score_dims": {
+          "info_recall": 0.12,
+          "analysis": 0.8181818181818182,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 60,
+        "task_id": "task24",
+        "report_source": "reports/report.md",
+        "report_chars": 33465,
+        "coverage": 0.07344150298889837,
+        "facts_total": 1171,
+        "facts_missing": 1085,
+        "notes_considered": 37,
+        "notes_selected": 38,
+        "score_total": 0.4406779661016949,
+        "score_items": 59,
+        "score_dims": {
+          "info_recall": 0.2972972972972973,
+          "analysis": 0.5333333333333333,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 61,
+        "task_id": "task74",
+        "report_source": "final_report.md",
+        "report_chars": 8345,
+        "coverage": 0.013621794871794872,
+        "facts_total": 1248,
+        "facts_missing": 1231,
+        "notes_considered": 30,
+        "notes_selected": 30,
+        "score_total": 0.17647058823529413,
+        "score_items": 51,
+        "score_dims": {
+          "info_recall": 0.058823529411764705,
+          "analysis": 0.18181818181818182,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 62,
+        "task_id": "task75",
+        "report_source": "reports/report.md",
+        "report_chars": 32051,
+        "coverage": 0.20054945054945056,
+        "facts_total": 1092,
+        "facts_missing": 873,
+        "notes_considered": 16,
+        "notes_selected": 16,
+        "score_total": 0.1282051282051282,
+        "score_items": 39,
+        "score_dims": {
+          "info_recall": 0.0,
+          "analysis": 0.25,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 63,
+        "task_id": "task25",
+        "report_source": "reports/report.md",
+        "report_chars": 24075,
+        "coverage": 0.10810810810810811,
+        "facts_total": 703,
+        "facts_missing": 627,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.421875,
+        "score_items": 64,
+        "score_dims": {
+          "info_recall": 0.4358974358974359,
+          "analysis": 0.3157894736842105,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 64,
+        "task_id": "task26",
+        "report_source": "reports/report.md",
+        "report_chars": 44488,
+        "coverage": 0.23739495798319327,
+        "facts_total": 476,
+        "facts_missing": 363,
+        "notes_considered": 16,
+        "notes_selected": 16,
+        "score_total": 0.4647887323943662,
+        "score_items": 71,
+        "score_dims": {
+          "info_recall": 0.42105263157894735,
+          "analysis": 0.5555555555555556,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 65,
+        "task_id": "task75+",
+        "report_source": "reports/report.md",
+        "report_chars": 23265,
+        "coverage": 0.06878306878306878,
+        "facts_total": 945,
+        "facts_missing": 880,
+        "notes_considered": 35,
+        "notes_selected": 0,
+        "score_total": 0.3090909090909091,
+        "score_items": 55,
+        "score_dims": {
+          "info_recall": 0.3170731707317073,
+          "analysis": 0.2727272727272727,
+          "presentation": 0.3333333333333333
+        }
+      },
+      {
+        "idx": 66,
+        "task_id": "task76",
+        "report_source": "reports/report.md",
+        "report_chars": 25825,
+        "coverage": 0.02224824355971897,
+        "facts_total": 1708,
+        "facts_missing": 1670,
+        "notes_considered": 43,
+        "notes_selected": 54,
+        "score_total": 0.23529411764705882,
+        "score_items": 68,
+        "score_dims": {
+          "info_recall": 0.16666666666666666,
+          "analysis": 0.3,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 67,
+        "task_id": "task26+",
+        "report_source": "reports/report.md",
+        "report_chars": 36015,
+        "coverage": 0.09617486338797815,
+        "facts_total": 915,
+        "facts_missing": 827,
+        "notes_considered": 31,
+        "notes_selected": 31,
+        "score_total": 0.6923076923076923,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.7111111111111111,
+          "analysis": 0.46153846153846156,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 68,
+        "task_id": "task27+",
+        "report_source": "reports/report.md",
+        "report_chars": 59873,
+        "coverage": 0.06923837784371908,
+        "facts_total": 1011,
+        "facts_missing": 941,
+        "notes_considered": 33,
+        "notes_selected": 33,
+        "score_total": 0.31666666666666665,
+        "score_items": 60,
+        "score_dims": {
+          "info_recall": 0.2916666666666667,
+          "analysis": 0.25,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 69,
+        "task_id": "task27",
+        "report_source": "reports/report.md",
+        "report_chars": 22359,
+        "coverage": 0.0861244019138756,
+        "facts_total": 836,
+        "facts_missing": 764,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.5454545454545454,
+        "score_items": 66,
+        "score_dims": {
+          "info_recall": 0.5555555555555556,
+          "analysis": 0.16666666666666666,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 70,
+        "task_id": "task28",
+        "report_source": "reports/report.md",
+        "report_chars": 52398,
+        "coverage": 0.18025751072961374,
+        "facts_total": 466,
+        "facts_missing": 382,
+        "notes_considered": 30,
+        "notes_selected": 31,
+        "score_total": 0.1590909090909091,
+        "score_items": 88,
+        "score_dims": {
+          "info_recall": 0.06944444444444445,
+          "analysis": 0.3,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 71,
+        "task_id": "task77",
+        "report_source": "reports/report.md",
+        "report_chars": 14970,
+        "coverage": 0.14619164619164618,
+        "facts_total": 814,
+        "facts_missing": 695,
+        "notes_considered": 32,
+        "notes_selected": 32,
+        "score_total": 0.5094339622641509,
+        "score_items": 53,
+        "score_dims": {
+          "info_recall": 0.375,
+          "analysis": 0.8888888888888888,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 72,
+        "task_id": "task78",
+        "report_source": "reports/report.md",
+        "report_chars": 58894,
+        "coverage": 0.3567251461988304,
+        "facts_total": 513,
+        "facts_missing": 330,
+        "notes_considered": 18,
+        "notes_selected": 18,
+        "score_total": 0.6451612903225806,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.7021276595744681,
+          "analysis": 0.5555555555555556,
+          "presentation": 0.3333333333333333
+        }
+      },
+      {
+        "idx": 73,
+        "task_id": "task28+",
+        "report_source": "reports/report.md",
+        "report_chars": 15097,
+        "coverage": 0.22077922077922077,
+        "facts_total": 616,
+        "facts_missing": 480,
+        "notes_considered": 16,
+        "notes_selected": 16,
+        "score_total": 0.5274725274725275,
+        "score_items": 91,
+        "score_dims": {
+          "info_recall": 0.5,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 74,
+        "task_id": "task29+",
+        "report_source": "reports/report.md",
+        "report_chars": 22141,
+        "coverage": 0.2672566371681416,
+        "facts_total": 565,
+        "facts_missing": 414,
+        "notes_considered": 24,
+        "notes_selected": 24,
+        "score_total": 0.33783783783783783,
+        "score_items": 74,
+        "score_dims": {
+          "info_recall": 0.23214285714285715,
+          "analysis": 0.5454545454545454,
+          "presentation": 0.8571428571428571
+        }
+      },
+      {
+        "idx": 75,
+        "task_id": "task29",
+        "report_source": "reports/report.md",
+        "report_chars": 19202,
+        "coverage": 0.111358574610245,
+        "facts_total": 449,
+        "facts_missing": 399,
+        "notes_considered": 19,
+        "notes_selected": 19,
+        "score_total": 0.5208333333333334,
+        "score_items": 48,
+        "score_dims": {
+          "info_recall": 0.45714285714285713,
+          "analysis": 0.625,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 76,
+        "task_id": "task30",
+        "report_source": "reports/report.md",
+        "report_chars": 83857,
+        "coverage": 0.21093372036768263,
+        "facts_total": 2067,
+        "facts_missing": 1631,
+        "notes_considered": 58,
+        "notes_selected": 58,
+        "score_total": 0.6,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.5106382978723404,
+          "analysis": 0.7272727272727273,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 77,
+        "task_id": "task79",
+        "report_source": "reports/report.md",
+        "report_chars": 21412,
+        "coverage": 0.0891566265060241,
+        "facts_total": 1660,
+        "facts_missing": 1512,
+        "notes_considered": 52,
+        "notes_selected": 0,
+        "score_total": 0.6,
+        "score_items": 60,
+        "score_dims": {
+          "info_recall": 0.5581395348837209,
+          "analysis": 0.5833333333333334,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 78,
+        "task_id": "task80+",
+        "report_source": "reports/report.md",
+        "report_chars": 63282,
+        "coverage": 0.17573221757322174,
+        "facts_total": 956,
+        "facts_missing": 788,
+        "notes_considered": 37,
+        "notes_selected": 37,
+        "score_total": 0.35,
+        "score_items": 60,
+        "score_dims": {
+          "info_recall": 0.275,
+          "analysis": 0.4,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 79,
+        "task_id": "task80",
+        "report_source": "reports/report.md",
+        "report_chars": 19671,
+        "coverage": 0.08440170940170941,
+        "facts_total": 936,
+        "facts_missing": 857,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.20833333333333334,
+        "score_items": 48,
+        "score_dims": {
+          "info_recall": 0.1,
+          "analysis": 0.21428571428571427,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 80,
+        "task_id": "task81",
+        "report_source": "reports/report.md",
+        "report_chars": 64430,
+        "coverage": 0.17016574585635358,
+        "facts_total": 905,
+        "facts_missing": 751,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.6756756756756757,
+        "score_items": 37,
+        "score_dims": {
+          "info_recall": 0.6956521739130435,
+          "analysis": 0.5454545454545454,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 81,
+        "task_id": "task31",
+        "report_source": "reports/report.md",
+        "report_chars": 30699,
+        "coverage": 0.12929623567921442,
+        "facts_total": 611,
+        "facts_missing": 532,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.2619047619047619,
+        "score_items": 42,
+        "score_dims": {
+          "info_recall": 0.05555555555555555,
+          "analysis": 0.3157894736842105,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 82,
+        "task_id": "task32",
+        "report_source": "reports/report.md",
+        "report_chars": 6076,
+        "coverage": 0.005405405405405406,
+        "facts_total": 925,
+        "facts_missing": 920,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.1896551724137931,
+        "score_items": 58,
+        "score_dims": {
+          "info_recall": 0.2,
+          "analysis": 0.07692307692307693,
+          "presentation": 0.4
+        }
+      },
+      {
+        "idx": 83,
+        "task_id": "task81+",
+        "report_source": "reports/report.md",
+        "report_chars": 22855,
+        "coverage": 0.15136876006441224,
+        "facts_total": 621,
+        "facts_missing": 527,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.7391304347826086,
+        "score_items": 46,
+        "score_dims": {
+          "info_recall": 0.6451612903225806,
+          "analysis": 0.9,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 84,
+        "task_id": "task82",
+        "report_source": "reports/report.md",
+        "report_chars": 50433,
+        "coverage": 0.11148459383753502,
+        "facts_total": 1785,
+        "facts_missing": 1586,
+        "notes_considered": 52,
+        "notes_selected": 52,
+        "score_total": 0.6612903225806451,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.6428571428571429,
+          "analysis": 0.5833333333333334,
+          "presentation": 0.875
+        }
+      },
+      {
+        "idx": 85,
+        "task_id": "task32+",
+        "report_source": "reports/report.md",
+        "report_chars": 19046,
+        "coverage": 0.16425992779783394,
+        "facts_total": 554,
+        "facts_missing": 463,
+        "notes_considered": 30,
+        "notes_selected": 30,
+        "score_total": 0.25,
+        "score_items": 56,
+        "score_dims": {
+          "info_recall": 0.2571428571428571,
+          "analysis": 0.1111111111111111,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 86,
+        "task_id": "task33+",
+        "report_source": "reports/report.md",
+        "report_chars": 61883,
+        "coverage": 0.16632443531827515,
+        "facts_total": 1461,
+        "facts_missing": 1218,
+        "notes_considered": 37,
+        "notes_selected": 37,
+        "score_total": 0.5714285714285714,
+        "score_items": 63,
+        "score_dims": {
+          "info_recall": 0.5686274509803921,
+          "analysis": 0.42857142857142855,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 87,
+        "task_id": "task33",
+        "report_source": "reports/report.md",
+        "report_chars": 34645,
+        "coverage": 0.3158388003748828,
+        "facts_total": 1067,
+        "facts_missing": 730,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.4576271186440678,
+        "score_items": 59,
+        "score_dims": {
+          "info_recall": 0.3902439024390244,
+          "analysis": 0.4166666666666667,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 88,
+        "task_id": "task34",
+        "report_source": "reports/report.md",
+        "report_chars": 58430,
+        "coverage": 0.19382321618743345,
+        "facts_total": 939,
+        "facts_missing": 757,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.36666666666666664,
+        "score_items": 90,
+        "score_dims": {
+          "info_recall": 0.273972602739726,
+          "analysis": 0.9,
+          "presentation": 0.5714285714285714
+        }
+      },
+      {
+        "idx": 89,
+        "task_id": "task83",
+        "report_source": "reports/report.md",
+        "report_chars": 30941,
+        "coverage": 0.0574857864813645,
+        "facts_total": 1583,
+        "facts_missing": 1492,
+        "notes_considered": 32,
+        "notes_selected": 32,
+        "score_total": 0.5405405405405406,
+        "score_items": 74,
+        "score_dims": {
+          "info_recall": 0.45454545454545453,
+          "analysis": 0.6666666666666666,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 90,
+        "task_id": "task84+",
+        "report_source": "reports/report.md",
+        "report_chars": 58325,
+        "coverage": 0.2706552706552707,
+        "facts_total": 1053,
+        "facts_missing": 768,
+        "notes_considered": 26,
+        "notes_selected": 30,
+        "score_total": 0.24752475247524752,
+        "score_items": 101,
+        "score_dims": {
+          "info_recall": 0.14666666666666667,
+          "analysis": 0.5555555555555556,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 91,
+        "task_id": "task84",
+        "report_source": "reports/report.md",
+        "report_chars": 25163,
+        "coverage": 0.3020833333333333,
+        "facts_total": 288,
+        "facts_missing": 201,
+        "notes_considered": 9,
+        "notes_selected": 9,
+        "score_total": 0.31868131868131866,
+        "score_items": 91,
+        "score_dims": {
+          "info_recall": 0.2948717948717949,
+          "analysis": 0.4444444444444444,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 92,
+        "task_id": "task35",
+        "report_source": "reports/report.md",
+        "report_chars": 31130,
+        "coverage": 0.10766045548654245,
+        "facts_total": 483,
+        "facts_missing": 431,
+        "notes_considered": 24,
+        "notes_selected": 24,
+        "score_total": 0.4880952380952381,
+        "score_items": 84,
+        "score_dims": {
+          "info_recall": 0.4492753623188406,
+          "analysis": 0.6,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 93,
+        "task_id": "task85",
+        "report_source": "reports/report.md",
+        "report_chars": 27410,
+        "coverage": 0.15330188679245282,
+        "facts_total": 848,
+        "facts_missing": 718,
+        "notes_considered": 38,
+        "notes_selected": 38,
+        "score_total": 0.2236842105263158,
+        "score_items": 76,
+        "score_dims": {
+          "info_recall": 0.037037037037037035,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 94,
+        "task_id": "task35+",
+        "report_source": "reports/report.md",
+        "report_chars": 41299,
+        "coverage": 0.21997300944669365,
+        "facts_total": 741,
+        "facts_missing": 578,
+        "notes_considered": 22,
+        "notes_selected": 0,
+        "score_total": 0.010752688172043012,
+        "score_items": 93,
+        "score_dims": {
+          "info_recall": 0.0,
+          "analysis": 0.0,
+          "presentation": 0.16666666666666666
+        }
+      },
+      {
+        "idx": 95,
+        "task_id": "task86",
+        "report_source": "reports/report.md",
+        "report_chars": 24697,
+        "coverage": 0.10218978102189781,
+        "facts_total": 548,
+        "facts_missing": 492,
+        "notes_considered": 22,
+        "notes_selected": 22,
+        "score_total": 0.4864864864864865,
+        "score_items": 74,
+        "score_dims": {
+          "info_recall": 0.4482758620689655,
+          "analysis": 0.4,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 96,
+        "task_id": "task36",
+        "report_source": "reports/report.md",
+        "report_chars": 75636,
+        "coverage": 0.2643348623853211,
+        "facts_total": 1744,
+        "facts_missing": 1283,
+        "notes_considered": 39,
+        "notes_selected": 39,
+        "score_total": 0.18840579710144928,
+        "score_items": 69,
+        "score_dims": {
+          "info_recall": 0.07692307692307693,
+          "analysis": 0.36363636363636365,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 97,
+        "task_id": "task37+",
+        "report_source": "reports/report.md",
+        "report_chars": 24126,
+        "coverage": 0.24738675958188153,
+        "facts_total": 861,
+        "facts_missing": 648,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.4032258064516129,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.475,
+          "analysis": 0.0,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 98,
+        "task_id": "task37",
+        "report_source": "reports/report.md",
+        "report_chars": 43253,
+        "coverage": 0.2682926829268293,
+        "facts_total": 492,
+        "facts_missing": 360,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.47368421052631576,
+        "score_items": 57,
+        "score_dims": {
+          "info_recall": 0.5,
+          "analysis": 0.23076923076923078,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 99,
+        "task_id": "task88",
+        "report_source": "reports/report.md",
+        "report_chars": 22697,
+        "coverage": 0.14931506849315068,
+        "facts_total": 730,
+        "facts_missing": 621,
+        "notes_considered": 31,
+        "notes_selected": 31,
+        "score_total": 0.4153846153846154,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.37209302325581395,
+          "analysis": 0.4117647058823529,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 100,
+        "task_id": "task87",
+        "report_source": "reports/report.md",
+        "report_chars": 18772,
+        "coverage": 0.14285714285714285,
+        "facts_total": 784,
+        "facts_missing": 672,
+        "notes_considered": 41,
+        "notes_selected": 41,
+        "score_total": 0.582089552238806,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.6097560975609756,
+          "analysis": 0.42105263157894735,
+          "presentation": 0.8571428571428571
+        }
+      },
+      {
+        "idx": 101,
+        "task_id": "task89",
+        "report_source": "reports/report.md",
+        "report_chars": 24739,
+        "coverage": 0.1984732824427481,
+        "facts_total": 393,
+        "facts_missing": 315,
+        "notes_considered": 21,
+        "notes_selected": 21,
+        "score_total": 0.48717948717948717,
+        "score_items": 39,
+        "score_dims": {
+          "info_recall": 0.5,
+          "analysis": 0.25,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 102,
+        "task_id": "task39+",
+        "report_source": "reports/report.md",
+        "report_chars": 54679,
+        "coverage": 0.07876230661040788,
+        "facts_total": 711,
+        "facts_missing": 655,
+        "notes_considered": 15,
+        "notes_selected": 23,
+        "score_total": 0.21428571428571427,
+        "score_items": 56,
+        "score_dims": {
+          "info_recall": 0.14634146341463414,
+          "analysis": 0.5,
+          "presentation": 0.2
+        }
+      },
+      {
+        "idx": 103,
+        "task_id": "task90",
+        "report_source": "reports/report.md",
+        "report_chars": 25976,
+        "coverage": 0.07112970711297072,
+        "facts_total": 478,
+        "facts_missing": 444,
+        "notes_considered": 20,
+        "notes_selected": 20,
+        "score_total": 0.7111111111111111,
+        "score_items": 45,
+        "score_dims": {
+          "info_recall": 0.6666666666666666,
+          "analysis": 0.7777777777777778,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 104,
+        "task_id": "task40",
+        "report_source": "reports/report.md",
+        "report_chars": 25133,
+        "coverage": 0.3279785809906292,
+        "facts_total": 747,
+        "facts_missing": 502,
+        "notes_considered": 33,
+        "notes_selected": 33,
+        "score_total": 0.5,
+        "score_items": 40,
+        "score_dims": {
+          "info_recall": 0.5833333333333334,
+          "analysis": 0.3076923076923077,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 105,
+        "task_id": "task91",
+        "report_source": "reports/report.md",
+        "report_chars": 17178,
+        "coverage": 0.059375,
+        "facts_total": 320,
+        "facts_missing": 301,
+        "notes_considered": 18,
+        "notes_selected": 18,
+        "score_total": 0.23214285714285715,
+        "score_items": 56,
+        "score_dims": {
+          "info_recall": 0.14893617021276595,
+          "analysis": 0.25,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 106,
+        "task_id": "task41",
+        "report_source": "reports/report.md",
+        "report_chars": 49673,
+        "coverage": 0.20207743153918792,
+        "facts_total": 1059,
+        "facts_missing": 845,
+        "notes_considered": 42,
+        "notes_selected": 42,
+        "score_total": 0.6372549019607843,
+        "score_items": 102,
+        "score_dims": {
+          "info_recall": 0.6144578313253012,
+          "analysis": 0.7333333333333333,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 107,
+        "task_id": "task44",
+        "report_source": "final_report.md",
+        "report_chars": 5257,
+        "coverage": 0.09377186843946816,
+        "facts_total": 1429,
+        "facts_missing": 1295,
+        "notes_considered": 39,
+        "notes_selected": 39,
+        "score_total": 0.6048387096774194,
+        "score_items": 124,
+        "score_dims": {
+          "info_recall": 0.6146788990825688,
+          "analysis": 0.25,
+          "presentation": 0.8571428571428571
+        }
+      },
+      {
+        "idx": 108,
+        "task_id": "task44+",
+        "report_source": "reports/report.md",
+        "report_chars": 53081,
+        "coverage": 0.25806451612903225,
+        "facts_total": 1364,
+        "facts_missing": 1012,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.4473684210526316,
+        "score_items": 76,
+        "score_dims": {
+          "info_recall": 0.36666666666666664,
+          "analysis": 0.6,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 109,
+        "task_id": "task94",
+        "report_source": "final_report.md",
+        "report_chars": 25497,
+        "coverage": 0.08566433566433566,
+        "facts_total": 1144,
+        "facts_missing": 1046,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.40298507462686567,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.36,
+          "analysis": 0.4,
+          "presentation": 0.7142857142857143
+        }
+      },
+      {
+        "idx": 110,
+        "task_id": "task42",
+        "report_source": "reports/report.md",
+        "report_chars": 23000,
+        "coverage": 0.07532826537664132,
+        "facts_total": 1447,
+        "facts_missing": 1338,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.3064516129032258,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.2222222222222222,
+          "analysis": 0.4166666666666667,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 111,
+        "task_id": "task42+",
+        "report_source": "reports/report.md",
+        "report_chars": 16283,
+        "coverage": 0.04401650618982118,
+        "facts_total": 2181,
+        "facts_missing": 2085,
+        "notes_considered": 32,
+        "notes_selected": 32,
+        "score_total": 0.23880597014925373,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.125,
+          "analysis": 0.3888888888888889,
+          "presentation": 0.4444444444444444
+        }
+      },
+      {
+        "idx": 112,
+        "task_id": "task92",
+        "report_source": "reports/report.md",
+        "report_chars": 39704,
+        "coverage": 0.21014864172219375,
+        "facts_total": 1951,
+        "facts_missing": 1541,
+        "notes_considered": 35,
+        "notes_selected": 35,
+        "score_total": 0.2876712328767123,
+        "score_items": 73,
+        "score_dims": {
+          "info_recall": 0.25,
+          "analysis": 0.5555555555555556,
+          "presentation": 0.25
+        }
+      },
+      {
+        "idx": 113,
+        "task_id": "task43",
+        "report_source": "reports/report.md",
+        "report_chars": 24760,
+        "coverage": 0.2125,
+        "facts_total": 800,
+        "facts_missing": 630,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.4426229508196721,
+        "score_items": 61,
+        "score_dims": {
+          "info_recall": 0.47368421052631576,
+          "analysis": 0.17647058823529413,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 114,
+        "task_id": "task93",
+        "report_source": "reports/report.md",
+        "report_chars": 44188,
+        "coverage": 0.24444444444444444,
+        "facts_total": 405,
+        "facts_missing": 306,
+        "notes_considered": 14,
+        "notes_selected": 14,
+        "score_total": 0.5,
+        "score_items": 50,
+        "score_dims": {
+          "info_recall": 0.4594594594594595,
+          "analysis": 0.625,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 115,
+        "task_id": "task45",
+        "report_source": "reports/report.md",
+        "report_chars": 13298,
+        "coverage": 0.10091743119266056,
+        "facts_total": 327,
+        "facts_missing": 294,
+        "notes_considered": 20,
+        "notes_selected": 20,
+        "score_total": 0.43478260869565216,
+        "score_items": 46,
+        "score_dims": {
+          "info_recall": 0.3125,
+          "analysis": 0.5555555555555556,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 116,
+        "task_id": "task45+",
+        "report_source": "reports/report.md",
+        "report_chars": 45570,
+        "coverage": 0.15288220551378445,
+        "facts_total": 798,
+        "facts_missing": 676,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.24,
+        "score_items": 50,
+        "score_dims": {
+          "info_recall": 0.1724137931034483,
+          "analysis": 0.17647058823529413,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 117,
+        "task_id": "task95",
+        "report_source": "reports/report.md",
+        "report_chars": 20352,
+        "coverage": 0.21532846715328466,
+        "facts_total": 274,
+        "facts_missing": 215,
+        "notes_considered": 17,
+        "notes_selected": 17,
+        "score_total": 0.532258064516129,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.5227272727272727,
+          "analysis": 0.46153846153846156,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 118,
+        "task_id": "task95+",
+        "report_source": "reports/report.md",
+        "report_chars": 50709,
+        "coverage": 0.18764568764568765,
+        "facts_total": 858,
+        "facts_missing": 697,
+        "notes_considered": 36,
+        "notes_selected": 37,
+        "score_total": 0.40350877192982454,
+        "score_items": 57,
+        "score_dims": {
+          "info_recall": 0.3611111111111111,
+          "analysis": 0.35294117647058826,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 119,
+        "task_id": "task47",
+        "report_source": "reports/report.md",
+        "report_chars": 21761,
+        "coverage": 0.06914893617021277,
+        "facts_total": 752,
+        "facts_missing": 700,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.5932203389830508,
+        "score_items": 59,
+        "score_dims": {
+          "info_recall": 0.5333333333333333,
+          "analysis": 0.875,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 120,
+        "task_id": "task47+",
+        "report_source": "reports/report.md",
+        "report_chars": 31867,
+        "coverage": 0.1349124613800206,
+        "facts_total": 971,
+        "facts_missing": 840,
+        "notes_considered": 12,
+        "notes_selected": 12,
+        "score_total": 0.7128205128205128,
+        "score_items": 195,
+        "score_dims": {
+          "info_recall": 0.7096774193548387,
+          "analysis": 0.6,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 121,
+        "task_id": "task97",
+        "report_source": "final_report.md",
+        "report_chars": 20977,
+        "coverage": 0.13357079252003562,
+        "facts_total": 1123,
+        "facts_missing": 973,
+        "notes_considered": 36,
+        "notes_selected": 36,
+        "score_total": 0.47368421052631576,
+        "score_items": 38,
+        "score_dims": {
+          "info_recall": 0.625,
+          "analysis": 0.2777777777777778,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 122,
+        "task_id": "task46",
+        "report_source": "reports/report.md",
+        "report_chars": 29895,
+        "coverage": 0.22167487684729065,
+        "facts_total": 609,
+        "facts_missing": 474,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.6436781609195402,
+        "score_items": 87,
+        "score_dims": {
+          "info_recall": 0.696969696969697,
+          "analysis": 0.21428571428571427,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 123,
+        "task_id": "task46+",
+        "report_source": "reports/report.md",
+        "report_chars": 23700,
+        "coverage": 0.0560625814863103,
+        "facts_total": 767,
+        "facts_missing": 724,
+        "notes_considered": 27,
+        "notes_selected": 27,
+        "score_total": 0.47368421052631576,
+        "score_items": 57,
+        "score_dims": {
+          "info_recall": 0.45,
+          "analysis": 0.5,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 124,
+        "task_id": "task96",
+        "report_source": "reports/report.md",
+        "report_chars": 38036,
+        "coverage": 0.18617511520737326,
+        "facts_total": 1085,
+        "facts_missing": 883,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.31645569620253167,
+        "score_items": 79,
+        "score_dims": {
+          "info_recall": 0.22950819672131148,
+          "analysis": 0.5,
+          "presentation": 0.7
+        }
+      },
+      {
+        "idx": 125,
+        "task_id": "task50",
+        "report_source": "reports/report.md",
+        "report_chars": 16916,
+        "coverage": 0.1726027397260274,
+        "facts_total": 365,
+        "facts_missing": 302,
+        "notes_considered": 14,
+        "notes_selected": 14,
+        "score_total": 0.44776119402985076,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.3111111111111111,
+          "analysis": 0.6,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 126,
+        "task_id": "task50+",
+        "report_source": "reports/report.md",
+        "report_chars": 24698,
+        "coverage": 0.24452554744525548,
+        "facts_total": 1370,
+        "facts_missing": 1035,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.4383561643835616,
+        "score_items": 73,
+        "score_dims": {
+          "info_recall": 0.4098360655737705,
+          "analysis": 0.5,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 127,
+        "task_id": "task100",
+        "report_source": "reports/report.md",
+        "report_chars": 34173,
+        "coverage": 0.2437357630979499,
+        "facts_total": 439,
+        "facts_missing": 332,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.45161290322580644,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.2857142857142857,
+          "analysis": 0.7142857142857143,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 128,
+        "task_id": "task48",
+        "report_source": "reports/report.md",
+        "report_chars": 35676,
+        "coverage": 0.14606741573033707,
+        "facts_total": 890,
+        "facts_missing": 760,
+        "notes_considered": 19,
+        "notes_selected": 19,
+        "score_total": 0.4307692307692308,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.39215686274509803,
+          "analysis": 0.14285714285714285,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 129,
+        "task_id": "task98",
+        "report_source": "reports/report.md",
+        "report_chars": 21070,
+        "coverage": 0.048465266558966075,
+        "facts_total": 1238,
+        "facts_missing": 1178,
+        "notes_considered": 24,
+        "notes_selected": 24,
+        "score_total": 0.3220338983050847,
+        "score_items": 59,
+        "score_dims": {
+          "info_recall": 0.22727272727272727,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 130,
+        "task_id": "task98+",
+        "report_source": "reports/report.md",
+        "report_chars": 28082,
+        "coverage": 0.11972633979475485,
+        "facts_total": 877,
+        "facts_missing": 772,
+        "notes_considered": 27,
+        "notes_selected": 27,
+        "score_total": 0.48,
+        "score_items": 75,
+        "score_dims": {
+          "info_recall": 0.5,
+          "analysis": 0.3333333333333333,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 131,
+        "task_id": "task49",
+        "report_source": "reports/report.md",
+        "report_chars": 22226,
+        "coverage": 0.34345794392523366,
+        "facts_total": 428,
+        "facts_missing": 281,
+        "notes_considered": 13,
+        "notes_selected": 13,
+        "score_total": 0.08235294117647059,
+        "score_items": 85,
+        "score_dims": {
+          "info_recall": 0.0,
+          "analysis": 0.0625,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 132,
+        "task_id": "task99",
+        "report_source": "reports/report.md",
+        "report_chars": 52667,
+        "coverage": 0.2103762827822121,
+        "facts_total": 1754,
+        "facts_missing": 1385,
+        "notes_considered": 35,
+        "notes_selected": 35,
+        "score_total": 0.39436619718309857,
+        "score_items": 71,
+        "score_dims": {
+          "info_recall": 0.28,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      }
+    ]
+  },
+  "p0_v2_20": {
+    "summary": {
+      "n_tasks_ok": 132,
+      "n_errors": 0,
+      "coverage_mean": 0.1358408883169634,
+      "coverage_min": 0.003231763619575254,
+      "coverage_max": 0.4074585635359116,
+      "score_mean": 0.41698026662781584,
+      "pearson_r": 0.05288388045768422,
+      "pearson_t": 0.6038139446723755,
+      "facts_total_sum": 148927,
+      "facts_missing_sum": 129943
+    },
+    "rows": [
+      {
+        "idx": 1,
+        "task_id": "task7",
+        "report_source": "reports/report.md",
+        "report_chars": 23754,
+        "coverage": 0.12686567164179105,
+        "facts_total": 670,
+        "facts_missing": 585,
+        "notes_considered": 17,
+        "notes_selected": 17,
+        "score_total": 0.27586206896551724,
+        "score_items": 58,
+        "score_dims": {
+          "info_recall": 0.34615384615384615,
+          "analysis": 0.23076923076923078,
+          "presentation": 0.16666666666666666
+        }
+      },
+      {
+        "idx": 2,
+        "task_id": "task1+",
+        "report_source": "reports/report.md",
+        "report_chars": 42455,
+        "coverage": 0.07135416666666666,
+        "facts_total": 1920,
+        "facts_missing": 1783,
+        "notes_considered": 46,
+        "notes_selected": 0,
+        "score_total": 0.12844036697247707,
+        "score_items": 109,
+        "score_dims": {
+          "info_recall": 0.10344827586206896,
+          "analysis": 0.11764705882352941,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 3,
+        "task_id": "task51",
+        "report_source": "reports/report.md",
+        "report_chars": 24906,
+        "coverage": 0.2102803738317757,
+        "facts_total": 1498,
+        "facts_missing": 1183,
+        "notes_considered": 66,
+        "notes_selected": 67,
+        "score_total": 0.3253012048192771,
+        "score_items": 83,
+        "score_dims": {
+          "info_recall": 0.3188405797101449,
+          "analysis": 0.125,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 4,
+        "task_id": "task2+",
+        "report_source": "reports/report.md",
+        "report_chars": 38745,
+        "coverage": 0.15316497212200722,
+        "facts_total": 3049,
+        "facts_missing": 2582,
+        "notes_considered": 67,
+        "notes_selected": 67,
+        "score_total": 0.20833333333333334,
+        "score_items": 72,
+        "score_dims": {
+          "info_recall": 0.16981132075471697,
+          "analysis": 0.09090909090909091,
+          "presentation": 0.625
+        }
+      },
+      {
+        "idx": 5,
+        "task_id": "task52",
+        "report_source": "final_report.md",
+        "report_chars": 21822,
+        "coverage": 0.09621993127147767,
+        "facts_total": 1164,
+        "facts_missing": 1052,
+        "notes_considered": 24,
+        "notes_selected": 24,
+        "score_total": 0.2708333333333333,
+        "score_items": 48,
+        "score_dims": {
+          "info_recall": 0.043478260869565216,
+          "analysis": 0.4,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 6,
+        "task_id": "task3+",
+        "report_source": "reports/report.md",
+        "report_chars": 65968,
+        "coverage": 0.2848360655737705,
+        "facts_total": 976,
+        "facts_missing": 698,
+        "notes_considered": 41,
+        "notes_selected": 41,
+        "score_total": 0.627906976744186,
+        "score_items": 86,
+        "score_dims": {
+          "info_recall": 0.65625,
+          "analysis": 0.5384615384615384,
+          "presentation": 0.5555555555555556
+        }
+      },
+      {
+        "idx": 7,
+        "task_id": "task53",
+        "report_source": "reports/report.md",
+        "report_chars": 16376,
+        "coverage": 0.08140947752126367,
+        "facts_total": 823,
+        "facts_missing": 756,
+        "notes_considered": 27,
+        "notes_selected": 27,
+        "score_total": 0.6933333333333334,
+        "score_items": 75,
+        "score_dims": {
+          "info_recall": 0.7666666666666667,
+          "analysis": 0.1,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 8,
+        "task_id": "task4",
+        "report_source": "final_report.md",
+        "report_chars": 47102,
+        "coverage": 0.16598360655737704,
+        "facts_total": 488,
+        "facts_missing": 407,
+        "notes_considered": 17,
+        "notes_selected": 17,
+        "score_total": 0.1111111111111111,
+        "score_items": 72,
+        "score_dims": {
+          "info_recall": 0.05454545454545454,
+          "analysis": 0.0,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 9,
+        "task_id": "task4+",
+        "report_source": "reports/report.md",
+        "report_chars": 8568,
+        "coverage": 0.04455958549222798,
+        "facts_total": 965,
+        "facts_missing": 922,
+        "notes_considered": 25,
+        "notes_selected": 26,
+        "score_total": 0.6825396825396826,
+        "score_items": 63,
+        "score_dims": {
+          "info_recall": 1.0,
+          "analysis": 0.5121951219512195,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 10,
+        "task_id": "task54",
+        "report_source": "reports/report.md",
+        "report_chars": 90260,
+        "coverage": 0.10575342465753425,
+        "facts_total": 1825,
+        "facts_missing": 1632,
+        "notes_considered": 56,
+        "notes_selected": 56,
+        "score_total": 0.5522388059701493,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.5681818181818182,
+          "analysis": 0.4117647058823529,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 11,
+        "task_id": "task5+",
+        "report_source": "final_report.md",
+        "report_chars": 8764,
+        "coverage": 0.027479091995221028,
+        "facts_total": 837,
+        "facts_missing": 814,
+        "notes_considered": 27,
+        "notes_selected": 27,
+        "score_total": 0.6666666666666666,
+        "score_items": 60,
+        "score_dims": {
+          "info_recall": 0.6739130434782609,
+          "analysis": 0.5,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 12,
+        "task_id": "task55",
+        "report_source": "reports/report.md",
+        "report_chars": 63057,
+        "coverage": 0.13807152557718425,
+        "facts_total": 2209,
+        "facts_missing": 1904,
+        "notes_considered": 55,
+        "notes_selected": 55,
+        "score_total": 0.8035714285714286,
+        "score_items": 56,
+        "score_dims": {
+          "info_recall": 0.7906976744186046,
+          "analysis": 0.7142857142857143,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 13,
+        "task_id": "task6+",
+        "report_source": "reports/report.md",
+        "report_chars": 10361,
+        "coverage": 0.0775,
+        "facts_total": 1200,
+        "facts_missing": 1107,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.4566929133858268,
+        "score_items": 127,
+        "score_dims": {
+          "info_recall": 0.43478260869565216,
+          "analysis": 0.5,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 14,
+        "task_id": "task57",
+        "report_source": "reports/report.md",
+        "report_chars": 52035,
+        "coverage": 0.2742409402546523,
+        "facts_total": 1021,
+        "facts_missing": 741,
+        "notes_considered": 49,
+        "notes_selected": 49,
+        "score_total": 0.6226415094339622,
+        "score_items": 53,
+        "score_dims": {
+          "info_recall": 0.6470588235294118,
+          "analysis": 0.5,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 15,
+        "task_id": "task57+",
+        "report_source": "reports/report.md",
+        "report_chars": 36724,
+        "coverage": 0.16012725344644752,
+        "facts_total": 943,
+        "facts_missing": 792,
+        "notes_considered": 54,
+        "notes_selected": 54,
+        "score_total": 0.7636363636363637,
+        "score_items": 55,
+        "score_dims": {
+          "info_recall": 0.7714285714285715,
+          "analysis": 0.7333333333333333,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 16,
+        "task_id": "task8",
+        "report_source": "final_report.md",
+        "report_chars": 62710,
+        "coverage": 0.14659685863874344,
+        "facts_total": 955,
+        "facts_missing": 815,
+        "notes_considered": 32,
+        "notes_selected": 32,
+        "score_total": 0.5769230769230769,
+        "score_items": 52,
+        "score_dims": {
+          "info_recall": 0.43243243243243246,
+          "analysis": 0.9166666666666666,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 17,
+        "task_id": "task8+",
+        "report_source": "reports/report.md",
+        "report_chars": 22574,
+        "coverage": 0.16872427983539096,
+        "facts_total": 729,
+        "facts_missing": 606,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.3,
+        "score_items": 90,
+        "score_dims": {
+          "info_recall": 0.2727272727272727,
+          "analysis": 0.125,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 18,
+        "task_id": "task58",
+        "report_source": "reports/report.md",
+        "report_chars": 8175,
+        "coverage": 0.018782870022539443,
+        "facts_total": 1331,
+        "facts_missing": 1306,
+        "notes_considered": 39,
+        "notes_selected": 40,
+        "score_total": 0.35384615384615387,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.3,
+          "analysis": 0.36363636363636365,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 19,
+        "task_id": "task9",
+        "report_source": "reports/report.md",
+        "report_chars": 22741,
+        "coverage": 0.07478632478632478,
+        "facts_total": 468,
+        "facts_missing": 433,
+        "notes_considered": 21,
+        "notes_selected": 21,
+        "score_total": 0.5106382978723404,
+        "score_items": 47,
+        "score_dims": {
+          "info_recall": 0.3870967741935484,
+          "analysis": 0.6363636363636364,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 20,
+        "task_id": "task59",
+        "report_source": "reports/report.md",
+        "report_chars": 12398,
+        "coverage": 0.03106508875739645,
+        "facts_total": 1352,
+        "facts_missing": 1310,
+        "notes_considered": 33,
+        "notes_selected": 33,
+        "score_total": 0.5681818181818182,
+        "score_items": 44,
+        "score_dims": {
+          "info_recall": 0.6451612903225806,
+          "analysis": 0.3333333333333333,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 21,
+        "task_id": "task59+",
+        "report_source": "reports/report.md",
+        "report_chars": 23805,
+        "coverage": 0.022175732217573223,
+        "facts_total": 2390,
+        "facts_missing": 2337,
+        "notes_considered": 55,
+        "notes_selected": 55,
+        "score_total": 0.5849056603773585,
+        "score_items": 53,
+        "score_dims": {
+          "info_recall": 0.5384615384615384,
+          "analysis": 0.6,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 22,
+        "task_id": "task10",
+        "report_source": "reports/report.md",
+        "report_chars": 36751,
+        "coverage": 0.1918781725888325,
+        "facts_total": 985,
+        "facts_missing": 796,
+        "notes_considered": 20,
+        "notes_selected": 20,
+        "score_total": 0.12307692307692308,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.0,
+          "analysis": 0.46153846153846156,
+          "presentation": 0.2857142857142857
+        }
+      },
+      {
+        "idx": 23,
+        "task_id": "task10+",
+        "report_source": "final_report.md",
+        "report_chars": 10601,
+        "coverage": 0.07024029574861368,
+        "facts_total": 1082,
+        "facts_missing": 1006,
+        "notes_considered": 33,
+        "notes_selected": 33,
+        "score_total": 0.25333333333333335,
+        "score_items": 75,
+        "score_dims": {
+          "info_recall": 0.21666666666666667,
+          "analysis": 0.3,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 24,
+        "task_id": "task60",
+        "report_source": "final_report.md",
+        "report_chars": 24597,
+        "coverage": 0.12182410423452769,
+        "facts_total": 1535,
+        "facts_missing": 1348,
+        "notes_considered": 56,
+        "notes_selected": 56,
+        "score_total": 0.3645833333333333,
+        "score_items": 96,
+        "score_dims": {
+          "info_recall": 0.32432432432432434,
+          "analysis": 0.4,
+          "presentation": 0.7142857142857143
+        }
+      },
+      {
+        "idx": 25,
+        "task_id": "task11",
+        "report_source": "reports/report.md",
+        "report_chars": 18598,
+        "coverage": 0.1633587786259542,
+        "facts_total": 655,
+        "facts_missing": 548,
+        "notes_considered": 19,
+        "notes_selected": 19,
+        "score_total": 0.049019607843137254,
+        "score_items": 102,
+        "score_dims": {
+          "info_recall": 0.0,
+          "analysis": 0.0,
+          "presentation": 0.7142857142857143
+        }
+      },
+      {
+        "idx": 26,
+        "task_id": "task11+",
+        "report_source": "reports/report.md",
+        "report_chars": 29689,
+        "coverage": 0.0738581146744412,
+        "facts_total": 1029,
+        "facts_missing": 953,
+        "notes_considered": 39,
+        "notes_selected": 39,
+        "score_total": 0.4090909090909091,
+        "score_items": 66,
+        "score_dims": {
+          "info_recall": 0.3333333333333333,
+          "analysis": 0.3,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 27,
+        "task_id": "task61",
+        "report_source": "reports/report.md",
+        "report_chars": 18625,
+        "coverage": 0.13402061855670103,
+        "facts_total": 582,
+        "facts_missing": 504,
+        "notes_considered": 14,
+        "notes_selected": 14,
+        "score_total": 0.10256410256410256,
+        "score_items": 78,
+        "score_dims": {
+          "info_recall": 0.12244897959183673,
+          "analysis": 0.041666666666666664,
+          "presentation": 0.2
+        }
+      },
+      {
+        "idx": 28,
+        "task_id": "task12+",
+        "report_source": "reports/report.md",
+        "report_chars": 45069,
+        "coverage": 0.2213235294117647,
+        "facts_total": 1360,
+        "facts_missing": 1059,
+        "notes_considered": 43,
+        "notes_selected": 43,
+        "score_total": 0.275,
+        "score_items": 80,
+        "score_dims": {
+          "info_recall": 0.29310344827586204,
+          "analysis": 0.23529411764705882,
+          "presentation": 0.2
+        }
+      },
+      {
+        "idx": 29,
+        "task_id": "task62",
+        "report_source": "final_report.md",
+        "report_chars": 10799,
+        "coverage": 0.040160642570281124,
+        "facts_total": 1245,
+        "facts_missing": 1195,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.2835820895522388,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.24528301886792453,
+          "analysis": 0.3333333333333333,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 30,
+        "task_id": "task13",
+        "report_source": "final_report.md",
+        "report_chars": 34583,
+        "coverage": 0.022764227642276424,
+        "facts_total": 1845,
+        "facts_missing": 1803,
+        "notes_considered": 42,
+        "notes_selected": 42,
+        "score_total": 0.3815789473684211,
+        "score_items": 76,
+        "score_dims": {
+          "info_recall": 0.29310344827586204,
+          "analysis": 0.5384615384615384,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 31,
+        "task_id": "task13+",
+        "report_source": "final_report.md",
+        "report_chars": 8532,
+        "coverage": 0.003231763619575254,
+        "facts_total": 2166,
+        "facts_missing": 2159,
+        "notes_considered": 73,
+        "notes_selected": 73,
+        "score_total": 0.4368932038834951,
+        "score_items": 103,
+        "score_dims": {
+          "info_recall": 0.4235294117647059,
+          "analysis": 0.4166666666666667,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 32,
+        "task_id": "task63",
+        "report_source": "reports/report.md",
+        "report_chars": 31940,
+        "coverage": 0.156734693877551,
+        "facts_total": 1225,
+        "facts_missing": 1033,
+        "notes_considered": 23,
+        "notes_selected": 23,
+        "score_total": 0.2169811320754717,
+        "score_items": 106,
+        "score_dims": {
+          "info_recall": 0.15555555555555556,
+          "analysis": 0.3,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 33,
+        "task_id": "task14",
+        "report_source": "reports/report.md",
+        "report_chars": 32885,
+        "coverage": 0.15327929255711129,
+        "facts_total": 1357,
+        "facts_missing": 1149,
+        "notes_considered": 38,
+        "notes_selected": 38,
+        "score_total": 0.4246575342465753,
+        "score_items": 73,
+        "score_dims": {
+          "info_recall": 0.3508771929824561,
+          "analysis": 0.7,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 34,
+        "task_id": "task64",
+        "report_source": "reports/report.md",
+        "report_chars": 49610,
+        "coverage": 0.12418300653594772,
+        "facts_total": 765,
+        "facts_missing": 670,
+        "notes_considered": 49,
+        "notes_selected": 49,
+        "score_total": 0.5227272727272727,
+        "score_items": 88,
+        "score_dims": {
+          "info_recall": 0.5932203389830508,
+          "analysis": 0.14285714285714285,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 35,
+        "task_id": "task64+",
+        "report_source": "final_report.md",
+        "report_chars": 18545,
+        "coverage": 0.09018759018759019,
+        "facts_total": 1386,
+        "facts_missing": 1261,
+        "notes_considered": 60,
+        "notes_selected": 60,
+        "score_total": 0.3522727272727273,
+        "score_items": 176,
+        "score_dims": {
+          "info_recall": 0.31645569620253167,
+          "analysis": 0.5833333333333334,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 36,
+        "task_id": "task15",
+        "report_source": "final_report.md",
+        "report_chars": 57720,
+        "coverage": 0.4074585635359116,
+        "facts_total": 724,
+        "facts_missing": 429,
+        "notes_considered": 25,
+        "notes_selected": 25,
+        "score_total": 0.7796610169491526,
+        "score_items": 59,
+        "score_dims": {
+          "info_recall": 0.8043478260869565,
+          "analysis": 0.42857142857142855,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 37,
+        "task_id": "task15+",
+        "report_source": "final_report.md",
+        "report_chars": 12573,
+        "coverage": 0.16233766233766234,
+        "facts_total": 770,
+        "facts_missing": 645,
+        "notes_considered": 27,
+        "notes_selected": 27,
+        "score_total": 0.5217391304347826,
+        "score_items": 46,
+        "score_dims": {
+          "info_recall": 0.45161290322580644,
+          "analysis": 0.5555555555555556,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 38,
+        "task_id": "task65+",
+        "report_source": "reports/report.md",
+        "report_chars": 27086,
+        "coverage": 0.09834938101788171,
+        "facts_total": 1454,
+        "facts_missing": 1311,
+        "notes_considered": 45,
+        "notes_selected": 45,
+        "score_total": 0.29347826086956524,
+        "score_items": 92,
+        "score_dims": {
+          "info_recall": 0.22784810126582278,
+          "analysis": 0.5,
+          "presentation": 0.8571428571428571
+        }
+      },
+      {
+        "idx": 39,
+        "task_id": "task16",
+        "report_source": "reports/report.md",
+        "report_chars": 26824,
+        "coverage": 0.28751123090745734,
+        "facts_total": 1113,
+        "facts_missing": 793,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.25,
+        "score_items": 112,
+        "score_dims": {
+          "info_recall": 0.18556701030927836,
+          "analysis": 0.5555555555555556,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 40,
+        "task_id": "task16+",
+        "report_source": "reports/report.md",
+        "report_chars": 38397,
+        "coverage": 0.15171288743882544,
+        "facts_total": 613,
+        "facts_missing": 520,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.2846715328467153,
+        "score_items": 137,
+        "score_dims": {
+          "info_recall": 0.224,
+          "analysis": 1.0,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 41,
+        "task_id": "task17",
+        "report_source": "reports/report.md",
+        "report_chars": 22954,
+        "coverage": 0.20359281437125748,
+        "facts_total": 668,
+        "facts_missing": 532,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.631578947368421,
+        "score_items": 57,
+        "score_dims": {
+          "info_recall": 0.6590909090909091,
+          "analysis": 0.3333333333333333,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 42,
+        "task_id": "task17+",
+        "report_source": "reports/report.md",
+        "report_chars": 29214,
+        "coverage": 0.05465055176037835,
+        "facts_total": 1903,
+        "facts_missing": 1799,
+        "notes_considered": 109,
+        "notes_selected": 0,
+        "score_total": 0.25333333333333335,
+        "score_items": 75,
+        "score_dims": {
+          "info_recall": 0.14893617021276595,
+          "analysis": 0.42857142857142855,
+          "presentation": 0.42857142857142855
+        }
+      },
+      {
+        "idx": 43,
+        "task_id": "task67",
+        "report_source": "final_report.md",
+        "report_chars": 9370,
+        "coverage": 0.04186046511627907,
+        "facts_total": 430,
+        "facts_missing": 412,
+        "notes_considered": 20,
+        "notes_selected": 0,
+        "score_total": 0.6195652173913043,
+        "score_items": 92,
+        "score_dims": {
+          "info_recall": 0.5921052631578947,
+          "analysis": 0.6363636363636364,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 44,
+        "task_id": "task18",
+        "report_source": "reports/report.md",
+        "report_chars": 25155,
+        "coverage": 0.12553495007132667,
+        "facts_total": 701,
+        "facts_missing": 613,
+        "notes_considered": 35,
+        "notes_selected": 35,
+        "score_total": 0.58,
+        "score_items": 50,
+        "score_dims": {
+          "info_recall": 0.5135135135135135,
+          "analysis": 0.8,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 45,
+        "task_id": "task68",
+        "report_source": "reports/report.md",
+        "report_chars": 14743,
+        "coverage": 0.0651872399445215,
+        "facts_total": 721,
+        "facts_missing": 674,
+        "notes_considered": 23,
+        "notes_selected": 23,
+        "score_total": 0.46808510638297873,
+        "score_items": 47,
+        "score_dims": {
+          "info_recall": 0.5625,
+          "analysis": 0.1,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 46,
+        "task_id": "task68+",
+        "report_source": "reports/report.md",
+        "report_chars": 53484,
+        "coverage": 0.11180124223602485,
+        "facts_total": 1449,
+        "facts_missing": 1287,
+        "notes_considered": 48,
+        "notes_selected": 48,
+        "score_total": 0.42592592592592593,
+        "score_items": 54,
+        "score_dims": {
+          "info_recall": 0.34210526315789475,
+          "analysis": 0.5555555555555556,
+          "presentation": 0.7142857142857143
+        }
+      },
+      {
+        "idx": 47,
+        "task_id": "task19",
+        "report_source": "reports/report.md",
+        "report_chars": 38442,
+        "coverage": 0.27954545454545454,
+        "facts_total": 440,
+        "facts_missing": 317,
+        "notes_considered": 38,
+        "notes_selected": 38,
+        "score_total": 0.49230769230769234,
+        "score_items": 130,
+        "score_dims": {
+          "info_recall": 0.4954954954954955,
+          "analysis": 0.3333333333333333,
+          "presentation": 0.7142857142857143
+        }
+      },
+      {
+        "idx": 48,
+        "task_id": "task69",
+        "report_source": "reports/report.md",
+        "report_chars": 58514,
+        "coverage": 0.21563786008230454,
+        "facts_total": 1215,
+        "facts_missing": 953,
+        "notes_considered": 54,
+        "notes_selected": 54,
+        "score_total": 0.2571428571428571,
+        "score_items": 70,
+        "score_dims": {
+          "info_recall": 0.14814814814814814,
+          "analysis": 0.4,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 49,
+        "task_id": "task20",
+        "report_source": "reports/report.md",
+        "report_chars": 32305,
+        "coverage": 0.08234560199625701,
+        "facts_total": 1603,
+        "facts_missing": 1471,
+        "notes_considered": 43,
+        "notes_selected": 43,
+        "score_total": 0.759493670886076,
+        "score_items": 79,
+        "score_dims": {
+          "info_recall": 0.7288135593220338,
+          "analysis": 0.7692307692307693,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 50,
+        "task_id": "task20+",
+        "report_source": "reports/report.md",
+        "report_chars": 64512,
+        "coverage": 0.1762545899632803,
+        "facts_total": 817,
+        "facts_missing": 673,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.3392857142857143,
+        "score_items": 56,
+        "score_dims": {
+          "info_recall": 0.3684210526315789,
+          "analysis": 0.23076923076923078,
+          "presentation": 0.4
+        }
+      },
+      {
+        "idx": 51,
+        "task_id": "task70",
+        "report_source": "reports/report.md",
+        "report_chars": 34805,
+        "coverage": 0.1554858934169279,
+        "facts_total": 1595,
+        "facts_missing": 1347,
+        "notes_considered": 119,
+        "notes_selected": 119,
+        "score_total": 0.7619047619047619,
+        "score_items": 126,
+        "score_dims": {
+          "info_recall": 0.7567567567567568,
+          "analysis": 0.625,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 52,
+        "task_id": "task21",
+        "report_source": "reports/report.md",
+        "report_chars": 69295,
+        "coverage": 0.21559074299634592,
+        "facts_total": 821,
+        "facts_missing": 644,
+        "notes_considered": 33,
+        "notes_selected": 33,
+        "score_total": 0.43636363636363634,
+        "score_items": 55,
+        "score_dims": {
+          "info_recall": 0.34285714285714286,
+          "analysis": 0.5,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 53,
+        "task_id": "task21+",
+        "report_source": "reports/report.md",
+        "report_chars": 29913,
+        "coverage": 0.2478031634446397,
+        "facts_total": 569,
+        "facts_missing": 428,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.3108108108108108,
+        "score_items": 74,
+        "score_dims": {
+          "info_recall": 0.2711864406779661,
+          "analysis": 0.0,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 54,
+        "task_id": "task71",
+        "report_source": "reports/report.md",
+        "report_chars": 37746,
+        "coverage": 0.13043478260869565,
+        "facts_total": 552,
+        "facts_missing": 480,
+        "notes_considered": 16,
+        "notes_selected": 16,
+        "score_total": 0.17647058823529413,
+        "score_items": 68,
+        "score_dims": {
+          "info_recall": 0.061224489795918366,
+          "analysis": 0.2727272727272727,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 55,
+        "task_id": "task22",
+        "report_source": "reports/report.md",
+        "report_chars": 31303,
+        "coverage": 0.048209366391184574,
+        "facts_total": 2178,
+        "facts_missing": 2073,
+        "notes_considered": 57,
+        "notes_selected": 65,
+        "score_total": 0.7142857142857143,
+        "score_items": 49,
+        "score_dims": {
+          "info_recall": 0.7777777777777778,
+          "analysis": 0.5,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 56,
+        "task_id": "task72",
+        "report_source": "reports/report.md",
+        "report_chars": 84643,
+        "coverage": 0.13621964097148892,
+        "facts_total": 947,
+        "facts_missing": 818,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.12857142857142856,
+        "score_items": 70,
+        "score_dims": {
+          "info_recall": 0.0,
+          "analysis": 0.75,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 57,
+        "task_id": "task72+",
+        "report_source": "reports/report.md",
+        "report_chars": 52657,
+        "coverage": 0.04907699234579019,
+        "facts_total": 2221,
+        "facts_missing": 2112,
+        "notes_considered": 79,
+        "notes_selected": 79,
+        "score_total": 0.509090909090909,
+        "score_items": 55,
+        "score_dims": {
+          "info_recall": 0.41025641025641024,
+          "analysis": 0.7,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 58,
+        "task_id": "task23",
+        "report_source": "reports/report.md",
+        "report_chars": 32893,
+        "coverage": 0.15794481446241673,
+        "facts_total": 1051,
+        "facts_missing": 885,
+        "notes_considered": 32,
+        "notes_selected": 32,
+        "score_total": 0.1349206349206349,
+        "score_items": 126,
+        "score_dims": {
+          "info_recall": 0.02,
+          "analysis": 0.5454545454545454,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 59,
+        "task_id": "task23+",
+        "report_source": "reports/report.md",
+        "report_chars": 16658,
+        "coverage": 0.1175115207373272,
+        "facts_total": 434,
+        "facts_missing": 383,
+        "notes_considered": 22,
+        "notes_selected": 22,
+        "score_total": 0.3181818181818182,
+        "score_items": 66,
+        "score_dims": {
+          "info_recall": 0.1,
+          "analysis": 1.0,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 60,
+        "task_id": "task24",
+        "report_source": "reports/report.md",
+        "report_chars": 53718,
+        "coverage": 0.10278578290105668,
+        "facts_total": 1041,
+        "facts_missing": 934,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.4745762711864407,
+        "score_items": 59,
+        "score_dims": {
+          "info_recall": 0.3783783783783784,
+          "analysis": 0.4666666666666667,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 61,
+        "task_id": "task74",
+        "report_source": "reports/report.md",
+        "report_chars": 23475,
+        "coverage": 0.08838383838383838,
+        "facts_total": 792,
+        "facts_missing": 722,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.21568627450980393,
+        "score_items": 51,
+        "score_dims": {
+          "info_recall": 0.17647058823529413,
+          "analysis": 0.09090909090909091,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 62,
+        "task_id": "task75",
+        "report_source": "final_report.md",
+        "report_chars": 24391,
+        "coverage": 0.22312556458897922,
+        "facts_total": 1107,
+        "facts_missing": 860,
+        "notes_considered": 21,
+        "notes_selected": 22,
+        "score_total": 0.1794871794871795,
+        "score_items": 39,
+        "score_dims": {
+          "info_recall": 0.043478260869565216,
+          "analysis": 0.3333333333333333,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 63,
+        "task_id": "task25",
+        "report_source": "final_report.md",
+        "report_chars": 33310,
+        "coverage": 0.1297335203366059,
+        "facts_total": 1426,
+        "facts_missing": 1241,
+        "notes_considered": 68,
+        "notes_selected": 68,
+        "score_total": 0.53125,
+        "score_items": 64,
+        "score_dims": {
+          "info_recall": 0.5897435897435898,
+          "analysis": 0.42105263157894735,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 64,
+        "task_id": "task26",
+        "report_source": "reports/report.md",
+        "report_chars": 54135,
+        "coverage": 0.19830713422007254,
+        "facts_total": 827,
+        "facts_missing": 663,
+        "notes_considered": 31,
+        "notes_selected": 31,
+        "score_total": 0.6056338028169014,
+        "score_items": 71,
+        "score_dims": {
+          "info_recall": 0.543859649122807,
+          "analysis": 0.7777777777777778,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 65,
+        "task_id": "task75+",
+        "report_source": "reports/report.md",
+        "report_chars": 15466,
+        "coverage": 0.021608643457382955,
+        "facts_total": 833,
+        "facts_missing": 815,
+        "notes_considered": 28,
+        "notes_selected": 0,
+        "score_total": 0.2,
+        "score_items": 55,
+        "score_dims": {
+          "info_recall": 0.21951219512195122,
+          "analysis": 0.09090909090909091,
+          "presentation": 0.3333333333333333
+        }
+      },
+      {
+        "idx": 66,
+        "task_id": "task76",
+        "report_source": "final_report.md",
+        "report_chars": 21479,
+        "coverage": 0.03302433371958285,
+        "facts_total": 1726,
+        "facts_missing": 1669,
+        "notes_considered": 47,
+        "notes_selected": 47,
+        "score_total": 0.16176470588235295,
+        "score_items": 68,
+        "score_dims": {
+          "info_recall": 0.08333333333333333,
+          "analysis": 0.3,
+          "presentation": 0.4
+        }
+      },
+      {
+        "idx": 67,
+        "task_id": "task26+",
+        "report_source": "reports/report.md",
+        "report_chars": 20521,
+        "coverage": 0.09273797841020609,
+        "facts_total": 2038,
+        "facts_missing": 1849,
+        "notes_considered": 70,
+        "notes_selected": 70,
+        "score_total": 0.6,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.6222222222222222,
+          "analysis": 0.3076923076923077,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 68,
+        "task_id": "task27+",
+        "report_source": "reports/report.md",
+        "report_chars": 21793,
+        "coverage": 0.11793611793611794,
+        "facts_total": 814,
+        "facts_missing": 718,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.4,
+        "score_items": 60,
+        "score_dims": {
+          "info_recall": 0.3541666666666667,
+          "analysis": 0.5,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 69,
+        "task_id": "task27",
+        "report_source": "reports/report.md",
+        "report_chars": 13194,
+        "coverage": 0.04950495049504951,
+        "facts_total": 1818,
+        "facts_missing": 1728,
+        "notes_considered": 62,
+        "notes_selected": 0,
+        "score_total": 0.5151515151515151,
+        "score_items": 66,
+        "score_dims": {
+          "info_recall": 0.5333333333333333,
+          "analysis": 0.3333333333333333,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 70,
+        "task_id": "task28",
+        "report_source": "final_report.md",
+        "report_chars": 21918,
+        "coverage": 0.08146067415730338,
+        "facts_total": 712,
+        "facts_missing": 654,
+        "notes_considered": 42,
+        "notes_selected": 42,
+        "score_total": 0.20454545454545456,
+        "score_items": 88,
+        "score_dims": {
+          "info_recall": 0.09722222222222222,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 71,
+        "task_id": "task77",
+        "report_source": "reports/report.md",
+        "report_chars": 20881,
+        "coverage": 0.15539305301645337,
+        "facts_total": 1094,
+        "facts_missing": 924,
+        "notes_considered": 40,
+        "notes_selected": 40,
+        "score_total": 0.5094339622641509,
+        "score_items": 53,
+        "score_dims": {
+          "info_recall": 0.4,
+          "analysis": 0.8888888888888888,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 72,
+        "task_id": "task78",
+        "report_source": "final_report.md",
+        "report_chars": 73397,
+        "coverage": 0.29880478087649404,
+        "facts_total": 1004,
+        "facts_missing": 704,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.7580645161290323,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.8085106382978723,
+          "analysis": 0.7777777777777778,
+          "presentation": 0.3333333333333333
+        }
+      },
+      {
+        "idx": 73,
+        "task_id": "task28+",
+        "report_source": "reports/report.md",
+        "report_chars": 17398,
+        "coverage": 0.15356820234869015,
+        "facts_total": 1107,
+        "facts_missing": 937,
+        "notes_considered": 25,
+        "notes_selected": 25,
+        "score_total": 0.4835164835164835,
+        "score_items": 91,
+        "score_dims": {
+          "info_recall": 0.5,
+          "analysis": 0.125,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 74,
+        "task_id": "task29+",
+        "report_source": "reports/report.md",
+        "report_chars": 21941,
+        "coverage": 0.20279720279720279,
+        "facts_total": 1001,
+        "facts_missing": 798,
+        "notes_considered": 42,
+        "notes_selected": 42,
+        "score_total": 0.32432432432432434,
+        "score_items": 74,
+        "score_dims": {
+          "info_recall": 0.23214285714285715,
+          "analysis": 0.36363636363636365,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 75,
+        "task_id": "task29",
+        "report_source": "reports/report.md",
+        "report_chars": 19090,
+        "coverage": 0.18818040435458788,
+        "facts_total": 643,
+        "facts_missing": 522,
+        "notes_considered": 19,
+        "notes_selected": 19,
+        "score_total": 0.6041666666666666,
+        "score_items": 48,
+        "score_dims": {
+          "info_recall": 0.5714285714285714,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 76,
+        "task_id": "task30",
+        "report_source": "reports/report.md",
+        "report_chars": 31622,
+        "coverage": 0.17560975609756097,
+        "facts_total": 1230,
+        "facts_missing": 1014,
+        "notes_considered": 33,
+        "notes_selected": 0,
+        "score_total": 0.47692307692307695,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.3829787234042553,
+          "analysis": 0.6363636363636364,
+          "presentation": 0.8571428571428571
+        }
+      },
+      {
+        "idx": 77,
+        "task_id": "task79",
+        "report_source": "final_report.md",
+        "report_chars": 28037,
+        "coverage": 0.08606173994387278,
+        "facts_total": 1069,
+        "facts_missing": 977,
+        "notes_considered": 39,
+        "notes_selected": 41,
+        "score_total": 0.5666666666666667,
+        "score_items": 60,
+        "score_dims": {
+          "info_recall": 0.5813953488372093,
+          "analysis": 0.3333333333333333,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 78,
+        "task_id": "task80+",
+        "report_source": "reports/report.md",
+        "report_chars": 53234,
+        "coverage": 0.19928400954653938,
+        "facts_total": 838,
+        "facts_missing": 671,
+        "notes_considered": 31,
+        "notes_selected": 31,
+        "score_total": 0.2833333333333333,
+        "score_items": 60,
+        "score_dims": {
+          "info_recall": 0.175,
+          "analysis": 0.3333333333333333,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 79,
+        "task_id": "task80",
+        "report_source": "reports/report.md",
+        "report_chars": 17529,
+        "coverage": 0.06049382716049383,
+        "facts_total": 810,
+        "facts_missing": 761,
+        "notes_considered": 32,
+        "notes_selected": 32,
+        "score_total": 0.1875,
+        "score_items": 48,
+        "score_dims": {
+          "info_recall": 0.1,
+          "analysis": 0.14285714285714285,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 80,
+        "task_id": "task81",
+        "report_source": "reports/report.md",
+        "report_chars": 69062,
+        "coverage": 0.22753128555176336,
+        "facts_total": 879,
+        "facts_missing": 679,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.6486486486486487,
+        "score_items": 37,
+        "score_dims": {
+          "info_recall": 0.6521739130434783,
+          "analysis": 0.5454545454545454,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 81,
+        "task_id": "task31",
+        "report_source": "reports/report.md",
+        "report_chars": 25193,
+        "coverage": 0.0847457627118644,
+        "facts_total": 826,
+        "facts_missing": 756,
+        "notes_considered": 33,
+        "notes_selected": 34,
+        "score_total": 0.21428571428571427,
+        "score_items": 42,
+        "score_dims": {
+          "info_recall": 0.05555555555555555,
+          "analysis": 0.21052631578947367,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 82,
+        "task_id": "task32",
+        "report_source": "reports/report.md",
+        "report_chars": 17975,
+        "coverage": 0.16871508379888267,
+        "facts_total": 1790,
+        "facts_missing": 1488,
+        "notes_considered": 62,
+        "notes_selected": 62,
+        "score_total": 0.22413793103448276,
+        "score_items": 58,
+        "score_dims": {
+          "info_recall": 0.125,
+          "analysis": 0.3076923076923077,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 83,
+        "task_id": "task81+",
+        "report_source": "reports/report.md",
+        "report_chars": 15270,
+        "coverage": 0.12242899118511263,
+        "facts_total": 1021,
+        "facts_missing": 896,
+        "notes_considered": 40,
+        "notes_selected": 40,
+        "score_total": 0.5217391304347826,
+        "score_items": 46,
+        "score_dims": {
+          "info_recall": 0.5161290322580645,
+          "analysis": 0.4,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 84,
+        "task_id": "task82",
+        "report_source": "reports/report.md",
+        "report_chars": 59915,
+        "coverage": 0.12086776859504132,
+        "facts_total": 968,
+        "facts_missing": 851,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.5967741935483871,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.5476190476190477,
+          "analysis": 0.6666666666666666,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 85,
+        "task_id": "task32+",
+        "report_source": "reports/report.md",
+        "report_chars": 6729,
+        "coverage": 0.014973262032085561,
+        "facts_total": 935,
+        "facts_missing": 921,
+        "notes_considered": 44,
+        "notes_selected": 44,
+        "score_total": 0.25,
+        "score_items": 56,
+        "score_dims": {
+          "info_recall": 0.2571428571428571,
+          "analysis": 0.1111111111111111,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 86,
+        "task_id": "task33+",
+        "report_source": "reports/report.md",
+        "report_chars": 66583,
+        "coverage": 0.1665706051873199,
+        "facts_total": 1735,
+        "facts_missing": 1446,
+        "notes_considered": 44,
+        "notes_selected": 44,
+        "score_total": 0.6349206349206349,
+        "score_items": 63,
+        "score_dims": {
+          "info_recall": 0.6470588235294118,
+          "analysis": 0.42857142857142855,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 87,
+        "task_id": "task33",
+        "report_source": "reports/report.md",
+        "report_chars": 28036,
+        "coverage": 0.11003236245954692,
+        "facts_total": 1545,
+        "facts_missing": 1375,
+        "notes_considered": 51,
+        "notes_selected": 51,
+        "score_total": 0.3728813559322034,
+        "score_items": 59,
+        "score_dims": {
+          "info_recall": 0.21951219512195122,
+          "analysis": 0.5833333333333334,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 88,
+        "task_id": "task34",
+        "report_source": "reports/report.md",
+        "report_chars": 22471,
+        "coverage": 0.11653313911143481,
+        "facts_total": 1373,
+        "facts_missing": 1213,
+        "notes_considered": 40,
+        "notes_selected": 41,
+        "score_total": 0.4666666666666667,
+        "score_items": 90,
+        "score_dims": {
+          "info_recall": 0.410958904109589,
+          "analysis": 0.8,
+          "presentation": 0.5714285714285714
+        }
+      },
+      {
+        "idx": 89,
+        "task_id": "task83",
+        "report_source": "reports/report.md",
+        "report_chars": 26790,
+        "coverage": 0.11139028475711893,
+        "facts_total": 1194,
+        "facts_missing": 1061,
+        "notes_considered": 31,
+        "notes_selected": 31,
+        "score_total": 0.44594594594594594,
+        "score_items": 74,
+        "score_dims": {
+          "info_recall": 0.4090909090909091,
+          "analysis": 0.4583333333333333,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 90,
+        "task_id": "task84+",
+        "report_source": "reports/report.md",
+        "report_chars": 74275,
+        "coverage": 0.1351875808538163,
+        "facts_total": 3092,
+        "facts_missing": 2674,
+        "notes_considered": 79,
+        "notes_selected": 79,
+        "score_total": 0.25742574257425743,
+        "score_items": 101,
+        "score_dims": {
+          "info_recall": 0.14666666666666667,
+          "analysis": 0.5555555555555556,
+          "presentation": 0.625
+        }
+      },
+      {
+        "idx": 91,
+        "task_id": "task84",
+        "report_source": "final_report.md",
+        "report_chars": 11196,
+        "coverage": 0.035311795642374154,
+        "facts_total": 1331,
+        "facts_missing": 1284,
+        "notes_considered": 42,
+        "notes_selected": 42,
+        "score_total": 0.2087912087912088,
+        "score_items": 91,
+        "score_dims": {
+          "info_recall": 0.23076923076923078,
+          "analysis": 0.0,
+          "presentation": 0.25
+        }
+      },
+      {
+        "idx": 92,
+        "task_id": "task35",
+        "report_source": "final_report.md",
+        "report_chars": 14847,
+        "coverage": 0.05722460658082976,
+        "facts_total": 1398,
+        "facts_missing": 1318,
+        "notes_considered": 57,
+        "notes_selected": 57,
+        "score_total": 0.42857142857142855,
+        "score_items": 84,
+        "score_dims": {
+          "info_recall": 0.391304347826087,
+          "analysis": 0.4,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 93,
+        "task_id": "task85",
+        "report_source": "reports/report.md",
+        "report_chars": 29318,
+        "coverage": 0.19427710843373494,
+        "facts_total": 664,
+        "facts_missing": 535,
+        "notes_considered": 21,
+        "notes_selected": 21,
+        "score_total": 0.14473684210526316,
+        "score_items": 76,
+        "score_dims": {
+          "info_recall": 0.018518518518518517,
+          "analysis": 0.5,
+          "presentation": 0.375
+        }
+      },
+      {
+        "idx": 94,
+        "task_id": "task35+",
+        "report_source": "reports/report.md",
+        "report_chars": 60177,
+        "coverage": 0.2938775510204082,
+        "facts_total": 980,
+        "facts_missing": 692,
+        "notes_considered": 25,
+        "notes_selected": 25,
+        "score_total": 0.03225806451612903,
+        "score_items": 93,
+        "score_dims": {
+          "info_recall": 0.07692307692307693,
+          "analysis": 0.013513513513513514,
+          "presentation": 0.16666666666666666
+        }
+      },
+      {
+        "idx": 95,
+        "task_id": "task86",
+        "report_source": "final_report.md",
+        "report_chars": 17570,
+        "coverage": 0.04943820224719101,
+        "facts_total": 890,
+        "facts_missing": 846,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.3918918918918919,
+        "score_items": 74,
+        "score_dims": {
+          "info_recall": 0.41379310344827586,
+          "analysis": 0.1,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 96,
+        "task_id": "task36",
+        "report_source": "reports/report.md",
+        "report_chars": 58902,
+        "coverage": 0.13580246913580246,
+        "facts_total": 1458,
+        "facts_missing": 1260,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.30434782608695654,
+        "score_items": 69,
+        "score_dims": {
+          "info_recall": 0.15384615384615385,
+          "analysis": 0.9090909090909091,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 97,
+        "task_id": "task37+",
+        "report_source": "reports/report.md",
+        "report_chars": 23456,
+        "coverage": 0.2604298356510746,
+        "facts_total": 791,
+        "facts_missing": 585,
+        "notes_considered": 39,
+        "notes_selected": 39,
+        "score_total": 0.5483870967741935,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.7,
+          "analysis": 0.0625,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 98,
+        "task_id": "task37",
+        "report_source": "reports/report.md",
+        "report_chars": 54440,
+        "coverage": 0.11023622047244094,
+        "facts_total": 508,
+        "facts_missing": 452,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.45614035087719296,
+        "score_items": 57,
+        "score_dims": {
+          "info_recall": 0.4,
+          "analysis": 0.46153846153846156,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 99,
+        "task_id": "task88",
+        "report_source": "reports/report.md",
+        "report_chars": 29196,
+        "coverage": 0.1301169590643275,
+        "facts_total": 684,
+        "facts_missing": 595,
+        "notes_considered": 41,
+        "notes_selected": 41,
+        "score_total": 0.38461538461538464,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.3953488372093023,
+          "analysis": 0.23529411764705882,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 100,
+        "task_id": "task87",
+        "report_source": "reports/report.md",
+        "report_chars": 68501,
+        "coverage": 0.14994363021420518,
+        "facts_total": 887,
+        "facts_missing": 754,
+        "notes_considered": 34,
+        "notes_selected": 34,
+        "score_total": 0.5373134328358209,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.5609756097560976,
+          "analysis": 0.3684210526315789,
+          "presentation": 0.8571428571428571
+        }
+      },
+      {
+        "idx": 101,
+        "task_id": "task89",
+        "report_source": "reports/report.md",
+        "report_chars": 26158,
+        "coverage": 0.17857142857142858,
+        "facts_total": 644,
+        "facts_missing": 529,
+        "notes_considered": 30,
+        "notes_selected": 30,
+        "score_total": 0.6666666666666666,
+        "score_items": 39,
+        "score_dims": {
+          "info_recall": 0.6818181818181818,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 102,
+        "task_id": "task39+",
+        "report_source": "reports/report.md",
+        "report_chars": 66806,
+        "coverage": 0.1834637964774951,
+        "facts_total": 2044,
+        "facts_missing": 1669,
+        "notes_considered": 49,
+        "notes_selected": 49,
+        "score_total": 0.32142857142857145,
+        "score_items": 56,
+        "score_dims": {
+          "info_recall": 0.17073170731707318,
+          "analysis": 0.7,
+          "presentation": 0.8
+        }
+      },
+      {
+        "idx": 103,
+        "task_id": "task90",
+        "report_source": "reports/report.md",
+        "report_chars": 22727,
+        "coverage": 0.06653992395437262,
+        "facts_total": 526,
+        "facts_missing": 491,
+        "notes_considered": 25,
+        "notes_selected": 25,
+        "score_total": 0.7333333333333333,
+        "score_items": 45,
+        "score_dims": {
+          "info_recall": 0.8181818181818182,
+          "analysis": 0.3333333333333333,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 104,
+        "task_id": "task40",
+        "report_source": "reports/report.md",
+        "report_chars": 21269,
+        "coverage": 0.12927756653992395,
+        "facts_total": 789,
+        "facts_missing": 687,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.6,
+        "score_items": 40,
+        "score_dims": {
+          "info_recall": 0.5833333333333334,
+          "analysis": 0.6153846153846154,
+          "presentation": 0.6666666666666666
+        }
+      },
+      {
+        "idx": 105,
+        "task_id": "task91",
+        "report_source": "reports/report.md",
+        "report_chars": 25476,
+        "coverage": 0.27205882352941174,
+        "facts_total": 544,
+        "facts_missing": 396,
+        "notes_considered": 22,
+        "notes_selected": 22,
+        "score_total": 0.2857142857142857,
+        "score_items": 56,
+        "score_dims": {
+          "info_recall": 0.19148936170212766,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 106,
+        "task_id": "task41",
+        "report_source": "reports/report.md",
+        "report_chars": 57924,
+        "coverage": 0.28515625,
+        "facts_total": 512,
+        "facts_missing": 366,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.5686274509803921,
+        "score_items": 102,
+        "score_dims": {
+          "info_recall": 0.5542168674698795,
+          "analysis": 0.6,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 107,
+        "task_id": "task44",
+        "report_source": "reports/report.md",
+        "report_chars": 12135,
+        "coverage": 0.21509433962264152,
+        "facts_total": 530,
+        "facts_missing": 416,
+        "notes_considered": 16,
+        "notes_selected": 16,
+        "score_total": 0.43548387096774194,
+        "score_items": 124,
+        "score_dims": {
+          "info_recall": 0.42201834862385323,
+          "analysis": 0.5,
+          "presentation": 0.5714285714285714
+        }
+      },
+      {
+        "idx": 108,
+        "task_id": "task44+",
+        "report_source": "reports/report.md",
+        "report_chars": 22312,
+        "coverage": 0.24199288256227758,
+        "facts_total": 843,
+        "facts_missing": 639,
+        "notes_considered": 18,
+        "notes_selected": 18,
+        "score_total": 0.3157894736842105,
+        "score_items": 76,
+        "score_dims": {
+          "info_recall": 0.2833333333333333,
+          "analysis": 0.2,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 109,
+        "task_id": "task94",
+        "report_source": "reports/report.md",
+        "report_chars": 27804,
+        "coverage": 0.12203585887796414,
+        "facts_total": 1729,
+        "facts_missing": 1518,
+        "notes_considered": 43,
+        "notes_selected": 43,
+        "score_total": 0.373134328358209,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.32,
+          "analysis": 0.3,
+          "presentation": 0.8571428571428571
+        }
+      },
+      {
+        "idx": 110,
+        "task_id": "task42",
+        "report_source": "reports/report.md",
+        "report_chars": 73730,
+        "coverage": 0.20251396648044692,
+        "facts_total": 2148,
+        "facts_missing": 1713,
+        "notes_considered": 49,
+        "notes_selected": 49,
+        "score_total": 0.3387096774193548,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.3111111111111111,
+          "analysis": 0.3333333333333333,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 111,
+        "task_id": "task42+",
+        "report_source": "reports/report.md",
+        "report_chars": 16468,
+        "coverage": 0.08701298701298701,
+        "facts_total": 1540,
+        "facts_missing": 1406,
+        "notes_considered": 31,
+        "notes_selected": 31,
+        "score_total": 0.4925373134328358,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.375,
+          "analysis": 0.5555555555555556,
+          "presentation": 0.8888888888888888
+        }
+      },
+      {
+        "idx": 112,
+        "task_id": "task92",
+        "report_source": "final_report.md",
+        "report_chars": 19897,
+        "coverage": 0.039057239057239054,
+        "facts_total": 1485,
+        "facts_missing": 1427,
+        "notes_considered": 29,
+        "notes_selected": 29,
+        "score_total": 0.3150684931506849,
+        "score_items": 73,
+        "score_dims": {
+          "info_recall": 0.26666666666666666,
+          "analysis": 0.4444444444444444,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 113,
+        "task_id": "task43",
+        "report_source": "reports/report.md",
+        "report_chars": 30692,
+        "coverage": 0.0903010033444816,
+        "facts_total": 1495,
+        "facts_missing": 1360,
+        "notes_considered": 49,
+        "notes_selected": 49,
+        "score_total": 0.4426229508196721,
+        "score_items": 61,
+        "score_dims": {
+          "info_recall": 0.47368421052631576,
+          "analysis": 0.17647058823529413,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 114,
+        "task_id": "task93",
+        "report_source": "reports/report.md",
+        "report_chars": 16883,
+        "coverage": 0.1837270341207349,
+        "facts_total": 762,
+        "facts_missing": 622,
+        "notes_considered": 29,
+        "notes_selected": 0,
+        "score_total": 0.5,
+        "score_items": 50,
+        "score_dims": {
+          "info_recall": 0.4864864864864865,
+          "analysis": 0.5,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 115,
+        "task_id": "task45",
+        "report_source": "reports/report.md",
+        "report_chars": 18434,
+        "coverage": 0.22905027932960895,
+        "facts_total": 716,
+        "facts_missing": 552,
+        "notes_considered": 44,
+        "notes_selected": 44,
+        "score_total": 0.34782608695652173,
+        "score_items": 46,
+        "score_dims": {
+          "info_recall": 0.3125,
+          "analysis": 0.1111111111111111,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 116,
+        "task_id": "task45+",
+        "report_source": "reports/report.md",
+        "report_chars": 69028,
+        "coverage": 0.14186046511627906,
+        "facts_total": 860,
+        "facts_missing": 738,
+        "notes_considered": 26,
+        "notes_selected": 26,
+        "score_total": 0.28,
+        "score_items": 50,
+        "score_dims": {
+          "info_recall": 0.20689655172413793,
+          "analysis": 0.29411764705882354,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 117,
+        "task_id": "task95",
+        "report_source": "final_report.md",
+        "report_chars": 22072,
+        "coverage": 0.06103896103896104,
+        "facts_total": 770,
+        "facts_missing": 723,
+        "notes_considered": 44,
+        "notes_selected": 44,
+        "score_total": 0.4838709677419355,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.4772727272727273,
+          "analysis": 0.46153846153846156,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 118,
+        "task_id": "task95+",
+        "report_source": "reports/report.md",
+        "report_chars": 22426,
+        "coverage": 0.0234009360374415,
+        "facts_total": 641,
+        "facts_missing": 626,
+        "notes_considered": 26,
+        "notes_selected": 27,
+        "score_total": 0.38596491228070173,
+        "score_items": 57,
+        "score_dims": {
+          "info_recall": 0.3888888888888889,
+          "analysis": 0.23529411764705882,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 119,
+        "task_id": "task47",
+        "report_source": "reports/report.md",
+        "report_chars": 26125,
+        "coverage": 0.19834710743801653,
+        "facts_total": 968,
+        "facts_missing": 776,
+        "notes_considered": 41,
+        "notes_selected": 41,
+        "score_total": 0.6101694915254238,
+        "score_items": 59,
+        "score_dims": {
+          "info_recall": 0.5777777777777777,
+          "analysis": 0.625,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 120,
+        "task_id": "task47+",
+        "report_source": "reports/report.md",
+        "report_chars": 29404,
+        "coverage": 0.15283165244375485,
+        "facts_total": 1289,
+        "facts_missing": 1092,
+        "notes_considered": 23,
+        "notes_selected": 23,
+        "score_total": 0.7128205128205128,
+        "score_items": 195,
+        "score_dims": {
+          "info_recall": 0.7150537634408602,
+          "analysis": 0.6,
+          "presentation": 0.75
+        }
+      },
+      {
+        "idx": 121,
+        "task_id": "task97",
+        "report_source": "reports/report.md",
+        "report_chars": 19190,
+        "coverage": 0.24226110363391656,
+        "facts_total": 743,
+        "facts_missing": 563,
+        "notes_considered": 24,
+        "notes_selected": 24,
+        "score_total": 0.39473684210526316,
+        "score_items": 38,
+        "score_dims": {
+          "info_recall": 0.5625,
+          "analysis": 0.2222222222222222,
+          "presentation": 0.5
+        }
+      },
+      {
+        "idx": 122,
+        "task_id": "task46",
+        "report_source": "reports/report.md",
+        "report_chars": 19937,
+        "coverage": 0.12232415902140673,
+        "facts_total": 654,
+        "facts_missing": 574,
+        "notes_considered": 35,
+        "notes_selected": 35,
+        "score_total": 0.40229885057471265,
+        "score_items": 87,
+        "score_dims": {
+          "info_recall": 0.3787878787878788,
+          "analysis": 0.2857142857142857,
+          "presentation": 0.8571428571428571
+        }
+      },
+      {
+        "idx": 123,
+        "task_id": "task46+",
+        "report_source": "final_report.md",
+        "report_chars": 24832,
+        "coverage": 0.02545068928950159,
+        "facts_total": 1886,
+        "facts_missing": 1838,
+        "notes_considered": 63,
+        "notes_selected": 63,
+        "score_total": 0.5789473684210527,
+        "score_items": 57,
+        "score_dims": {
+          "info_recall": 0.5,
+          "analysis": 0.8333333333333334,
+          "presentation": 0.6
+        }
+      },
+      {
+        "idx": 124,
+        "task_id": "task96",
+        "report_source": "reports/report.md",
+        "report_chars": 51131,
+        "coverage": 0.24206008583690988,
+        "facts_total": 1165,
+        "facts_missing": 883,
+        "notes_considered": 33,
+        "notes_selected": 0,
+        "score_total": 0.379746835443038,
+        "score_items": 79,
+        "score_dims": {
+          "info_recall": 0.3114754098360656,
+          "analysis": 0.5,
+          "presentation": 0.7
+        }
+      },
+      {
+        "idx": 125,
+        "task_id": "task50",
+        "report_source": "reports/report.md",
+        "report_chars": 22390,
+        "coverage": 0.11323763955342903,
+        "facts_total": 627,
+        "facts_missing": 556,
+        "notes_considered": 23,
+        "notes_selected": 23,
+        "score_total": 0.44776119402985076,
+        "score_items": 67,
+        "score_dims": {
+          "info_recall": 0.35555555555555557,
+          "analysis": 0.4666666666666667,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 126,
+        "task_id": "task50+",
+        "report_source": "reports/report.md",
+        "report_chars": 9943,
+        "coverage": 0.07483870967741936,
+        "facts_total": 775,
+        "facts_missing": 717,
+        "notes_considered": 16,
+        "notes_selected": 16,
+        "score_total": 0.3561643835616438,
+        "score_items": 73,
+        "score_dims": {
+          "info_recall": 0.2786885245901639,
+          "analysis": 0.5,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 127,
+        "task_id": "task100",
+        "report_source": "reports/report.md",
+        "report_chars": 34257,
+        "coverage": 0.15080645161290324,
+        "facts_total": 1240,
+        "facts_missing": 1053,
+        "notes_considered": 48,
+        "notes_selected": 48,
+        "score_total": 0.3064516129032258,
+        "score_items": 62,
+        "score_dims": {
+          "info_recall": 0.14285714285714285,
+          "analysis": 0.5714285714285714,
+          "presentation": 0.8333333333333334
+        }
+      },
+      {
+        "idx": 128,
+        "task_id": "task48",
+        "report_source": "reports/report.md",
+        "report_chars": 35985,
+        "coverage": 0.1717171717171717,
+        "facts_total": 1386,
+        "facts_missing": 1148,
+        "notes_considered": 28,
+        "notes_selected": 28,
+        "score_total": 0.47692307692307695,
+        "score_items": 65,
+        "score_dims": {
+          "info_recall": 0.4117647058823529,
+          "analysis": 0.42857142857142855,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 129,
+        "task_id": "task98",
+        "report_source": "reports/report.md",
+        "report_chars": 25053,
+        "coverage": 0.06830309498399147,
+        "facts_total": 937,
+        "facts_missing": 873,
+        "notes_considered": 32,
+        "notes_selected": 32,
+        "score_total": 0.4576271186440678,
+        "score_items": 59,
+        "score_dims": {
+          "info_recall": 0.3409090909090909,
+          "analysis": 0.75,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 130,
+        "task_id": "task98+",
+        "report_source": "reports/report.md",
+        "report_chars": 27628,
+        "coverage": 0.132890365448505,
+        "facts_total": 602,
+        "facts_missing": 522,
+        "notes_considered": 22,
+        "notes_selected": 22,
+        "score_total": 0.3466666666666667,
+        "score_items": 75,
+        "score_dims": {
+          "info_recall": 0.3064516129032258,
+          "analysis": 0.3333333333333333,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 131,
+        "task_id": "task49",
+        "report_source": "reports/report.md",
+        "report_chars": 9888,
+        "coverage": 0.026217228464419477,
+        "facts_total": 534,
+        "facts_missing": 520,
+        "notes_considered": 10,
+        "notes_selected": 10,
+        "score_total": 0.1411764705882353,
+        "score_items": 85,
+        "score_dims": {
+          "info_recall": 0.015873015873015872,
+          "analysis": 0.3125,
+          "presentation": 1.0
+        }
+      },
+      {
+        "idx": 132,
+        "task_id": "task99",
+        "report_source": "reports/report.md",
+        "report_chars": 76865,
+        "coverage": 0.23404255319148937,
+        "facts_total": 1645,
+        "facts_missing": 1260,
+        "notes_considered": 35,
+        "notes_selected": 35,
+        "score_total": 0.4647887323943662,
+        "score_items": 71,
+        "score_dims": {
+          "info_recall": 0.4,
+          "analysis": 0.42857142857142855,
+          "presentation": 1.0
+        }
+      }
+    ]
+  }
+}

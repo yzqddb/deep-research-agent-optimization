@@ -1,0 +1,25 @@
+{
+  "chapter_id": 6,
+  "chapter_title": "重试路径与后续建议",
+  "chapter_goals": [
+    "给出可立即执行的修复与重跑顺序",
+    "复用两份既有检索计划",
+    "设定恢复判据与优先级"
+  ],
+  "sections_description": "### 1. 运维侧修复与冒烟测试\n- 更换有效 tavily_api_key 或补充额度。\n- 以 fetch_page 抓取 example.com 作为最小可用性判据：仅当返回正文才说明链路恢复。\n\n### 2. 复用既有三轮 broad-to-narrow 计划\n- 第一轮定位各活动原始实证研究；第二轮阈值细化与空缺格子补齐；第三轮 DOI 与来源元数据核实。\n- T3 计划的 A–G 七个检索域可直接续跑。\n\n### 3. 重试时的来源优先级\n- 权威评估类最高：NCA4 Volume 2 游憩与旅游章节、NCA5 相应章节。\n- 其次为东北部专题、西南部专题、野火与烟霾、极端降水。\n\n### 4. 解读纪律\n- 不同研究的阈值不得合并为普适阈值；每条阈值须绑定其活动定义、指标口径与研究地。\n- “截至2024年初”与“优先同行评审原始研究与政府/学术机构资料”两项约束须在重试中严格执行。",
+  "candidate_evidence": [
+    "674e8b",
+    "444eeb"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:21",
+  "reranked_evidence": [
+    "674e8b",
+    "444eeb"
+  ],
+  "cited_urls": [
+    "local:ms_agent.log",
+    "local:.ms_agent/memory/deep-research-researcher-searcher_tool-0e54cc69.json"
+  ]
+}

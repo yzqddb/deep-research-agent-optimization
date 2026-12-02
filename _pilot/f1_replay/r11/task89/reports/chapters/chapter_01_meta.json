@@ -1,0 +1,46 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "方法论的困境：游戏设计与游戏开发的区分及方法空白",
+  "chapter_goals": [
+    "说明 Game Design 与 Game Development 的分析性区分",
+    "梳理行业缺乏统一设计流程共识、以轶事代话语、GDD 局限等困境证据",
+    "呈现各系统相互竞争且无验证导致的碎片化局面"
+  ],
+  "sections_description": "### 1. 概念区分\n- 游戏设计的对象：规则、内容、机制与玩家体验的构想与塑造\n- 游戏开发的外延：程序、美术、音频、制作管理、测试与交付\n- 团队实践中两者交织，故为分析性区分而非阶段边界\n**产出形式**：连续段落 + 一段界定说明\n\n### 2. 为什么说是\"方法论困境\"\n- Church 1999：缺乏共同设计词汇是\"设计演进的主要抑制因素\"\n- Barwood GDC 2001：游戏设计是\"不确定而模糊的事业\"，与艺术、建筑、写作、电影、工程、医学、法律类似\n- Kreimeier 2003：不存在被普遍接受的设计过程；\"discourse by anecdote\"；GDD 作为主要交付物的局限（含 Rollings 关于 GDD 会随实现而过时、以及 GDD 模板/结构问题的引述）\n- Adams & Dormans：设计实践仍处前范式阶段\n**产出形式**：论证性段落，保留原文关键措辞并加引号\n\n### 3. 碎片化的表现\n- 平行系统并存：FADT、400 Project、Game Design Patterns、IC2 Lexicon、Machinations、skill atoms、MDA\n- 术语不统一（如 \"game mechanics\" 的多义）\n- 缺少有效性验证研究（Neil 2012 呼吁评估）\n**产出形式**：简短清单式段落，指向后续章节",
+  "candidate_evidence": [
+    "dad6eb",
+    "e20d3d",
+    "4ac114",
+    "0aa265",
+    "d60e40",
+    "63ce9f",
+    "b7f693",
+    "374ab4"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:28",
+  "reranked_evidence": [
+    "cfd64c",
+    "89df6c",
+    "db022f",
+    "d60e40",
+    "4ac114",
+    "0aa265",
+    "dad6eb",
+    "e20d3d",
+    "63ce9f",
+    "b7f693",
+    "374ab4"
+  ],
+  "cited_urls": [
+    "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey",
+    "https://www.yumpu.com/en/document/view/24588533/gamasutra-features-formal-abstract-design-tools-071699",
+    "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+    "https://gameactive.org/dist/ACGD.pdf",
+    "https://mitpress.mit.edu/9780262240451/rules-of-play",
+    "https://dl.digra.org/index.php/dl/article/download/606/606",
+    "https://www.jesperjuul.net/ludologist/2006-04-06/the-400-project-now-at-112",
+    "https://www.finitearts.com/Pages/400page.html"
+  ]
+}

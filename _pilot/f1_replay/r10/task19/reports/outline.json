@@ -1,0 +1,245 @@
+{
+  "title": "现代分布式系统的可观测性：核心概念、系统要求与解决方案对比（截至2022年初）",
+  "created_at": "2026-12-01T22:58:13",
+  "updated_at": "2026-12-01T23:03:17",
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "title": "监控与可观测性的根本区别",
+      "goals": [
+        "给出监控与可观测性各自的定义与出处",
+        "阐明\"已知未知\"与\"未知未知\"的核心区分",
+        "说明两者并非严格二分、常被混用的实际情况",
+        "梳理各厂商（Splunk、Dynatrace、IBM、Grafana、Honeycomb、Google Cloud、New Relic）在2021年前后的定义口径"
+      ],
+      "sections_description": "1. 传统监控的定义（Google SRE 第6章）\n   - 监控是持续观察一组预定义指标/输出的活动\n   - 白盒监控与黑盒监控的官方定义\n   - 仪表盘、告警、根因分析、节点等配套术语定义\n2. 可观测性的定义与控制论渊源\n   - 源自控制论：由系统外部输出推断其内部状态的程度\n   - Splunk/Dynatrace/IBM/New Relic/Grafana/Honeycomb 等的公开定义（含时间）\n   - 强调\"调试未预先定义的属性\"、探索式查询\n3. 关键区别：已知未知 vs 未知未知\n   - 监控回答\"我们知道要问的问题\"，可观测性回答\"我们尚未预料到的问题\"\n   - DORA 对两者的正式界定\n4. 非严格二分\n   - \"三个支柱\"提法起源于 Cindy Sridharan 2018 年 O'Reilly 著作第4章\n   - 实践中两词常互换使用；可观测性通常建立在监控之上",
+      "candidate_evidence": [
+        "007e7c",
+        "2a20df",
+        "51859e",
+        "55227a",
+        "e4827c",
+        "c619e0"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://sre.google/sre-book/monitoring-distributed-systems/",
+        "https://dora.dev/capabilities/monitoring-and-observability",
+        "https://en.wikipedia.org/wiki/Observability_(software)",
+        "https://www.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html",
+        "https://cloud.google.com/architecture/devops/devops-measurement-monitoring-and-observability",
+        "https://www.ibm.com/topics/observability",
+        "https://www.dynatrace.com/news/blog/what-is-observability-2/",
+        "https://newrelic.com/blog/best-practices/what-is-observability",
+        "https://opentelemetry.io/docs/specs/otel/glossary/",
+        "https://research.google/pubs/pub36356/",
+        "https://www.w3.org/TR/2021/REC-trace-context-1-20211123/",
+        "https://www.dynatrace.com/resources/ebooks/pillars-of-observability"
+      ]
+    },
+    {
+      "chapter_id": 2,
+      "title": "三大支柱与四大黄金信号",
+      "goals": [
+        "准确定义指标、日志、分布式追踪三大支柱及其数据形态",
+        "说明 OpenTelemetry 的信号（signals）模型与带内/带外关联机制",
+        "完整给出 Google 四大黄金信号（延迟、流量、错误、饱和度）的定义与细分",
+        "补充 Blackbox/Whitebox 探测与合成监控等相关概念"
+      ],
+      "sections_description": "1. 指标（Metrics）\n   - 时序聚合数值、命名度量+时间戳+值+键值标签的数据模型\n   - 计数器/仪表/直方图与摘要等类型（以证据为准）\n2. 日志（Logs）\n   - 时间戳事件记录；结构化日志与非结构化日志\n   - 日志作为最古老也最灵活的信号\n3. 分布式追踪（Traces）\n   - Span 数据模型（操作名、起止时间、父子关系、标签、事件、链接）\n   - Trace/SpanContext 与上下文传播；Dapper 的奠基作用\n4. OpenTelemetry 信号模型\n   - traces/metrics/logs（以及 baggage、profiles 等扩展信号）\n   - 带内（in-band）与带外（out-of-band）关联\n5. 四大黄金信号\n   - 延迟 Latency：请求耗时，需区分成功与失败请求的延迟\n   - 流量 Traffic：系统承受的需求量（如每秒查询数、入站带宽）\n   - 错误 Errors：失败率与错误类型（显式与隐式）\n   - 饱和度 Saturation：资源最紧张部分的余量与预测性指标\n   - Google SRE 建议先聚焦这四个信号再逐步细化\n6. 支柱与黄金信号的落地关系",
+      "candidate_evidence": [
+        "51859e",
+        "007e7c",
+        "2a20df",
+        "cfd810",
+        "47e508",
+        "54a30b",
+        "df204a"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://opentelemetry.io/docs/specs/otel/glossary/",
+        "https://opentelemetry.io/docs/concepts/signals/",
+        "https://www.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html",
+        "https://sre.google/sre-book/monitoring-distributed-systems/",
+        "https://dora.dev/capabilities/monitoring-and-observability",
+        "https://en.wikipedia.org/wiki/Observability_(software)",
+        "https://prometheus.io/docs/introduction/faq",
+        "https://github.com/jaegertracing/jaeger",
+        "https://aws.amazon.com/what-is/elk-stack"
+      ]
+    },
+    {
+      "chapter_id": 3,
+      "title": "构建有效可观测性系统的关键要求",
+      "goals": [
+        "总结功能层面要求：多信号采集、数据关联、拓扑/依赖映射、上下文富化、统一事实来源、查询与告警",
+        "总结系统层面特性：可扩展性、低开销、自动化发现、跨层覆盖、多租户与权限、成本与采样策略",
+        "结合工业平台实践（Dynatrace Smartscape/Grail、Datadog、Splunk、Instana）说明这些要求如何被满足"
+      ],
+      "sections_description": "1. 多信号覆盖与统一采集\n   - 单一 instrumentation 标准产出三类信号（OpenTelemetry）\n   - 避免为每类信号单独接入 SDK\n2. 数据关联能力\n   - 通过 trace ID / span ID / 资源属性把日志-指标-追踪串起来\n   - 带内与带外关联的取舍\n3. 拓扑映射与依赖发现\n   - 自动服务发现与依赖图（Dynatrace Smartscape 等）\n   - 边缘/容器环境中拓扑动态变化带来的额外要求\n4. 关联上下文与单一事实来源\n   - 统一数据模型（Dynatrace Grail）、规范化与语义约定\n   - 避免数据孤岛\n5. 基本系统特性\n   - 水平扩展、高可用、存储与查询性能\n   - 低侵入性与运行时开销\n   - 采样与数据量/成本控制\n   - 多租户隔离与 RBAC\n   - 告警与异常检测（AIOps）\n6. 面向边缘与容器微服务的特殊约束\n   - 资源受限节点、高频指标采集（ZerOps4E/FMonE/CLAMBS 的做法）\n   - 拉取与推送模式、网络不稳定",
+      "candidate_evidence": [
+        "55227a",
+        "e4827c",
+        "c619e0",
+        "51859e",
+        "007e7c",
+        "47e508",
+        "f3f4b5",
+        "193986",
+        "33ef95",
+        "7771f9",
+        "794723",
+        "bf2607",
+        "4edebf",
+        "b869cc",
+        "724a6e"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://dora.dev/capabilities/monitoring-and-observability",
+        "https://www.dynatrace.com/resources/ebooks/pillars-of-observability",
+        "https://sre.google/sre-book/monitoring-distributed-systems/",
+        "https://opentelemetry.io/docs/specs/otel/glossary/",
+        "https://arxiv.org/html/2102.09001",
+        "https://docs.datadoghq.com/tracing",
+        "https://www.ibm.com/products/instana/application-performance-monitoring",
+        "https://github.com/elastic/kibana/issues/96101",
+        "https://docs.citrix.com/us/en/uberagent/current-release/advanced-topics/multi-tenancy.html",
+        "https://thesai.org/Downloads/Volume10No1/Paper_78-EMMCS_An_Edge_Monitoring_Framework.pdf",
+        "https://github.com/Brandonage/execo-utilities-g5k"
+      ]
+    },
+    {
+      "chapter_id": 4,
+      "title": "学术界监控/可观测性方案",
+      "goals": [
+        "逐一核实 EMMCS、ZerOps4E、FMonE、SmartX MVF、CLAMBS 五个学术方案的原名、范畴、数据来源、多租户、多层监控与开源状态",
+        "澄清 SmartX MVF 开源状态的矛盾结论",
+        "补充其他有代表性的雾/边缘监控学术系统"
+      ],
+      "sections_description": "1. EMMCS\n   - IJACSA 2019 提出的边缘/多云监控框架；MP 与 MMS 微服务构成；SNMP 指标采集\n   - 全文核验：无租户相关表述；多层监控仅在相关工作中被提及；截至2022年初未见公开代码\n2. ZerOps4E\n   - arXiv:2102.09001（Bermbach 等，2021-02-16）面向异构边缘基础设施的 AIOps/自愈监控平台\n   - 基于 Bitflow 流处理框架与 Kubernetes；bitflow-collector 经 libvirt 与 /proc 采集高频资源指标\n   - 论文中零次提及租户/多层监控；仅其 Bitflow 依赖开源\n3. FMonE\n   - 边缘计算性能监控框架的定位与数据来源\n4. SmartX MVF\n   - NetSoft 2017 提出的多云测试床可视化框架；按租户标签归因遥测\n   - 一方 GitHub 仓库（Visibility-SmartX-MultiView、OpenStack-MultiView）公开但无 LICENSE 文件\n5. CLAMBS\n   - 云应用监控与基准测试框架；层级覆盖与指标类型\n6. 其他雾/边缘监控系统枚举\n   - PyMon、Prometheus Stack、Osmotic、SCB、Mobile/Sensu、FogMon、Switch、TEEMon、Rule Based 等\n7. 学术方案的共性局限",
+      "candidate_evidence": [
+        "9ccd80",
+        "f3f4b5",
+        "cde7f9",
+        "0a4a02",
+        "193986",
+        "33ef95",
+        "63be76",
+        "30694c",
+        "561cc2",
+        "dfe5e3",
+        "f18be2",
+        "2948ba",
+        "2020d3"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://thesai.org/Downloads/Volume10No1/Paper_78-EMMCS_An_Edge_Monitoring_Framework.pdf",
+        "https://doi.org/10.14569/IJACSA.2019.0100178",
+        "https://arxiv.org/html/2102.09001",
+        "https://www.semanticscholar.org/paper/Towards-AIOps-in-Edge-Computing-Environments-Becker-Schmidt/7edf23a8341a47f58bb387f387cd36df8695bb8a",
+        "https://github.com/Brandonage/execo-utilities-g5k",
+        "https://arxiv.org/html/2206.07091v2",
+        "https://rajivranjan.net/wp-content/uploads/2015/02/clams2014.pdf",
+        "https://arxiv.org/abs/1502.00206",
+        "https://ieeexplore.ieee.org/document/8004242",
+        "https://www.mdpi.com/2076-3417/9/10/2045",
+        "https://github.com/SmartX-Team/Visibility-SmartX-MultiView",
+        "https://github.com/K-OpenNet/OpenStack-MultiView"
+      ]
+    },
+    {
+      "chapter_id": 5,
+      "title": "工业界开源与商业解决方案",
+      "goals": [
+        "分别刻画 Prometheus、Jaeger、OpenTelemetry、ELK/Elastic Stack 四个开源方案的定位、信号覆盖、多租户与许可",
+        "分别刻画 Instana、Splunk、Dynatrace、Datadog 四个商业平台的同类属性",
+        "说明 2021—2022 年的许可变化（Elastic SSPL、Datadog Agent BSL）"
+      ],
+      "sections_description": "1. 开源阵营\n   - Prometheus：CNCF、Apache 2.0、仅指标、TSDB+PromQL+Alertmanager；多租户需 Cortex/Thanos/prom-label-proxy\n   - Jaeger：CNCF 毕业项目、Apache 2.0、仅追踪、Uber 起源；设计上单租户\n   - OpenTelemetry：CNCF、Apache 2.0、APIs/SDKs/OTLP/Collector；只生产与收集不做存储，故多租户不适用\n   - ELK/Elastic Stack：Elasticsearch+Logstash+Kibana；日志/指标/追踪/APM；Kibana Spaces + ES RBAC；2021-01 v7.11 起改为 Elastic License/SSPL，非 OSI 开源\n2. 商业阵营\n   - IBM Instana Observability：专有 SaaS 全栈 APM；自动发现、零采样追踪、1 秒指标；RBAC/组织范围\n   - Splunk Enterprise/Cloud（Observability Cloud、ITSI）：以日志为中心的统一平台；SPL 与索引器；多租户依部署版本而定\n   - Dynatrace：OneAgent 自动发现、Davis AIOps、Smartscape 拓扑、Grail 统一数据模型；MELT 四类信号\n   - Datadog：SaaS 集成平台；Agent 于 2021 年改 BSL 许可；原生父子组织 + RBAC/标签\n3. 开源与商业在可观测性要求上的取舍",
+      "candidate_evidence": [
+        "cfd810",
+        "54a30b",
+        "47e508",
+        "df204a",
+        "724a6e",
+        "4edebf",
+        "b869cc",
+        "7771f9",
+        "794723",
+        "bf2607"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://prometheus.io/",
+        "https://prometheus.io/docs/introduction/faq",
+        "https://cortexmetrics.io/docs",
+        "https://github.com/jaegertracing/jaeger",
+        "https://www.cncf.io/blog/2017-09-13/cncf-hosts-jaeger",
+        "https://medium.com/jaegertracing/jaeger-and-multitenancy-99dfa1d49dc0",
+        "https://opentelemetry.io/docs/specs/status",
+        "https://www.cncf.io/blog/2022-05-25/the-components-of-opentelemetry",
+        "https://aws.amazon.com/what-is/elk-stack",
+        "https://github.com/elastic/kibana/issues/96101",
+        "https://www.ibm.com/products/instana/application-performance-monitoring",
+        "https://www.splunk.com/en_us/products/splunk-enterprise-explainer.html",
+        "https://docs.citrix.com/us/en/uberagent/current-release/advanced-topics/multi-tenancy.html",
+        "https://www.dynatrace.com/hub/detail/oneagent",
+        "https://docs.datadoghq.com/account_management/multi_organization"
+      ]
+    },
+    {
+      "chapter_id": 6,
+      "title": "解决方案综合对比表",
+      "goals": [
+        "产出用户要求的六列对比表，覆盖全部指定具名方案",
+        "逐行说明判定依据与不确定性",
+        "给出选型解读"
+      ],
+      "sections_description": "1. 主对比表（解决方案名称 / 工作范畴 / 多租户支持 / 多层监控支持 / 数据来源 / 是否开源）\n   - 学术：EMMCS、ZerOps4E、FMonE、SmartX MVF、CLAMBS\n   - 开源工业：Prometheus、Jaeger、OpenTelemetry、ELK Stack\n   - 商业：Instana、Splunk、Dynatrace、Datadog\n2. 判定口径与方法学说明\n   - 工作范畴指文档化的目标环境，不等于所有部署都覆盖全部层级\n   - 多租户指平台级租户隔离或归因，标签归因不等于隔离\n   - 多层监控指明确宣称监控多个架构层级\n   - 数据来源指原生处理的信号类型，不含仅靠集成获得的数据\n   - 开源状态锚定 2022 年初\n3. 表格要点解读\n   - 学术原型普遍缺少多租户与多层监控的明确支持\n   - 单一信号工具与一体化平台的分野\n   - 商业平台在多租户与全信号覆盖上更完整\n4. 证据缺口与待核实项",
+      "candidate_evidence": [
+        "9ccd80",
+        "cde7f9",
+        "193986",
+        "f18be2",
+        "33ef95",
+        "cfd810",
+        "54a30b",
+        "47e508",
+        "df204a",
+        "724a6e",
+        "4edebf",
+        "b869cc",
+        "7771f9",
+        "794723",
+        "bf2607",
+        "2948ba",
+        "63be76"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://thesai.org/Downloads/Volume10No1/Paper_78-EMMCS_An_Edge_Monitoring_Framework.pdf",
+        "https://arxiv.org/html/2102.09001",
+        "https://dl.acm.org/doi/abs/10.1109/BigData50022.2020.9378408",
+        "https://github.com/Brandonage/execo-utilities-g5k",
+        "https://arxiv.org/abs/2206.07091",
+        "https://ieeexplore.ieee.org/document/8004242",
+        "https://www.mdpi.com/2076-3417/9/10/2045",
+        "https://rajivranjan.net/wp-content/uploads/2015/02/clams2014.pdf",
+        "https://arxiv.org/pdf/1502.00206",
+        "https://prometheus.io/",
+        "https://github.com/jaegertracing/jaeger",
+        "https://opentelemetry.io/docs/specs/status",
+        "https://aws.amazon.com/what-is/elk-stack",
+        "https://www.elastic.co/blog/licensing-change",
+        "https://www.ibm.com/products/instana/application-performance-monitoring",
+        "https://www.splunk.com/en_us/products/splunk-enterprise-explainer.html",
+        "https://www.dynatrace.com/platform/oneagent",
+        "https://docs.datadoghq.com/account_management/multi_organization",
+        "https://github.com/DataDog/datadog-agent/blob/main/LICENSE"
+      ]
+    }
+  ]
+}

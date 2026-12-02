@@ -1,0 +1,340 @@
+{
+ "v0": {
+  "1": {
+   "info_recall": {
+    "criteria_with_quotes": 12,
+    "spans": 14,
+    "present": 14,
+    "recall": 1.0
+   },
+   "analysis": {
+    "criteria_with_quotes": 22,
+    "spans": 38,
+    "present": 25,
+    "recall": 0.6578947368421053
+   },
+   "presentation": {
+    "criteria_with_quotes": 3,
+    "spans": 5,
+    "present": 2,
+    "recall": 0.4
+   },
+   "ALL": {
+    "criteria_with_quotes": 37,
+    "spans": 57,
+    "present": 41,
+    "recall": 0.7192982456140351
+   },
+   "_missing_n": 16
+  },
+  "30": {
+   "info_recall": {
+    "criteria_with_quotes": 13,
+    "spans": 20,
+    "present": 6,
+    "recall": 0.3
+   },
+   "analysis": {
+    "criteria_with_quotes": 1,
+    "spans": 1,
+    "present": 0,
+    "recall": 0.0
+   },
+   "presentation": {
+    "criteria_with_quotes": 2,
+    "spans": 5,
+    "present": 1,
+    "recall": 0.2
+   },
+   "ALL": {
+    "criteria_with_quotes": 16,
+    "spans": 26,
+    "present": 7,
+    "recall": 0.2692307692307692
+   },
+   "_missing_n": 19
+  },
+  "47": {
+   "info_recall": {
+    "criteria_with_quotes": 95,
+    "spans": 173,
+    "present": 159,
+    "recall": 0.9190751445086706
+   },
+   "analysis": {
+    "criteria_with_quotes": 10,
+    "spans": 10,
+    "present": 0,
+    "recall": 0.0
+   },
+   "presentation": {
+    "criteria_with_quotes": 2,
+    "spans": 8,
+    "present": 6,
+    "recall": 0.75
+   },
+   "ALL": {
+    "criteria_with_quotes": 107,
+    "spans": 191,
+    "present": 165,
+    "recall": 0.8638743455497382
+   },
+   "_missing_n": 26
+  },
+  "101": {
+   "info_recall": {
+    "criteria_with_quotes": 5,
+    "spans": 8,
+    "present": 6,
+    "recall": 0.75
+   },
+   "analysis": {
+    "criteria_with_quotes": 6,
+    "spans": 7,
+    "present": 2,
+    "recall": 0.2857142857142857
+   },
+   "presentation": {
+    "criteria_with_quotes": 2,
+    "spans": 7,
+    "present": 6,
+    "recall": 0.8571428571428571
+   },
+   "ALL": {
+    "criteria_with_quotes": 13,
+    "spans": 22,
+    "present": 14,
+    "recall": 0.6363636363636364
+   },
+   "_missing_n": 8
+  }
+ },
+ "v0__total": {
+  "info_recall": {
+   "spans": 215,
+   "present": 185,
+   "recall": 0.8604651162790697
+  },
+  "analysis": {
+   "spans": 56,
+   "present": 27,
+   "recall": 0.48214285714285715
+  },
+  "presentation": {
+   "spans": 25,
+   "present": 15,
+   "recall": 0.6
+  },
+  "ALL": {
+   "spans": 296,
+   "present": 227,
+   "recall": 0.7668918918918919
+  }
+ },
+ "v0b": {
+  "101": {
+   "info_recall": {
+    "criteria_with_quotes": 5,
+    "spans": 8,
+    "present": 6,
+    "recall": 0.75
+   },
+   "analysis": {
+    "criteria_with_quotes": 6,
+    "spans": 7,
+    "present": 2,
+    "recall": 0.2857142857142857
+   },
+   "presentation": {
+    "criteria_with_quotes": 2,
+    "spans": 7,
+    "present": 6,
+    "recall": 0.8571428571428571
+   },
+   "ALL": {
+    "criteria_with_quotes": 13,
+    "spans": 22,
+    "present": 14,
+    "recall": 0.6363636363636364
+   },
+   "_missing_n": 8
+  }
+ },
+ "v0b__total": {
+  "info_recall": {
+   "spans": 8,
+   "present": 6,
+   "recall": 0.75
+  },
+  "analysis": {
+   "spans": 7,
+   "present": 2,
+   "recall": 0.2857142857142857
+  },
+  "presentation": {
+   "spans": 7,
+   "present": 6,
+   "recall": 0.8571428571428571
+  },
+  "ALL": {
+   "spans": 22,
+   "present": 14,
+   "recall": 0.6363636363636364
+  }
+ },
+ "v1": {
+  "1": {
+   "info_recall": {
+    "criteria_with_quotes": 12,
+    "spans": 14,
+    "present": 13,
+    "recall": 0.9285714285714286
+   },
+   "analysis": {
+    "criteria_with_quotes": 22,
+    "spans": 38,
+    "present": 25,
+    "recall": 0.6578947368421053
+   },
+   "presentation": {
+    "criteria_with_quotes": 3,
+    "spans": 5,
+    "present": 2,
+    "recall": 0.4
+   },
+   "ALL": {
+    "criteria_with_quotes": 37,
+    "spans": 57,
+    "present": 40,
+    "recall": 0.7017543859649122
+   },
+   "_missing_n": 17
+  },
+  "30": {
+   "info_recall": {
+    "criteria_with_quotes": 13,
+    "spans": 20,
+    "present": 5,
+    "recall": 0.25
+   },
+   "analysis": {
+    "criteria_with_quotes": 1,
+    "spans": 1,
+    "present": 0,
+    "recall": 0.0
+   },
+   "presentation": {
+    "criteria_with_quotes": 2,
+    "spans": 5,
+    "present": 1,
+    "recall": 0.2
+   },
+   "ALL": {
+    "criteria_with_quotes": 16,
+    "spans": 26,
+    "present": 6,
+    "recall": 0.23076923076923078
+   },
+   "_missing_n": 20
+  },
+  "47": {
+   "info_recall": {
+    "criteria_with_quotes": 95,
+    "spans": 173,
+    "present": 86,
+    "recall": 0.49710982658959535
+   },
+   "analysis": {
+    "criteria_with_quotes": 10,
+    "spans": 10,
+    "present": 1,
+    "recall": 0.1
+   },
+   "presentation": {
+    "criteria_with_quotes": 2,
+    "spans": 8,
+    "present": 3,
+    "recall": 0.375
+   },
+   "ALL": {
+    "criteria_with_quotes": 107,
+    "spans": 191,
+    "present": 90,
+    "recall": 0.4712041884816754
+   },
+   "_missing_n": 101
+  },
+  "101": {
+   "info_recall": {
+    "criteria_with_quotes": 5,
+    "spans": 8,
+    "present": 6,
+    "recall": 0.75
+   },
+   "analysis": {
+    "criteria_with_quotes": 6,
+    "spans": 7,
+    "present": 2,
+    "recall": 0.2857142857142857
+   },
+   "presentation": {
+    "criteria_with_quotes": 2,
+    "spans": 7,
+    "present": 5,
+    "recall": 0.7142857142857143
+   },
+   "ALL": {
+    "criteria_with_quotes": 13,
+    "spans": 22,
+    "present": 13,
+    "recall": 0.5909090909090909
+   },
+   "_missing_n": 9
+  }
+ },
+ "v1__total": {
+  "info_recall": {
+   "spans": 215,
+   "present": 110,
+   "recall": 0.5116279069767442
+  },
+  "analysis": {
+   "spans": 56,
+   "present": 28,
+   "recall": 0.5
+  },
+  "presentation": {
+   "spans": 25,
+   "present": 11,
+   "recall": 0.44
+  },
+  "ALL": {
+   "spans": 296,
+   "present": 149,
+   "recall": 0.5033783783783784
+  }
+ },
+ "r7": {},
+ "r7__total": {
+  "info_recall": {
+   "spans": 0,
+   "present": 0,
+   "recall": null
+  },
+  "analysis": {
+   "spans": 0,
+   "present": 0,
+   "recall": null
+  },
+  "presentation": {
+   "spans": 0,
+   "present": 0,
+   "recall": null
+  },
+  "ALL": {
+   "spans": 0,
+   "present": 0,
+   "recall": null
+  }
+ }
+}

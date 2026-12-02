@@ -1,0 +1,52 @@
+run root: <HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_baseline/ms_deepresearch_v2_baseline
+tasks: 132
+tasks with truncated bundles: 117/132
+bundles delivered truncated: 395
+pre-truncation chars total: 16,206,445   visible: 9,036,369   visible share: 55.758%
+mean bundle size (pre-truncation): 38,071 chars
+mean intended evidence notes per chapter: 10.7
+tasks whose mean bundle exceeded the 20,000-char budget: 117
+
+task       bundles    meanB     maxB    vis% chapters notes/ch
+task1+          10    63128    99906   31.8%        7     14.1
+task10           4    36849    64908   54.5%        5     11.4
+task10+          3    30369    33436   66.2%        7      8.0
+task100          5    26838    30510   74.9%        5     13.0
+task11           1    25827    25827   77.8%        6      9.2
+task11+          2    52610    59605   38.2%        7      9.7
+task12+          1    24271    24271   82.8%        4     21.8
+task13           0        0        0    0.0%        0        0
+task13+          0        0        0    0.0%        5      9.4
+task14           2    33188    36658   60.5%        7      8.0
+task15           1    29066    29066   69.1%        7      3.7
+task15+          1    30146    30146   66.6%        6      6.7
+task16           3    50887    50962   39.5%        6      5.0
+task16+          4    35104    42044   57.2%        5     11.2
+task17           2    24434    24669   82.2%        5      8.0
+task17+          4    40473    67572   49.6%        3     16.7
+task18           1    24881    24881   80.8%        6     10.0
+task19           6    38126    56105   69.6%        5     11.6
+task2+           8    45155   156288   44.5%        2     29.0
+task20           7    44689    89092   45.0%        2     13.5
+task20+          1    35492    35492   56.6%        2     10.0
+task21           0        0        0    0.0%        4     13.8
+task21+          1    27150    27150   74.0%        3      8.3
+task22           1    22177    22177   90.6%        7      5.6
+task23           2    36603    52383   54.9%        3     25.3
+task23+          1    22498    22498   89.3%        7      4.6
+task24           9    51248    68885   39.2%        6     14.7
+task25           1    23976    23976   83.8%        7     10.0
+task26           0        0        0    0.0%        4     10.0
+task26+          3    42003    51959   47.8%        6      7.2
+task27           1    36044    36044   55.7%        5      7.0
+task27+          3    49742    60267   40.4%        6     13.2
+task28           7    33627    41790   59.8%        8      8.1
+task28+          1    44977    44977   44.7%        3     14.0
+task29           1    24992    24992   80.4%        6      8.0
+task29+          3    25530    26877   78.7%        6      7.0
+task3+           2    56747    58695   35.4%        6      9.0
+task30           4    44423    83135   45.2%        6     14.0
+task31           3    30646    40546   65.6%        6     17.5
+task32           0        0        0    0.0%        6      9.0
+
+wrote <HOST_WORKSPACE>/_analysis/results/bundle_visibility_baseline.csv

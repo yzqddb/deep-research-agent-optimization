@@ -1,0 +1,38 @@
+{
+  "updated_at": "2026-12-01T23:03:54",
+  "conflicts": [
+    {
+      "id": "conflict_02fff4",
+      "description": "autoPET I leaderboard discrepancy: one source records winner Blackbean at Dice 0.6226 (with nnU-Net baseline achieving higher raw Dice 0.6620 but composite rank 6 due to false-positive volume 9.3157), while another records team Blackbean reaching the highest Dice of 0.5198 and ranking second overall in AutoPET II behind winner BAMF Health (average Dice 0.5038). The two figures refer to different challenge editions (AutoPET I vs AutoPET II) with different test sets; conflating them would misstate results.",
+      "evidence_ids": [
+        "25eae6",
+        "73debb"
+      ],
+      "chapter_id": 5,
+      "resolution": "Resolved by edition attribution: Dice 0.6226 = AutoPET I (MICCAI 2022, 150-scan test set); average Dice 0.5038 (BAMF Health win, Blackbean 0.5198 highest-Dice second place) = AutoPET II (MICCAI 2023, 200-scan five-domain test set). Both statements retained in the report with explicit edition labels.",
+      "created_at": "2026-12-01T23:03:47"
+    },
+    {
+      "id": "conflict_eb2034",
+      "description": "Vendor attribution conflict for the uExcel PET/CT platform with OncoFocus deep-learning respiratory motion correction: one evidence note attributes uExcel/OncoFocus to GE HealthCare, while another (the prospective test-retest study record) states \"uExcel OncoFocus (United Imaging Healthcare)\". United Imaging's uExcel is a distinct product line from GE's SIGNA/OMNI family.",
+      "evidence_ids": [
+        "5c9a8b",
+        "44b74d"
+      ],
+      "chapter_id": 4,
+      "resolution": "The technical name \"uExcel\" and the OncoFocus DL respiratory-motion-correction workflow (list-mode cavity segmentation → centroid-of-distribution signal → list-mode gating → DL-gated attenuation maps → non-rigid registration) match United Imaging Healthcare's published descriptions; the GE HealthCare attribution appears to be an error in the announcement-derived note. The final report describes the technology without asserting a specific vendor where the notes disagree, and flags the attribution as unverified.",
+      "created_at": "2026-12-01T23:03:50"
+    },
+    {
+      "id": "conflict_5b8664",
+      "description": "Unsupervised blind-spot denoising validity conflict: Song/Yang/Dutta (PMB 2021) report Noise2Void blind-spot U-Net achieving clinical mean PSNR 32.42 dB (N2V-PT-MR) beating BM4D 32.06, NLM-MR 31.75 and Gaussian 30.68 dB, whereas Neighboring-Slice Noise2Noise (arXiv:2411.10831) argues pixel-wise blind-spot self-supervised methods (Noise2Void, NB2NB, ZS-N2N) perform poorly on real low-dose PET because reconstruction introduces spatially correlated noise that violates the pixel-independence assumption.",
+      "evidence_ids": [
+        "d8ff17",
+        "6fce36"
+      ],
+      "chapter_id": 3,
+      "resolution": "Treated as a methodological caveat rather than a factual contradiction: blind-spot results are demonstrated in brain PET with pretraining/MR guidance, while the correlated-noise critique applies to real low-dose whole-body settings. The report presents both positions and notes noisy-noisy (Noise2Noise-style) pairing as the more physically consistent unsupervised route.",
+      "created_at": "2026-12-01T23:03:54"
+    }
+  ]
+}

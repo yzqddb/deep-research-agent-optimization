@@ -1,0 +1,35 @@
+132 judged task(s) in <HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_baseline/ms_deepresearch_v2_baseline
+--- baseline-full (130 tasks, 3880 criteria)
+  __all__       n=3880  mean=+0.3719
+      outermost=report      n=1687  mean=+0.5033  1:856  0:824  -1:7
+      outermost=notes_only  n=156   mean=+0.2885  1:45   0:111  -1:0
+      outermost=bodies_only n=496   mean=+0.1512  1:77   0:417  -1:2
+      outermost=absent      n=1541  mean=+0.3076  1:479  0:1057 -1:5
+      >>> delivered-but-zero: 824/1687 = 48.8%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 479
+  info_recall   n=2927  mean=+0.3256
+      outermost=report      n=1193  mean=+0.4686  1:564  0:624  -1:5
+      outermost=notes_only  n=128   mean=+0.2969  1:38   0:90   -1:0
+      outermost=bodies_only n=403   mean=+0.1266  1:52   0:350  -1:1
+      outermost=absent      n=1203  mean=+0.2535  1:309  0:890  -1:4
+      >>> delivered-but-zero: 624/1193 = 52.3%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 309
+  analysis      n=627   mean=+0.3796
+      outermost=report      n=287   mean=+0.4286  1:123  0:164  -1:0
+      outermost=notes_only  n=25    mean=+0.2000  1:5    0:20   -1:0
+      outermost=bodies_only n=75    mean=+0.1733  1:13   0:62   -1:0
+      outermost=absent      n=240   mean=+0.4042  1:97   0:143  -1:0
+      >>> delivered-but-zero: 164/287 = 57.1%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 97
+  presentation  n=326   mean=+0.7730
+      outermost=report      n=207   mean=+0.8068  1:169  0:36   -1:2
+      outermost=notes_only  n=3     mean=+0.6667  1:2    0:1    -1:0
+      outermost=bodies_only n=18    mean=+0.6111  1:12   0:5    -1:1
+      outermost=absent      n=98    mean=+0.7347  1:73   0:24   -1:1
+      >>> delivered-but-zero: 36/207 = 17.4%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 73
+  strict(all spans in report): n=1144  mean=+0.5699  delivered-but-zero=482/1144
+  strict+longest-span>=8   n=641   mean=+0.5413  1:349  0:290  (45.2% zero)
+  strict+longest-span>=12  n=502   mean=+0.5319  1:268  0:233  (46.4% zero)
+  strict+longest-span>=16  n=377   mean=+0.5252  1:199  0:177  (46.9% zero)
+wrote <HOST_WORKSPACE>/_analysis/results/criterion_layer_baseline.json

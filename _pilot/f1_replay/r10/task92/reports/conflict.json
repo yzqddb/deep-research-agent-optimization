@@ -1,0 +1,30 @@
+{
+  "updated_at": "2026-12-01T22:58:31",
+  "conflicts": [
+    {
+      "id": "conflict_68729e",
+      "description": "Task requirement vs. available evidence: the user requires six fully populated tables (three method-survey tables with exact names/citations/years/approaches/datasets, two accuracy tables for MSRAction3D / UCF101 / HMDB51 / Weizmann, and one qualitative table), and specifically requires that all methods from Tables 1-3 of a named human-written article be included. That article is simultaneously on the prohibited list, so its table membership is structurally unverifiable. Additionally, prior retrieval sessions recorded a total search/fetch outage, leaving only ONE source-verified method record (Two-Stream Convolutional Networks) and ZERO verified accuracy values.",
+      "evidence_ids": [
+        "d7c690",
+        "a75c6f",
+        "4dd213",
+        "8fabc6",
+        "8956b5"
+      ],
+      "chapter_id": 1,
+      "resolution": "Deliver the mandated table structure exactly as specified, but populate cells only from source-verified content; leave unsupported cells explicitly marked 'not reported' rather than filling them from model priors or from the prompt-derived unverified seed list. Disclose both limitations in the body: (a) article-table equivalence cannot be checked because the article is prohibited, and (b) quantitative coverage is near-zero because no enumerative source was reachable. Unverified seed families and bibliographic leads are presented in clearly labelled non-assertion annexes.",
+      "created_at": "2026-12-01T22:58:27"
+    },
+    {
+      "id": "conflict_a2fcb2",
+      "description": "Internal inconsistency in the evidence store's own outage characterisation: note a75c6f describes the T1 session as a TOTAL outage (7 tavily_search queries all returning count 0; 4 fetch_page attempts all failing, including google.com), whereas note 4dd213 describes the subsequent T2 session as INTERMITTENT (4 searches empty but 16 fetch attempts yielding exactly 1 success on arXiv 1406.2199). The two notes also differ on the number of search queries attempted (7 vs 4) and fetch attempts (4 vs 16).",
+      "evidence_ids": [
+        "a75c6f",
+        "4dd213"
+      ],
+      "chapter_id": 5,
+      "resolution": "Both records are treated as accurate for their own session rather than contradictory: a75c6f logs the earlier T1 window (2026-11-26, 10:35-10:40 UTC) with zero successes, and 4dd213 logs the later T2 window where one fetch succeeded before failing again on immediate re-fetch. The report states the combined outcome per session with its own counts, and concludes that egress was at best intermittently available. Neither reading changes the material result: zero accuracy values were obtained in either session.",
+      "created_at": "2026-12-01T22:58:31"
+    }
+  ]
+}

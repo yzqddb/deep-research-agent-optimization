@@ -1,0 +1,44 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "Image Reconstruction: Data-Driven, Model-Driven/Unrolled and Training-Free Paradigms",
+  "chapter_goals": [
+    "Describe the main reconstruction paradigms, their core ideas and differences.",
+    "Present TOF/list-mode unrolled networks and low-count/dose-reduction reconstruction benchmarks."
+  ],
+  "sections_description": "1. Taxonomy of paradigms\n   - Direct data-driven supervised (AUTOMAP, DeepPET, DPIR-Net), iterative/unrolled model-driven (MoDL, LEARN, learned primal-dual, FastPET), training-data-free model-based; DL-FBP/DL-BPF/DL-FBP-F.\n2. Unrolled primal-dual TOF list-mode reconstruction\n   - LMPDnet vs LM-OSEM/LM-EMTV/LM-SPDHG(-TV)/FastPET-2D; PSNR 24.30 dB and SSIM 0.957 at 1e6 counts; mean CNR 5.983 vs 4.249-4.930 on 40 Siemens Quadra patient studies.\n3. Low-count / dose-reduced reconstruction and enhancement\n   - Wang et al. EJNMMI 2023 five-algorithm whole-body PET/MRI benchmark (U-Net, EDSR, EDSR-ViT, GAN, SwinIR) across 75% to 1% of 3 MBq/kg FDG; SwinIR SSIM 0.910 / PSNR 39.9 dB at 6.25% dose, delta-SSIM +0.106/+0.211 internal/external; hallucination and erroneous upstaging at 1%. Chaudhari fourfold reduced-count noninferiority.\n4. Reduced-scan-time reconstruction\n   - Short acquisitions with DL recovery and quantitative preservation.\n   Expected output: paradigm comparison table plus quantitative benchmark table.",
+  "candidate_evidence": [
+    "553134",
+    "9cdda8",
+    "610181",
+    "55628a",
+    "443ac0",
+    "343ad1",
+    "6f70cf",
+    "f7c901",
+    "a736e1"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:49",
+  "reranked_evidence": [
+    "610181",
+    "553134",
+    "9cdda8",
+    "55628a",
+    "443ac0",
+    "a736e1",
+    "343ad1",
+    "f7c901"
+  ],
+  "cited_urls": [
+    "https://academic.oup.com/bjr/article/96/1150/20230292/7499053",
+    "https://ieeexplore.ieee.org/document/9161006",
+    "https://arxiv.org/html/2410.11148v1",
+    "https://github.com/RickHH/LMPDnet",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10387227",
+    "https://www.nature.com/articles/s41746-021-00497-2",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10691821/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902118",
+    "https://pubmed.ncbi.nlm.nih.gov/37924769/"
+  ]
+}

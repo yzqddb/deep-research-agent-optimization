@@ -1,0 +1,1080 @@
+{
+ "experiment": "r10_zero_anatomy",
+ "question": "of the zero-scored criteria whose value is already in the report, is the value co-located with the criterion's subject, split from it, buried in a table/heading, or replaced by a different value?",
+ "method": {
+  "co_location_proxy": "shared CJK character bigrams (stopword chars dropped) + Latin words; >=2 shared bigrams counts as the sentence carrying the criterion's subject",
+  "numbers_tested": "numeric tokens with >=2 digits, or a single digit followed by a %/万/亿 unit",
+  "excluded_from_prose": "markdown table rows (^\\s*\\|) and headings (^#{1,6} )",
+  "not_entailment": "lexical only - proves ingredients are adjacent, never that the proposition is asserted"
+ },
+ "sources": {
+  "baseline_report_cell_zeros": {
+   "label": "baseline, layer=='report' (graded span IS in the report), score==0",
+   "n_zeros": 824,
+   "buckets": {
+    "no_value_token_discussed": {
+     "n": 536,
+     "pct": 65.0
+    },
+    "co_located": {
+     "n": 149,
+     "pct": 18.1
+    },
+    "wrong_value": {
+     "n": 64,
+     "pct": 7.8
+    },
+    "no_value_token_weak_touch": {
+     "n": 42,
+     "pct": 5.1
+    },
+    "split": {
+     "n": 19,
+     "pct": 2.3
+    },
+    "table_or_heading_only": {
+     "n": 13,
+     "pct": 1.6
+    },
+    "weak_value_token_discussed": {
+     "n": 1,
+     "pct": 0.1
+    }
+   },
+   "by_dim": {
+    "info_recall": {
+     "no_value_token_discussed": 389,
+     "co_located": 136,
+     "no_value_token_weak_touch": 38,
+     "wrong_value": 33,
+     "split": 17,
+     "table_or_heading_only": 10,
+     "weak_value_token_discussed": 1
+    },
+    "analysis": {
+     "no_value_token_discussed": 112,
+     "wrong_value": 31,
+     "co_located": 12,
+     "no_value_token_weak_touch": 4,
+     "table_or_heading_only": 3,
+     "split": 2
+    },
+    "presentation": {
+     "no_value_token_discussed": 35,
+     "co_located": 1
+    }
+   },
+   "examples": {
+    "co_located": [
+     {
+      "idx": 1,
+      "task_id": "task7",
+      "dim": "info_recall",
+      "criterion": "明确指出‘土地财政’模式源于1994年的分税制改革，该改革将土地收入划归地方政府。",
+      "reason": "文章提到1994年分税制改革以及土地出让收入基本留归地方，但没有明确说该改革将土地收入划归地方，且指出土地财政由多项制度共同塑造。",
+      "numbers": [
+       "1994"
+      ],
+      "overlap": 9,
+      "sentence": "其一，**1994年分税制改革**大幅提高了中央集中财力的比重（即所谓\"两个比重\"上升），而土地出让收入基本留归地方，成为地方的\"第二财政\""
+     },
+     {
+      "idx": 2,
+      "task_id": "task1+",
+      "dim": "info_recall",
+      "criterion": "Explicitly state that Pakistan's 'Benazir Income Support Programme' failed to cover 79% of the poorest quintile of the target population.",
+      "reason": "The article gives different BISP exclusion-error figures, but does not state that it failed to cover 79% of the poorest quintile.",
+      "numbers": [
+       "79"
+      ],
+      "overlap": 3,
+      "sentence": "**Practical failures.** Poverty-map targeting of the predecessor 100-Day EGP \"resulted in very limited coverage of the program (only 5 percent of the poorest households per district)\" — the geography-"
+     },
+     {
+      "idx": 2,
+      "task_id": "task1+",
+      "dim": "info_recall",
+      "criterion": "Explicitly state that in India's 'Mahatma Gandhi National Rural Employment Guarantee Scheme,' over 25% of poor households seeking work failed to obtain it.",
+      "reason": "The article reports that average employment delivered was 43 days against the 100-day entitlement, but does not explicitly give the specified figure that over 25% of poor households seeking work failed to obtain it.",
+      "numbers": [
+       "25"
+      ],
+      "overlap": 6,
+      "sentence": "Every system contains rules that mechanically disqualify poor households even where officials act honestly. India's National Food Security Act fixes state-wise coverage to the 2011 Census and SECC bas"
+     }
+    ],
+    "no_value_token_discussed": [
+     {
+      "idx": 1,
+      "task_id": "task7",
+      "dim": "info_recall",
+      "criterion": "明确提及大量资本涌入房地产市场对实体经济的投资产生了‘挤出效应’，导致中国实体经济发展中严重的结构性失衡。",
+      "reason": "文章提及房地产繁荣挤出生产性投资及其证据限制，但未明确指出大量资本涌入房地产市场导致中国实体经济发展中严重的结构性失衡。",
+      "numbers": [],
+      "best_overlap": 6,
+      "sentence": "关于房地产繁荣与土地财政是否挤出实体经济，截止期内的计量证据提供了方向性但有限的识别"
+     },
+     {
+      "idx": 1,
+      "task_id": "task7",
+      "dim": "info_recall",
+      "criterion": "明确指出转型的核心是从‘土地财政’转向‘税收财政’。",
+      "reason": "文章提出以持有环节税收替代部分一次性卖地收入，但未明确将转型核心表述为从“土地财政”转向“税收财政”。",
+      "numbers": [],
+      "best_overlap": 5,
+      "sentence": "粤开证券的研究进一步指出，从更广义的角度看，\"土地财政\"不仅包括土地使用权出让收入，还包括房地产业相关税收和以土地为载体的融资，是地方财政收入的重要来源"
+     },
+     {
+      "idx": 1,
+      "task_id": "task7",
+      "dim": "info_recall",
+      "criterion": "明确将‘先租后售’住房定义为一种先租赁，然后根据合同出售给承租人的模式。",
+      "reason": "文章定义了先入住并缴租、满足条件后按规则分期购买产权的机制，但没有说明根据合同出售给承租人。",
+      "numbers": [],
+      "best_overlap": 5,
+      "sentence": "东莞市\"三限房\"试点采用承购人出资50%购买50%产权、代持机构持有其余份额的结构，第一阶段定向配售给区域内稳定就业的制造业技能型无房群体，取得产权证满5年且入户满3年后可按市场评估价8折买断政府份额（人才可享7折、5折），并明确承租人享有与普通商品住房同等的教育、医疗、户政等公共服务权益[26]"
+     }
+    ],
+    "no_value_token_weak_touch": [
+     {
+      "idx": 1,
+      "task_id": "task7",
+      "dim": "analysis",
+      "criterion": "对于‘对土地征税’行，明确指出‘主要受益者’是‘居民’。",
+      "reason": "文章将主要受益者表述为土地使用权人、社会整体或公共财政相关主体，未明确指出主要受益者是“居民”。",
+      "numbers": [],
+      "best_overlap": 2,
+      "sentence": "粤开证券的研究进一步指出，从更广义的角度看，\"土地财政\"不仅包括土地使用权出让收入，还包括房地产业相关税收和以土地为载体的融资，是地方财政收入的重要来源"
+     },
+     {
+      "idx": 1,
+      "task_id": "task7",
+      "dim": "analysis",
+      "criterion": "对于‘对建筑物征税’行，明确指出其缺点是‘社会总福利损失最大’。",
+      "reason": "文章提到对建筑物征税可能抑制新建、翻修和维护等资本投入，但没有明确指出其缺点是‘社会总福利损失最大’。",
+      "numbers": [],
+      "best_overlap": 2,
+      "sentence": "陶然（2011）在清华—布鲁金斯公共政策研究中心的报告中指出，在地方政府需要为迁移人口提供的三项福利中，\"最困难、对地方政府而言成本最高的是保障性住房\"，其扭曲与既有土地管理、财政、户籍体制缺陷紧密关联[13]"
+     },
+     {
+      "idx": 2,
+      "task_id": "task1+",
+      "dim": "info_recall",
+      "criterion": "Correctly specify 'Integrated Rural Development Programme' program type as 'Microfinance'.",
+      "reason": "The article does not mention the Integrated Rural Development Programme or identify its program type as Microfinance.",
+      "numbers": [],
+      "best_overlap": 2,
+      "sentence": "The evidence base comprises roughly seventy structured notes drawn from three tiers of sources: official and multilateral evaluations (World Bank program briefs and project documents, ILO country diag"
+     }
+    ],
+    "split": [
+     {
+      "idx": 2,
+      "task_id": "task1+",
+      "dim": "info_recall",
+      "criterion": "Explicitly state that India's 'Mahatma Gandhi National Rural Employment Guarantee Scheme' failed to cover 68% of the poorest quintile of the target population.",
+      "reason": "The article discusses MGNREGA work delivery and exclusions but does not state this poorest-quintile coverage figure.",
+      "numbers": [
+       "68"
+      ],
+      "overlap": 0,
+      "sentence": " 79 per cent of Bihar ASHAs were not paid regularly [27]. Who was left out: a peer-reviewed Ujjain study found uneducated women (adj. OR 2.61), women lacking prior JSY knowledge (OR 3.00), multiparous"
+     },
+     {
+      "idx": 40,
+      "task_id": "task16+",
+      "dim": "info_recall",
+      "criterion": "The attack type of the method proposed by Song et al. in 2023 in 'Attack evaluations of deep learning empowered WiFi sensing in IoT systems' is correctly identified as 'Active Attack'.",
+      "reason": "The article does not mention the Song et al. 2023 method or identify its attack type as Active Attack.",
+      "numbers": [
+       "2023"
+      ],
+      "overlap": 1,
+      "sentence": "11. H. Ambalkar, T. Zhao, X. Wang, S. Mao, \"Adversarial Attack and Defense for WiFi-based Apnea Detection System,\" IEEE INFOCOM WKSHPS 2023, 2023-05-01. https://www.eng.auburn.edu/~szm0001/papers/info"
+     },
+     {
+      "idx": 40,
+      "task_id": "task16+",
+      "dim": "info_recall",
+      "criterion": "The applied sensing scenario of the method proposed by Song et al. in 2023 in 'Attack evaluations of deep learning empowered WiFi sensing in IoT systems' is clearly stated as 'Activity Recognition'.",
+      "reason": "The article does not mention the Song et al. 2023 method or explicitly associate it with Activity Recognition.",
+      "numbers": [
+       "2023"
+      ],
+      "overlap": 1,
+      "sentence": "11. H. Ambalkar, T. Zhao, X. Wang, S. Mao, \"Adversarial Attack and Defense for WiFi-based Apnea Detection System,\" IEEE INFOCOM WKSHPS 2023, 2023-05-01. https://www.eng.auburn.edu/~szm0001/papers/info"
+     }
+    ],
+    "wrong_value": [
+     {
+      "idx": 10,
+      "task_id": "task54",
+      "dim": "info_recall",
+      "criterion": "In the 'Value/Factor Investing' section, clearly state that AE models are used to some extent due to their feature extraction capabilities (usage rate 29.4%).",
+      "reason": "The Value/Factor Investing section discusses autoencoders elsewhere in the article, but does not state a 29.4% usage rate or that this is their usage in the field.",
+      "numbers": [
+       "29.4"
+      ],
+      "sentence": "- [3. Application Areas I: Value/Factor Investing and Price Forecasting](#3-application-areas-i-valuefactor-investing-and-price-forecasting)"
+     },
+     {
+      "idx": 10,
+      "task_id": "task54",
+      "dim": "analysis",
+      "criterion": "When summarizing 'Value/Factor Investing', be able to analyze that the core reason for using AE models in this field is that factor investing itself requires extracting effective features (factors) from large amounts of data, and despite AE's usage rate being only 29.4%, its feature extraction capability makes it one of the specifically adapted models for this domain.",
+      "reason": "The article describes autoencoders for latent-factor construction and feature extraction, but does not state the 29.4% usage rate or the specified analysis of their prevalence in value/factor investing.",
+      "numbers": [
+       "29.4"
+      ],
+      "sentence": "- [3. Application Areas I: Value/Factor Investing and Price Forecasting](#3-application-areas-i-valuefactor-investing-and-price-forecasting)"
+     },
+     {
+      "idx": 16,
+      "task_id": "task8",
+      "dim": "info_recall",
+      "criterion": "Database list correctly describes 'Open quantum materials database' as 'Contains over 1.2 million material structures, covering a wide range of compounds and alloys'.",
+      "reason": "The article reports OQMD counts near one million at the early-2024 cutoff and a live counter exceeding 1.4 million, but does not state that it contains over 1.2 million structures or describe its scope as a wide range of compounds and alloys.",
+      "numbers": [
+       "1.2"
+      ],
+      "sentence": "Materials inverse design uses desired properties to guide the search for compositions, structures, or process routes that can deliver them. This overview covers methods and data resources documented t"
+     }
+    ],
+    "table_or_heading_only": [
+     {
+      "idx": 22,
+      "task_id": "task10",
+      "dim": "info_recall",
+      "criterion": "The table 'Summary of Incentive Policies by Country' includes the country 'Canada', with the policy 'Stringent laws on GHG emissions to encourage EVs', and the year 2010.",
+      "reason": "The article discusses Canada's iZEV incentive and ZEV targets, but does not mention this policy or year.",
+      "numbers": [
+       "2010"
+      ],
+      "table": true,
+      "heading": false
+     },
+     {
+      "idx": 22,
+      "task_id": "task10",
+      "dim": "info_recall",
+      "criterion": "The table 'Summary of Incentive Policies by Country' includes the country 'Turkey', with the policy 'Vehicle Taxation Measures: Special consumption tax', and the year 2016.",
+      "reason": "The article discusses Turkey's ÖTV rates in 2018–2019, but does not identify this policy as a 2016 measure.",
+      "numbers": [
+       "2016"
+      ],
+      "table": true,
+      "heading": false
+     },
+     {
+      "idx": 22,
+      "task_id": "task10",
+      "dim": "info_recall",
+      "criterion": "The table 'Summary of Incentive Policies by Country' includes the country 'Turkey', with the policy 'Vehicle Taxation Measures: An annual vehicle tax', and the year 2016.",
+      "reason": "The article mentions lower MTV for older cars but does not identify an annual vehicle tax policy enacted in 2016.",
+      "numbers": [
+       "2016"
+      ],
+      "table": true,
+      "heading": false
+     }
+    ],
+    "weak_value_token_discussed": [
+     {
+      "idx": 129,
+      "task_id": "task98",
+      "dim": "info_recall",
+      "criterion": "发酵前策略中，明确指出“葡萄汁稀释”是直接加水降低糖浓度，并提到澳大利亚允许7% (v/v)的加水量，约能降低1% v/v的酒精度。",
+      "reason": "文章提到了加水稀释糖浓度，但没有明确列出澳大利亚允许 7% (v/v) 加水量及约降低 1% v/v 酒精度这组指定数值。",
+      "numbers": [
+       "7",
+       "1"
+      ],
+      "best_overlap": 8,
+      "sentence": "降低葡萄酒酒精度的技术可按作用环节分为三大类：发酵前策略（在田间或榨汁阶段减少进入发酵的可发酵糖）、发酵中策略（改变酵母碳代谢流向，使部分糖不转化为乙醇）与发酵后策略（对成酒进行乙醇的选择性分离）"
+     }
+    ]
+   },
+   "layer_summary": {
+    "report": {
+     "n": 1687,
+     "mean": 0.5032602252519265,
+     "scored1": 856,
+     "scored0": 824,
+     "scored_neg": 7
+    },
+    "notes_only": {
+     "n": 156,
+     "mean": 0.28846153846153844,
+     "scored1": 45,
+     "scored0": 111,
+     "scored_neg": 0
+    },
+    "bodies_only": {
+     "n": 496,
+     "mean": 0.15120967741935484,
+     "scored1": 77,
+     "scored0": 417,
+     "scored_neg": 2
+    },
+    "absent": {
+     "n": 1541,
+     "mean": 0.3075924724205062,
+     "scored1": 479,
+     "scored0": 1057,
+     "scored_neg": 5
+    },
+    "delivered_but_zero": {
+     "n": 1687,
+     "zero": 824,
+     "share": 0.4884410195613515
+    },
+    "ungrounded_credit": {
+     "n": 479
+    }
+   }
+  },
+  "p0v2_20_report_cell_zeros": {
+   "label": "p0_v2_20 (chunk-8 reports), layer=='report', score==0",
+   "n_zeros": 877,
+   "buckets": {
+    "no_value_token_discussed": {
+     "n": 521,
+     "pct": 59.4
+    },
+    "co_located": {
+     "n": 172,
+     "pct": 19.6
+    },
+    "no_value_token_weak_touch": {
+     "n": 78,
+     "pct": 8.9
+    },
+    "wrong_value": {
+     "n": 73,
+     "pct": 8.3
+    },
+    "split": {
+     "n": 16,
+     "pct": 1.8
+    },
+    "table_or_heading_only": {
+     "n": 16,
+     "pct": 1.8
+    },
+    "weak_value_token_discussed": {
+     "n": 1,
+     "pct": 0.1
+    }
+   },
+   "by_dim": {
+    "info_recall": {
+     "no_value_token_discussed": 382,
+     "co_located": 151,
+     "no_value_token_weak_touch": 73,
+     "wrong_value": 56,
+     "split": 8,
+     "table_or_heading_only": 4,
+     "weak_value_token_discussed": 1
+    },
+    "analysis": {
+     "no_value_token_discussed": 103,
+     "wrong_value": 17,
+     "co_located": 16,
+     "table_or_heading_only": 12,
+     "split": 8,
+     "no_value_token_weak_touch": 3
+    },
+    "presentation": {
+     "no_value_token_discussed": 36,
+     "co_located": 5,
+     "no_value_token_weak_touch": 2
+    }
+   },
+   "examples": {
+    "co_located": [
+     {
+      "idx": 1,
+      "task_id": "task7",
+      "dim": "info_recall",
+      "criterion": "明确指出‘土地财政’模式源于1994年的分税制改革，该改革将土地收入划归地方政府。",
+      "reason": "文章将分税制改革描述为地方转向预算外收入来源的背景，但没有说该改革把土地收入划归地方政府。",
+      "numbers": [
+       "1994"
+      ],
+      "overlap": 7,
+      "sentence": "第二，1994年分税制改革集中了税收收入却保留了地方的支出责任：地方财政决算收入占全国决算收入的比重骤降并长期保持在50%以下，而地方支出无论水平值还是相对值都持续上升，\"财权与事权倒挂\"迫使地方转向预算外收入来源[2][1]"
+     },
+     {
+      "idx": 3,
+      "task_id": "task51",
+      "dim": "info_recall",
+      "criterion": "明确列出韩国的五个国家信息化总体规划及其时间：第一期（1996-2000）、第二期“Cyber Korea 21”（1999-2002）、第三期“e-Korea Vision 2006”（2002-2006）、第四期国家信息化总体规划（2008-2012）和第五期国家信息化总体规划（2013-2017）。补充第四期和第五期的名称",
+      "reason": "文章提到前三期相关规划和2008—2012年间的政策变化，但没有完整列出五期规划，也未列出第四期和第五期名称及第五期时间。",
+      "numbers": [
+       "1996",
+       "2000",
+       "21",
+       "1999",
+       "2002",
+       "2006",
+       "2002",
+       "2006",
+       "2008",
+       "2012",
+       "2013",
+       "2017"
+      ],
+      "overlap": 9,
+      "sentence": "2009年前后韩国出台国家信息化基本立法，2010年代进一步转向Gov 3.0、第四次工业革命政策以及5G商用与数据政策，2020年获OECD数字政府指数全球第一，并为应对疫情推出规模宏大的\"数字新政\"（投资58.2万亿韩元，以DNA生态为核心的五大项目），同期发布《电子政务总体规划2021—2025》这一法定五年规划（愿景\"数字开启的更美好世界\"，2022年1月Government 24上线）["
+     },
+     {
+      "idx": 3,
+      "task_id": "task51",
+      "dim": "info_recall",
+      "criterion": "明确指出新加坡在“Infocomm 21”计划期间成立了信息通信发展管理局（IDA）。",
+      "reason": "文章提到IDA于1999年成立，未指出它是在Infocomm 21计划期间成立。",
+      "numbers": [
+       "21"
+      ],
+      "overlap": 5,
+      "sentence": "进入21世纪，新加坡完成了从\"IT\"向\"信息通信\"融合的转型"
+     }
+    ],
+    "no_value_token_discussed": [
+     {
+      "idx": 1,
+      "task_id": "task7",
+      "dim": "info_recall",
+      "criterion": "明确提及大量资本涌入房地产市场对实体经济的投资产生了‘挤出效应’，导致中国实体经济发展中严重的结构性失衡。",
+      "reason": "文章提及房地产冲击抑制非土地部门企业投资，但未明确提出大量资本涌入导致实体经济发展严重结构性失衡。",
+      "numbers": [],
+      "best_overlap": 5,
+      "sentence": "合理的表述是：土地财政在推动城市化与增长的同时，通过要素成本与资源配置渠道对部分实体投资形成挤出，其净效应依地区与市场阶段而异"
+     },
+     {
+      "idx": 1,
+      "task_id": "task7",
+      "dim": "info_recall",
+      "criterion": "明确指出转型的核心是从‘土地财政’转向‘税收财政’。",
+      "reason": "文章讨论建立替代收入来源及存量房产税，但未明确把转型核心表述为从土地财政转向税收财政。",
+      "numbers": [],
+      "best_overlap": 5,
+      "sentence": "同一篇综述指出，土地财政\"无疑成功推动了中国快速城市化并支撑了总体高增长\"，而在转型期限制土地财政会加重地方政府负担、减少其净收入[1]"
+     },
+     {
+      "idx": 1,
+      "task_id": "task7",
+      "dim": "info_recall",
+      "criterion": "明确提及东莞市政府为华为员工设计的‘先租后售’案例作为例子。",
+      "reason": "文章未提及东莞市政府为华为员工设计的案例。",
+      "numbers": [],
+      "best_overlap": 4,
+      "sentence": "**先租后售住房**的定义（本报告的规范表述）：由政府或其指定主体持有产权并向符合条件的家庭出租，承租人按期缴纳租金并支付有限的增值款项，满约定年限后可按事先约定的价格取得部分或全部产权"
+     }
+    ],
+    "wrong_value": [
+     {
+      "idx": 2,
+      "task_id": "task1+",
+      "dim": "info_recall",
+      "criterion": "Explicitly state that Pakistan's 'Benazir Income Support Programme' failed to cover 79% of the poorest quintile of the target population.",
+      "reason": "The article reports 2.4% coverage of the poorest decile, but does not state 79% non-coverage of the poorest quintile.",
+      "numbers": [
+       "79"
+      ],
+      "sentence": "Social protection is widely presented as the primary policy instrument against poverty, yet four decades of implementation evidence from South Asia show that its largest programmes repeatedly under-re"
+     },
+     {
+      "idx": 10,
+      "task_id": "task54",
+      "dim": "info_recall",
+      "criterion": "In the 'Value/Factor Investing' section, clearly state that AE models are used to some extent due to their feature extraction capabilities (usage rate 29.4%).",
+      "reason": "The section discusses autoencoders for latent factor discovery, but does not give the specified 29.4% usage rate.",
+      "numbers": [
+       "29.4"
+      ],
+      "sentence": "Deep learning has moved from a peripheral curiosity to a standard tool inside quantitative asset management, but the distance between a promising backtest and a deployable strategy remains the definin"
+     },
+     {
+      "idx": 10,
+      "task_id": "task54",
+      "dim": "analysis",
+      "criterion": "When summarizing 'Value/Factor Investing', be able to analyze that the core reason for using AE models in this field is that factor investing itself requires extracting effective features (factors) from large amounts of data, and despite AE's usage rate being only 29.4%, its feature extraction capability makes it one of the specifically adapted models for this domain.",
+      "reason": "Although the report discusses autoencoders for nonlinear latent-factor discovery, it does not provide the required 29.4% usage rate.",
+      "numbers": [
+       "29.4"
+      ],
+      "sentence": "Deep learning has moved from a peripheral curiosity to a standard tool inside quantitative asset management, but the distance between a promising backtest and a deployable strategy remains the definin"
+     }
+    ],
+    "no_value_token_weak_touch": [
+     {
+      "idx": 2,
+      "task_id": "task1+",
+      "dim": "info_recall",
+      "criterion": "Correctly specify 'Challenging the Frontiers of Poverty' program type as 'Microfinance'.",
+      "reason": "The article does not specify this program type as Microfinance.",
+      "numbers": [],
+      "best_overlap": 2,
+      "sentence": "Social protection is widely presented as the primary policy instrument against poverty, yet four decades of implementation evidence from South Asia show that its largest programmes repeatedly under-re"
+     },
+     {
+      "idx": 2,
+      "task_id": "task1+",
+      "dim": "info_recall",
+      "criterion": "Correctly list Bangladesh's program: 'Food-for-Education'.",
+      "reason": "The article does not mention Food-for-Education.",
+      "numbers": [],
+      "best_overlap": 1,
+      "sentence": "Social protection is widely presented as the primary policy instrument against poverty, yet four decades of implementation evidence from South Asia show that its largest programmes repeatedly under-re"
+     },
+     {
+      "idx": 2,
+      "task_id": "task1+",
+      "dim": "info_recall",
+      "criterion": "Correctly list Bangladesh's program: 'Shasthyo Shuroksha Karmasuchi'.",
+      "reason": "The article does not mention Shasthyo Shuroksha Karmasuchi.",
+      "numbers": [],
+      "best_overlap": 1,
+      "sentence": "Social protection is widely presented as the primary policy instrument against poverty, yet four decades of implementation evidence from South Asia show that its largest programmes repeatedly under-re"
+     }
+    ],
+    "split": [
+     {
+      "idx": 9,
+      "task_id": "task4+",
+      "dim": "analysis",
+      "criterion": "在解释黄金作为避险资产时，能引用Baur与Lucey在2009年的研究 'Is Gold a Hedge or a Safe Haven? An Analysis of Stocks, Bonds and Gold'，该研究定义了避险资产是在市场承压时能够减少损失的资产。",
+      "reason": "文章引用了Baur与Lucey的相关研究并讨论安全港定义，但列出的研究年份为2010年，而非题目要求的2009年，且未按该要求完整对应研究信息。",
+      "numbers": [
+       "2009"
+      ],
+      "overlap": 0,
+      "sentence": " International evidence. *Journal of Banking & Finance*, 34(8), 1886–1898. https://doi.org/10.1016/j.jbankfin.2009.12.008"
+     },
+     {
+      "idx": 9,
+      "task_id": "task4+",
+      "dim": "analysis",
+      "criterion": "能基于实证结果得出结论：与以往的金融危机类似，在被认为是“独一无二”的COVID-19危机中，典型的“flight-to-safety”效应依然可以被识别出来。",
+      "reason": "文章反而强调仅凭波动率指数不能证明资本逃向黄金，因此没有得出该项要求的明确结论。",
+      "numbers": [
+       "19"
+      ],
+      "overlap": 1,
+      "sentence": "造成差异的可解释原因包括：(i) 本研究窗口延伸至 2021-02-26，纳入了 2020 年疫情剧烈动荡期，而 Naeem 样本止于 2019-10-31，未覆盖疫情峰值，危机期三指数同步飙升会系统性抬高水平相关"
+     },
+     {
+      "idx": 22,
+      "task_id": "task10",
+      "dim": "info_recall",
+      "criterion": "The table 'Summary of Incentive Policies by Country' includes the country 'Germany', with the policy 'EV-related taxes', and the year 2012.",
+      "reason": "Germany is included with the 2016 Umweltbonus and 2019 company-car tax treatment, but not the specified 2012 policy entry.",
+      "numbers": [
+       "2012"
+      ],
+      "overlap": 1,
+      "sentence": "- **Norway**, where stacked fiscal incentives worth more than half of net price made EVs the lowest-TCO option outright, lifting BEV share from near zero in 2012 to about 30% of new vehicles by 2018 ["
+     }
+    ],
+    "table_or_heading_only": [
+     {
+      "idx": 16,
+      "task_id": "task8",
+      "dim": "info_recall",
+      "criterion": "Database list correctly describes 'Open quantum materials database' as 'Contains over 1.2 million material structures, covering a wide range of compounds and alloys'.",
+      "reason": "The article states that OQMD had grown beyond one million entries, but it does not explicitly provide the required figure of over 1.2 million material structures.",
+      "numbers": [
+       "1.2"
+      ],
+      "table": false,
+      "heading": true
+     },
+     {
+      "idx": 22,
+      "task_id": "task10",
+      "dim": "info_recall",
+      "criterion": "The table 'Summary of Incentive Policies by Country' includes the country 'France', with the policy 'Tax incentives', and the year 2008.",
+      "reason": "France is included with 2018/2019 bonus-malus and conversion policies, not a 2008 policy titled Tax incentives.",
+      "numbers": [
+       "2008"
+      ],
+      "table": true,
+      "heading": false
+     },
+     {
+      "idx": 94,
+      "task_id": "task35+",
+      "dim": "analysis",
+      "criterion": "In the inequality analysis table, for Chambeshi WSC: 'Type of Water Supply' difference is 21.4 percentage points, ratio is 1.6.",
+      "reason": "The inequality table marks Chambeshi's water-supply-type contrast as not estimable and does not provide the requested values.",
+      "numbers": [
+       "21.4",
+       "1.6"
+      ],
+      "table": true,
+      "heading": false
+     }
+    ],
+    "weak_value_token_discussed": [
+     {
+      "idx": 129,
+      "task_id": "task98",
+      "dim": "info_recall",
+      "criterion": "发酵前策略中，明确指出“葡萄汁稀释”是直接加水降低糖浓度，并提到澳大利亚允许7% (v/v)的加水量，约能降低1% v/v的酒精度。",
+      "reason": "文章提到直接加水稀释糖浓度，但没有给出澳大利亚允许7% (v/v)加水量及约降低1% v/v酒精度的具体表述。",
+      "numbers": [
+       "7",
+       "1"
+      ],
+      "best_overlap": 9,
+      "sentence": "降低葡萄酒酒精度的技术，按作用环节可清晰地划分为三大类：**发酵前策略**（在酵母启动酒精发酵之前，于果园或葡萄汁端降低潜在可发酵糖）、**发酵中策略**（在酒精发酵过程中改变酵母代谢走向或效率，使同等糖分产生更少乙醇）以及**发酵后策略**（对已酿成的酒液进行物理脱醇）"
+     }
+    ]
+   },
+   "layer_summary": {
+    "report": {
+     "n": 1690,
+     "mean": 0.47633136094674555,
+     "scored1": 809,
+     "scored0": 877,
+     "scored_neg": 4
+    },
+    "notes_only": {
+     "n": 192,
+     "mean": 0.3541666666666667,
+     "scored1": 69,
+     "scored0": 122,
+     "scored_neg": 1
+    },
+    "bodies_only": {
+     "n": 532,
+     "mean": 0.20112781954887218,
+     "scored1": 109,
+     "scored0": 421,
+     "scored_neg": 2
+    },
+    "absent": {
+     "n": 1466,
+     "mean": 0.32537517053206005,
+     "scored1": 481,
+     "scored0": 981,
+     "scored_neg": 4
+    },
+    "delivered_but_zero": {
+     "n": 1690,
+     "zero": 877,
+     "share": 0.5189349112426036
+    },
+    "ungrounded_credit": {
+     "n": 481
+    }
+   }
+  },
+  "r7_all_zeros": {
+   "label": "r7 (best full-set arm), score==0, all layers",
+   "n_zeros": 5404,
+   "buckets": {
+    "no_value_token_discussed": {
+     "n": 3122,
+     "pct": 57.8
+    },
+    "co_located": {
+     "n": 1585,
+     "pct": 29.3
+    },
+    "wrong_value": {
+     "n": 287,
+     "pct": 5.3
+    },
+    "split": {
+     "n": 192,
+     "pct": 3.6
+    },
+    "no_value_token_weak_touch": {
+     "n": 186,
+     "pct": 3.4
+    },
+    "weak_value_token_discussed": {
+     "n": 14,
+     "pct": 0.3
+    },
+    "table_or_heading_only": {
+     "n": 12,
+     "pct": 0.2
+    },
+    "absent_no_number": {
+     "n": 3,
+     "pct": 0.1
+    },
+    "weak_value_token_weak_touch": {
+     "n": 2,
+     "pct": 0.0
+    },
+    "no_value_token_absent": {
+     "n": 1,
+     "pct": 0.0
+    }
+   },
+   "by_dim": {
+    "info_recall": {
+     "no_value_token_discussed": 2203,
+     "co_located": 1442,
+     "wrong_value": 253,
+     "split": 171,
+     "no_value_token_weak_touch": 152,
+     "weak_value_token_discussed": 14,
+     "table_or_heading_only": 9,
+     "absent_no_number": 2,
+     "weak_value_token_weak_touch": 2,
+     "no_value_token_absent": 1
+    },
+    "analysis": {
+     "no_value_token_discussed": 793,
+     "co_located": 127,
+     "wrong_value": 32,
+     "split": 21,
+     "no_value_token_weak_touch": 17,
+     "table_or_heading_only": 3,
+     "absent_no_number": 1
+    },
+    "presentation": {
+     "no_value_token_discussed": 126,
+     "no_value_token_weak_touch": 17,
+     "co_located": 16,
+     "wrong_value": 2
+    }
+   },
+   "examples": {
+    "co_located": [
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确指出2021年全国土地出让收入达到5.6万亿元人民币。",
+      "reason": "文章未提及5.6万亿元；它给出的2021年全国土地出让收入为87051亿元。",
+      "numbers": [
+       "2021"
+      ],
+      "overlap": 8,
+      "sentence": "到2021年，全国国有土地使用权出让收入达87051亿元（同比增长3.5%），为截至2021年的历史年度峰值，相当于当年全国一般公共预算收入202539亿元的约43.0%、地方一般公共预算本级收入111077亿元的约78.4%"
+     },
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确指出2021年土地出让收入占全国一般公共预算收入的27.65%。",
+      "reason": "文章未提及27.65%；它明确给出的比例约为43.0%。",
+      "numbers": [
+       "2021"
+      ],
+      "overlap": 10,
+      "sentence": "到2021年，全国国有土地使用权出让收入达87051亿元（同比增长3.5%），为截至2021年的历史年度峰值，相当于当年全国一般公共预算收入202539亿元的约43.0%、地方一般公共预算本级收入111077亿元的约78.4%"
+     },
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确指出2021年土地出让收入占地方一般公共预算收入的50.42%。",
+      "reason": "文章未提及50.42%；它明确给出的比例约为78.4%。",
+      "numbers": [
+       "2021"
+      ],
+      "overlap": 10,
+      "sentence": "到2021年，全国国有土地使用权出让收入达87051亿元（同比增长3.5%），为截至2021年的历史年度峰值，相当于当年全国一般公共预算收入202539亿元的约43.0%、地方一般公共预算本级收入111077亿元的约78.4%"
+     }
+    ],
+    "wrong_value": [
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确提及中国总人口预计将在2030年左右达到峰值，这将减少长期住房需求，并使增量模式难以为继。",
+      "reason": "文章没有提及中国人口预计在2030年左右达到峰值，也未以此解释长期住房需求或增量模式的不可持续性。",
+      "numbers": [
+       "2030"
+      ],
+      "sentence": "第三，1998年住房制度改革停止福利分房、推动住房商品化，创造了商品房市场的需求基础"
+     },
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确将农民工的居住空间与城市居民人均39.8平方米的居住空间进行对比。",
+      "reason": "文章未提及农民工居住空间与城市居民人均39.8平方米的比较。",
+      "numbers": [
+       "39.8"
+      ],
+      "sentence": "赵燕菁在其\"应对收缩的规划\"论述（据2026年9月4日雄安年会演讲整理，首发《北京规划建设》2026年第6期）中把这一点明确化为：当城市由增长转为收缩时，以增量土地变现支撑债务的模式将无法闭环，必须转向以存量资产估值与运营支撑城市收入端[18]"
+     },
+     {
+      "idx": 2,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "Correctly summarize 'Livelihood Support Cash Grant' program as aiming to provide cash assistance to vulnerable households affected by the 2005 earthquake.",
+      "reason": "The article does not mention this program or the stated purpose.",
+      "numbers": [
+       "2005"
+      ],
+      "sentence": " Part Two (Section 6) synthesises the causes across all four countries under five categories — Program Design Flaws, Elite Capture, Targeting Errors, Invisible Barriers, and Self-Exclusion by the Poor"
+     }
+    ],
+    "split": [
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确指出2020年全国平均房价达到9980元/平方米。",
+      "reason": "文章未提及2020年全国平均房价为9980元/平方米。",
+      "numbers": [
+       "2020"
+      ],
+      "overlap": 0,
+      "sentence": "凡引用2021年之后发布的来源（如粤开证券2025年报告、中国银行研究院2020年测算、《财经智库》2016年研究、21世纪经济报道2026年报道），正文均随文标注年份，仅用于回溯统计或机制佐证，不冒充2021年当时的事实"
+     },
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确指出2021年城市中农民工的人均居住面积为21.7平方米。",
+      "reason": "文章未提及该居住面积数据。",
+      "numbers": [
+       "2021"
+      ],
+      "overlap": 1,
+      "sentence": "2021年10月23日，第十三届全国人大常委会第三十一次会议通过《关于授权国务院在部分地区开展房地产税改革试点工作的决定》，授权国务院在部分地区开展房地产税改革试点工作，征税对象为居住用和非居住用等各类房地产（不包括依法拥有的农村宅基地及其上住宅），实施细则由国务院制定，授权期限五年[27]"
+     },
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确指出在超过500万人口的城市中，农民工的人均居住面积为17.0平方米。",
+      "reason": "文章未提及该城市人口分组及对应居住面积数据。",
+      "numbers": [
+       "500"
+      ],
+      "overlap": 1,
+      "sentence": "公报口径下紧随其后的年份为：2009年价款15910亿元（出让面积未公布）、2010年出让面积29.15万公顷、价款27100亿元、2011年出让面积33.39万公顷、价款31500亿元、2012年出让面积32.28万公顷、价款26900亿元[10]"
+     }
+    ],
+    "no_value_token_discussed": [
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确提及有产者和无产者之间日益扩大的财富差距是社会阶层固化的一个关键因素。",
+      "reason": "文章讨论财富分配效应，但未明确提及有产者与无产者之间扩大的差距是社会阶层固化的关键因素。",
+      "numbers": [],
+      "best_overlap": 4,
+      "sentence": "其一，房产是中国家庭资产的主要构成，房价单边上涨使有房群体与无房群体的财富差距迅速扩大"
+     },
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确提及大量资本涌入房地产市场对实体经济的投资产生了‘挤出效应’，导致中国实体经济发展中严重的结构性失衡。",
+      "reason": "文章未提及房地产资本对实体经济投资的挤出效应或由此导致的结构性失衡。",
+      "numbers": [],
+      "best_overlap": 3,
+      "sentence": "赵燕菁在其\"应对收缩的规划\"论述（据2026年9月4日雄安年会演讲整理，首发《北京规划建设》2026年第6期）中把这一点明确化为：当城市由增长转为收缩时，以增量土地变现支撑债务的模式将无法闭环，必须转向以存量资产估值与运营支撑城市收入端[18]"
+     },
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确指出转型的核心是从‘土地财政’转向‘税收财政’。",
+      "reason": "文章描述了增量与存量协同、渐进转向财产税等方案，但未明确将转型核心表述为从“土地财政”转向“税收财政”。",
+      "numbers": [],
+      "best_overlap": 5,
+      "sentence": "需要强调，住房券作为土地财政转型中的专门税收分配工具未能找到权威方案出处"
+     }
+    ],
+    "no_value_token_weak_touch": [
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "presentation",
+      "criterion": "每个部分必须包含任务中指定的带编号的子要点。",
+      "reason": "文章虽有编号小节，但未完整涵盖任务指定的全部编号子要点，例如经济泡沫与实体经济挤出效应的分析，以及新增普通商品房利润税的说明。",
+      "numbers": [],
+      "best_overlap": 1,
+      "sentence": "第四，税制比较端：在土地公有制下，对土地征税、对建筑物征税、房地统一征税与房地差别税率四种安排各有明确的效率、公平与征管权衡，且都必须处理\"国家地租与经常性地价税重复征收\"这一特有约束"
+     },
+     {
+      "idx": 1,
+      "task_id": null,
+      "dim": "presentation",
+      "criterion": "所有数据点，包括货币价值、百分比和日期，都必须准确陈述。",
+      "reason": "文章包含大量数据，但其中一个明确日期与其引用的法律授权期限不符：房地产税试点授权期限为五年，自2021年10月23日起计算，截止日期应为2026年10月22日，而非文中所述的“2026年10月到期”作为已确认的到期状态。另文中还出现2026年7月报道和2026年上半年数据，超出任务要求的截至2021年范围。",
+      "numbers": [],
+      "best_overlap": 1,
+      "sentence": "第四，税制比较端：在土地公有制下，对土地征税、对建筑物征税、房地统一征税与房地差别税率四种安排各有明确的效率、公平与征管权衡，且都必须处理\"国家地租与经常性地价税重复征收\"这一特有约束"
+     },
+     {
+      "idx": 2,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "Correctly specify 'Shasthyo Shuroksha Karmasuchi' program type as 'Healthcare subsidy'.",
+      "reason": "The article does not mention Shasthyo Shuroksha Karmasuchi or identify its program type.",
+      "numbers": [],
+      "best_overlap": 2,
+      "sentence": " Part Two (Section 6) synthesises the causes across all four countries under five categories — Program Design Flaws, Elite Capture, Targeting Errors, Invisible Barriers, and Self-Exclusion by the Poor"
+     }
+    ],
+    "weak_value_token_discussed": [
+     {
+      "idx": 2,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "Explicitly state that the Nepal Food Corporation project's design flaw (remote warehouse locations) resulted in Dalits meeting only 2% of their food needs through the program.",
+      "reason": "The article does not discuss this Nepal Food Corporation project or the stated figure.",
+      "numbers": [
+       "2"
+      ],
+      "best_overlap": 7,
+      "sentence": " and in FY2019-20 PMEP registered 743,081 unemployed workers of whom more than 99 percent received no job [59]. The Office of the Auditor General called the programme \"unproductive\" in its 57th annual"
+     },
+     {
+      "idx": 28,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "Clearly state that the O&M cost of micro conventional turbines accounts for approximately 2% of the total cost.",
+      "reason": "The article gives conventional hydro O&M benchmarks of 2.2–3% of capital and 1–6% of CAPEX, but does not state approximately 2% of total cost.",
+      "numbers": [
+       "2"
+      ],
+      "best_overlap": 7,
+      "sentence": "**Capital cost and its unpredictability.** The single most consistent finding is that installed cost is systematically underestimated. Fernández García, Novara & McNabola (Water 11(6):1297, 21 June 20"
+     },
+     {
+      "idx": 84,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "Clearly cite the World Bank's projection that infrastructure investment can increase long-term growth by at least 2% annually.",
+      "reason": "The article does not state this World Bank projection.",
+      "numbers": [
+       "2"
+      ],
+      "best_overlap": 7,
+      "sentence": "Fiscal rules for oil revenues can be arranged along a spectrum according to how much of the resource windfall is allowed to enter the budget. At one end lies the spend-all position, which appears in e"
+     }
+    ],
+    "table_or_heading_only": [
+     {
+      "idx": 17,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "在数据库表格中，包含 JARVIS-FF 数据库，并指明其数据量为 2.5k。",
+      "reason": "文章没有列出 JARVIS-FF 数据库或其 2.5k 数据量。",
+      "numbers": [
+       "2.5"
+      ],
+      "table": false,
+      "heading": true
+     },
+     {
+      "idx": 22,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "The table 'Summary of Incentive Policies by Country' includes the country 'France', with the policy 'Tax incentives', and the year 2008.",
+      "reason": "The article describes French tax and purchase incentives from other dates, but does not identify a 2008 policy named 'Tax incentives'.",
+      "numbers": [
+       "2008"
+      ],
+      "table": true,
+      "heading": false
+     },
+     {
+      "idx": 23,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确指出在全固态电池（ASSBs）中，隔膜成本约为1.5 €/m²。",
+      "reason": "文章未给出ASSB隔膜成本约1.5 €/m²这一数值。",
+      "numbers": [
+       "1.5"
+      ],
+      "table": true,
+      "heading": false
+     }
+    ],
+    "no_value_token_absent": [
+     {
+      "idx": 51,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "修改为No",
+      "reason": "文章没有提及或执行“修改为No”这一要求。",
+      "numbers": [],
+      "best_overlap": 0,
+      "sentence": ""
+     }
+    ],
+    "absent_no_number": [
+     {
+      "idx": 79,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "以《Nakama 2》(Hatasa et al. 2017)为例，指出其中一个练习`yōda`用法的负面案例。",
+      "reason": "文章没有提到《Nakama 2》或其 `yōda` 练习。",
+      "numbers": [
+       "2017"
+      ]
+     },
+     {
+      "idx": 97,
+      "task_id": null,
+      "dim": "analysis",
+      "criterion": "引入并解释N. Katherine Hayles在2007年提出的“深度注意力”（deep attention）与“超注意力”（hyper attention）的理论。",
+      "reason": "文章未提及Hayles或深度注意力、超注意力理论。",
+      "numbers": [
+       "2007"
+      ]
+     },
+     {
+      "idx": 105,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确指出117个召唤类故事中，约三分之二的召唤是恶意的或非自愿的。",
+      "reason": "文章未提及117个召唤类故事，也未给出恶意或非自愿召唤的比例。",
+      "numbers": [
+       "117"
+      ]
+     }
+    ],
+    "weak_value_token_weak_touch": [
+     {
+      "idx": 105,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确指出只有8%的主角在现实生活中有积极或成功的人生。",
+      "reason": "文章没有提及现实生活积极或成功经历占8%的统计。",
+      "numbers": [
+       "8"
+      ],
+      "best_overlap": 2,
+      "sentence": "\"异世界\"（日语：異世界，意为\"另一个世界\"）漫画通常围绕主角从现实日本被传送、召唤或转生至另一世界展开"
+     },
+     {
+      "idx": 105,
+      "task_id": null,
+      "dim": "info_recall",
+      "criterion": "明确指出在召唤类故事中，只有6%的主角会执行召唤者赋予的任务。",
+      "reason": "文章未报告召唤类故事中执行召唤者任务的比例。",
+      "numbers": [
+       "6"
+      ],
+      "best_overlap": 2,
+      "sentence": "\"异世界\"（日语：異世界，意为\"另一个世界\"）漫画通常围绕主角从现实日本被传送、召唤或转生至另一世界展开"
+     }
+    ]
+   }
+  }
+ },
+ "readings": [
+  "baseline report cell: co_located 18.1% / split 2.3% / table-or-heading-only 1.6% / wrong_value 7.8% / absent None%",
+  "r7 all zeros: co_located 29.3% / split 3.6% / table-or-heading-only 0.2% / wrong_value 5.3% / absent 0.1%",
+  "a large co_located share means the zeros are judge/qualifier losses, not writing losses - no generation-side change can recover them",
+  "a large split share means the ingredients are in the report but never joined in one sentence - that is what claim-per-criterion generation (P1) targets",
+  "wrong_value means the value was replaced by another value: a supply/arithmetic problem (P2)"
+ ]
+}

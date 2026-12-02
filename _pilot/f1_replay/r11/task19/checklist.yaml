@@ -1,0 +1,37 @@
+scope_date: "以截至2022年初公开信息为主；对方案能力标注版本/证据时间，避免用后续能力倒推"
+prohibited_sources:
+  - title: "A Survey on Observability of Distributed Edge & Container-Based Microservices"
+    authors: "Usman, M.; Ferlin, S.; Brunstrom, A.; Taheri, J."
+    urls:
+      - "https://ieeexplore.ieee.org/document/9837035/"
+      - "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/577257166/A_Survey_on_Observability_of_Distributed_Edge_amp_Container-Based_Microservices.pdf"
+      - "https://doi.org/10.1109/ACCESS.2022.3193102"
+    rule: "不得访问、引用或使用其内容；若搜索结果意外暴露，仅忽略，不转述。"
+coverage:
+  concepts:
+    - "监控与可观测性的根本区别"
+    - "三支柱：指标、日志、分布式追踪"
+    - "四大黄金指标：延迟、流量、错误、饱和度（含定义）"
+    - "系统要求：数据关联、拓扑映射、上下文关联、单一事实来源及必要运行特性"
+  academic_solutions:
+    - EMMCS
+    - ZerOps4E
+    - FMonE
+    - SmartX MVF
+    - CLAMBS
+  industrial_solutions:
+    open_source: [Prometheus, Jaeger, OpenTelemetry, "ELK Stack"]
+    commercial: [Instana, Splunk, Dynatrace, Datadog]
+comparison_columns:
+  - 解决方案名称
+  - 工作范畴
+  - 多租户支持
+  - 多层监控支持
+  - 数据来源
+  - 是否开源
+quality_checks:
+  - "所有列出的具名方案逐行出现，名称依来源原文核实"
+  - "是/否/不适用的判断均有证据；证据不足明确标为不确定/未证实，不臆测"
+  - "区分产品自身功能与可通过集成获得的能力"
+  - "截至2022年初的时间边界明确"
+  - "中文报告，统一编号引文和唯一文末参考文献表"

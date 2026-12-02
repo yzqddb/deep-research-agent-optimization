@@ -1,0 +1,25 @@
+{
+  "chapter_id": 2,
+  "chapter_title": "证据基础设施故障的诊断认定",
+  "chapter_goals": [
+    "以日志级证据说明外部检索通道完全失效",
+    "证明故障为环境级而非查询构造问题",
+    "记录排除的降级数据源"
+  ],
+  "sections_description": "### 1. 搜索通道失效\n- tavily_search 调用次数与参数组合（search_depth advanced/basic/ultra-fast、topic general/news、include_answer、fetch_content=false）。\n- 返回体形态：status ok 但 count 0、message \"No search results found.\"。\n- 对照查询（如 NASA climate change、climate change recreation）同样为 0，排除查询式不佳。\n\n### 2. 抓取通道失效\n- fetch_page 对全部 URL 返回 fetch_success:false、content 空、fetch_error 空。\n- 判别性测试：example.com 亦失败。\n- ms_agent.log 耗时 0.08–0.12 秒、source=tavily_extract、ok=False → API 前置校验拒绝而非站点屏蔽或超时。\n- 配置线索：Replacing tavily_api_key with extra value. → Initialized search engine: tavily，判定密钥无效或额度耗尽。\n\n### 3. 全局性与并行复现\n- 并行 searcher 子代理（T3 会话标识 deep-research-researcher-searcher_tool-0e54cc69 / 54216135）在 nca2018.globalchange.gov/chapter-22、usgs.gov/climate-change、tandfonline.com、scholar.google.com 上出现同一失败签名。\n\n### 4. 离线替代源排查（均为空）\n- 工作目录递归列举仅框架文件；无 PDF/txt/csv/bib 语料。\n- <HOST_WORKSPACE> 返回 Not a directory。\n- <HOME>/.ms_agent 下 *.md 与 *evidence* 均 0 个文件。\n- .ms_agent/memory/*.json 为本会话逐字转录，按协议排除。\n- evidence_store 运行前后 total_notes 由 0 增至 2，且新增两张均为诊断卡。",
+  "candidate_evidence": [
+    "674e8b",
+    "444eeb"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:16",
+  "reranked_evidence": [
+    "444eeb",
+    "674e8b"
+  ],
+  "cited_urls": [
+    "local:ms_agent.log",
+    "local:.ms_agent/memory/deep-research-researcher-searcher_tool-0e54cc69.json"
+  ]
+}

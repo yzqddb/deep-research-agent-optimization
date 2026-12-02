@@ -1,0 +1,182 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-11-26T10:40:46",
+  "notes": {
+    "a75c6f": {
+      "title": "Web search and fetch channel unavailable during T1 session — no independent source could be retrieved",
+      "task_id": "T1",
+      "summary": "Web search and page-fetch tools returned zero results / connection failures for every query and URL attempted, so no independent enumerative source could be retrieved to build the required method inventory.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/1905.00823",
+          "source_tier": "unknown",
+          "published_at": "n/a"
+        },
+        {
+          "url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_Non-Local_Compact_Bilinear_CVPR_2017_paper.pdf",
+          "source_tier": "unknown"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Action_recognition",
+          "source_tier": "unknown"
+        }
+      ],
+      "tags": [
+        "tool-failure",
+        "network-outage",
+        "task-T1",
+        "blocked-no-sources",
+        "prohibited-source-compliance"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T10:36:50"
+    },
+    "8fabc6": {
+      "title": "UNVERIFIED: seed method families taken from the T1 task prompt itself (not from any retrieved source)",
+      "task_id": "T1",
+      "summary": "Seed method families listed in the T1 prompt (iDT, HOG/HOF/MBH, STIP, two-stream, C3D, LRCN, TSN, I3D, R(2+1)D, trajectory pooling, MSRAction3D depth methods) are recorded as UNVERIFIED task-input hints only, since no independent source could be retrieved to confirm or attribute them.",
+      "sources": [
+        {
+          "url": "internal://user-task-prompt-T1",
+          "source_tier": "unknown"
+        }
+      ],
+      "tags": [
+        "task-T1",
+        "unverified-seed-list",
+        "prompt-derived-only",
+        "NOT-source-verified",
+        "video-action-recognition"
+      ],
+      "quality_score": 15,
+      "created_at": "2026-11-26T10:37:33"
+    },
+    "747cd0": {
+      "title": "Executable follow-up retrieval plan for T1: candidate independent enumerative sources (unverified leads)",
+      "task_id": "T1",
+      "summary": "Prepared prioritized list of allowed independent surveys, primary papers and comparative-table hosts (arXiv, CVF open access, IEEE Xplore, ACM DL) needed to complete the T1 inventory once web access is restored; all entries are unverified leads, not findings.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/1607.02276",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://arxiv.org/abs/1704.01916",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://ieeexplore.ieee.org/document/8050533",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "task-T1",
+        "follow-up-plan",
+        "search-leads",
+        "unverified",
+        "allowed-sources-only"
+      ],
+      "quality_score": 40,
+      "created_at": "2026-11-26T10:37:33"
+    },
+    "d7c690": {
+      "title": "Local project records (checklist.yaml / plan.md) define T1 acceptance criteria but contain no source evidence",
+      "task_id": "T1",
+      "summary": "Project checklist and plan files confirm T1's required categories, per-method fields, benchmark datasets and report structure, but hold no retrieved source content — verifying that the inventory gap cannot be closed from local records.",
+      "sources": [
+        {
+          "url": "internal://workspace/checklist.yaml",
+          "source_tier": "unknown"
+        },
+        {
+          "url": "internal://workspace/plan.md",
+          "source_tier": "unknown"
+        }
+      ],
+      "tags": [
+        "task-T1",
+        "acceptance-criteria",
+        "project-records",
+        "gap-analysis"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T10:37:50"
+    },
+    "8956b5": {
+      "title": "SOURCE-VERIFIED: Two-Stream Convolutional Networks (arXiv 1406.2199, 2014) — spatial+temporal ConvNets, UCF-101/HMDB-51, no accuracy in abstract",
+      "task_id": "T2",
+      "summary": "Two-Stream Convolutional Networks (Simonyan & Zisserman, arXiv 1406.2199, submitted 9 Jun 2014, revised 12 Nov 2014) proposes spatial + temporal ConvNet streams over frames and multi-frame dense optical flow, evaluated on UCF-101 and HMDB-51 — but the retrieved abstract page reports NO numeric accuracy values.",
+      "sources": [
+        {
+          "published_at": "2014-06-09",
+          "source_tier": "primary",
+          "url": "https://arxiv.org/abs/1406.2199"
+        }
+      ],
+      "tags": [
+        "task-T2",
+        "SOURCE-VERIFIED",
+        "video-action-recognition",
+        "deep-learning",
+        "two-stream-cnn",
+        "UCF101",
+        "HMDB51",
+        "2014",
+        "accuracy-not-reported"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T10:40:15"
+    },
+    "4dd213": {
+      "title": "T2 tool-state record: search index dead (4/4 empty), fetch 1/16 success — same outage as T1, now intermittent",
+      "task_id": "T2",
+      "summary": "In T2 the Tavily search index returned zero results for every query configuration, and fetch_page succeeded exactly once (arXiv 1406.2199) out of 16 attempts — including a failed re-fetch of that same successful URL — so no enumerative source and no accuracy figures could be obtained.",
+      "sources": [
+        {
+          "source_tier": "primary",
+          "url": "https://arxiv.org/abs/1406.2199"
+        },
+        {
+          "source_tier": "unknown",
+          "url": "internal://tool-log-T2"
+        }
+      ],
+      "tags": [
+        "task-T2",
+        "tool-failure",
+        "network-instability",
+        "blocked-no-sources",
+        "prohibited-source-compliance",
+        "video-action-recognition"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T10:40:31"
+    },
+    "0996a6": {
+      "title": "T2 outstanding gaps + unverified seed list + executable rerun leads (NOT findings)",
+      "task_id": "T2",
+      "summary": "Records the still-unverified seed method families and the concrete allowed-host retrieval leads/procedure needed to finish T2's inventory and accuracy tables once network access stabilizes.",
+      "sources": [
+        {
+          "source_tier": "unknown",
+          "url": "internal://user-task-prompt-T2"
+        },
+        {
+          "source_tier": "primary",
+          "url": "https://arxiv.org/abs/1406.2199"
+        }
+      ],
+      "tags": [
+        "task-T2",
+        "unverified-seed-list",
+        "NOT-source-verified",
+        "follow-up-plan",
+        "allowed-sources-only",
+        "video-action-recognition"
+      ],
+      "quality_score": 20,
+      "created_at": "2026-11-26T10:40:46"
+    }
+  },
+  "analyses": {}
+}

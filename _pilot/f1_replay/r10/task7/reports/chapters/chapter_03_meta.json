@@ -1,0 +1,36 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "土地财政的负面后果：保障房、阶层固化与经济泡沫",
+  "chapter_goals": [
+    "分析保障性住房供应不足的机制",
+    "分析资产门槛与代际传递导致的阶层固化",
+    "分析对实体经济的挤出效应与泡沫风险"
+  ],
+  "sections_description": "1. 保障性住房供应不足\n- 土地价格与房价上行抬高保障房供地与建设的机会成本\n- 地方政府供地激励偏向高价商品住宅与商业用地\n2. 社会阶层固化\n- 房产成为主要财富载体与资产门槛\n- 代际传递（父母购房能力）与无房群体积累速度差异\n3. 经济泡沫与挤出效应\n- 资本与信贷流向土地和房地产，挤出实体投资\n- 高地价推高居民与企业杠杆、形成泡沫风险\n- 需区分相关性与唯一因果",
+  "candidate_evidence": [
+    "02b0b2",
+    "87eeeb",
+    "21d439",
+    "da4982",
+    "a6fce1"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:59:16",
+  "reranked_evidence": [
+    "21d439",
+    "a6fce1",
+    "da4982",
+    "02b0b2",
+    "87eeeb"
+  ],
+  "cited_urls": [
+    "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+    "http://www.crfoundation.org/filesCser/201202.pdf",
+    "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+    "https://www.sohu.com/a/692307880_828724",
+    "https://www.lincolninst.edu/publications/articles/chinas-property-tax-reform",
+    "https://pic.bankofchina.com/bocappd/rareport/202007/P020200727516042609001.pdf",
+    "https://www.sifl.org.cn/show.asp?id=1482"
+  ]
+}

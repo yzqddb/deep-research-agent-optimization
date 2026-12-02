@@ -1,0 +1,33 @@
+{
+  "chapter_id": 5,
+  "chapter_title": "Motion Artifact Correction: Respiratory and Cardiac Motion",
+  "chapter_goals": [
+    "Explain AI/data-driven gating, motion models, and DL registration/reconstruction for motion-blurred PET.",
+    "Quantify effects on image quality and quantitative metrics."
+  ],
+  "sections_description": "1. Hardware versus data-driven gating\n   - External devices vs list-mode-derived surrogates; Lamare et al. enumeration of motion-compensated reconstruction vs post-reconstruction registration.\n2. Quantified benefits of gating\n   - +28.6% SUVmax from frequency-based gating; multi-bin vs end-expiration binning; adaptive binning noise/resolution trade-offs.\n3. DL registration and DL motion correction\n   - Li & Qi 2020 ground-truth-free DL registration for gated PET; uExcel OncoFocus prospective 31-patient test-retest improving SUVmax/SUVmean/MTV/TLG reproducibility without external gating or longer scans.\n4. Interaction with segmentation\n   - Carles 2024 nnU-Net lung tumour DSC 0.74 (4D) vs 0.82 (3D).\n   Expected output: gating-strategy comparison table.",
+  "candidate_evidence": [
+    "947e0b",
+    "29f56f",
+    "a59aa8",
+    "44b74d",
+    "3e3e6f",
+    "6f70cf"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:00:51",
+  "reranked_evidence": [
+    "947e0b",
+    "29f56f",
+    "a59aa8",
+    "44b74d"
+  ],
+  "cited_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11308502",
+    "https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2024.1257880/full",
+    "https://discovery.ucl.ac.uk/id/eprint/10141008/7/Thielemans_INCIA_PMB_2022_Lamare_extracted.pdf",
+    "https://pubmed.ncbi.nlm.nih.gov/?term=Lamare+PET+Respiratory+Motion+Correction+Quo+Vadis",
+    "https://www.mdpi.com/2227-9059/14/1/245"
+  ]
+}

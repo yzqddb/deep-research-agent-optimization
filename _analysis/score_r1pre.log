@@ -1,0 +1,336 @@
+[1/3] convert raw -> report_ms_deepresearch_v2_r1/ms_deepresearch_v2_r1/idx-*.md
+[info] loaded 132 task_id -> idx mappings
+[ok] task_id=task1+ -> idx-2.md (92887 chars)
+[ok] task_id=task2+ -> idx-4.md (60462 chars)
+[ok] task_id=task51 -> idx-3.md (29325 chars)
+[ok] task_id=task3+ -> idx-6.md (72680 chars)
+[ok] task_id=task7 -> idx-1.md (21332 chars)
+[ok] task_id=task52 -> idx-5.md (29588 chars)
+[ok] task_id=task53 -> idx-7.md (27089 chars)
+[ok] task_id=task4 -> idx-8.md (49207 chars)
+[ok] task_id=task5+ -> idx-11.md (33464 chars)
+[ok] task_id=task4+ -> idx-9.md (27262 chars)
+[ok] task_id=task55 -> idx-12.md (94009 chars)
+[ok] task_id=task54 -> idx-10.md (83777 chars)
+[ok] task_id=task8 -> idx-16.md (51851 chars)
+[ok] task_id=task57 -> idx-14.md (58294 chars)
+[ok] task_id=task57+ -> idx-15.md (48676 chars)
+
+[done] converted=15, skipped_empty=0, skipped_no_idx=0
+[info] output directory: report_ms_deepresearch_v2_r1/ms_deepresearch_v2_r1
+[2/3] judge (chunk_size=8, max_workers=5) -> result_ms_deepresearch_v2_r1.jsonl
+[init] log file: run_eval_ms_deepresearch_v2_r1.log
+[init] GPT client initialized
+  - model: gpt-5.6-terra
+  - API URL: http://221.194.188.236/v1/chat/completions
+[info] found 15 valid pairs, start parallel processing (chunk_size=8)...
+[run] processing idx=1, file=idx-1.md, chunk_size=8
+[run] processing idx=10, file=idx-10.md, chunk_size=8
+[run] processing idx=11, file=idx-11.md, chunk_size=8
+[run] processing idx=12, file=idx-12.md, chunk_size=8
+[run] processing idx=14, file=idx-14.md, chunk_size=8
+[info] idx=11 Markdown read: length=33464
+[info] idx=12 Markdown read: length=94009
+[info] idx=14 Markdown read: length=58294
+[info] idx=10 Markdown read: length=83777
+[info] idx=1 Markdown read: length=21332
+[info] idx=11 has 60 rubric items, split into 8 batches
+[info] idx=10 has 67 rubric items, split into 9 batches
+[info] idx=14 has 53 rubric items, split into 7 batches
+[info] idx=12 has 56 rubric items, split into 7 batches
+[info] idx=1 has 58 rubric items, split into 8 batches
+[info] idx=11 processing batch 1/8 (8 items)
+[info] idx=12 processing batch 1/7 (8 items)
+[info] idx=10 processing batch 1/9 (8 items)
+[info] idx=14 processing batch 1/7 (8 items)
+[info] idx=1 processing batch 1/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=37351
+[request] model=gpt-5.6-terra, text_length=63425
+[request] model=gpt-5.6-terra, text_length=100990
+[request] model=gpt-5.6-terra, text_length=90456
+[request] model=gpt-5.6-terra, text_length=25031
+[info] idx=1 processing batch 2/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=25009
+[info] idx=14 processing batch 2/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=63483
+[info] idx=12 processing batch 2/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=100780
+[info] idx=11 processing batch 2/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=37236
+[info] idx=10 processing batch 2/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=90311
+[info] idx=14 processing batch 3/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=63486
+[info] idx=14 processing batch 4/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=63682
+[info] idx=12 processing batch 3/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=101090
+[info] idx=10 processing batch 3/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=90254
+[info] idx=14 processing batch 5/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=64227
+[info] idx=12 processing batch 4/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=100914
+[info] idx=10 processing batch 4/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=90341
+[info] idx=11 processing batch 3/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=37364
+[info] idx=1 processing batch 3/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=25012
+[info] idx=14 processing batch 6/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=64187
+[info] idx=11 processing batch 4/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=37683
+[info] idx=12 processing batch 5/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=100483
+[info] idx=14 processing batch 7/7 (5 items)
+[request] model=gpt-5.6-terra, text_length=63348
+[info] idx=10 processing batch 5/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=90471
+[info] idx=12 processing batch 6/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=101537
+[info] idx=1 processing batch 4/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=24981
+[info] idx=10 processing batch 6/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=90289
+[info] idx=12 processing batch 7/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=101465
+[ok] idx=14 finished, total tokens=133587 (input=126032, output=7555, thoughts=1905)
+[run] processing idx=15, file=idx-15.md, chunk_size=8
+[info] idx=15 Markdown read: length=48676
+[info] idx=15 has 55 rubric items, split into 7 batches
+[info] idx=15 processing batch 1/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=52481
+[info] idx=11 processing batch 5/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=37313
+[warn] direct JSON parse failed for full text: Expecting ',' delimiter: line 19 column 377 (char 893); trying cleaning...
+[warn] failed to parse JSON from full text after cleaning: Expecting ',' delimiter: line 19 column 377 (char 893)
+[warn] batch attempt 1/10 JSON parse failed
+[request] model=gpt-5.6-terra, text_length=24981
+[info] idx=15 processing batch 2/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=52471
+[info] idx=10 processing batch 7/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=91030
+[info] idx=1 processing batch 5/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=25005
+[info] idx=10 processing batch 8/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=90875
+[info] idx=11 processing batch 6/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=37546
+[info] idx=15 processing batch 3/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=52454
+[ok] idx=12 finished, total tokens=210634 (input=197425, output=13209, thoughts=4023)
+[run] processing idx=16, file=idx-16.md, chunk_size=8
+[info] idx=16 Markdown read: length=51851
+[info] idx=16 has 52 rubric items, split into 7 batches
+[info] idx=16 processing batch 1/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=56464
+[info] idx=10 processing batch 9/9 (3 items)
+[request] model=gpt-5.6-terra, text_length=89450
+[warn] direct JSON parse failed for full text: Expecting ',' delimiter: line 1 column 1928 (char 1927); trying cleaning...
+[warn] failed to parse JSON from full text after cleaning: Expecting ',' delimiter: line 1 column 72 (char 71)
+[warn] batch attempt 1/10 JSON parse failed
+[request] model=gpt-5.6-terra, text_length=25005
+[info] idx=16 processing batch 2/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=56646
+[info] idx=11 processing batch 7/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=37515
+[info] idx=16 processing batch 3/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=56540
+[info] idx=1 processing batch 6/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=25086
+[ok] idx=10 finished, total tokens=249923 (input=235710, output=14213, thoughts=4150)
+[run] processing idx=2, file=idx-2.md, chunk_size=8
+[info] idx=2 Markdown read: length=92887
+[info] idx=2 has 109 rubric items, split into 14 batches
+[info] idx=2 processing batch 1/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=99281
+[info] idx=15 processing batch 4/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=52491
+[info] idx=2 processing batch 2/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=99312
+[info] idx=16 processing batch 4/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=56445
+[info] idx=15 processing batch 5/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=52537
+[info] idx=2 processing batch 3/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=99191
+[info] idx=11 processing batch 8/8 (4 items)
+[request] model=gpt-5.6-terra, text_length=37129
+[info] idx=1 processing batch 7/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=25140
+[info] idx=2 processing batch 4/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=99107
+[info] idx=15 processing batch 6/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=52637
+[info] idx=2 processing batch 5/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=98909
+[ok] idx=11 finished, total tokens=163292 (input=149961, output=13331, thoughts=3960)
+[run] processing idx=3, file=idx-3.md, chunk_size=8
+[info] idx=3 Markdown read: length=29325
+[info] idx=3 has 83 rubric items, split into 11 batches
+[info] idx=3 processing batch 1/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=33014
+[info] idx=16 processing batch 5/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=57134
+[info] idx=2 processing batch 6/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=98828
+[info] idx=16 processing batch 6/7 (8 items)
+[request] model=gpt-5.6-terra, text_length=57154
+[info] idx=3 processing batch 2/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=32920
+[info] idx=2 processing batch 7/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=98734
+[info] idx=16 processing batch 7/7 (4 items)
+[request] model=gpt-5.6-terra, text_length=56142
+[info] idx=3 processing batch 3/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=33118
+[info] idx=1 processing batch 8/8 (2 items)
+[request] model=gpt-5.6-terra, text_length=24772
+[info] idx=15 processing batch 7/7 (7 items)
+[request] model=gpt-5.6-terra, text_length=52512
+[info] idx=2 processing batch 8/14 (8 items)
+[request] model=gpt-5.6-terra, text_length=98831
+[ok] idx=16 finished, total tokens=118401 (input=109703, output=8698, thoughts=1567)
+[run] processing idx=4, file=idx-4.md, chunk_size=8
+[info] idx=4 Markdown read: length=60462
+[info] idx=4 has 72 rubric items, split into 9 batches
+[info] idx=4 processing batch 1/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=66866
+[info] idx=3 processing batch 4/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=32988
+[warn] batch attempt 1/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=98831
+[warn] batch attempt 2/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=98831
+[warn] direct JSON parse failed for full text: Invalid control character at: line 1 column 842 (char 841); trying cleaning...
+[warn] failed to parse JSON from full text after cleaning: Expecting ',' delimiter: line 1 column 77 (char 76)
+[warn] batch attempt 1/10 JSON parse failed
+[request] model=gpt-5.6-terra, text_length=24772
+[warn] batch attempt 3/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=98831
+[info] idx=4 processing batch 2/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=66845
+[ok] idx=15 finished, total tokens=216608 (input=204841, output=11767, thoughts=2054)
+[run] processing idx=5, file=idx-5.md, chunk_size=8
+[info] idx=5 Markdown read: length=29588
+[info] idx=5 has 48 rubric items, split into 6 batches
+[info] idx=5 processing batch 1/6 (8 items)
+[request] model=gpt-5.6-terra, text_length=34033
+[warn] batch attempt 4/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=98831
+[warn] direct JSON parse failed for full text: Invalid control character at: line 1 column 604 (char 603); trying cleaning...
+[warn] failed to parse JSON from full text after cleaning: Expecting ',' delimiter: line 1 column 77 (char 76)
+[warn] batch attempt 2/10 JSON parse failed
+[request] model=gpt-5.6-terra, text_length=24772
+[info] idx=3 processing batch 5/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=33031
+[warn] direct JSON parse failed for full text: Invalid control character at: line 1 column 604 (char 603); trying cleaning...
+[warn] failed to parse JSON from full text after cleaning: Expecting ',' delimiter: line 1 column 77 (char 76)
+[warn] batch attempt 3/10 JSON parse failed
+[request] model=gpt-5.6-terra, text_length=24772
+[warn] batch attempt 5/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=98831
+[info] idx=5 processing batch 2/6 (8 items)
+[request] model=gpt-5.6-terra, text_length=34049
+[warn] batch attempt 6/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=98831
+[info] idx=3 processing batch 6/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=32966
+[warn] batch attempt 7/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=98831
+[info] idx=4 processing batch 3/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=66942
+[info] idx=5 processing batch 3/6 (8 items)
+[request] model=gpt-5.6-terra, text_length=34118
+[warn] batch attempt 8/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=98831
+[info] idx=3 processing batch 7/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=32890
+[info] idx=4 processing batch 4/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=67537
+[warn] batch attempt 9/10 validation failed: rubric_item mismatch or wrong count
+[request] model=gpt-5.6-terra, text_length=98831
+[info] idx=3 processing batch 8/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=32836
+[warn] batch attempt 10/10 validation failed: rubric_item mismatch or wrong count
+[err] idx=2 batch 8 failed
+[run] processing idx=6, file=idx-6.md, chunk_size=8
+[info] idx=6 Markdown read: length=72680
+[info] idx=6 has 86 rubric items, split into 11 batches
+[info] idx=6 processing batch 1/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=79167
+[info] idx=4 processing batch 5/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=66267
+[info] idx=5 processing batch 4/6 (8 items)
+[request] model=gpt-5.6-terra, text_length=33297
+[info] idx=4 processing batch 6/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=66247
+[info] idx=3 processing batch 9/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=32985
+[info] idx=3 processing batch 10/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=33093
+[info] idx=6 processing batch 2/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=79201
+[info] idx=5 processing batch 5/6 (8 items)
+[request] model=gpt-5.6-terra, text_length=33285
+[info] idx=4 processing batch 7/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=66917
+[info] idx=5 processing batch 6/6 (8 items)
+[request] model=gpt-5.6-terra, text_length=33268
+[info] idx=6 processing batch 3/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=79129
+[info] idx=3 processing batch 11/11 (3 items)
+[request] model=gpt-5.6-terra, text_length=32625
+[ok] idx=3 finished, total tokens=228249 (input=216407, output=11842, thoughts=2522)
+[run] processing idx=7, file=idx-7.md, chunk_size=8
+[info] idx=7 Markdown read: length=27089
+[info] idx=7 has 75 rubric items, split into 10 batches
+[info] idx=7 processing batch 1/10 (8 items)
+[request] model=gpt-5.6-terra, text_length=30872
+[info] idx=6 processing batch 4/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=79306
+[ok] idx=5 finished, total tokens=106431 (input=96542, output=9889, thoughts=5091)
+[run] processing idx=8, file=idx-8.md, chunk_size=8
+[info] idx=8 Markdown read: length=49207
+[info] idx=8 has 72 rubric items, split into 9 batches
+[info] idx=8 processing batch 1/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=55812
+[info] idx=4 processing batch 8/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=67439
+[info] idx=7 processing batch 2/10 (8 items)
+[request] model=gpt-5.6-terra, text_length=31042
+[info] idx=8 processing batch 2/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=55758
+[info] idx=6 processing batch 5/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=78385
+[warn] direct JSON parse failed for full text: Extra data: line 1 column 1876 (char 1875); trying cleaning...
+[warn] failed to parse JSON from full text after cleaning: Expecting ',' delimiter: line 1 column 126 (char 125)
+[warn] batch attempt 1/10 JSON parse failed
+[request] model=gpt-5.6-terra, text_length=78385
+[info] idx=8 processing batch 3/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=55777
+[info] idx=7 processing batch 3/10 (8 items)
+[request] model=gpt-5.6-terra, text_length=31036
+[info] idx=6 processing batch 6/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=78341
+[info] idx=4 processing batch 9/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=66652
+[info] idx=7 processing batch 4/10 (8 items)
+[request] model=gpt-5.6-terra, text_length=30915
+[info] idx=6 processing batch 7/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=78810
+[info] idx=8 processing batch 4/9 (8 items)
+[request] model=gpt-5.6-terra, text_length=55758
+[info] idx=7 processing batch 5/10 (8 items)
+[request] model=gpt-5.6-terra, text_length=30792
+[info] idx=7 processing batch 6/10 (8 items)
+[request] model=gpt-5.6-terra, text_length=30926
+[info] idx=6 processing batch 8/11 (8 items)
+[request] model=gpt-5.6-terra, text_length=79133
+[ok] idx=4 finished, total tokens=192582 (input=164714, output=27868, thoughts=17107)
+[run] processing idx=9, file=idx-9.md, chunk_size=8
+[info] idx=9 Markdown read: length=27262
+[info] idx=9 has 63 rubric items, split into 8 batches
+[info] idx=9 processing batch 1/8 (8 items)
+[request] model=gpt-5.6-terra, text_length=30773

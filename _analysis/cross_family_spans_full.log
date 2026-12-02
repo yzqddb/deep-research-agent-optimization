@@ -1,0 +1,75 @@
+task universe: 132 tasks, 9415 criteria
+
+--- .cache   (no readable reports under <HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/DRB2-dataset/.cache)
+--- Doubao-DeepResearch   (tasks=127)
+    span presence         2432/5705    =  42.6%
+    criterion any-span    1758/3812    =  46.1%
+    criterion all-span    1222/3812    =  32.1%
+      info_recall   span  38.5% (1569/4073)   any-span  42.9% (1242/2896)
+      analysis      span  39.4% (327/829)   any-span  45.8% (274/598)
+      presentation  span  66.7% (536/803)   any-span  76.1% (242/318)
+
+--- GPT-o3-DeepResearch   (tasks=132)
+    span presence         2487/5806    =  42.8%
+    criterion any-span    1845/3880    =  47.6%
+    criterion all-span    1277/3880    =  32.9%
+      info_recall   span  36.9% (1514/4107)   any-span  43.6% (1276/2927)
+      analysis      span  40.3% (352/874)   any-span  46.9% (294/627)
+      presentation  span  75.3% (621/825)   any-span  84.4% (275/326)
+
+--- Gemini2.5-Pro-DeepResearch   (tasks=132)
+    span presence         2383/5806    =  41.0%
+    criterion any-span    1850/3880    =  47.7%
+    criterion all-span    1245/3880    =  32.1%
+      info_recall   span  36.4% (1493/4107)   any-span  44.3% (1298/2927)
+      analysis      span  45.0% (393/874)   any-span  52.8% (331/627)
+      presentation  span  60.2% (497/825)   any-span  67.8% (221/326)
+
+--- Gemini3-Pro-DeepResearch   (tasks=129)
+    span presence         2408/5675    =  42.4%
+    criterion any-span    1748/3757    =  46.5%
+    criterion all-span    1210/3757    =  32.2%
+      info_recall   span  36.8% (1492/4051)   any-span  43.1% (1238/2871)
+      analysis      span  36.5% (297/814)   any-span  43.2% (245/567)
+      presentation  span  76.4% (619/810)   any-span  83.1% (265/319)
+
+--- Grok-DeepSearch   (tasks=131)
+    span presence         1936/5762    =  33.6%
+    criterion any-span    1424/3839    =  37.1%
+    criterion all-span     942/3839    =  24.5%
+      info_recall   span  30.0% (1223/4077)   any-span  35.6% (1032/2897)
+      analysis      span  27.7% (240/867)   any-span  32.1% (199/620)
+      presentation  span  57.8% (473/818)   any-span  59.9% (193/322)
+
+--- Perplexity-Research   (tasks=132)
+    span presence         2328/5806    =  40.1%
+    criterion any-span    1738/3880    =  44.8%
+    criterion all-span    1173/3880    =  30.2%
+      info_recall   span  33.0% (1355/4107)   any-span  39.6% (1160/2927)
+      analysis      span  41.0% (358/874)   any-span  47.8% (300/627)
+      presentation  span  74.5% (615/825)   any-span  85.3% (278/326)
+
+--- Qwen-3-Max-DeepResearch   (tasks=130)
+    span presence         2102/5753    =  36.5%
+    criterion any-span    1665/3844    =  43.3%
+    criterion all-span    1091/3844    =  28.4%
+      info_recall   span  34.6% (1414/4092)   any-span  41.5% (1209/2913)
+      analysis      span  39.2% (330/842)   any-span  46.1% (280/608)
+      presentation  span  43.7% (358/819)   any-span  54.5% (176/323)
+
+--- baseline   (tasks=132)
+    span presence         2224/5806    =  38.3%
+    criterion any-span    1687/3880    =  43.5%
+    criterion all-span    1144/3880    =  29.5%
+      info_recall   span  34.2% (1405/4107)   any-span  40.8% (1193/2927)
+      analysis      span  38.9% (340/874)   any-span  45.8% (287/627)
+      presentation  span  58.1% (479/825)   any-span  63.5% (207/326)
+
+--- p0_v2_20   (tasks=132)
+    span presence         2220/5806    =  38.2%
+    criterion any-span    1690/3880    =  43.6%
+    criterion all-span    1158/3880    =  29.8%
+      info_recall   span  34.9% (1432/4107)   any-span  41.7% (1220/2927)
+      analysis      span  35.5% (310/874)   any-span  41.9% (263/627)
+      presentation  span  57.9% (478/825)   any-span  63.5% (207/326)
+

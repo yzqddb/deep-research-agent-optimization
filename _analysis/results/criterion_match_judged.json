@@ -1,0 +1,206 @@
+{
+ "shared_idx": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "arms": {
+  "baseline": {
+   "n": 392,
+   "mean": 0.39285714285714285,
+   "report-layer": {
+    "n": 213,
+    "mean": 0.4835680751173709,
+    "zero": 108,
+    "scored1": 104
+   },
+   "all-spans-delivered": {
+    "n": 164,
+    "mean": 0.5609756097560976,
+    "zero": 70,
+    "scored1": 93
+   },
+   "delivered & span>=8": {
+    "n": 113,
+    "mean": 0.48672566371681414,
+    "zero": 56,
+    "scored1": 56
+   },
+   "delivered & span>=16": {
+    "n": 78,
+    "mean": 0.47435897435897434,
+    "zero": 41,
+    "scored1": 37
+   },
+   "never retrieved": {
+    "n": 97,
+    "mean": 0.38144329896907214,
+    "zero": 58,
+    "scored1": 38
+   },
+   "bodies only": {
+    "n": 48,
+    "mean": 0.10416666666666667,
+    "zero": 41,
+    "scored1": 6
+   },
+   "notes only": {
+    "n": 34,
+    "mean": 0.2647058823529412,
+    "zero": 25,
+    "scored1": 9
+   },
+   "earned_while_never_retrieved": 38
+  },
+  "r1b": {
+   "n": 392,
+   "mean": 0.43112244897959184,
+   "report-layer": {
+    "n": 241,
+    "mean": 0.47717842323651455,
+    "zero": 126,
+    "scored1": 115
+   },
+   "all-spans-delivered": {
+    "n": 188,
+    "mean": 0.5319148936170213,
+    "zero": 88,
+    "scored1": 100
+   },
+   "delivered & span>=8": {
+    "n": 139,
+    "mean": 0.45323741007194246,
+    "zero": 76,
+    "scored1": 63
+   },
+   "delivered & span>=16": {
+    "n": 83,
+    "mean": 0.4457831325301205,
+    "zero": 46,
+    "scored1": 37
+   },
+   "never retrieved": {
+    "n": 88,
+    "mean": 0.45454545454545453,
+    "zero": 48,
+    "scored1": 40
+   },
+   "bodies only": {
+    "n": 46,
+    "mean": 0.1956521739130435,
+    "zero": 37,
+    "scored1": 9
+   },
+   "notes only": {
+    "n": 17,
+    "mean": 0.29411764705882354,
+    "zero": 12,
+    "scored1": 5
+   },
+   "earned_while_never_retrieved": 40
+  },
+  "r2b": {
+   "n": 392,
+   "mean": 0.46938775510204084,
+   "report-layer": {
+    "n": 261,
+    "mean": 0.5402298850574713,
+    "zero": 120,
+    "scored1": 141
+   },
+   "all-spans-delivered": {
+    "n": 213,
+    "mean": 0.6150234741784038,
+    "zero": 82,
+    "scored1": 131
+   },
+   "delivered & span>=8": {
+    "n": 156,
+    "mean": 0.5641025641025641,
+    "zero": 68,
+    "scored1": 88
+   },
+   "delivered & span>=16": {
+    "n": 97,
+    "mean": 0.5979381443298969,
+    "zero": 39,
+    "scored1": 58
+   },
+   "never retrieved": {
+    "n": 78,
+    "mean": 0.38461538461538464,
+    "zero": 48,
+    "scored1": 30
+   },
+   "bodies only": {
+    "n": 40,
+    "mean": 0.2,
+    "zero": 32,
+    "scored1": 8
+   },
+   "notes only": {
+    "n": 13,
+    "mean": 0.38461538461538464,
+    "zero": 8,
+    "scored1": 5
+   },
+   "earned_while_never_retrieved": 30
+  },
+  "r1pre": {
+   "n": 392,
+   "mean": 0.4719387755102041,
+   "report-layer": {
+    "n": 249,
+    "mean": 0.5341365461847389,
+    "zero": 114,
+    "scored1": 134
+   },
+   "all-spans-delivered": {
+    "n": 199,
+    "mean": 0.6080402010050251,
+    "zero": 76,
+    "scored1": 122
+   },
+   "delivered & span>=8": {
+    "n": 145,
+    "mean": 0.5655172413793104,
+    "zero": 61,
+    "scored1": 83
+   },
+   "delivered & span>=16": {
+    "n": 90,
+    "mean": 0.5777777777777777,
+    "zero": 36,
+    "scored1": 53
+   },
+   "never retrieved": {
+    "n": 95,
+    "mean": 0.42105263157894735,
+    "zero": 55,
+    "scored1": 40
+   },
+   "bodies only": {
+    "n": 41,
+    "mean": 0.1951219512195122,
+    "zero": 33,
+    "scored1": 8
+   },
+   "notes only": {
+    "n": 7,
+    "mean": 0.5714285714285714,
+    "zero": 1,
+    "scored1": 5
+   },
+   "earned_while_never_retrieved": 40
+  }
+ }
+}

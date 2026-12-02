@@ -1,0 +1,35 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "土地财政的定义与历史渊源",
+  "chapter_goals": [
+    "界定'土地财政'并非单一税种而是地方政府以出让国有土地使用权收入为核心、以土地抵押融资及相关开发税费为支撑的财政模式",
+    "梳理1994年分税制改革、1998年住房市场化改革与招拍挂制度三条历史主线"
+  ],
+  "sections_description": "1. 概念界定\n- '土地财政'不是单独税种，而是依靠出让国有土地使用权取得收入并以土地抵押融资及相关开发税费为支撑的发展模式\n- 土地出让收益归地方所形成的激励结构\n2. 历史渊源\n- 1994年分税制改革后地方财权与事权重配、土地出让收益归地方\n- 1998年住房福利分配制度终结与住房市场化改革启动\n- 经营性用地招拍挂出让制度对土地融资能力的强化\n3. 与既有财政体制的关系\n- 土地出让收入属于政府性基金预算，不等于一般公共预算或税收收入\n- 与房地产相关税种（交易环节权重高）的结构特征",
+  "candidate_evidence": [
+    "02b0b2",
+    "737cfd",
+    "da4982",
+    "a71c5e"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:17",
+  "reranked_evidence": [
+    "02b0b2",
+    "da4982",
+    "a71c5e",
+    "737cfd"
+  ],
+  "cited_urls": [
+    "https://www.lincolninst.edu/publications/articles/chinas-property-tax-reform",
+    "https://english.ckgsb.edu.cn/knowledge/professor_analysis/series-chinas-real-estate-problem-4-land-finance-and-local-government-revenue-structures",
+    "https://www.unescap.org/sites/default/files/Day%202%20Session%204_Zheng%20Jian_Land%20lease%20in%20China.pdf",
+    "https://www.piie.com/research/piie-charts/2024/chinese-local-governments-reliance-land-revenue-drops-property-downturn",
+    "http://gks.mof.gov.cn/tongjishuju/202201/t20220128_3785692.htm",
+    "https://www.sohu.com/a/692307880_828724",
+    "http://www.news.cn/politics/2021-10/23/c_1127988515.htm",
+    "https://michael-hudson.com/2013/07/china-avoid-the-wests-debt-overhead-a-land-tax-is-needed-to-hold-down-housing-prices",
+    "https://www.progress.org/wiki/public-land-leasing"
+  ]
+}

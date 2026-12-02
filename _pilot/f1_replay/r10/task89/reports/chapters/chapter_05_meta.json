@@ -1,0 +1,25 @@
+{
+  "chapter_id": 5,
+  "chapter_title": "核心方法：游戏设计模式（Game Design Patterns）",
+  "chapter_goals": [
+    "梳理设计模式方向的起源思想、关键推动者与体系内容",
+    "说明它最终未被行业广泛采纳的原因"
+  ],
+  "sections_description": "### 5.1 起源与推动者\n- 受 Christopher Alexander 等《A Pattern Language》(1977) 建筑模式语言启发；Alexander 共 253 个模式\n- Bernd Kreimeier 自 1997 年起研究；2002-03-13《The Case for Game Design Patterns》；GDC 2001 演讲、GDC 2002 圆桌\n- Björk（Interactive Institute PLAY 组主任）、Holopainen（Nokia Research Center）、Sus Lundgren（Chalmers，注意非 Lars-Erik）；2002 Computer Game Design Patterns workshop (Tampere CGDC)；DiGRA 2003 Level Up 论文；GDC 2003 讲稿；《Patterns in Game Design》(Charles River Media, ISBN 1-58450-354-8, 2004/2005)；2005 The Game Design Reader 章节\n### 5.2 体系内容\n- 半形式化模式模板（名称、问题、解决方案、后果等）；活动中心框架四类组件（Holistic/Boundary/Temporal/Structural），边界组件 Rules/Goals/Modes of Play\n- Part II 12 章模式集合；wiki 主题分类；CD-ROM over 200 patterns，全集常引 ~274；已发表示例如 WEENIE、WEENIE CHAIN、FILTER、PREDICTABLE CONSEQUENCE、PAPER-ROCK-SCISSORS、PRIVILEGED MOVE、PROXY\n- 实证来源：转化游戏机制、暴力 harvesting 分析游戏、访谈 9 位职业设计师\n### 5.3 平行的准形式系统与未获采纳的原因\n- 400 Project（Barwood & Falstein, GDC 2001 起，五段式规则模板与 trumping，至 2006 年 112/400 后停滞）；FADT（Church 1999）；Lexicon Project（IC²/UT Austin, Patrick Burkat, Warren Spector, Aaron Thibault）\n- 作者自设\"Criticism of Patterns\"：赶时髦、太形式化、不够形式化、任意；成功标准定为设计师主观帮助而非销量\n- 读者与 Schreiber 2007 书评：作为分类法有价值，但过于学术、枯燥，不适合主流从业者\n- Kreimeier 的评价：定义不等于配方；\"Methods are no replacement for a shared vocabulary\"",
+  "candidate_evidence": [
+    "75f75d",
+    "432ff5",
+    "4b9234",
+    "0aa265",
+    "4ac114",
+    "0dd308",
+    "374ab4",
+    "61a37d",
+    "520794",
+    "f84b08",
+    "1b073f"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:07:14"
+}

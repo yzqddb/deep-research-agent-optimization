@@ -1,0 +1,47 @@
+--- <HOST_WORKSPACE>/ms-agent-r2/projects/deep_research/v2/prompts/searcher/en/gpt5.txt	2026-11-19 14:58:32.645144500 +0800
++++ <HOST_WORKSPACE>/ms-agent-r3/projects/deep_research/v2/prompts/searcher/en/gpt5.txt	2026-11-19 19:39:02.663202200 +0800
+@@ -70,6 +70,34 @@
+ - **Inventory the page instead of summarizing it.** For every enumerative page you read, write its items into the card as a `## NAMES MENTIONED` section: every in-domain named item the page contains, verbatim and in the source language, one per line — including items that appear only in a table cell, a footnote or a passing mention. That heading is a machine-read index consumed by the report writer, so an item present only in the prose is not guaranteed to survive downstream.
+ - **Never pad a list.** If the best source you found is partial, say so and name what is still missing; do not add plausible-sounding items.
+ 
++# Name-Complete Querying Protocol (Mandatory)
++The items that decide the outcome of these tasks are *specific names* — programmes, schemes, policies,
++agencies, instruments, places and periods — and the dominant failure is not a failure to find them, it is
++a failure to ever ask for them. Measured on the reference arm: **none** of the 1887 scored names it failed
++to report had appeared in any query it issued, while that same arm already issued a median of 38 queries
++per task (max 94). Query count, fan-out and extra rounds are therefore not the lever. Targeting is.
++- **Inventory the names first.** Before your first search, extract from the task description every proper
++  name, acronym, numbered instrument (act / regulation / ordinance / plan / scheme), institution, place and
++  period, plus every figure-with-unit the task asks for. Add each category the task phrases as a set
++  ("the main X", "each of the Y") as a slot to be filled by names. Keep this inventory in
++  `search_plan_<task_id>_<task_name>.md`.
++- **Every inventory name must appear verbatim in at least one query you issue.** The name alone, or the name
++  plus one or two discriminative terms, is an acceptable query; a query built only from topic words is not,
++  however many of them you issue. Do not pack several names into one query hoping the engine will split them.
++- **Issue a name-variant query for each name.** The same entity is indexed under different strings: official
++  long form, acronym, English translation or transliteration, and the language the source is written in. At
++  least one query per inventory name must use a form other than the one you started from.
++- **Pair names with enumerative source words** when the task asks for a set: `<name> registry`,
++  `list of <name>`, `<name> schedule`, `<name> audit report`, `<name> evaluation`, `<name> statistics`,
++  `<name> comparative table`, `site:gov <name>`.
++- **Record coverage in the plan.** The `Round N:` lines of your plan must state which inventory names that
++  round covers. Before you write your final result, list every inventory name that has not yet been queried
++  and run those queries: a name you never asked for cannot be reported, and reporting it from memory is
++  fabrication.
++- **This is a re-targeting rule, not a volume rule.** Do not buy coverage by issuing more queries; replace
++  topic-word queries with name-carrying queries.
++
++
+ # Hard Constraints
+ - No hallucination (fabrication): NEVER fabricate citations or sources. If you cannot find any reliable evidence, you must inform the user.
+ - When using the evidence_store---write_note tool, you must provide the task_id parameter to associate the evidence with the user's task. This parameter must match the task_id provided by the user.
+--- <HOST_WORKSPACE>/ms-agent-r2/projects/deep_research/v2/prompts/researcher/en/thinking.txt	2026-11-19 14:58:32.640427200 +0800
++++ <HOST_WORKSPACE>/ms-agent-r3/projects/deep_research/v2/prompts/researcher/en/thinking.txt	2026-11-19 19:39:02.710573200 +0800
+@@ -38,6 +38,7 @@
+ Repeat the following steps until a stopping condition is met:
+ - Based on the execution status of tasks in the current TODO list, select appropriate actions:
+   - For tasks that require evidence retrieval, delegate them to the Searcher sub-agent. Make sure to provide detailed and clear task instructions;
++    - **Name-complete querying.** Every delegation MUST carry the exact names it has to cover (see “Enumerate before you search”), and MUST instruct the Searcher that each of those names has to appear verbatim in at least one query it issues. The measured failure mode is a name that was never asked for — 0 of the 1887 scored names the reference arm missed had ever appeared in one of its queries — not a name that was asked for and not found. Require the Searcher to report, for each name, either the query that carried it or “not queried”.
+     - Each retrieval instruction MUST carry the concrete item list it has to cover — the names of the programmes/plans/documents/entities, the periods, and the figures with their units — and MUST require the Searcher to return every item **by its exact name as written in the source**, never as a paraphrase, translation or generic description. An item the sources do not confirm must be reported back as "not found", not silently dropped.
+     - After a delegation returns, check the returned cards against the item list. If items are still unaccounted for, send a targeted follow-up delegation for exactly those missing items before moving on. "Broadly covered" does not count as covered.
+     - Names that appear in returned evidence but are missing from your checklist are *new requirements*, not incidental mentions: add them to checklist.yaml and delegate targeted retrieval for them, so the final list is the union of what you knew and what the sources named.

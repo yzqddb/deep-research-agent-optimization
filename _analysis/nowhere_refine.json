@@ -1,0 +1,376 @@
+{
+ "tasks": 132,
+ "total": 2487,
+ "overall": {
+  "reworded_report": 1471,
+  "partial": 487,
+  "absent": 285,
+  "notes_rewording": 244
+ },
+ "by_dim": {
+  "info_recall": {
+   "reworded_report": 1031,
+   "absent": 185,
+   "partial": 335,
+   "notes_rewording": 173
+  },
+  "analysis": {
+   "partial": 117,
+   "reworded_report": 228,
+   "notes_rewording": 44,
+   "absent": 84
+  },
+  "presentation": {
+   "reworded_report": 212,
+   "absent": 16,
+   "notes_rewording": 27,
+   "partial": 35
+  }
+ },
+ "examples": {
+  "reworded_report": [
+   {
+    "idx": 1,
+    "dim": "info_recall",
+    "span": "税收财政",
+    "ratio_report": 0.667,
+    "ratio_notes": 0.667
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "政府或居民",
+    "ratio_report": 0.75,
+    "ratio_notes": 0.5
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "社会阶层固化",
+    "ratio_report": 0.6,
+    "ratio_notes": 0.4
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "税收财政",
+    "ratio_report": 0.667,
+    "ratio_notes": 0.667
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "劳动力资本化",
+    "ratio_report": 0.6,
+    "ratio_notes": 0.4
+   },
+   {
+    "idx": 1,
+    "dim": "presentation",
+    "span": "第一部分：当前模式的困境",
+    "ratio_report": 1.0,
+    "ratio_notes": 0.667
+   },
+   {
+    "idx": 1,
+    "dim": "presentation",
+    "span": "第二部分：建议的转型机制",
+    "ratio_report": 1.0,
+    "ratio_notes": 0.556
+   },
+   {
+    "idx": 1,
+    "dim": "presentation",
+    "span": "不同房地产税收制度的优缺点比较（土地公有制下）",
+    "ratio_report": 0.789,
+    "ratio_notes": 0.789
+   },
+   {
+    "idx": 2,
+    "dim": "info_recall",
+    "span": "challenging the frontiers of poverty: targeting the ultra-poor",
+    "ratio_report": 1.0,
+    "ratio_notes": 1.0
+   },
+   {
+    "idx": 2,
+    "dim": "info_recall",
+    "span": "community midwife program",
+    "ratio_report": 0.667,
+    "ratio_notes": 0.667
+   },
+   {
+    "idx": 2,
+    "dim": "info_recall",
+    "span": "dalit child grant",
+    "ratio_report": 1.0,
+    "ratio_notes": 1.0
+   },
+   {
+    "idx": 2,
+    "dim": "info_recall",
+    "span": "livelihood support cash grant",
+    "ratio_report": 0.75,
+    "ratio_notes": 1.0
+   }
+  ],
+  "partial": [
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "社会总福利最高",
+    "ratio_report": 0.5,
+    "ratio_notes": 0.5
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "居民总福利最高",
+    "ratio_report": 0.5,
+    "ratio_notes": 0.5
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "政府税收收入最少",
+    "ratio_report": 0.429,
+    "ratio_notes": 0.571
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "政府税收收入最多",
+    "ratio_report": 0.429,
+    "ratio_notes": 0.571
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "社会总福利损失最大",
+    "ratio_report": 0.375,
+    "ratio_notes": 0.375
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "兼顾政府和居民的利益，更为灵活",
+    "ratio_report": 0.333,
+    "ratio_notes": 0.25
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "未考虑税收外部性，居民福利受损",
+    "ratio_report": 0.417,
+    "ratio_notes": 0.333
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "最灵活",
+    "ratio_report": 0.0,
+    "ratio_notes": 0.5
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "可以最大化政府和居民的利益",
+    "ratio_report": 0.5,
+    "ratio_notes": 0.417
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "土地和建筑物价值需分开评估，现实中可行性最差",
+    "ratio_report": 0.579,
+    "ratio_notes": 0.526
+   },
+   {
+    "idx": 1,
+    "dim": "analysis",
+    "span": "转变为",
+    "ratio_report": 0.5,
+    "ratio_notes": 0.5
+   },
+   {
+    "idx": 2,
+    "dim": "info_recall",
+    "span": "swarnajayanti gram swarozgar yojana",
+    "ratio_report": 0.5,
+    "ratio_notes": 0.5
+   }
+  ],
+  "absent": [
+   {
+    "idx": 2,
+    "dim": "info_recall",
+    "span": "food-for-work",
+    "ratio_report": 0.0,
+    "ratio_notes": 0.0
+   },
+   {
+    "idx": 2,
+    "dim": "info_recall",
+    "span": "rashtriya swasthya bima yojana",
+    "ratio_report": 0.25,
+    "ratio_notes": 0.25
+   },
+   {
+    "idx": 2,
+    "dim": "info_recall",
+    "span": "food-for-education",
+    "ratio_report": 0.0,
+    "ratio_notes": 0.0
+   },
+   {
+    "idx": 2,
+    "dim": "info_recall",
+    "span": "beggars",
+    "ratio_report": 0.0,
+    "ratio_notes": 0.0
+   },
+   {
+    "idx": 2,
+    "dim": "info_recall",
+    "span": "shasthyo shuroksha karmasuchi",
+    "ratio_report": 0.0,
+    "ratio_notes": 0.0
+   },
+   {
+    "idx": 2,
+    "dim": "analysis",
+    "span": "food-for-education",
+    "ratio_report": 0.0,
+    "ratio_notes": 0.0
+   },
+   {
+    "idx": 2,
+    "dim": "analysis",
+    "span": "stemming from a",
+    "ratio_report": 0.0,
+    "ratio_notes": 0.0
+   },
+   {
+    "idx": 3,
+    "dim": "info_recall",
+    "span": "数字，通往更美好世界的大门",
+    "ratio_report": 0.2,
+    "ratio_notes": 0.1
+   },
+   {
+    "idx": 3,
+    "dim": "info_recall",
+    "span": "非常高",
+    "ratio_report": 0.0,
+    "ratio_notes": 0.0
+   },
+   {
+    "idx": 4,
+    "dim": "info_recall",
+    "span": "dppk",
+    "ratio_report": 0.0,
+    "ratio_notes": 0.0
+   },
+   {
+    "idx": 4,
+    "dim": "info_recall",
+    "span": "10,000 rupee to 17,000 rupee",
+    "ratio_report": 0.0,
+    "ratio_notes": 0.0
+   },
+   {
+    "idx": 4,
+    "dim": "info_recall",
+    "span": "10 to 25 years",
+    "ratio_report": 0.0,
+    "ratio_notes": 0.0
+   }
+  ],
+  "notes_rewording": [
+   {
+    "idx": 2,
+    "dim": "analysis",
+    "span": "remote warehouse locations",
+    "ratio_report": 0.333,
+    "ratio_notes": 0.667
+   },
+   {
+    "idx": 2,
+    "dim": "analysis",
+    "span": "s mgnregs project under",
+    "ratio_report": 0.5,
+    "ratio_notes": 1.0
+   },
+   {
+    "idx": 2,
+    "dim": "analysis",
+    "span": "s mgnregs project as",
+    "ratio_report": 0.5,
+    "ratio_notes": 1.0
+   },
+   {
+    "idx": 2,
+    "dim": "analysis",
+    "span": "s mgnregs project due to",
+    "ratio_report": 0.5,
+    "ratio_notes": 1.0
+   },
+   {
+    "idx": 3,
+    "dim": "info_recall",
+    "span": "e-korea vision 2006",
+    "ratio_report": 0.333,
+    "ratio_notes": 0.667
+   },
+   {
+    "idx": 4,
+    "dim": "analysis",
+    "span": "s private sector), explaining that this creates a",
+    "ratio_report": 0.5,
+    "ratio_notes": 0.75
+   },
+   {
+    "idx": 6,
+    "dim": "info_recall",
+    "span": "issuer-pay model",
+    "ratio_report": 0.5,
+    "ratio_notes": 1.0
+   },
+   {
+    "idx": 6,
+    "dim": "presentation",
+    "span": "standardization level",
+    "ratio_report": 0.5,
+    "ratio_notes": 1.0
+   },
+   {
+    "idx": 9,
+    "dim": "analysis",
+    "span": "examining the flight-to-safety with the implied volatilities",
+    "ratio_report": 0.25,
+    "ratio_notes": 0.75
+   },
+   {
+    "idx": 9,
+    "dim": "analysis",
+    "span": "is gold a hedge or a safe haven? an analysis of stocks, bonds and gold",
+    "ratio_report": 0.571,
+    "ratio_notes": 0.714
+   },
+   {
+    "idx": 10,
+    "dim": "info_recall",
+    "span": "s goodness of fit, showing how much of the dependent variable",
+    "ratio_report": 0.5,
+    "ratio_notes": 0.75
+   },
+   {
+    "idx": 11,
+    "dim": "info_recall",
+    "span": "甩卖资产",
+    "ratio_report": 0.333,
+    "ratio_notes": 0.667
+   }
+  ]
+ }
+}

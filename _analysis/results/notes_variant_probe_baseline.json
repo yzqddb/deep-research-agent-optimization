@@ -1,0 +1,278 @@
+{
+ "census": "_analysis/results/doi_abstention_census_baseline.json",
+ "rows_scanned": 3092,
+ "candidates": 578,
+ "stages": {
+  "integer_only": 254,
+  "absent": 181,
+  "exact": 35,
+  "fewer_decimals_1": 99,
+  "fewer_decimals_2": 9
+ },
+ "real": 435,
+ "by_dim": {
+  "info_recall": {
+   "integer_only": 180,
+   "absent": 176,
+   "exact": 33,
+   "fewer_decimals_1": 88,
+   "fewer_decimals_2": 9
+  },
+  "analysis": {
+   "exact": 2,
+   "integer_only": 74,
+   "fewer_decimals_1": 10,
+   "absent": 5
+  },
+  "presentation": {
+   "fewer_decimals_1": 1
+  }
+ },
+ "detail": [
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "1000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "10000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "10000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "15000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "15000",
+   "stage": "exact",
+   "dim": "analysis"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "20000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "30000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 5,
+   "id": "task52",
+   "claim": "10000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 42,
+   "id": "task17+",
+   "claim": "50000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 55,
+   "id": "task22",
+   "claim": "3900",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 73,
+   "id": "task28+",
+   "claim": "129375",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 73,
+   "id": "task28+",
+   "claim": "15883",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 73,
+   "id": "task28+",
+   "claim": "2250",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 73,
+   "id": "task28+",
+   "claim": "2869",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 73,
+   "id": "task28+",
+   "claim": "4050",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 73,
+   "id": "task28+",
+   "claim": "5874",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 73,
+   "id": "task28+",
+   "claim": "97238",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 89,
+   "id": "task83",
+   "claim": "1660",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 94,
+   "id": "task35+",
+   "claim": "1000",
+   "stage": "exact",
+   "dim": "analysis"
+  },
+  {
+   "idx": 104,
+   "id": "task40",
+   "claim": "10000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 108,
+   "id": "task44+",
+   "claim": "10000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 111,
+   "id": "task42+",
+   "claim": "116762",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 111,
+   "id": "task42+",
+   "claim": "67077",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 111,
+   "id": "task42+",
+   "claim": "67077",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 120,
+   "id": "task47+",
+   "claim": "1053",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 120,
+   "id": "task47+",
+   "claim": "1198",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 120,
+   "id": "task47+",
+   "claim": "1216",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 120,
+   "id": "task47+",
+   "claim": "1877",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 120,
+   "id": "task47+",
+   "claim": "2077",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 120,
+   "id": "task47+",
+   "claim": "2510",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 120,
+   "id": "task47+",
+   "claim": "3991",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 120,
+   "id": "task47+",
+   "claim": "4425",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 120,
+   "id": "task47+",
+   "claim": "4702",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 122,
+   "id": "task46",
+   "claim": "5000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 130,
+   "id": "task98+",
+   "claim": "20000",
+   "stage": "exact",
+   "dim": "info_recall"
+  }
+ ]
+}

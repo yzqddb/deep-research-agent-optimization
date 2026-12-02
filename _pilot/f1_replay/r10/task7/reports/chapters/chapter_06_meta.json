@@ -1,0 +1,39 @@
+{
+  "chapter_id": 6,
+  "chapter_title": "存量模式构建：房产税征收范围与租赁税收减免",
+  "chapter_goals": [
+    "说明对第二套普通商品房及改善型住房征收房产税",
+    "说明对租赁性房产提供税收减免的目标与防套利要求"
+  ],
+  "sections_description": "1. 存量房产税的征收范围\n- 首套普通商品房免征或低负担\n- 对第二套普通商品房征收房产税\n- 对改善型住房（容积率<1.0或面积>144㎡）征收房产税\n2. 渐进征收的技术路径\n- 按套数、面积或评估值累进；评估能力建设\n- 上海、重庆2011年试点对合并财产征税的经验与局限\n3. 租赁性房产的税收减免\n- 目标：扩大合规长租供给\n- 风险：虚假租赁与优惠套利\n4. 存量税基的替代潜力\n- 宽税基房产税理论覆盖比例区间",
+  "candidate_evidence": [
+    "a6fce1",
+    "3bf678",
+    "02b0b2",
+    "87eeeb",
+    "55f68c",
+    "21d439",
+    "737cfd",
+    "06a12d"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:00:28",
+  "reranked_evidence": [
+    "a6fce1",
+    "3bf678",
+    "87eeeb",
+    "02b0b2",
+    "21d439",
+    "55f68c",
+    "737cfd",
+    "06a12d"
+  ],
+  "cited_urls": [
+    "https://www.sohu.com/a/692307880_828724",
+    "http://www.news.cn/politics/2021-10/23/c_1127988515.htm",
+    "https://www.shui5.cn/article/87/141326.html",
+    "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+    "http://www.crfoundation.org/filesCser/201202.pdf"
+  ]
+}

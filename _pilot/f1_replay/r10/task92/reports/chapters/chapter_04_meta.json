@@ -1,0 +1,28 @@
+{
+  "chapter_id": 4,
+  "chapter_title": "Deep Learning-Based Methods",
+  "chapter_goals": [
+    "Present Table 3 for deep learning methods using the single source-verified record at full fidelity.",
+    "Record the exact verified attributes of the Two-Stream ConvNet architecture including the fact that no numeric accuracy appears in the retrieved text.",
+    "List the remaining architecture anchors as unverified leads only."
+  ],
+  "sections_description": "1. Verified anchor: Two-Stream Convolutional Networks for Action Recognition in Videos\n- Exact source spelling; arXiv identifier 1406.2199; submitted 9 Jun 2014 (v1), last revised 12 Nov 2014 (v2); submission author line Karen Simonyan; year 2014, inside the cutoff.\n- Architecture: spatial stream on single frames for appearance, temporal stream on multi-frame dense optical flow for motion; three-fold contribution including multi-frame dense-flow ConvNet training and multi-task learning across two action classification datasets to increase training data.\n- Datasets stated on source: UCF-101 and HMDB-51.\n- Results language on source: purely qualitative ('competitive with the state of the art', 'exceeds by a large margin previous attempts to use deep nets for video classification'); no numeric UCF-101/HMDB51 score, no evaluation protocol, Weizmann not mentioned.\n2. Table 3: Deep Learning-Based Methods (Method with citation | Year | Abstract (Core Technique) | Dataset)\n- One fully populated verified row; remaining families flagged unverified.\n3. Unverified architecture leads (annex, not assertions)\n- LRCN (Donahue et al.), C3D (Tran et al.), TSN (Wang et al.), I3D (Carreira & Zisserman), R(2+1)D (Feichtenhofer et al.), TRN (Zhou et al.), ActionConvlSTM (Girdhar et al.), video INCEPTION (Qiao et al.), Non-local/compact bilinear (Wang et al., CVPR 2017).\n4. Why the fusion/multi-task insight matters\n- The two-stream design explicitly positions learned streams as a data-driven generalisation of hand-crafted motion representations.",
+  "candidate_evidence": [
+    "8956b5",
+    "747cd0",
+    "0996a6"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:17",
+  "reranked_evidence": [
+    "8956b5",
+    "747cd0",
+    "0996a6"
+  ],
+  "cited_urls": [
+    "https://arxiv.org/abs/1406.2199",
+    "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_Non-Local_Compact_Bilinear_CVPR_2017_paper.pdf",
+    "https://arxiv.org/abs/1607.02276"
+  ]
+}

@@ -1,0 +1,9 @@
+[score-watch 19:58:36] watching r1b (cwd <HOST_WORKSPACE>/ms-agent/ms-agent) and r2b (cwd <HOST_WORKSPACE>/ms-agent-r2)
+[score-watch 21:20:38] both runners exited
+[score-watch 21:20:38] r1b: dirs=12 reports=12
+[score-watch 21:20:38] r2b: dirs=12 reports=12
+[score-watch 21:20:38] starting score_postfix.sh (r1b, r2b)
+[abort] a run_evaluation.py is already running; wait for it (one judge at a time)
+988682 <HOST_WORKSPACE>/ms-agent/venv/bin/python run_evaluation.py --pdf_dir report_ms_deepresearch_v2_r1b --out_jsonl result_ms_deepresearch_v2_r1b.jsonl --tasks_jsonl tasks_and_rubrics.jsonl --chunk_size 8 --max_workers 5 --log_file run_eval_ms_deepresearch_v2_r1b.log
+[score-watch 21:20:38] score_postfix.sh exited rc=2
+[score-watch 21:20:38] done

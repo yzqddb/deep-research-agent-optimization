@@ -1,0 +1,57 @@
+{
+  "chapter_id": 6,
+  "chapter_title": "土地公有制下四种房地产税收制度的比较",
+  "chapter_goals": [
+    "构建四行比较表：对土地征税、对建筑物征税、土地与建筑物统一征税、土地与建筑物差别税率",
+    "每行给出优点、缺点与主要受益者",
+    "结合公共土地所有制背景说明适用边界"
+  ],
+  "sections_description": "### 6.1 四种税制的理论特征与实证记录\n- 对土地征税(LVT)：固定供给近零无谓损失、亨利·乔治定理、Friedman/Vickrey支持；缺点为收入上限、公平性争议、丹麦准实验显示税负部分转嫁租户且更累退、公共土地已预收地租时存在重复收费问题。\n- 对建筑物征税：评估简便；缺点为抑制投资更新、密度/蔓延效应、税基折旧。\n- 统一征税：税基广、收入稳定；评价与归宿争议（benefit view vs new view）。\n- 差别税率(split-rate)：降低建设惩罚、鼓励集约利用，宾州匹兹堡/哈里斯堡面板证据；反例奥克兰，外推受限。\n### 6.2 比较表\n- Markdown表格，列：税收制度 | 优点 | 缺点 | 主要受益者；四行分别对应上述四种制度，所有单元格必须填入具体内容。\n### 6.3 与中国土地公有制的适配\n- 中国土地出让金本质是未来地租的资本化预收，土地税与国家地租存在功能重叠；上海/重庆试点针对合并物业价值征税。",
+  "candidate_evidence": [
+    "3c6c41",
+    "3d83f3",
+    "f6b195",
+    "5a3d07",
+    "a2244d",
+    "02b0b2",
+    "10c311",
+    "30d522",
+    "a71c5e",
+    "5910db",
+    "4bfe45",
+    "668ba6"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:59:40",
+  "reranked_evidence": [
+    "3c6c41",
+    "3d83f3",
+    "f6b195",
+    "5a3d07",
+    "a2244d",
+    "10c311",
+    "02b0b2",
+    "5910db"
+  ],
+  "cited_urls": [
+    "https://www.econlib.org/library/Enc/bios/George.html",
+    "https://en.wikipedia.org/wiki/Henry_George_theorem",
+    "https://www.maxwell.syr.edu/docs/default-source/research/cpr/property-tax-webinar-series/incidence-efficiency-of-land-value-taxation-2024-11-accessible.pdf",
+    "https://www.lincolninst.edu/publications/articles/who-pays-property-tax",
+    "https://taxfoundation.org/research/all/state/property-tax-relief-reform-options",
+    "https://itep.org/land-value-taxes-how-smart-policy-design-can-advance-progressive-goals",
+    "https://landeconomics.org/lvt-legislation/pennsylvania",
+    "https://gwern.net/doc/economics/georgism/1969-oates.pdf",
+    "https://cooperative-individualism.org/shoup-donald_the-effect-of-shifting-the-property-tax-base-1977-feb.pdf",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2014/04/greening-the-property-tax_g17a247b/5jz5pzw9mwzn-en.pdf",
+    "https://matthewturner.org/ec2410/readings/Breuckner_Kim_ITPF_2003.pdf",
+    "https://www.nber.org/system/files/chapters/c11350/c11350.pdf",
+    "https://www.lincolninst.edu/publications/articles/chinas-property-tax-reform",
+    "https://www.lincolninst.edu/app/uploads/legacy-files/pubfiles/collecting-land-value-public-land-leasing_0.pdf",
+    "https://www.unescap.org/sites/default/files/Day%202%20Session%204_Zheng%20Jian_Land%20lease%20in%20China.pdf",
+    "https://www.piie.com/research/piie-charts/2024/chinese-local-governments-reliance-land-revenue-drops-property-downturn",
+    "https://english.ckgsb.edu.cn/knowledge/professor_analysis/series-chinas-real-estate-problem-4-land-finance-and-local-government-revenue-structures",
+    "https://www.oecd.org/en/publications/making-property-tax-reform-happen-in-china_bd0fbae3-en/full-report/component-5.html"
+  ]
+}

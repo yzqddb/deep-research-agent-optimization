@@ -1,0 +1,3911 @@
+{
+ "tasks": "tasks_and_rubrics.jsonl",
+ "window": 200,
+ "max_df": 5,
+ "regex": "census",
+ "arms": {
+  "baseline": {
+   "arm_dir": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_baseline/ms_deepresearch_v2_baseline",
+   "files": 132,
+   "refusals": 146,
+   "in_rubric": 142,
+   "off_rubric": 4,
+   "task_without_tokens": 0,
+   "in_rubric_share": 0.9726027397260274,
+   "per_task": {
+    "2": {
+     "refusals": 9,
+     "in_rubric": 9,
+     "off_rubric": 0
+    },
+    "4": {
+     "refusals": 9,
+     "in_rubric": 9,
+     "off_rubric": 0
+    },
+    "6": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "17": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "20": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "22": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "26": {
+     "refusals": 1,
+     "in_rubric": 0,
+     "off_rubric": 1
+    },
+    "28": {
+     "refusals": 2,
+     "in_rubric": 1,
+     "off_rubric": 1
+    },
+    "32": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "34": {
+     "refusals": 2,
+     "in_rubric": 2,
+     "off_rubric": 0
+    },
+    "36": {
+     "refusals": 4,
+     "in_rubric": 4,
+     "off_rubric": 0
+    },
+    "39": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "40": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "42": {
+     "refusals": 2,
+     "in_rubric": 2,
+     "off_rubric": 0
+    },
+    "44": {
+     "refusals": 3,
+     "in_rubric": 3,
+     "off_rubric": 0
+    },
+    "45": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "46": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "50": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "52": {
+     "refusals": 2,
+     "in_rubric": 2,
+     "off_rubric": 0
+    },
+    "54": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "61": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "64": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "68": {
+     "refusals": 5,
+     "in_rubric": 4,
+     "off_rubric": 1
+    },
+    "69": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "70": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "72": {
+     "refusals": 2,
+     "in_rubric": 2,
+     "off_rubric": 0
+    },
+    "74": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "80": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "82": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "86": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "89": {
+     "refusals": 36,
+     "in_rubric": 36,
+     "off_rubric": 0
+    },
+    "92": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "102": {
+     "refusals": 7,
+     "in_rubric": 7,
+     "off_rubric": 0
+    },
+    "107": {
+     "refusals": 24,
+     "in_rubric": 24,
+     "off_rubric": 0
+    },
+    "108": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "111": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "114": {
+     "refusals": 2,
+     "in_rubric": 2,
+     "off_rubric": 0
+    },
+    "119": {
+     "refusals": 1,
+     "in_rubric": 0,
+     "off_rubric": 1
+    },
+    "124": {
+     "refusals": 2,
+     "in_rubric": 2,
+     "off_rubric": 0
+    },
+    "125": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "127": {
+     "refusals": 3,
+     "in_rubric": 3,
+     "off_rubric": 0
+    },
+    "128": {
+     "refusals": 4,
+     "in_rubric": 4,
+     "off_rubric": 0
+    },
+    "132": {
+     "refusals": 3,
+     "in_rubric": 3,
+     "off_rubric": 0
+    }
+   },
+   "examples": [
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "invisible",
+      "payment"
+     ],
+     "context": "male enumerators taking answers at the doorstep from purdah-observing women prevented any visual assessment of household status [1][4]. Registration itself shifted costs onto the poor: self-reported, unverified data with no home visits; a static census-style registry until 2020 that made the newly poor invisible; tehsi"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "eligible",
+      "members"
+     ],
+     "context": "y lists are drawn up by Union Committees headed by the Union Chairman and composed of ward members, local worthies and the single union social worker — a politically constituted body deciding against unverifiable rules [1][2]. Centre for Policy Dialogue's 2023 field study across 29 upazilas estimates leakage at 10–40 p"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "exclusion",
+      "nepal"
+     ],
+     "context": "-style food streams — appear only incidentally in this evidence base, so their exclusion records cannot be assessed at programme level here; the cross-programme findings on Union Committee selection, unverifiable criteria and suppressed grievance channels suggest the mechanisms generalise, but that inference is not dir"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "allocated",
+      "elite",
+      "patronage"
+     ],
+     "context": "pensioner unchanged since 2006 deliver inclusion on paper and negligible protection in fact [5][6][1]. ### 6.2 Elite capture: scarcity allocated through patronage Where lists are short and criteria unverifiable, local powerholders decide. In Bangladesh, final old-age and widow-allowance lists require the approval of th"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "beneficiaries",
+      "ultra-poor"
+     ],
+     "context": "gladesh, final old-age and widow-allowance lists require the approval of the local Member of Parliament, selection runs through Union Committees headed by the chairman, and influential locals exploit unverifiable replacement rules to clear beneficiaries \"to make space for new entrants they want to favor\" [6][7]. Ultra-"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "exclusion",
+      "karnataka",
+      "pensions",
+      "poverty",
+      "targeting"
+     ],
+     "context": "pending in Karnataka (34,499), while Unnikrishnan's analysis showed political connection predicted receipt of social pensions [12][13]. The common grammar is identical: a discretionary committee, an unverifiable criterion, and a scarce list. ### 6.3 Targeting errors: the double miss of poverty measurement Measured excl"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "below",
+      "beneficiaries",
+      "exclusion",
+      "poorest",
+      "poverty",
+      "quintile"
+     ],
+     "context": "erty measurement Measured exclusion and inclusion errors appear wherever targeting was evaluated. VGD reached only 43 per cent of beneficiaries from the poorest rural quintile because its criteria — unverifiable landlessness below 0.15 acres, disability status with no poverty link, and female-headedness, which in Bangl"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "cash",
+      "exclusion",
+      "poorest",
+      "quintile",
+      "ultra-poor",
+      "widows"
+     ],
+     "context": "istance | Widows, orphans, disabled, minorities; opaque lists, no published beneficiary counts [24] | | Bangladesh | VGD | Food/cash + training for ultra-poor women | Reaches 43% of poorest quintile; unverifiable criteria, remittance-misled FHH rule [14][15] | | Bangladesh | CFPR/TUP | Graduation asset transfer | BRAC "
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "excluded",
+      "gandhi",
+      "mahatma"
+     ],
+     "context": "rowest one: in every programme where both the rules and the records were examined, the poor were excluded less by fraud or indifference at the centre than by the ordinary operation of rationed lists, unverifiable criteria, documentary gates and the local power those conditions create. ## References [1] Comptroller and "
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "employee",
+      "eobi",
+      "minimum",
+      "pension",
+      "self-employed",
+      "voluntary"
+     ],
+     "context": "f the prescribed minimum wage; the employee share was abolished in Sindh), and the minimum monthly pension rose from Rs 5,250 (2018 documentation) to Rs 8,500 (2019), with higher figures reported but unverified for early 2025 [15][16][14]. Self-employed workers, family labor, most agricultural workers and domestic work"
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "minimum",
+      "pension",
+      "retirement"
+     ],
+     "context": "(also 50 with 25 years, any age with 45 years), compulsory separation at 65 extendable to 70 for specified posts, and the minimum pension figures (₱1,300/₱2,400 vs commonly cited ₱1,500–₱2,000+) are unverified [19][18]. Uniformed services (PNP/BFP/BEA) run separate service-length DB pensions with no minimum age, fields"
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "accrual",
+      "cap",
+      "capped",
+      "exact",
+      "gap",
+      "pension"
+     ],
+     "context": "f): the monthly pension is a percentage of final salary based on period of service, but the exact accrual fraction is unreconciled across sources — commonly cited 1/55th (variant 1/60th) per year, an unverifiable claim of 1/600 per month capped at two-thirds, and HelpAge's 85–90% replacement after 30 years — so the num"
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "base",
+      "pension",
+      "sri",
+      "thailand",
+      "thailand's"
+     ],
+     "context": "ntributory assistance flows through Samurdhi and the Elderly Assistance Programme (historically LKR 500–1,000, raised to LKR 1,400 in 2016 and reportedly LKR 3,000 in later budgets; early-2025 levels unverified) [22]. Only about 30% of Sri Lankans aged 60+ received any pension or allowance in the base years surveyed; t"
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "base",
+      "cap",
+      "capped",
+      "exact",
+      "indonesia",
+      "minimum"
+     ],
+     "context": "th initially; ≈Rp 10.5 million by 2025) [3] | Unavailable (no statutory minimum stated in PP 45/2015 Art. 17) | Unavailable (implicit cap via capped wage base) | 15 years commonly cited; exact clause unverified against Arts. 18–20 [3] | | Indonesia | TASPEN civil-servant pension | Public (PNS) | Unavailable (tiered per"
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "civil",
+      "malaysia",
+      "maximum",
+      "pension",
+      "pensionable",
+      "salary"
+     ],
+     "context": "t basic salary not verified against primary text) | Last drawn basic salary (final-salary DB); participant 4.75% + government 9.25% of basic salary [4] | Unavailable | Commonly cited maximum ~70–80%, unverified [4] | Unavailable | | Malaysia | Civil Service Pension (Pensions Act 1980 / KWAP) | Public (pensionable offic"
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "cap",
+      "lanka",
+      "retirement",
+      "sri"
+     ],
+     "context": "ar of creditable service [19][18] | Average monthly compensation during highest-scoring consecutive 36-month period [19] | Reported ₱1,300 (<20 yrs) / ₱2,400 (≥20 yrs); commonly cited ₱1,500–₱2,000+; unverified [19][18] | Unavailable (no statutory cap identified in evidence) | 15 years (with optional retirement at 60; "
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "benefit",
+      "gaps",
+      "lanka's",
+      "pension",
+      "seven",
+      "sri"
+     ],
+     "context": "benefit with no DB pension [4]. Across all seven countries, the non-contributory floors arrive late (Vietnam universally only at 80; Sri Lanka's EAP historically LKR 500–3,000 with early-2025 levels unverified; Thailand's OAA THB 600–1,000) and are small enough that they mitigate destitution rather than close protectio"
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "eobi",
+      "gsis",
+      "minimum",
+      "pakistan's",
+      "pension"
+     ],
+     "context": "s (RA 11136 vs RS 2520), the ₱30,000 MSC ceiling is used for early 2025 with the ₱35,000 increase recorded as effective April 2025 — at the edge of the cutoff — and the GSIS minimum pension is marked unverified [17][18][19]. (4) Pakistan's EOBI minimum pension is presented as a dated range (Rs 5,250 in 2018, at least R"
+    },
+    {
+     "idx": 6,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "bonds",
+      "cbi",
+      "disclosure",
+      "proceeds"
+     ],
+     "context": "hina's labelled green bonds were admitted to the CBI database, leaving roughly 38% that failed or were pending, with USD 6.0 billion (RMB 38.6 billion) still unresolved as of end-February 2022 due to insufficient disclosure [4]. The three recurring failure reasons — proceeds used for general working capital unrelated t"
+    },
+    {
+     "idx": 17,
+     "match": "待核实",
+     "cls": "in_rubric",
+     "shared": [
+      "schnet",
+      "图神",
+      "性质",
+      "据库"
+     ],
+     "context": "现 Ta 多性质并正确预测 BCC Ta 螺位错迁移的 Peierls 势垒（简单经验势无法做到）[15]。需要说明的是，将 SNAP 扩展为深度版本的 deep-SNAP（Clement–Thompson–Isayev，训练于剑桥结构数据库 CSD）的具体卷期/DOI 在本次检索未能从官方来源直接核实，故正文仅引用已核实的 Thompson 等 2015 原始论文，deep-SNAP 细节标注为待核实[15]。作为对照的多项式线性势 MTP（Curtarolo 等, PRL 110, 225502, 2013）虽常被 SNAP/GAP 文献引用，但本轮未单独建立一手证据卡，此处仅作谱系注记而不展开[2]。 ### 2.4 端到端图"
+    },
+    {
+     "idx": 20,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "fields",
+      "magnetoreceptor",
+      "pair",
+      "radical",
+      "retina",
+      "suggesting"
+     ],
+     "context": "id *not* disrupt orientation, even though homogeneous stationary-coil fields did [9] — suggesting either that the magnetoreceptor is not confined to the illuminated retina or that the local field was insufficient. Second, the efficacy of ~1 nT RF fields lacks theoretical explanation: as reviewers note, \"at the theoreti"
+    },
+    {
+     "idx": 22,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "competitiveness",
+      "evs",
+      "fuel",
+      "incentives"
+     ],
+     "context": "on outweighed fuel savings in almost every city, so both federal and state incentives were necessary for competitiveness — although their exact per-city dollar figures sit behind a paywall and remain unverified here [6]. Utilisation is the variable that most often flips the sign. The ICCT ride-hailing study, examining "
+    },
+    {
+     "idx": 26,
+     "match": "insufficient",
+     "cls": "off_rubric",
+     "shared": [],
+     "context": "[11]; polyphosphates aggravate this because hydrolysis accelerates sharply approaching 80 °C, releasing extra ortho in situ [31]. Low-hardness water performs poorly below roughly 35 ppm CaCO₃, where insufficient buffering destabilizes films [4]. Environmentally, eutrophication-driven phosphorus discharge permits restri"
+    },
+    {
+     "idx": 28,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "below",
+      "pump",
+      "remain"
+     ],
+     "context": "RITZ up to ~1 MW/unit), huge installed pump base, familiar technology preferred by risk-averse buyers [11][12][13][20] | Standardised products trade energy capture for price; reverse-mode performance unverifiable before purchase; potentials below ~50 kW remain untapped largely due to missing data [27][30] | ### 2.2 Not"
+    },
+    {
+     "idx": 28,
+     "match": "insufficient",
+     "cls": "off_rubric",
+     "shared": [],
+     "context": "gulation whatsoever — deliberately minimises pressure loss to preserve pipeline hydraulics; emerging pico-scale technology; test rankings conflict with blockage conditions and design documentation is insufficient; treat all values as provisional [34][36] | | **Hydrodynamic screw (other relevant type)** | Reaction-like "
+    },
+    {
+     "idx": 32,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "chromatography",
+      "crystal",
+      "crystals",
+      "mol",
+      "nst",
+      "spectroscopy"
+     ],
+     "context": "| Atomic-absorption spectroscopy + flame photometry *(direct)* | Elemental Li and Nb concentrations → Li/Nb | Kamalsingh 1998: fixes crystal Li/Nb (0.948→0.980) ↔ Li⁺ vacancy (4.96→1.88 %); precision insufficient alone for fine nST grading, hence used to calibrate proxies [5] | | Ion chromatography *(direct)* | Li cont"
+    },
+    {
+     "idx": 34,
+     "match": "not found",
+     "cls": "in_rubric",
+     "shared": [
+      "exists",
+      "hitl",
+      "impossible",
+      "official",
+      "simulation",
+      "sitl"
+     ],
+     "context": "is a normal integration path. **Moderate** means a functional path exists but the control model is narrower or documentation is thinner. **Limited** means the capability is indirect, third-party, or not found in official materials reviewed by the cutoff. A negative finding is bounded: it does not prove that a community"
+    },
+    {
+     "idx": 34,
+     "match": "not found",
+     "cls": "in_rubric",
+     "shared": [
+      "autopilot",
+      "companion",
+      "exists",
+      "official",
+      "ros"
+     ],
+     "context": "part of the normal integration path. **Moderate** means a functional path exists but the control model is narrower or documentation is thinner. **Limited** means support is indirect, third-party, or not found in the official materials reviewed. In the scenarios column, descriptions identify common best fits rather than"
+    },
+    {
+     "idx": 36,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "quantum"
+     ],
+     "context": "| Quantum key distribution network interworking – Framework | 09/2022 | Q16/13 | | Y.3811 | Quantum key distribution networks – Functional architecture for quality of service assurance | 2022 (month unverified) | Q6/13 | | Y.3812 | Quantum key distribution networks – Requirements for machine learning based quality of s"
+    },
+    {
+     "idx": 36,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "quantum",
+      "september"
+     ],
+     "context": "for quality of service assurance | 2022 (month unverified) | Q6/13 | | Y.3812 | Quantum key distribution networks – Requirements for machine learning based quality of service assurance | 2022 (month unverified) | Q6/13 | At least six recommendations in the table were new during calendar year 2022: Y.3807, Y.3808 and Y."
+    },
+    {
+     "idx": 36,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "entries",
+      "items",
+      "itu-t",
+      "qkd"
+     ],
+     "context": "- **Month-level uncertainty.** Approval months for Y.3811 and Y.3812 could not be verified within 2022 at finer granularity than \"2022\"; they are reported as year-only entries rather than assigned an unverified month. - **Boundary-straddling items.** The ITU-T work item X.sec_QKD_profr was actively developed by identif"
+    },
+    {
+     "idx": 36,
+     "match": "Unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "earlier",
+      "ieee",
+      "qkd"
+     ],
+     "context": "to the in-force set (final count: twelve) and confirmed that GS QKD 006, 009, 010 and 013 had no published version at the cutoff. Earlier notes claiming those numbers as published were erroneous. - **Unverifiable dates.** The formation date of the IEEE 802.11 post-quantum-cryptography study effort relative to the cutof"
+    },
+    {
+     "idx": 39,
+     "match": "待核实",
+     "cls": "in_rubric",
+     "shared": [
+      "cnn",
+      "mae",
+      "mmhg",
+      "rgb",
+      "rmse",
+      "估计"
+     ],
+     "context": "试者可用的结果进一步说明：在普通 RGB 相机上稳定提取足以反演氧合的色度信号，其**信号可用性**问题先于精度问题存在[37]。专家评估时应重点核查训练/测试集中低氧样本占比，并对任何\"正常区间高准确\"结论保持审慎。 --- ## 6. 证据质量、冲突与综合研判 ### 6.1 已识别的证据冲突及其处置 本报告在证据核验过程中共识别并记录了六类冲突或口径分歧，处置方式如下。 第一，**待核实的血压文献线索**。Hamoud 等的 CNN 血压估计（SBP MAE 13.749 mmHg、RMSE 14.833 mmHg；模型组合 SBP MAE 15.121 mmHg）仅见于后续论文 arXiv:2401.04560 的对比表转述"
+    },
+    {
+     "idx": 40,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "attacks",
+      "authentication",
+      "channel",
+      "defenses"
+     ],
+     "context": "dentification/authentication-type tasks through universal perturbation. Because these attacks corrupt the measurement at the transmitter or channel level, defenses that only harden the classifier are insufficient; the natural mitigations are authenticated channel-estimation integrity and confidentiality of pilot struct"
+    },
+    {
+     "idx": 42,
+     "match": "not found",
+     "cls": "in_rubric",
+     "shared": [
+      "appcube's",
+      "appmaster's",
+      "bakery's",
+      "compliance",
+      "pricing",
+      "vendor"
+     ],
+     "context": "g Several caveats apply to Table 1. AppCube's post-rebrand pricing and any independent international review corpus could not be located; AppMaster's formal compliance certifications (SOC 2/ISO) were not found; and UI Bakery's capability list was inferred from its integrations, pricing, and self-hosted pages because its"
+    },
+    {
+     "idx": 42,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "low-code"
+     ],
+     "context": "ance and skills, not tooling: a 2024 Gartner survey found 43% of citizen-development initiatives had been scaled back, paused, or shut down, with 61% of those lacking formal governance and 44% citing insufficient training [40]. Meanwhile professional developers largely abstain — 86.3% used no low-code platform in 2024 "
+    },
+    {
+     "idx": 44,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "flight",
+      "lcvx"
+     ],
+     "context": "through the available bibliographic lookups, so this survey grounds the methodology in the verifiable Automatica 2011, TCST 2013, SCL 2012, and Automatica 2014 sources and treats that attribution as unverified [30]. ### 3.4 Documented applications through 2022 (flight versus simulation) Applications of the LCvx lineage"
+    },
+    {
+     "idx": 44,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "flight",
+      "mission",
+      "rocket",
+      "shepard",
+      "xombie"
+     ],
+     "context": "im operational deployment of any method on a named commercial rocket: the New Shepard association traces to post-2022 retrospectives describing pre-2022 work and is treated as literature-reported and unverified here [29], while the Xombie results are correctly characterized as a reported flight demonstration rather tha"
+    },
+    {
+     "idx": 44,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "convexification",
+      "dynamics",
+      "gusto",
+      "lossless"
+     ],
+     "context": "rnal of Guidance, Control, and Dynamics*, 2020. https://arc.aiaa.org/doi/10.2514/1.G004536 30. OpenAlex Works API, title search \"lossless convexification\" (bibliographic verification used to flag the unverified Ackerman & Akella attribution). https://api.openalex.org/works?filter=title.search:lossless%20convexification"
+    },
+    {
+     "idx": 45,
+     "match": "未能获取",
+     "cls": "in_rubric",
+     "shared": [
+      "kubernetes",
+      "rlsk",
+      "容器",
+      "度器",
+      "度算",
+      "统理"
+     ],
+     "context": "集群环境和人类指令做任何先验假设；论文明确表述\"We implement our scheduler based on Kubernetes, and conduct simulations to evaluate the performance\"，即基于Kubernetes实现、但以仿真评估性能[5]。关于性能，公开可核验的摘要层面仅有定性结论\"RLSK可以优于传统调度算法\"，全文位于付费墙后，未能获取任何具体百分比或绝对数值；因此本报告不为RLSK补充任何数字，仅将其作为\"Kubernetes实现+仿真评估+定量证据缺口\"的代表案例记录[5]。 **Yang & Chen的LSTM+Grey模型调度器**发表于IEEE ISKE"
+    },
+    {
+     "idx": 46,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "scaling",
+      "workloads"
+     ],
+     "context": "troduces a spike) [2]. A time-series study of Kubernetes scaling documents this failure mode directly, finding that the default HPA \"cannot achieve timely scaling when workloads fluctuate, leading to insufficient resource allocation and potential service disruptions\" [3]. As a concrete counterpoint, a predictive Holt-W"
+    },
+    {
+     "idx": 50,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "longest",
+      "lru",
+      "newly",
+      "reactive",
+      "recently",
+      "replace"
+     ],
+     "context": "stic used to pick a victim, not in their reactive admission model. - **LRU (Least Recently Used)** - *Working principle:* Keep a record of the last access time of each cached item; when storage is insufficient, replace the content with the longest idle time by the newly requested content [1][5]. Admission occurs on a m"
+    },
+    {
+     "idx": 52,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "chatgpt's",
+      "march",
+      "openai"
+     ],
+     "context": "s in a model's training set [43]. Second, operational data handling: ChatGPT's early Italian GPDP suspension (late March–April 2023) centered on inadequate legal basis for collecting minors' data and insufficient data-retention transparency; OpenAI restored service by implementing age verification and privacy commitmen"
+    },
+    {
+     "idx": 52,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "districts"
+     ],
+     "context": "ot mere use [56]. This literature was, as of May 2023, mostly correlational or theoretical; no longitudinal causal study of ChatGPT-era deskilling existed, so the honest label is \"credible mechanism, insufficient outcome data\" [53][54][55][56]. ### 3.8 Governance Immaturity and Labor Displacement Finally, structural ri"
+    },
+    {
+     "idx": 54,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "ways"
+     ],
+     "context": "he strongest topical matches appeared only after November 2024 and had to be excluded, itself diagnostic of how recent this research line is . Finally, screening discipline cut both ways: low-tier or unverifiable venues were rejected even when population-matched, so the vetted set may under-represent studies published "
+    },
+    {
+     "idx": 61,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "tutor",
+      "与学",
+      "与影",
+      "响因",
+      "增益",
+      "对照"
+     ],
+     "context": "比较中，88名学生使用含进度图表和提示的版本或不含这些功能的版本；报告称前后测增益分别约为9%和0%，差异达到p<.05。该研究家族还比较了“Work Together”与“Help”按钮表述、自适应与随机选题等。结果为具体功能提供初步组件级证据，但案例主要来自同一研究团队，样本和情境有限，不能据此概括所有ITS。[14] ### ITS vs. No control：未发现合格案例 本轮检索未找到2009—2024年K-12 ITS实证研究中真正不接受教学的空白对照案例。最接近的“No tutor”条件仍保留课堂常规教学；ASSISTments和Cognitive Tutor的BAU组也继续教学。因此本类别没有可提供的K-12效应"
+    },
+    {
+     "idx": 64,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "batf",
+      "dysfunction",
+      "inhibitory",
+      "irf4",
+      "marker",
+      "persistent"
+     ],
+     "context": "l, whereas in vivo TOX overexpression produced genuine dysfunction [9]. This uncoupling of inhibitory receptor expression from functional impairment highlights that surface marker expression alone is insufficient to declare in-vitro equivalence to in-vivo Tex. **Transcription factor circuits.** The self-reinforcing IRF"
+    },
+    {
+     "idx": 68,
+     "match": "to be verified",
+     "cls": "in_rubric",
+     "shared": [
+      "dimension",
+      "reasoning",
+      "xai"
+     ],
+     "context": "lainability mechanism [8]. For the purposes of this report, \"AI reasoning\" refers to the behavioral-capability and rationale-artifact senses, and readers should treat any emitted rationale as a claim to be verified, not as proof of sound processing. ### 2.5 Table 1 — Comparison of the three concepts | Dimension | AI Tr"
+    },
+    {
+     "idx": 68,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "ai-sdm",
+      "sdm"
+     ],
+     "context": "knowledge [20]. The National Academy of Medicine / Institute of Medicine's 2014 perspective synthesizes six structural barriers — including time pressure, lack of role clarity, absent incentives, and insufficient decision-support infrastructure — that have kept SDM adoption lagging despite decades of evidence [20]. Thi"
+    },
+    {
+     "idx": 68,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "ai-sdm",
+      "outcome"
+     ],
+     "context": "esearch; its scope (improving risk communication, recognizing patterns in individual patient data, recommending personalized treatment) is known only through citations, leaving the pillar list itself unverified [6][22]. Third, as of this writing there is no randomized-trial-level outcome evidence demonstrating that AI-"
+    },
+    {
+     "idx": 68,
+     "match": "unverif",
+     "cls": "off_rubric",
+     "shared": [],
+     "context": "nts all nine dimensions together [6][22]. Finally, specific primary artifacts were not openly retrievable — notably the full \"ten pillars\" list — leaving parts of the field's own framework literature unverified [6]. ### 6.3 Implications for different audiences For **learners**, the priority is terminological discipline"
+    },
+    {
+     "idx": 68,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "encounter",
+      "xai"
+     ],
+     "context": "ures, yet adoption has lagged because of persistent structural barriers — inconsistent measurement, uneven training, competing encounter agendas, unsolved EHR integration, investment uncertainty, and insufficient aid access [17][20][16]. XAI offers a model-inspection layer whose benefits at the individual-patient level"
+    },
+    {
+     "idx": 69,
+     "match": "待核实",
+     "cls": "in_rubric",
+     "shared": [
+      "六个",
+      "图像",
+      "检测",
+      "要成",
+      "诊断"
+     ],
+     "context": "：模型性能不等于诊断效度、训练样本同质、前瞻性独立复现不足，以及类别不平衡带来的低阳性预测值。此外，本报告在整理社交媒体自伤图像检测文献时遇到一处无法核实的引用：广为流传的\"Just-A-Hunt\"自伤图像工具常被归于Gilbert等人2019年发表于Nature Digital Medicine的论文，但针对原始来源的多次定向检索均未能确认这一确切的\"论文—期刊\"配对及其指标，故本报告将其标注为待核实，不引用其任何数值；最接近的可验证同类工作为Chancellor等人2016年的Instagram自伤视觉标记研究与Vest等人2021年关于阿片使用者Instagram自伤讨论的ML检测[28][30]。这一处理体现了本报告\"宁可标"
+    },
+    {
+     "idx": 70,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "medicine",
+      "prototypes"
+     ],
+     "context": "d examples — was not represented by primary evidence in this collection, so no further named program is claimed here; the general category should be treated as one where the evidence base reviewed is insufficient to separate deployed services from research prototypes. ## 7. Part One — Personalized Medicine ### 7.1 Diab"
+    },
+    {
+     "idx": 72,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "parkinson's",
+      "scale",
+      "symptoms"
+     ],
+     "context": "ge Hospital Parkinson's Disease Rating Scale of c.1992 in the Marsden/Josephs lineage, could not be traced to any primary bibliographic record in this evidence base; its structure and citation remain unverified, and it is therefore deliberately excluded from the core chronology rather than given false precision [19].) "
+    },
+    {
+     "idx": 72,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "bradykinesia",
+      "rest",
+      "rigidity"
+     ],
+     "context": "ontinued repetitive movements — finger tapping, hand and foot movements, pronation-supination, toe tapping; limb bradykinesia must be documented, and voice, face, axial, or gait bradykinesia alone is insufficient. - **Rigidity** is lead-pipe, velocity-independent resistance on slow passive movement of major joints in a"
+    },
+    {
+     "idx": 74,
+     "match": "待核实",
+     "cls": "in_rubric",
+     "shared": [
+      "www",
+      "学数"
+     ],
+     "context": "\"国家原则—部门与机构细则—中心操作规程—期刊与标识标准\"的四层结构已基本成形。就局限而言，本研究以\"可查证的正式文本\"为标准，可能低估了两类非正式治理：一是各研究所内部的实施细则与课题组惯例，二是国际大科学计划对中国天文、粒子物理等学科数据实践的塑造作用。此外，若干成效量化数据来自晚于截止线的报道，本报告仅将其用于反映此前制度积累而不据以倒推2020年的确切规模；个别文件的文号口径与全文条款存在待核实之处，已在相应章节如实标注。总体而言，截至2020年6月30日，中国开放科研数据已完成从原则宣示到制度化落地的关键一跃，但强制汇交的覆盖范围、开放目录的实际可得性以及非中科院主导学科的长期保存能力，仍处于建设初期，有待后续细则与运行检"
+    },
+    {
+     "idx": 80,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "aleksievich",
+      "estonian",
+      "husanovi",
+      "postcolonial",
+      "resaar's",
+      "svetlana"
+     ],
+     "context": "y citation behind Kõresaar's \"postcolonial perspective\" sentence (her endnote 2) could not be recovered from the available text, and the Estonian original wording of Takk's key justifications remains unverifiable because only the English translation was accessible [1]. ## Part Two: Aleksievich and Husanović ## 5. Svetl"
+    },
+    {
+     "idx": 82,
+     "match": "未获取",
+     "cls": "in_rubric",
+     "shared": [
+      "中央",
+      "冶炼",
+      "分厂",
+      "化冶",
+      "器材",
+      "四厂"
+     ],
+     "context": "号／不适用\"。唯一可见的数字编号是**企业内部的分厂编号**：中央电工器材厂下设第一厂（电线）、第二厂（管泡）、第三厂（电话机）、第四厂（电机）[5]；电化冶炼厂总厂之下亦分设第一至第四厂（电铜纯锌、低温还原纯铁、高频电炉合金钢、平炉炼钢轧钢）[3]。这类子厂编号只在其母厂条目下的分厂层级列出，绝不可误当作全系统的统一厂号。 ### 1.3 方法约束与禁阅声明 在资料使用上，本报告全程未查看、未获取、未引用、也未依赖用户指定排除的那篇关于抗战遗产的PLOS ONE论文及其关联网址（含plos.org、PubMed、Semantic Scholar、PMC等相关页面）。全部事实均建立在相互独立的中文档案研究、官方门户大事记、地方史料与"
+    },
+    {
+     "idx": 86,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "compounds",
+      "electromigration",
+      "intermetallic",
+      "nial"
+     ],
+     "context": "igration\" than Cu [40]. Intermetallic compounds like NiAl exhibit self-limiting AlOx surface passivation analogous to aluminum, suggesting potential liner-free operation [15][17], though this remains unverified at device level. #### Electromigration Physics and Prediction Electromigration (EM)—momentum-transfer-driven "
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "blik",
+      "兹罗",
+      "单笔",
+      "商户",
+      "均单",
+      "季度"
+     ],
+     "context": "20年底月度活跃700万），任何单一期\"用户数\"都必须绑定其当期定义。 - **商户\"法人实体\"与\"受理点/终端\"分母不同。** NBP统计的商业服务受理点（punkty handlowo-usługowe）按经营地点计，同一法人可有多个受理点，终端数通常大于受理点数。 - **平均单笔金额只在同期分子分母齐备时计算。** 即金额÷笔数（同季度、同口径），四舍五入至兹罗提整数；任一要素缺失即标注\"未找到同口径公开值\"，不做插值、不用年度均值替代季度值。 对于确实无公开观测值的单元格，本表如实标注\"未找到同口径公开值\"并给出最接近的替代观测（如半年度值、期中值），绝不将年度数字摊分至季度或将近似快照冒充季末时点数。 ### 1.3 证"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "blik",
+      "兹罗",
+      "单笔",
+      "均单",
+      "季度",
+      "支付"
+     ],
+     "context": "点/终端\"分母不同。** NBP统计的商业服务受理点（punkty handlowo-usługowe）按经营地点计，同一法人可有多个受理点，终端数通常大于受理点数。 - **平均单笔金额只在同期分子分母齐备时计算。** 即金额÷笔数（同季度、同口径），四舍五入至兹罗提整数；任一要素缺失即标注\"未找到同口径公开值\"，不做插值、不用年度均值替代季度值。 对于确实无公开观测值的单元格，本表如实标注\"未找到同口径公开值\"并给出最接近的替代观测（如半年度值、期中值），绝不将年度数字摊分至季度或将近似快照冒充季末时点数。 ### 1.3 证据来源分层 本报告优先采用四类来源：其一，运营方一手材料（blik.com/PSP官方页面与历次季度新闻"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "blik",
+      "pos",
+      "与银",
+      "功因",
+      "单笔",
+      "均单"
+     ],
+     "context": "行为冲击四股力量叠加，共同构成了BLIK爆发的外部条件；这些条件的量化细节将在第6章的成功因素分析中与BLIK的内部策略对接。 --- ## 4. BLIK关键运营数据矩阵（2015Q2—2021Q1） ### 4.1 编制规则回顾 本章数据表严格执行第1.2节的口径约定：流量与存量分列；注册口径与活跃口径不拼接；平均单笔金额仅在同期笔数与金额均有公开值时计算；无同口径公开值的单元格标注\"未找到同口径公开值\"并附最近邻观测，不作插值。2021年Q1列整体标注\"(期后)\"：该列数值系2021年5月11—15日首次公布的季度已实现值，非截止日当时可得信息[2][3]。NBP现行BLIK统计工作簿与PSP Q4-2021演示文稿均为期后文"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "blik",
+      "与银",
+      "的银",
+      "股东",
+      "银行"
+     ],
+     "context": "。\"—\"表示截至2021-03-31无同口径公开值（不作插值）。 | 指标 | 2015 Q2 | 2015 Q4 | 2016 Q4 | 2017 Q4 | 2018 Q4 | 2019 Q4 | 2020 Q4 | 2021 Q1 | |---|---|---|---|---|---|---|---|---| | 参与银行数量（家） | 6 [36] | 6 [36] | 7 [37] | 未找到同口径公开值（最近观测：7，2017年中 [38]） | 未找到同口径公开值（最近观测：7，2017年中 [38]） | ≥13家提供BLIK服务的银行（其中PSP股东行6家）[21] | 6家股东行+至少13家接入行（Getin、Pe"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "blik",
+      "与银",
+      "手机",
+      "机银",
+      "的银",
+      "股东"
+     ],
+     "context": "| 指标 | 2015 Q2 | 2015 Q4 | 2016 Q4 | 2017 Q4 | 2018 Q4 | 2019 Q4 | 2020 Q4 | 2021 Q1 | |---|---|---|---|---|---|---|---|---| | 参与银行数量（家） | 6 [36] | 6 [36] | 7 [37] | 未找到同口径公开值（最近观测：7，2017年中 [38]） | 未找到同口径公开值（最近观测：7，2017年中 [38]） | ≥13家提供BLIK服务的银行（其中PSP股东行6家）[21] | 6家股东行+至少13家接入行（Getin、Pekao、BNP Paribas、Credit Agricole、I"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "app",
+      "blik",
+      "上线",
+      "户数",
+      "手机",
+      "机银"
+     ],
+     "context": "未找到同口径公开值（最近观测：7，2017年中 [38]） | 未找到同口径公开值（最近观测：7，2017年中 [38]） | ≥13家提供BLIK服务的银行（其中PSP股东行6家）[21] | 6家股东行+至少13家接入行（Getin、Pekao、BNP Paribas、Credit Agricole、Inteligo、Nest、Pocztowy、SGB/BPS合作社行等）[1] | (期后)未找到同口径公开值；2021年5月口径为\"覆盖>95%手机银行客户的银行App\"[2] | | 活跃用户数（百万） | 未找到同口径公开值（上线约6个月用户破百万，属注册口径 [36]） | 未找到同口径公开值（2015年底注册≈1.4百万，"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "app",
+      "blik",
+      "上线",
+      "付款",
+      "户数",
+      "手机"
+     ],
+     "context": "]） | ≥13家提供BLIK服务的银行（其中PSP股东行6家）[21] | 6家股东行+至少13家接入行（Getin、Pekao、BNP Paribas、Credit Agricole、Inteligo、Nest、Pocztowy、SGB/BPS合作社行等）[1] | (期后)未找到同口径公开值；2021年5月口径为\"覆盖>95%手机银行客户的银行App\"[2] | | 活跃用户数（百万） | 未找到同口径公开值（上线约6个月用户破百万，属注册口径 [36]） | 未找到同口径公开值（2015年底注册≈1.4百万，仅维基转述、当期版本依赖期后页面，不采信 [10]） | 未找到同口径公开值（注册应用3.1百万 [37]） | 未找"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "app",
+      "上线",
+      "付款",
+      "户数",
+      "手机",
+      "机银"
+     ],
+     "context": "| 6家股东行+至少13家接入行（Getin、Pekao、BNP Paribas、Credit Agricole、Inteligo、Nest、Pocztowy、SGB/BPS合作社行等）[1] | (期后)未找到同口径公开值；2021年5月口径为\"覆盖>95%手机银行客户的银行App\"[2] | | 活跃用户数（百万） | 未找到同口径公开值（上线约6个月用户破百万，属注册口径 [36]） | 未找到同口径公开值（2015年底注册≈1.4百万，仅维基转述、当期版本依赖期后页面，不采信 [10]） | 未找到同口径公开值（注册应用3.1百万 [37]） | 未找到同口径公开值（注册6.1百万 [18]） | 未找到同口径公开值（注册≈"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "app",
+      "上线",
+      "付款",
+      "付的",
+      "户数",
+      "手机"
+     ],
+     "context": "ole、Inteligo、Nest、Pocztowy、SGB/BPS合作社行等）[1] | (期后)未找到同口径公开值；2021年5月口径为\"覆盖>95%手机银行客户的银行App\"[2] | | 活跃用户数（百万） | 未找到同口径公开值（上线约6个月用户破百万，属注册口径 [36]） | 未找到同口径公开值（2015年底注册≈1.4百万，仅维基转述、当期版本依赖期后页面，不采信 [10]） | 未找到同口径公开值（注册应用3.1百万 [37]） | 未找到同口径公开值（注册6.1百万 [18]） | 未找到同口径公开值（注册≈8.8百万，仅维基转述 [10]） | 未找到同口径公开值（2019年全年付款用户约9百万，年度口径 [2"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "app",
+      "上线",
+      "付款",
+      "付的",
+      "户数",
+      "手机"
+     ],
+     "context": "GB/BPS合作社行等）[1] | (期后)未找到同口径公开值；2021年5月口径为\"覆盖>95%手机银行客户的银行App\"[2] | | 活跃用户数（百万） | 未找到同口径公开值（上线约6个月用户破百万，属注册口径 [36]） | 未找到同口径公开值（2015年底注册≈1.4百万，仅维基转述、当期版本依赖期后页面，不采信 [10]） | 未找到同口径公开值（注册应用3.1百万 [37]） | 未找到同口径公开值（注册6.1百万 [18]） | 未找到同口径公开值（注册≈8.8百万，仅维基转述 [10]） | 未找到同口径公开值（2019年全年付款用户约9百万，年度口径 [21]） | 7.0 [1] | (期后)7.6 [2]["
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "app",
+      "上线",
+      "付款",
+      "付的",
+      "户数",
+      "手机"
+     ],
+     "context": "口径公开值；2021年5月口径为\"覆盖>95%手机银行客户的银行App\"[2] | | 活跃用户数（百万） | 未找到同口径公开值（上线约6个月用户破百万，属注册口径 [36]） | 未找到同口径公开值（2015年底注册≈1.4百万，仅维基转述、当期版本依赖期后页面，不采信 [10]） | 未找到同口径公开值（注册应用3.1百万 [37]） | 未找到同口径公开值（注册6.1百万 [18]） | 未找到同口径公开值（注册≈8.8百万，仅维基转述 [10]） | 未找到同口径公开值（2019年全年付款用户约9百万，年度口径 [21]） | 7.0 [1] | (期后)7.6 [2][3] | | 接受支付的实体店（千） | — | —"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "上线",
+      "付款",
+      "付的",
+      "户数",
+      "支付",
+      "活跃"
+     ],
+     "context": "pp\"[2] | | 活跃用户数（百万） | 未找到同口径公开值（上线约6个月用户破百万，属注册口径 [36]） | 未找到同口径公开值（2015年底注册≈1.4百万，仅维基转述、当期版本依赖期后页面，不采信 [10]） | 未找到同口径公开值（注册应用3.1百万 [37]） | 未找到同口径公开值（注册6.1百万 [18]） | 未找到同口径公开值（注册≈8.8百万，仅维基转述 [10]） | 未找到同口径公开值（2019年全年付款用户约9百万，年度口径 [21]） | 7.0 [1] | (期后)7.6 [2][3] | | 接受支付的实体店（千） | — | — | 185.3 [37] | 未找到同口径公开值（最近观测：23"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "pos",
+      "付款",
+      "付的",
+      "支付",
+      "百万"
+     ],
+     "context": "信 [10]） | 未找到同口径公开值（注册应用3.1百万 [37]） | 未找到同口径公开值（注册6.1百万 [18]） | 未找到同口径公开值（注册≈8.8百万，仅维基转述 [10]） | 未找到同口径公开值（2019年全年付款用户约9百万，年度口径 [21]） | 7.0 [1] | (期后)7.6 [2][3] | | 接受支付的实体店（千） | — | — | 185.3 [37] | 未找到同口径公开值（最近观测：230.7，2017年中 [38]） | 未找到同口径公开值 | 476 [21] | 未找到同口径公开值（最近观测：476，2019年底 [21]） | (期后)— | | POS终端数（千） | — | —"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "pos",
+      "付款",
+      "付的",
+      "支付",
+      "百万"
+     ],
+     "context": "| 未找到同口径公开值（注册6.1百万 [18]） | 未找到同口径公开值（注册≈8.8百万，仅维基转述 [10]） | 未找到同口径公开值（2019年全年付款用户约9百万，年度口径 [21]） | 7.0 [1] | (期后)7.6 [2][3] | | 接受支付的实体店（千） | — | — | 185.3 [37] | 未找到同口径公开值（最近观测：230.7，2017年中 [38]） | 未找到同口径公开值 | 476 [21] | 未找到同口径公开值（最近观测：476，2019年底 [21]） | (期后)— | | POS终端数（千） | — | — | 177.0 [37] | 未找到同口径公开值（最近观测：203.2"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "pos",
+      "付款",
+      "付的",
+      "支付",
+      "百万"
+     ],
+     "context": "]） | 未找到同口径公开值（注册≈8.8百万，仅维基转述 [10]） | 未找到同口径公开值（2019年全年付款用户约9百万，年度口径 [21]） | 7.0 [1] | (期后)7.6 [2][3] | | 接受支付的实体店（千） | — | — | 185.3 [37] | 未找到同口径公开值（最近观测：230.7，2017年中 [38]） | 未找到同口径公开值 | 476 [21] | 未找到同口径公开值（最近观测：476，2019年底 [21]） | (期后)— | | POS终端数（千） | — | — | 177.0 [37] | 未找到同口径公开值（最近观测：203.2，2017年中 [38]） | 未找到同口径公"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "pos",
+      "付的",
+      "支付"
+     ],
+     "context": "7.0 [1] | (期后)7.6 [2][3] | | 接受支付的实体店（千） | — | — | 185.3 [37] | 未找到同口径公开值（最近观测：230.7，2017年中 [38]） | 未找到同口径公开值 | 476 [21] | 未找到同口径公开值（最近观测：476，2019年底 [21]） | (期后)— | | POS终端数（千） | — | — | 177.0 [37] | 未找到同口径公开值（最近观测：203.2，2017年中 [38]） | 未找到同口径公开值 | 538（约占全波终端65%）[21] | 未找到同口径公开值（最近观测：538，2019年底 [21]） | (期后)>700（2021年5月口"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "pos",
+      "波兰",
+      "电商"
+     ],
+     "context": "店（千） | — | — | 185.3 [37] | 未找到同口径公开值（最近观测：230.7，2017年中 [38]） | 未找到同口径公开值 | 476 [21] | 未找到同口径公开值（最近观测：476，2019年底 [21]） | (期后)— | | POS终端数（千） | — | — | 177.0 [37] | 未找到同口径公开值（最近观测：203.2，2017年中 [38]） | 未找到同口径公开值 | 538（约占全波终端65%）[21] | 未找到同口径公开值（最近观测：538，2019年底 [21]） | (期后)>700（2021年5月口径，非季末值）[2] | | 网上商店数（千） | — | — | 42"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "pos",
+      "波兰",
+      "电商"
+     ],
+     "context": "径公开值（最近观测：230.7，2017年中 [38]） | 未找到同口径公开值 | 476 [21] | 未找到同口径公开值（最近观测：476，2019年底 [21]） | (期后)— | | POS终端数（千） | — | — | 177.0 [37] | 未找到同口径公开值（最近观测：203.2，2017年中 [38]） | 未找到同口径公开值 | 538（约占全波终端65%）[21] | 未找到同口径公开值（最近观测：538，2019年底 [21]） | (期后)>700（2021年5月口径，非季末值）[2] | | 网上商店数（千） | — | — | 42.9 [37] | 未找到同口径公开值（最近观测：70.6，201"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "pos",
+      "波兰",
+      "电商"
+     ],
+     "context": "POS终端数（千） | — | — | 177.0 [37] | 未找到同口径公开值（最近观测：203.2，2017年中 [38]） | 未找到同口径公开值 | 538（约占全波终端65%）[21] | 未找到同口径公开值（最近观测：538，2019年底 [21]） | (期后)>700（2021年5月口径，非季末值）[2] | | 网上商店数（千） | — | — | 42.9 [37] | 未找到同口径公开值（最近观测：70.6，2017年中 [38]） | 未找到同口径公开值 | 未找到同口径公开值（运营方称覆盖波兰电商约100%，未给绝对数 [21]） | 未找到同口径公开值 | (期后)— | | 支持的ATM数量（千） "
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "波兰",
+      "电商"
+     ],
+     "context": "找到同口径公开值（最近观测：203.2，2017年中 [38]） | 未找到同口径公开值 | 538（约占全波终端65%）[21] | 未找到同口径公开值（最近观测：538，2019年底 [21]） | (期后)>700（2021年5月口径，非季末值）[2] | | 网上商店数（千） | — | — | 42.9 [37] | 未找到同口径公开值（最近观测：70.6，2017年中 [38]） | 未找到同口径公开值 | 未找到同口径公开值（运营方称覆盖波兰电商约100%，未给绝对数 [21]） | 未找到同口径公开值 | (期后)— | | 支持的ATM数量（千） | — | — | 15.9 [37] | 未找到同口径公开值（最近"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "波兰",
+      "电商"
+     ],
+     "context": "测：203.2，2017年中 [38]） | 未找到同口径公开值 | 538（约占全波终端65%）[21] | 未找到同口径公开值（最近观测：538，2019年底 [21]） | (期后)>700（2021年5月口径，非季末值）[2] | | 网上商店数（千） | — | — | 42.9 [37] | 未找到同口径公开值（最近观测：70.6，2017年中 [38]） | 未找到同口径公开值 | 未找到同口径公开值（运营方称覆盖波兰电商约100%，未给绝对数 [21]） | 未找到同口径公开值 | (期后)— | | 支持的ATM数量（千） | — | — | 15.9 [37] | 未找到同口径公开值（最近观测：16.1，2017"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "季度",
+      "易笔",
+      "波兰",
+      "电商",
+      "百万"
+     ],
+     "context": "占全波终端65%）[21] | 未找到同口径公开值（最近观测：538，2019年底 [21]） | (期后)>700（2021年5月口径，非季末值）[2] | | 网上商店数（千） | — | — | 42.9 [37] | 未找到同口径公开值（最近观测：70.6，2017年中 [38]） | 未找到同口径公开值 | 未找到同口径公开值（运营方称覆盖波兰电商约100%，未给绝对数 [21]） | 未找到同口径公开值 | (期后)— | | 支持的ATM数量（千） | — | — | 15.9 [37] | 未找到同口径公开值（最近观测：16.1，2017年中 [38]） | 未找到同口径公开值 | >20（约占全波ATM 90%）["
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "季度",
+      "易笔",
+      "波兰",
+      "电商",
+      "百万"
+     ],
+     "context": "00（2021年5月口径，非季末值）[2] | | 网上商店数（千） | — | — | 42.9 [37] | 未找到同口径公开值（最近观测：70.6，2017年中 [38]） | 未找到同口径公开值 | 未找到同口径公开值（运营方称覆盖波兰电商约100%，未给绝对数 [21]） | 未找到同口径公开值 | (期后)— | | 支持的ATM数量（千） | — | — | 15.9 [37] | 未找到同口径公开值（最近观测：16.1，2017年中 [38]） | 未找到同口径公开值 | >20（约占全波ATM 90%）[21] | 未找到同口径公开值（最近观测：>20，2019年底 [21]） | (期后)约20 [2] | | "
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "季度",
+      "易笔",
+      "波兰",
+      "电商",
+      "百万"
+     ],
+     "context": "| — | — | 42.9 [37] | 未找到同口径公开值（最近观测：70.6，2017年中 [38]） | 未找到同口径公开值 | 未找到同口径公开值（运营方称覆盖波兰电商约100%，未给绝对数 [21]） | 未找到同口径公开值 | (期后)— | | 支持的ATM数量（千） | — | — | 15.9 [37] | 未找到同口径公开值（最近观测：16.1，2017年中 [38]） | 未找到同口径公开值 | >20（约占全波ATM 90%）[21] | 未找到同口径公开值（最近观测：>20，2019年底 [21]） | (期后)约20 [2] | | 交易笔数（百万，季度流量） | 未找到同口径公开值（NBP仅按半年披露"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "季度",
+      "易笔",
+      "波兰",
+      "电商",
+      "百万"
+     ],
+     "context": "测：70.6，2017年中 [38]） | 未找到同口径公开值 | 未找到同口径公开值（运营方称覆盖波兰电商约100%，未给绝对数 [21]） | 未找到同口径公开值 | (期后)— | | 支持的ATM数量（千） | — | — | 15.9 [37] | 未找到同口径公开值（最近观测：16.1，2017年中 [38]） | 未找到同口径公开值 | >20（约占全波ATM 90%）[21] | 未找到同口径公开值（最近观测：>20，2019年底 [21]） | (期后)约20 [2] | | 交易笔数（百万，季度流量） | 未找到同口径公开值（NBP仅按半年披露H1 2015 [36]） | 未找到同口径公开值（2015全年≈1."
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "兹罗",
+      "季度",
+      "易笔",
+      "易金",
+      "百万"
+     ],
+     "context": "[21]） | 未找到同口径公开值 | (期后)— | | 支持的ATM数量（千） | — | — | 15.9 [37] | 未找到同口径公开值（最近观测：16.1，2017年中 [38]） | 未找到同口径公开值 | >20（约占全波ATM 90%）[21] | 未找到同口径公开值（最近观测：>20，2019年底 [21]） | (期后)约20 [2] | | 交易笔数（百万，季度流量） | 未找到同口径公开值（NBP仅按半年披露H1 2015 [36]） | 未找到同口径公开值（2015全年≈1.2–2百万，年度口径 [37][36]） | 未找到同口径公开值（H2 2016=6.1百万，半年口径 [37]） | 12 [18"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "兹罗",
+      "季度",
+      "易笔",
+      "易金",
+      "百万"
+     ],
+     "context": "M数量（千） | — | — | 15.9 [37] | 未找到同口径公开值（最近观测：16.1，2017年中 [38]） | 未找到同口径公开值 | >20（约占全波ATM 90%）[21] | 未找到同口径公开值（最近观测：>20，2019年底 [21]） | (期后)约20 [2] | | 交易笔数（百万，季度流量） | 未找到同口径公开值（NBP仅按半年披露H1 2015 [36]） | 未找到同口径公开值（2015全年≈1.2–2百万，年度口径 [37][36]） | 未找到同口径公开值（H2 2016=6.1百万，半年口径 [37]） | 12 [18] | 33.7 [19] | 72（同比+113%）[21] | 1"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "兹罗",
+      "季度",
+      "易笔",
+      "易金",
+      "百万"
+     ],
+     "context": "测：16.1，2017年中 [38]） | 未找到同口径公开值 | >20（约占全波ATM 90%）[21] | 未找到同口径公开值（最近观测：>20，2019年底 [21]） | (期后)约20 [2] | | 交易笔数（百万，季度流量） | 未找到同口径公开值（NBP仅按半年披露H1 2015 [36]） | 未找到同口径公开值（2015全年≈1.2–2百万，年度口径 [37][36]） | 未找到同口径公开值（H2 2016=6.1百万，半年口径 [37]） | 12 [18] | 33.7 [19] | 72（同比+113%）[21] | 140 [1] | (期后)153 [2][3] | | 交易金额（百万兹罗提，季度流"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "兹罗",
+      "季度",
+      "易金",
+      "百万",
+      "罗提",
+      "金额"
+     ],
+     "context": "到同口径公开值（NBP仅按半年披露H1 2015 [36]） | 未找到同口径公开值（2015全年≈1.2–2百万，年度口径 [37][36]） | 未找到同口径公开值（H2 2016=6.1百万，半年口径 [37]） | 12 [18] | 33.7 [19] | 72（同比+113%）[21] | 140 [1] | (期后)153 [2][3] | | 交易金额（百万兹罗提，季度流量） | 未找到同口径公开值 | 未找到同口径公开值（2015全年≈347 [10]） | 未找到同口径公开值（H2 2016≈1,070 [37]） | 未找到同口径公开值（2017全年≈4,500 [18]） | 未找到同口径公开值（2018全年"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "兹罗",
+      "季度",
+      "易金",
+      "百万",
+      "罗提",
+      "金额"
+     ],
+     "context": "按半年披露H1 2015 [36]） | 未找到同口径公开值（2015全年≈1.2–2百万，年度口径 [37][36]） | 未找到同口径公开值（H2 2016=6.1百万，半年口径 [37]） | 12 [18] | 33.7 [19] | 72（同比+113%）[21] | 140 [1] | (期后)153 [2][3] | | 交易金额（百万兹罗提，季度流量） | 未找到同口径公开值 | 未找到同口径公开值（2015全年≈347 [10]） | 未找到同口径公开值（H2 2016≈1,070 [37]） | 未找到同口径公开值（2017全年≈4,500 [18]） | 未找到同口径公开值（2018全年>12,000 [19]"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "兹罗",
+      "单笔",
+      "均单",
+      "季度",
+      "易金",
+      "百万"
+     ],
+     "context": "值（2015全年≈1.2–2百万，年度口径 [37][36]） | 未找到同口径公开值（H2 2016=6.1百万，半年口径 [37]） | 12 [18] | 33.7 [19] | 72（同比+113%）[21] | 140 [1] | (期后)153 [2][3] | | 交易金额（百万兹罗提，季度流量） | 未找到同口径公开值 | 未找到同口径公开值（2015全年≈347 [10]） | 未找到同口径公开值（H2 2016≈1,070 [37]） | 未找到同口径公开值（2017全年≈4,500 [18]） | 未找到同口径公开值（2018全年>12,000 [19]） | 未找到同口径公开值（2019全年≈9,600–9,"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "兹罗",
+      "单笔",
+      "均单",
+      "季度",
+      "易金",
+      "百万"
+     ],
+     "context": "| 未找到同口径公开值（H2 2016=6.1百万，半年口径 [37]） | 12 [18] | 33.7 [19] | 72（同比+113%）[21] | 140 [1] | (期后)153 [2][3] | | 交易金额（百万兹罗提，季度流量） | 未找到同口径公开值 | 未找到同口径公开值（2015全年≈347 [10]） | 未找到同口径公开值（H2 2016≈1,070 [37]） | 未找到同口径公开值（2017全年≈4,500 [18]） | 未找到同口径公开值（2018全年>12,000 [19]） | 未找到同口径公开值（2019全年≈9,600–9,800区间，见4.3注(3)） | ≈19,000（\"prawi"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "兹罗",
+      "单笔",
+      "均单",
+      "季度",
+      "易金",
+      "百万"
+     ],
+     "context": "[37]） | 12 [18] | 33.7 [19] | 72（同比+113%）[21] | 140 [1] | (期后)153 [2][3] | | 交易金额（百万兹罗提，季度流量） | 未找到同口径公开值 | 未找到同口径公开值（2015全年≈347 [10]） | 未找到同口径公开值（H2 2016≈1,070 [37]） | 未找到同口径公开值（2017全年≈4,500 [18]） | 未找到同口径公开值（2018全年>12,000 [19]） | 未找到同口径公开值（2019全年≈9,600–9,800区间，见4.3注(3)） | ≈19,000（\"prawie 19 mld zł\"）[1] | (期后)≈20,000 "
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "兹罗",
+      "单笔",
+      "均单",
+      "季度",
+      "易金",
+      "百万"
+     ],
+     "context": "（同比+113%）[21] | 140 [1] | (期后)153 [2][3] | | 交易金额（百万兹罗提，季度流量） | 未找到同口径公开值 | 未找到同口径公开值（2015全年≈347 [10]） | 未找到同口径公开值（H2 2016≈1,070 [37]） | 未找到同口径公开值（2017全年≈4,500 [18]） | 未找到同口径公开值（2018全年>12,000 [19]） | 未找到同口径公开值（2019全年≈9,600–9,800区间，见4.3注(3)） | ≈19,000（\"prawie 19 mld zł\"）[1] | (期后)≈20,000 [2][3] | | 平均单笔交易金额（兹罗提） | 无法计算（"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "blik",
+      "pos",
+      "兹罗",
+      "季度",
+      "电商"
+     ],
+     "context": "czba zleceń w systemie BLIK w I półroczu 2015 r.\"、H2 2016为6.1百万笔/10.7亿兹罗提），运营方彼时的对外发布也以年度和里程碑为主（首个运营年度2015年2月—2016年2月约2百万笔、ATM覆盖率70%、POS覆盖率30%、电商触达70%）[37][36][39]。因此2015Q2、2015Q4、2016Q4三个季度的流量单元格只能标\"未找到同口径公开值\"并附最接近的半年/年度观测；把这些年度数字摊到季度属于插值，本表拒绝执行。 **（2）网络存量数据的发布节奏同样不对称。** 完整的六项网络存量表（银行数/注册应用/受理点/终端/网店/ATM）由NBP在每半年评估中刊出"
+    },
+    {
+     "idx": 89,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "atm",
+      "p2p",
+      "pos",
+      "上线",
+      "兹罗",
+      "单笔"
+     ],
+     "context": "2千万、ATM逾2.4千万、P2P逾1.6千万）[21]；若采用NBP/PSP其后在工作簿中公布的2019年度金额（约286.5亿兹罗提）则属期后文档，故本表不将其填入单元格，仅在此注明两种口径（年度流量对上线以来累计）的区别及期后精确值供交叉核对[34]。同理，Q4 2019金额可用\"72百万笔×136兹罗提≈98亿兹罗提\"粗估，但该乘积依赖运营方取整后的均价，属于二级推算，故正文单元格维持\"未找到同口径公开值\"。 **（4）2020Q4是本表唯一一个\"截止日前已发布的最新完整季度\"。** 运营方2021年1月31日发布：140百万笔、金额近190亿兹罗提、活跃用户700万（含明确的月度活跃定义）、渠道拆分为电商105.5百万、P"
+    },
+    {
+     "idx": 92,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "deltares",
+      "developer",
+      "overland",
+      "simulating",
+      "sobek",
+      "spatiotemporal"
+     ],
+     "context": "rst Developed Year | Main Developer | Core Advantages | Typical Spatiotemporal Scales | |---|---|---|---|---| | **Sobek Urban** | Not established (product documented as existing pre-2018; origin year unverified in dated pre-cutoff evidence) [12] | Deltares (WL/Delft Hydraulics lineage) | Implicit 1D/2D coupled hydrodyn"
+    },
+    {
+     "idx": 102,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "gaming"
+     ],
+     "context": "rain structure and function; wellbeing and social connection; and internet-gaming-disorder correlates. For each indicator the report states the direction of the evidence (positive, null, negative, or insufficient), the strength of the underlying designs, and any conflicts between sources. This indicator-level approach "
+    },
+    {
+     "idx": 102,
+     "match": "Insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "gaming",
+      "sleep"
+     ],
+     "context": ") | 40% reported no exercise; 15% sat ≥3 h without breaks. Direction cannot be established (displaced activity vs. trait). | | Physiological Health | Sleep | Problematic gaming / esports | see §2.6 | Insufficient (pre-2021 cutoff) | The definitive quantitative syntheses postdate the cutoff; only qualitative/narrative m"
+    },
+    {
+     "idx": 102,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "cardiorespiratory",
+      "fitness",
+      "gao",
+      "muscular",
+      "youth"
+     ],
+     "context": "nconsistent across trials — one dance-pad protocol increased aerobic capacity after thirty weeks while a three-month Wii-Fit programme produced no measurable change — and that exergaming alone may be insufficient to improve cardiorespiratory fitness in obese youth [4]. Zeng and Gao likewise found physiological markers "
+    },
+    {
+     "idx": 102,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "cross-sectional",
+      "enhancement",
+      "gaps",
+      "indicators"
+     ],
+     "context": "d other regions associated with self-control in heavier players [16]. The tract-level disagreements, small samples, and cross-sectional designs mean the white-matter evidence is best characterised as insufficient to draw firm conclusions, and it provides the weakest structural support for either the enhancement or harm"
+    },
+    {
+     "idx": 102,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "competitive",
+      "gaming",
+      "gaps"
+     ],
+     "context": "h causation. Two explicit gaps deserve note: dedicated esports-cognition reviews meeting the pre-early-2021 cutoff are scarce, and indicator-level data specific to competitive/esports populations are insufficient, so this chapter's conclusions rest mainly on recreational and laboratory gaming studies. The overarching l"
+    },
+    {
+     "idx": 102,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "igd",
+      "mental"
+     ],
+     "context": "nce figures reported across studies vary widely depending on diagnostic instrument, culture, and age band, and no single estimate commands consensus; accordingly, this review treats IGD prevalence as insufficiently standardised to cite a definitive number. What is consistent is the *direction* of the association: disor"
+    },
+    {
+     "idx": 102,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "fitness",
+      "meta-analysis",
+      "several",
+      "sleep"
+     ],
+     "context": "ion with three viable models (Section 4.2). **(4) The early-2021 cutoff gap** — several quantitative syntheses on sleep and esports fitness postdate the window — is handled by stating the evidence as insufficient rather than importing out-of-window estimates (Sections 2.6, 3.5). --- ## References 1. Bediou, D. M., Adam"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "为公",
+      "位为",
+      "公里",
+      "制式",
+      "北京",
+      "在建"
+     ],
+     "context": "15—2023年末运营网络从3,618公里增至11,224.54公里，开通城市由26个增至59个。2016—2019年在建规模上升后有所波动，2020年达到所列年份高位，之后处于约6,000—6,400公里区间。[1][2][3] ## 2. 五个主要城市运营里程 下表按CAMET全制式运营里程整理，单位为公里。公开材料未能为每个城市、每个年份找到同一张连续且可直接核验的序列表，因此缺项标为“未核验”，而不以推算值补齐。2018年北京数据采用协会年报全制式口径；不同公开报道中的北京里程存在口径差异，应以表中所注年报口径为准。[1][2][5][6] | 城市 | 2015 | 2016 | 2017 | 2018 | 2019 | "
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "制式",
+      "北京",
+      "广州",
+      "里程"
+     ],
+     "context": "018年北京数据采用协会年报全制式口径；不同公开报道中的北京里程存在口径差异，应以表中所注年报口径为准。[1][2][5][6] | 城市 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | |---|---:|---:|---:|---:|---:|---:|---:|---:|---:| | 北京 | 631 | 未核验 | 未核验 | 713.0 | 未核验 | 799.1 | 856.2 | 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "制式",
+      "北京",
+      "广州",
+      "里程"
+     ],
+     "context": "数据采用协会年报全制式口径；不同公开报道中的北京里程存在口径差异，应以表中所注年报口径为准。[1][2][5][6] | 城市 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | |---|---:|---:|---:|---:|---:|---:|---:|---:|---:| | 北京 | 631 | 未核验 | 未核验 | 713.0 | 未核验 | 799.1 | 856.2 | 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17 | 967"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "北京",
+      "广州",
+      "深圳",
+      "里程"
+     ],
+     "context": "不同公开报道中的北京里程存在口径差异，应以表中所注年报口径为准。[1][2][5][6] | 城市 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | |---|---:|---:|---:|---:|---:|---:|---:|---:|---:| | 北京 | 631 | 未核验 | 未核验 | 713.0 | 未核验 | 799.1 | 856.2 | 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 2"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "北京",
+      "广州",
+      "深圳"
+     ],
+     "context": "2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | |---|---:|---:|---:|---:|---:|---:|---:|---:|---:| | 北京 | 631 | 未核验 | 未核验 | 713.0 | 未核验 | 799.1 | 856.2 | 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.5"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "北京",
+      "广州",
+      "深圳"
+     ],
+     "context": "2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | |---|---:|---:|---:|---:|---:|---:|---:|---:|---:| | 北京 | 631 | 未核验 | 未核验 | 713.0 | 未核验 | 799.1 | 856.2 | 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "北京",
+      "广州",
+      "成都",
+      "深圳"
+     ],
+     "context": "2018 | 2019 | 2020 | 2021 | 2022 | 2023 | |---|---:|---:|---:|---:|---:|---:|---:|---:|---:| | 北京 | 631 | 未核验 | 未核验 | 713.0 | 未核验 | 799.1 | 856.2 | 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722.31 | | 深圳 | 1"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "北京",
+      "广州",
+      "成都",
+      "深圳"
+     ],
+     "context": "---:|---:|---:|---:|---:|---:|---:|---:| | 北京 | 631 | 未核验 | 未核验 | 713.0 | 未核验 | 799.1 | 856.2 | 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722.31 | | 深圳 | 179 | 未核验 | 未核验 | 297.6 | 未核验 | 422.6 | 431.0 | 567.1"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "北京",
+      "广州",
+      "成都",
+      "深圳"
+     ],
+     "context": "--:|---:|---:|---:|---:|---:|---:| | 北京 | 631 | 未核验 | 未核验 | 713.0 | 未核验 | 799.1 | 856.2 | 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722.31 | | 深圳 | 179 | 未核验 | 未核验 | 297.6 | 未核验 | 422.6 | 431.0 | 567.11 | 57"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "北京",
+      "广州",
+      "成都",
+      "深圳"
+     ],
+     "context": "---:|---:|---:|---:| | 北京 | 631 | 未核验 | 未核验 | 713.0 | 未核验 | 799.1 | 856.2 | 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722.31 | | 深圳 | 179 | 未核验 | 未核验 | 297.6 | 未核验 | 422.6 | 431.0 | 567.11 | 572.09 | | 成都 | "
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "年度",
+      "广州",
+      "成都",
+      "深圳"
+     ],
+     "context": "未核验 | 799.1 | 856.2 | 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722.31 | | 深圳 | 179 | 未核验 | 未核验 | 297.6 | 未核验 | 422.6 | 431.0 | 567.11 | 572.09 | | 成都 | 180 | 未核验 | 未核验 | 329.8 | 未核验 | 652.0 | 未核验 | 652.04 |"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "年度",
+      "广州",
+      "成都",
+      "深圳"
+     ],
+     "context": "799.1 | 856.2 | 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722.31 | | 深圳 | 179 | 未核验 | 未核验 | 297.6 | 未核验 | 422.6 | 431.0 | 567.11 | 572.09 | | 成都 | 180 | 未核验 | 未核验 | 329.8 | 未核验 | 652.0 | 未核验 | 652.04 | 672.3"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "上海",
+      "年度",
+      "广州",
+      "成都",
+      "深圳"
+     ],
+     "context": "| 868.37 | 907.08 | | 上海 | 683 | 未核验 | 未核验 | 784.6 | 未核验 | 834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722.31 | | 深圳 | 179 | 未核验 | 未核验 | 297.6 | 未核验 | 422.6 | 431.0 | 567.11 | 572.09 | | 成都 | 180 | 未核验 | 未核验 | 329.8 | 未核验 | 652.0 | 未核验 | 652.04 | 672.32 | 2015、2018、"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "公里",
+      "年度",
+      "广州",
+      "开通",
+      "成都",
+      "深圳"
+     ],
+     "context": "未核验 | 834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722.31 | | 深圳 | 179 | 未核验 | 未核验 | 297.6 | 未核验 | 422.6 | 431.0 | 567.11 | 572.09 | | 成都 | 180 | 未核验 | 未核验 | 329.8 | 未核验 | 652.0 | 未核验 | 652.04 | 672.32 | 2015、2018、2020—2023年的多数单元格来自CAMET年度统计报告；2016、2017及2019年的五城一致口径分"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "公里",
+      "年度",
+      "广州",
+      "开通",
+      "成都",
+      "深圳"
+     ],
+     "context": "834.2 | 936.2 | 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722.31 | | 深圳 | 179 | 未核验 | 未核验 | 297.6 | 未核验 | 422.6 | 431.0 | 567.11 | 572.09 | | 成都 | 180 | 未核验 | 未核验 | 329.8 | 未核验 | 652.0 | 未核验 | 652.04 | 672.32 | 2015、2018、2020—2023年的多数单元格来自CAMET年度统计报告；2016、2017及2019年的五城一致口径分项资料未能在"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "公里",
+      "年度",
+      "广州",
+      "开通",
+      "成都",
+      "深圳"
+     ],
+     "context": "| 936.17 | 967.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722.31 | | 深圳 | 179 | 未核验 | 未核验 | 297.6 | 未核验 | 422.6 | 431.0 | 567.11 | 572.09 | | 成都 | 180 | 未核验 | 未核验 | 329.8 | 未核验 | 652.0 | 未核验 | 652.04 | 672.32 | 2015、2018、2020—2023年的多数单元格来自CAMET年度统计报告；2016、2017及2019年的五城一致口径分项资料未能在现有证据中逐城核验，成都20"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "公里",
+      "年度",
+      "广州",
+      "开通",
+      "成都",
+      "深圳"
+     ],
+     "context": "7.13 | | 广州 | 247 | 未核验 | 未核验 | 463.9 | 未核验 | 531.6 | 589.9 | 621.58 | 722.31 | | 深圳 | 179 | 未核验 | 未核验 | 297.6 | 未核验 | 422.6 | 431.0 | 567.11 | 572.09 | | 成都 | 180 | 未核验 | 未核验 | 329.8 | 未核验 | 652.0 | 未核验 | 652.04 | 672.32 | 2015、2018、2020—2023年的多数单元格来自CAMET年度统计报告；2016、2017及2019年的五城一致口径分项资料未能在现有证据中逐城核验，成都2021年精确值亦未能确认。2"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "万人",
+      "上海",
+      "人次",
+      "公里",
+      "制式",
+      "北京"
+     ],
+     "context": "低于疫情前基准，但早期数值的严格可比性不足。[8][9][10] ### 4.2 五城2019年与2022年客运指标 2019年日均客运量与强度为地铁/大运能口径的公开CAMET数据转引；成都客运量约值及2022客运强度缺少同口径直接数据。2022年北京、上海、广州、深圳日均客运量由交通运输部公布的全年地铁客运量除以365日换算，属于地铁口径，不含所有城轨制式；成都未能取得同口径客运量。表中“未核验”表示没有足够证据支持可比的精确数值。[11][12] | 城市 | 2019日均客运量（万人次） | 2019日均强度（万人次/公里·日） | 2022日均客运量（万人次） | 2022日均强度（万人次/公里·日） | |---|---"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "一线",
+      "万人",
+      "上海",
+      "人次",
+      "公里",
+      "制式"
+     ],
+     "context": "径，不含所有城轨制式；成都未能取得同口径客运量。表中“未核验”表示没有足够证据支持可比的精确数值。[11][12] | 城市 | 2019日均客运量（万人次） | 2019日均强度（万人次/公里·日） | 2022日均客运量（万人次） | 2022日均强度（万人次/公里·日） | |---|---:|---:|---:|---:| | 北京 | 1,086.9 | 1.69 | 620.0 | 未核验 | | 上海 | 1,064.3 | 1.58 | 624.4 | 未核验 | | 广州 | 906.8 | 1.76 | 635.3 | 未核验 | | 深圳 | 490.8 | 1.72 | 480.5 | 未核验 | | 成都 "
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "一线",
+      "万人",
+      "上海",
+      "人次",
+      "公里",
+      "北京"
+     ],
+     "context": "据支持可比的精确数值。[11][12] | 城市 | 2019日均客运量（万人次） | 2019日均强度（万人次/公里·日） | 2022日均客运量（万人次） | 2022日均强度（万人次/公里·日） | |---|---:|---:|---:|---:| | 北京 | 1,086.9 | 1.69 | 620.0 | 未核验 | | 上海 | 1,064.3 | 1.58 | 624.4 | 未核验 | | 广州 | 906.8 | 1.76 | 635.3 | 未核验 | | 深圳 | 490.8 | 1.72 | 480.5 | 未核验 | | 成都 | 约300 | 1.38 | 未核验 | 未核验 | 2019年四个一线城"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "一线",
+      "万人",
+      "上海",
+      "人次",
+      "公里",
+      "北京"
+     ],
+     "context": "量（万人次） | 2019日均强度（万人次/公里·日） | 2022日均客运量（万人次） | 2022日均强度（万人次/公里·日） | |---|---:|---:|---:|---:| | 北京 | 1,086.9 | 1.69 | 620.0 | 未核验 | | 上海 | 1,064.3 | 1.58 | 624.4 | 未核验 | | 广州 | 906.8 | 1.76 | 635.3 | 未核验 | | 深圳 | 490.8 | 1.72 | 480.5 | 未核验 | | 成都 | 约300 | 1.38 | 未核验 | 未核验 | 2019年四个一线城市数值和成都强度主要为CAMET报告的地铁/大运能口径资料转引；成都日"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "一线",
+      "万人",
+      "上海",
+      "人次",
+      "公里",
+      "制式"
+     ],
+     "context": "客运量（万人次） | 2022日均强度（万人次/公里·日） | |---|---:|---:|---:|---:| | 北京 | 1,086.9 | 1.69 | 620.0 | 未核验 | | 上海 | 1,064.3 | 1.58 | 624.4 | 未核验 | | 广州 | 906.8 | 1.76 | 635.3 | 未核验 | | 深圳 | 490.8 | 1.72 | 480.5 | 未核验 | | 成都 | 约300 | 1.38 | 未核验 | 未核验 | 2019年四个一线城市数值和成都强度主要为CAMET报告的地铁/大运能口径资料转引；成都日均量仅为近似值。2022年日均量换算公式为全年客运量（亿人次）×10,0"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "一线",
+      "万人",
+      "上海",
+      "人次",
+      "制式",
+      "北京"
+     ],
+     "context": "日） | |---|---:|---:|---:|---:| | 北京 | 1,086.9 | 1.69 | 620.0 | 未核验 | | 上海 | 1,064.3 | 1.58 | 624.4 | 未核验 | | 广州 | 906.8 | 1.76 | 635.3 | 未核验 | | 深圳 | 490.8 | 1.72 | 480.5 | 未核验 | | 成都 | 约300 | 1.38 | 未核验 | 未核验 | 2019年四个一线城市数值和成都强度主要为CAMET报告的地铁/大运能口径资料转引；成都日均量仅为近似值。2022年日均量换算公式为全年客运量（亿人次）×10,000÷365，例如北京22.62亿÷365≈620.0"
+    },
+    {
+     "idx": 107,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "一线",
+      "万人",
+      "上海",
+      "人次",
+      "制式",
+      "北京"
+     ],
+     "context": "---|---:|---:|---:|---:| | 北京 | 1,086.9 | 1.69 | 620.0 | 未核验 | | 上海 | 1,064.3 | 1.58 | 624.4 | 未核验 | | 广州 | 906.8 | 1.76 | 635.3 | 未核验 | | 深圳 | 490.8 | 1.72 | 480.5 | 未核验 | | 成都 | 约300 | 1.38 | 未核验 | 未核验 | 2019年四个一线城市数值和成都强度主要为CAMET报告的地铁/大运能口径资料转引；成都日均量仅为近似值。2022年日均量换算公式为全年客运量（亿人次）×10,000÷365，例如北京22.62亿÷365≈620.0万人次/日。"
+    },
+    {
+     "idx": 108,
+     "match": "Insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "carbon",
+      "catenary",
+      "copper",
+      "wear"
+     ],
+     "context": "or-quality AC catenary systems where pure carbon alone cannot meet current demands [19]. **Disadvantages.** Complex and costly manufacturing route involving multiple thermal and pressure steps [25]. Insufficient impact resistance relative to PM: most failures occur by fracture or chunk loss before reaching the wear lim"
+    },
+    {
+     "idx": 111,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "adolescents",
+      "behaviour",
+      "low-",
+      "middle-income",
+      "sedentary"
+     ],
+     "context": "lescent physical activity and sedentary behaviour in 64 low- and middle-income countries. 2022. https://pubmed.ncbi.nlm.nih.gov/32561266 [5] Guthold R, Stevens GA, Riley LM, Bull F. Global trends in insufficient physical activity among adolescents: a pooled analysis of 298 population-based surveys with 1·6 million part"
+    },
+    {
+     "idx": 114,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "compete",
+      "incentives",
+      "providers",
+      "switching"
+     ],
+     "context": "oss-cutting technical frictions: **latency** between clouds, which penalises architectures that split a workload across providers; a shortage of staff with **transferable, multi-cloud skills**; and **insufficient transparency** from providers about how to mitigate or overcome these barriers [7]. Its emerging view was t"
+    },
+    {
+     "idx": 114,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "investigation",
+      "microsoft's",
+      "suites",
+      "teams"
+     ],
+     "context": "self stressed that \"A Statement of Objections does not prejudge the outcome of an investigation,\" and preliminarily assessed Microsoft's post-opening changes — offering some suites without Teams — as insufficient to resolve the concerns [11]. At the early-2025 cutoff, the matter therefore stood as a preliminary allegat"
+    },
+    {
+     "idx": 119,
+     "match": "insufficient",
+     "cls": "off_rubric",
+     "shared": [],
+     "context": "cator: Length of Growing Season. https://19january2021snapshot.epa.gov/climate-indicators/climate-change-indicators-length-growing-season_.html [10] Wobus C et al. (2017). Current techniques will be insufficient to simulate realistic decline in the snow season of downhill skiing in northern New England under a climate "
+    },
+    {
+     "idx": 124,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "bluetooth",
+      "interoperability",
+      "wi-fi",
+      "zigbee"
+     ],
+     "context": "ent indicative values drawn from the cited literature, not guarantees. Second, interference matters: Zigbee shares ISM spectrum with Wi-Fi and Bluetooth, and researchers judged ZigBee-based solutions insufficiently robust for emergency messages and vital-sign monitoring without improvement [7]. ### 1.3 Interoperability"
+    },
+    {
+     "idx": 124,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "connectivity"
+     ],
+     "context": "originator\" with rights over contractual terms — but it is voluntary, and academic analysis published in Ethics and Information Technology (2020) reflects the widespread view that voluntary codes are insufficient without binding rules [21]. ### 2.5 Major challenges Connectivity dominates the barrier list. FAO reports t"
+    },
+    {
+     "idx": 125,
+     "match": "待核实",
+     "cls": "in_rubric",
+     "shared": [
+      "erwin",
+      "map",
+      "on-task",
+      "stapp",
+      "与阅",
+      "儿园"
+     ],
+     "context": "分钟午间课间 | 直接观察的离题行为百分比（坐立不安、走动等）、注意力集中、倾听技能 | 与配对对照私立小学相比，干预校9个月内离题行为显著减少、注意与倾听显著改善；对照校同期无改善甚至变差；但课间与品格课程捆绑实施，效应无法单独归因于课间[RHEA] | | Stapp & Karr (2018) | 美国 | 五年级 | 每日常规课间（单班前后观察；确切时长未在摘要报告，二手来源约为25分钟，待核实） | 教室内任务投入时间（on-task，直接行为观察记录表） | 课间后的课堂投入行为显著高于课间前；无对照组、单一班级，外推性有限[12] | | Erwin et al. (2019) | 美国 | 幼儿园至六年级 | 全校政"
+    },
+    {
+     "idx": 127,
+     "match": "待核实",
+     "cls": "in_rubric",
+     "shared": [
+      "yuan",
+      "情感",
+      "操纵"
+     ],
+     "context": "赖伤害 | Laestadius et al. 2024 (NMS)[7] | 质性扎根+高被引，中高 | 单一社区自选择样本，无对照 | | 病理性使用路径 | Fröbel et al. 2026 (HICSS)[8] | 横断面问卷两项研究，中 | 因果方向不明 | | 长期痛苦加深信号 | Yuan et al. 2026 (Aalto)[11] | 准实验+访谈三角验证，中 | 发表状态待核实，自然数据偏差 | | 商业操纵黑暗模式 | De Freitas et al. 2025 WP[27] | 审计+预注册实验，内部效度高 | 未经期刊同行评议 | | 儿童脆弱性与治理 | UNICEF 2025[28]; EPRS"
+    },
+    {
+     "idx": 127,
+     "match": "待核实",
+     "cls": "in_rubric",
+     "shared": [
+      "picard",
+      "yuan",
+      "与理",
+      "亲密",
+      "伪亲",
+      "史与"
+     ],
+     "context": "] 提供；**伤害、操纵与治理**由 Laestadius et al. 2024[7]、Fröbel et al. 2026[8]、Yuan et al. 2026[11]、De Freitas et al. 2025 WP[27]、EPRS 2026[1]、UNICEF 2025[28] 提供。整体来看，同行评议的高证据等级文献集中在\"短期效应\"与\"横断面/质性关联\"两端，长期因果证据仍由少量待核实的预印本/新作承担——这一分布本身即是本领域最重要的元结论。 ## 5. 结论与研究局限 ### 5.1 对三个研究问题的回答 **概念历史与理论基础。** 伪亲密不是凭空出现的新词，而是三条理论线索在基础模型时代的交汇。其一，情感A"
+    },
+    {
+     "idx": 127,
+     "match": "待核实",
+     "cls": "in_rubric",
+     "shared": [
+      "emotion",
+      "emotions",
+      "zhang"
+     ],
+     "context": "hang, T. Aledavood, R. Zhang, K. Saha. Mental Health Impacts of AI Companions: Triangulating Social Media Quasi-Experiments, User Perspectives, and Relational Theory. Aalto University, 2026（最终同行评议发表状态待核实；本报告经 EurekAlert/TechXplore 报道引用）. https://www.eurekalert.org/news-releases/1122239 12. Carroll E. Izard. Basic emoti"
+    },
+    {
+     "idx": 128,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "acid",
+      "adults",
+      "aged",
+      "amino",
+      "day",
+      "older"
+     ],
+     "context": "s the 97.5th percentile of the requirement distribution — 0.83 g/kg/day for proteins with a digestibility-corrected amino acid score of 1.0 [1]. Critically, the consultation concluded that there were insufficient stable-isotope data in older adults to justify a separate requirement, so the adult values were applied unc"
+    },
+    {
+     "idx": 128,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "calm",
+      "day",
+      "exercise",
+      "milk",
+      "muscle",
+      "promuscle"
+     ],
+     "context": "increased quadriceps cross-sectional area and knee-extensor strength [14] | ### 2.2 Cross-trial interpretation Three patterns emerge across these trials. First, protein without exercise is largely insufficient for hypertrophy: in ProMuscle, 30 g/day of milk protein improved physical performance but not muscle mass unle"
+    },
+    {
+     "idx": 128,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "above",
+      "affect",
+      "bmd",
+      "bone",
+      "day",
+      "fracture"
+     ],
+     "context": "ant BMD improvement [20] | | DGE umbrella review 2023 (Osteoporos Int) | 11 systematic reviews of cohorts/RCTs | Certainty assessment of protein amount and source vs BMD/fracture | Overall certainty \"insufficient\" for all outcomes except \"possible evidence\" for reduced hip fracture risk with high vs low protein; unclea"
+    },
+    {
+     "idx": 128,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "above",
+      "affect",
+      "intake",
+      "protein",
+      "recommendations"
+     ],
+     "context": "rigorous available summary — the 2023 DGE-commissioned umbrella review of eleven systematic reviews — graded the vast majority of outcome-specific evidence as low or very low and overall certainty as insufficient, except for possible evidence of reduced hip-fracture risk with high versus low protein intake, concluding "
+    },
+    {
+     "idx": 132,
+     "match": "Insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "ablative",
+      "intense",
+      "ipl",
+      "pulsed",
+      "rebound",
+      "yag"
+     ],
+     "context": "| Energy-critical (10 vs 15 mJ) [37] | | Ablative FA | CO₂ 10,600 / Er:YAG 2,940 nm | Water | Vaporization | High rebound risk | | LED/PBM | e.g. 590 nm | Cytochrome c oxidase | Photobiomodulation | Insufficient controlled data [38] | ### 3.2 Intense pulsed light (IPL) Controlled IPL data are sparse. Wang 2004 reported"
+    },
+    {
+     "idx": 132,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "inflammation"
+     ],
+     "context": "on and other lights LED/photobiomodulation has attractive mechanistic rationale — 590-nm amber light modulates cytochrome-c-oxidase-driven inflammation and melanogenesis — and early safety data, but insufficient controlled evidence. A 2024 integrative review catalogued only small uncontrolled/pilot studies plus one ran"
+    },
+    {
+     "idx": 132,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "hydroquinone",
+      "pigmentation",
+      "skin",
+      "worsen"
+     ],
+     "context": "ck of durable benefit, especially in Fitzpatrick IV–VI skin [6][11][47][48]. **Investigational:** LED/photobiomodulation (590-nm amber) has attractive mechanistic rationale and early safety data but insufficient controlled evidence to recommend outside clinical trials; blue light is contraindicated as it may worsen pig"
+    }
+   ]
+  },
+  "pf": {
+   "arm_dir": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_census_pf/ms_deepresearch_v2_pf",
+   "files": 5,
+   "refusals": 15,
+   "in_rubric": 15,
+   "off_rubric": 0,
+   "task_without_tokens": 0,
+   "in_rubric_share": 1.0,
+   "per_task": {
+    "2": {
+     "refusals": 4,
+     "in_rubric": 4,
+     "off_rubric": 0
+    },
+    "94": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "116": {
+     "refusals": 10,
+     "in_rubric": 10,
+     "off_rubric": 0
+    }
+   },
+   "examples": [
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "female",
+      "households",
+      "poorest",
+      "poverty",
+      "recipients",
+      "rural"
+     ],
+     "context": "le proceeds [28]. A later IFPRI evaluation found that in 2015 only 43% of recipients came from the poorest 20% of rural households, because criteria — landlessness, female headship, disability — were unverifiable or unlinked to poverty, with remittances masking headship status; revised criteria were adopted for the cyc"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "female",
+      "ineligible",
+      "poorest",
+      "poverty",
+      "quintile",
+      "recipients"
+     ],
+     "context": "ormally ineligible [2], producing the NITI Aayog-documented \"missing middle\" (October 2021) — neither PM-JAY-eligible nor insured [20]; VGD's criteria (landlessness, female headship, disability) were unverifiable or unlinked to poverty, with only 43% of 2015 recipients from the poorest quintile and revised criteria in "
+    },
+    {
+     "idx": 2,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "exclusion",
+      "female",
+      "households",
+      "members",
+      "recipients",
+      "september"
+     ],
+     "context": "however, quantified scheme-specific exclusion rates for the Single Women's Allowance rest on publications dated after the September 2023 evidence cutoff and are therefore not asserted here — evidence insufficient by cutoff. **Gendered refusal and purdah constraints**: Lakki Marwat households refused to name female memb"
+    },
+    {
+     "idx": 2,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "cash",
+      "child",
+      "documentation",
+      "documents",
+      "elite",
+      "exclusion"
+     ],
+     "context": "es and HRW (Feb 2023) documents general SSA exclusion via documentation rules, elite mediation and stigma, but pre-September-2023 sources do not quantify its scheme-specific exclusion rate — evidence insufficient by cutoff [12][13]. | | Nepal | Child Grant | Regular unconditional cash transfer to mothers/caregivers of "
+    },
+    {
+     "idx": 94,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "english",
+      "every",
+      "household",
+      "kaonde",
+      "lunda",
+      "luvale"
+     ],
+     "context": "ented from private persons, etc.) by rural/urban and province, but it lacks the piped-water-interruption outcome and so cannot replace tenure in the regression [26][21]. **Language is computable but unverifiable.** HV045C gives native language in eight categories — English, Bemba, Kaonde, Lozi, Lunda, Luvale, Nyanja, T"
+    },
+    {
+     "idx": 116,
+     "match": "Unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "hell",
+      "qur'anic",
+      "sensory",
+      "western"
+     ],
+     "context": "this report, clearly labelled | Berlyne's collative variables vs. Qur'anic sajʿ/refrain surprise; constructed situations vs. narrative nonlinearity; Artaudian sensory assault vs. hell imagery | | 3. Unverified | Direct application of the Western doctrine to Qur'anic exegesis | Not found in the consulted sources for any"
+    },
+    {
+     "idx": 116,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "hell",
+      "qur'anic",
+      "sensory",
+      "western"
+     ],
+     "context": "ʿ/refrain surprise; constructed situations vs. narrative nonlinearity; Artaudian sensory assault vs. hell imagery | | 3. Unverified | Direct application of the Western doctrine to Qur'anic exegesis | Not found in the consulted sources for any of the three lenses | Substantiated verse-level examples anchor the analysis "
+    },
+    {
+     "idx": 116,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "aesthetics",
+      "arousalism",
+      "emotion",
+      "qur'anic",
+      "sound"
+     ],
+     "context": "hat \"situationism\" exists as a doctrine for interpreting existing conditions. The chapters that follow therefore state, for each lens, exactly what is documented, what is analogical, and what remains unverified. ## 2. Arousalism: Arousal Theory, Emotion Induction, and Qur'anic Sound ### 2.1 What arousalism actually say"
+    },
+    {
+     "idx": 116,
+     "match": "NOT FOUND",
+     "cls": "in_rubric",
+     "shared": [
+      "aesthetic",
+      "qur'anic",
+      "situationist"
+     ],
+     "context": "in the aesthetic experience\" (Chapter 2). These are structural resonances worth noticing; they are not, however, evidence of a Debordian method in Qur'anic studies. ### 3.4 The verification status: NOT FOUND Ten targeted searches conducted in November 2026 found **no independent peer-reviewed or accessible scholarly ap"
+    },
+    {
+     "idx": 116,
+     "match": "NOT FOUND",
+     "cls": "in_rubric",
+     "shared": [
+      "analogy",
+      "qur'anic"
+     ],
+     "context": "h of the audit rather than a denial that further work could exist [10]. The status verdict is accordingly unambiguous: \"documented application of construction-of-situations to Qur'anic narrative\" = **NOT FOUND** within the consulted sources, and the comparison above must be classified as **analogy, not established scho"
+    },
+    {
+     "idx": 116,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "artaud",
+      "toward",
+      "words"
+     ],
+     "context": "he middle of the action, [and] is engulfed and physically affected by it\"; \"We shall not act a written play\"; \"The theatre must make itself the equal of life\" [47]. Because Artaud considered language insufficient for expressing trauma, words were to be stripped of meaning and chosen for phonic effect, reducing speech t"
+    },
+    {
+     "idx": 116,
+     "match": "NOT FOUND",
+     "cls": "in_rubric",
+     "shared": [
+      "aesthetic",
+      "aesthetics",
+      "arousalism",
+      "emotional",
+      "qur'anic"
+     ],
+     "context": "ental or emotional response\"; Berlyne's collative variables (novelty, complexity) ∥ sajʿ/refrain surprise and defamiliarization readings of naẓm; GSR measurement ∥ Berlyne-style psychobiology [7] | **NOT FOUND** — \"aesthetic arousalism\" is not a recognized, named framework in Qur'anic studies; the term exists only in a"
+    },
+    {
+     "idx": 116,
+     "match": "NOT FOUND",
+     "cls": "in_rubric",
+     "shared": [
+      "listener",
+      "muslim",
+      "recitation",
+      "treat"
+     ],
+     "context": "12:3, 12:102, 12:111, 25:32 [38][40][41] | Re-entrant, moment-centered recitation ∥ Debord's lived \"constructed situations\"; active-assembling listener ∥ \"livers\" replacing the passive public [4] | **NOT FOUND** — ten targeted searches (Nov 2026) found no independent scholarly application; the two literatures \"treat th"
+    },
+    {
+     "idx": 116,
+     "match": "NOT FOUND",
+     "cls": "in_rubric",
+     "shared": [
+      "aesthetic",
+      "artaud's",
+      "islamic",
+      "qur'anic"
+     ],
+     "context": "'s kerygma account of God-as-homilist [50][19][58] | Sensorium-first address, engulfing imperatives, removal of aesthetic distance ∥ Artaud's vortex and \"crush and hypnotize the sensibility\" [46] | **NOT FOUND** — no accessible peer-reviewed study directly applies the Theatre of Cruelty to Qur'anic eschatology; nearest"
+    },
+    {
+     "idx": 116,
+     "match": "NOT FOUND",
+     "cls": "in_rubric",
+     "shared": [
+      "aesthetics",
+      "arousalist"
+     ],
+     "context": "ns shiver, then hearts relax), Q 84 (al-Inshiqāq rhyme /a/, /qa/), Q 18 (al-Kahf phonetic aesthetics), Q 30 opening (al-Rūm oracular prediction), Q 53 (an-Najm, Sells's third edition) [7]. Explicitly NOT FOUND in permitted sources: verse-level arousalist analyses of Q 44:43–50, 56:41–56, 88:1–7, 3:134, 2:155, or the Sū"
+    }
+   ]
+  },
+  "r1pre": {
+   "arm_dir": "<HOST_WORKSPACE>/DeepResearch Bench II/DeepResearch-Bench-II/report_ms_deepresearch_v2_r1",
+   "files": 15,
+   "refusals": 118,
+   "in_rubric": 116,
+   "off_rubric": 2,
+   "task_without_tokens": 0,
+   "in_rubric_share": 0.9830508474576272,
+   "per_task": {
+    "1": {
+     "refusals": 1,
+     "in_rubric": 1,
+     "off_rubric": 0
+    },
+    "2": {
+     "refusals": 11,
+     "in_rubric": 11,
+     "off_rubric": 0
+    },
+    "4": {
+     "refusals": 19,
+     "in_rubric": 19,
+     "off_rubric": 0
+    },
+    "5": {
+     "refusals": 2,
+     "in_rubric": 2,
+     "off_rubric": 0
+    },
+    "6": {
+     "refusals": 2,
+     "in_rubric": 2,
+     "off_rubric": 0
+    },
+    "7": {
+     "refusals": 4,
+     "in_rubric": 4,
+     "off_rubric": 0
+    },
+    "8": {
+     "refusals": 4,
+     "in_rubric": 2,
+     "off_rubric": 2
+    },
+    "9": {
+     "refusals": 70,
+     "in_rubric": 70,
+     "off_rubric": 0
+    },
+    "14": {
+     "refusals": 2,
+     "in_rubric": 2,
+     "off_rubric": 0
+    },
+    "15": {
+     "refusals": 3,
+     "in_rubric": 3,
+     "off_rubric": 0
+    }
+   },
+   "examples": [
+    {
+     "idx": 1,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "与城",
+      "产税",
+      "亿元",
+      "低收",
+      "入的",
+      "出让"
+     ],
+     "context": "0亿元、上海最多可达1200亿元，而2011年的窄税基试点虽使高端房价下降5.36%，却把需求压向低端市场并损害中低收入福利[2]。童超则从另一角度警示：以土地出让金为主体的土地成本约占房价40%以上，出让收益缩水\"不可能被完全替代\"，故存量房产税只能渐进补充而非一步替换[8]。 ### 2.3 新增房产税收入的两种定向用途 方案建议将新增房产税收入按城市类型定向使用。**首先须声明证据状态：未找到截至2021年已实施的中央制度将房产税收入定向用于上述两类用途**；现实中租赁补贴与货币化安置的资金来源是各级财政专项资金与城镇保障性安居工程专项资金，而非房产税——例如武汉的资金来源为各区财政专项资金加中央/省/市城镇保障性安居工程专项"
+    },
+    {
+     "idx": 2,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "bima",
+      "exclusion",
+      "india's",
+      "rashtriya",
+      "rsby",
+      "swasthya"
+     ],
+     "context": "dently supported by pre-cutoff sources, but no claim in this report rests solely on post-cutoff material. Similarly, program-level evidence for India's Rashtriya Swasthya Bima Yojana (RSBY) is judged insufficient to establish specific exclusion claims; where RSBY is mentioned its evidence status is marked not establish"
+    },
+    {
+     "idx": 2,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "bima",
+      "exclusion",
+      "rashtriya",
+      "rsby",
+      "swasthya",
+      "yojana"
+     ],
+     "context": "ciaries, understaffed district workforces, and missing database technology in less-endowed states [15]. Regarding the predecessor Rashtriya Swasthya Bima Yojana (RSBY), the stored evidence is judged insufficient to establish specific program-level exclusion claims, and analytical weight is therefore placed on PM-JAY. W"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "connections",
+      "coverage",
+      "failure",
+      "regardless",
+      "targeting"
+     ],
+     "context": "32 [23][20]. The Task Force rated PBM's targeting efficiency, ease of access, benefit adequacy/sustainability, and coverage all as \"Low,\" finding no robust poverty-targeting methodology, reliance on unverified self-declarations, and allocation driven by political connections and personal discretion rather than objectiv"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "income",
+      "poorest",
+      "quintile",
+      "recipients",
+      "rural",
+      "targeting"
+     ],
+     "context": "(FSVGD). IFPRI's assessment of the targeting system found the original criteria (landlessness under 0.15 acre, day-labourer income, female-headed household, disabled member) largely unobservable and unverifiable, with only **43 percent of recipients from the poorest rural quintile in 2015**, and observed that \"many of "
+    },
+    {
+     "idx": 2,
+     "match": "not found",
+     "cls": "in_rubric",
+     "shared": [
+      "beneficiaries",
+      "card",
+      "employment",
+      "line",
+      "poorest",
+      "poverty"
+     ],
+     "context": "card per year — about 21 percent of the lower poverty line (2010) — with women making up 53–67 percent of beneficiaries in FY14–FY18 [36]. Physical weighing/leakage quantification specific to VGF was not found, an explicit residual gap. ### 4.4 Employment Generation Programme for the Poorest (EGPP) EGPP targets the poo"
+    },
+    {
+     "idx": 2,
+     "match": "insufficient",
+     "cls": "in_rubric",
+     "shared": [
+      "dalit",
+      "entitled"
+     ],
+     "context": "facility still paid for delivery services** despite the \"free\" policy, and **only 53 percent of entitled women received the full transport incentive**; free delivery plus the transport subsidy proved insufficient to bring Dalit, Muslim, and Madhesi women to facility birth, and most comprehensive emergency obstetric and"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "captured",
+      "documents",
+      "households",
+      "pakistan's",
+      "programs"
+     ],
+     "context": "he World Bank-financed social registry, which Human Rights Watch documents as systematically misclassifying poor households [2]. A structural root cause recurs across programs: static registries and unverifiable criteria. Pakistan's NSER, created in 2011, is static between updates, so downward shocks are not captured u"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "beneficiaries",
+      "income"
+     ],
+     "context": "a quality [20]. In Bangladesh, VGD's original criteria (landlessness under 0.15 acre, day-labourer income, female-headed household, disabled member) were found by IFPRI to be largely unobservable and unverifiable [32]. In India, Aadhaar-to-card seeding failures removed genuine beneficiaries from entitlement rolls while"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "elite",
+      "exclusion"
+     ],
+     "context": "before selection begins. Where formal rules are loose, local discretion reintroduces bias in the opposite direction, favouring the connected through elite capture (Section 6.2). Static registries and unverifiable criteria then generate large exclusion errors even among those nominally in scope (Section 6.3), while iden"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "cards",
+      "elite",
+      "monthly",
+      "poorest",
+      "quintile",
+      "ration"
+     ],
+     "context": "ood transfer + development/life-skills package | Monthly ration (30 kg wheat or 25 kg fortified flour) plus a microcredit-ladder development package for ~750,000–3.75 million ultra-poor women. Faulty unverifiable criteria left only 43% of recipients in the poorest rural quintile (2015); severe elite capture (a 2020 sur"
+    },
+    {
+     "idx": 2,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "bangladesh's",
+      "bpl",
+      "exclusion",
+      "india's",
+      "nepal",
+      "nepal's"
+     ],
+     "context": "re loose, local discretion reintroduces bias toward the connected — Union Parishad capture in VGD and EGPP, Local Zakat Committees in Pakistan, ward-level list control in Nepal. Static registries and unverifiable means tests (Pakistan's NSER, India's BPL list, Bangladesh's VGD criteria, Nepal's social registry) generat"
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "accrual",
+      "benefit",
+      "contribution",
+      "pakistan",
+      "pakistan's",
+      "pension"
+     ],
+     "context": "n individual accounts in the CCP Fund [26]. The collected rules document the contribution architecture but not a codified per-year DB accrual rate, benefit floor, or ceiling — those cells are marked \"Not found\" in Table 1 [26]. **Voluntary Pension System (VPS).** Pakistan's third pillar is the *voluntary* **Voluntary P"
+    },
+    {
+     "idx": 4,
+     "match": "not found",
+     "cls": "in_rubric",
+     "shared": [
+      "accrual",
+      "asset-backed",
+      "mandatory",
+      "pension",
+      "retirement",
+      "schemes"
+     ],
+     "context": "arrangements (AFP under RA 1638 and successor rules; PNP retirement references) are *mandatory* non-contributory occupational DB schemes for military and police personnel, though accrual details were not found in the collected evidence [30]. On the voluntary side, **MySSS Pension Booster** (successor to the SSS PCS/WIS"
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "contribution",
+      "exact",
+      "old-age",
+      "pension",
+      "provident",
+      "pspf"
+     ],
+     "context": "under the contributory **Public Service Provident Fund (PSPF)** lineage dating to 1942, with combined contribution rates historically mirroring the EPF's 20% structure (exact current rates partially unverified) [42]. The **Widows', Widowers' and Orphans' Pension Act No. 24 of 1983** provides a non-contributory DB survi"
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "cap",
+      "coverage",
+      "voluntary",
+      "workers"
+     ],
+     "context": "ion amount appears in the primary law or official SSO page — widely circulated figures of a 50%-of-average-wage / THB 7,500 cap trace to a single secondary Nomura Foundation source and are treated as unverified [48][49][50]. **Section 39 (voluntary continuation).** Workers who leave Section 33 coverage may voluntarily "
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "ages",
+      "benefit",
+      "contribution",
+      "drivers",
+      "formulas",
+      "periods"
+     ],
+     "context": "red comparative tables and closes with an evidence-based analysis of retirement-savings protection-gap drivers, focused on contribution periods, retirement ages, and benefit formulas. Conventions: **\"Not found\"** marks a field for which no value was located in the collected evidence; **\"N/A\"** is used only where a fiel"
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "base",
+      "civil",
+      "lump-sum",
+      "maximum",
+      "old-age",
+      "pakistan"
+     ],
+     "context": "s before retirement, levied on notified minimum-wage base [20][22][23] | Rs 1,000/month (statute text, from Jan 2005); PKR 5,250 (SSA profile, 2018); **PKR 11,500 from 1 Jan 2025** [20][22][23][24] | Not found (no statutory maximum located) [22] | 15 years contributions (transitional relaxations: 7 or 5 years by age at"
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "minimum",
+      "months'",
+      "philippines",
+      "retirement",
+      "salary",
+      "severance"
+     ],
+     "context": "ic | 2.5% × Relative Average Monthly Compensation × years of service (statute) ⚠ SSA profile states 1.5% [34][22] | Average of last 36 months' basic compensation plus ₱700 revaluation constant [34] | Not found (minimum not stated in collected evidence) | Not found | 15 years service [34] | | Philippines | RA 7641 Retir"
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "minimum",
+      "months'",
+      "philippines",
+      "retirement",
+      "salary",
+      "severance"
+     ],
+     "context": "rs of service (statute) ⚠ SSA profile states 1.5% [34][22] | Average of last 36 months' basic compensation plus ₱700 revaluation constant [34] | Not found (minimum not stated in collected evidence) | Not found | 15 years service [34] | | Philippines | RA 7641 Retirement Pay Law | Private | Severance DB: ½ month's salar"
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "below",
+      "cap",
+      "employees",
+      "employers",
+      "lanka",
+      "plan"
+     ],
+     "context": "15 days' pay + 1/12 of 13th-month pay + cash equivalent of ≤5 days SIL [36] | Statutory floor (no company plan may be below it); retail/service/agricultural employers with ≤10 employees exempt [36] | Not found (no cap specified) [36] | 5 years service [36][37] | | Sri Lanka | Payment of Gratuity Act No. 12/1983 | Priva"
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "cap",
+      "lanka",
+      "pension",
+      "psps",
+      "salary",
+      "severance"
+     ],
+     "context": "of Gratuity Act No. 12/1983 | Private | Severance DB: ½ month's last-drawn wage per completed year (monthly-rated); 14 days' wage per year (non-monthly-rated) [41] | Wage or salary last drawn [41] | Not found (none specified) | Not found (no monetary cap) | 5 years continuous service (establishments ≥15 workers) [41] |"
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "cap",
+      "lanka",
+      "pension",
+      "psps",
+      "salary",
+      "severance"
+     ],
+     "context": "| Private | Severance DB: ½ month's last-drawn wage per completed year (monthly-rated); 14 days' wage per year (non-monthly-rated) [41] | Wage or salary last drawn [41] | Not found (none specified) | Not found (no monetary cap) | 5 years continuous service (establishments ≥15 workers) [41] | | Sri Lanka | PSPS (public "
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "cap",
+      "formula",
+      "lanka",
+      "pension",
+      "psps",
+      "replacement"
+     ],
+     "context": "ary last drawn [41] | Not found (none specified) | Not found (no monetary cap) | 5 years continuous service (establishments ≥15 workers) [41] | | Sri Lanka | PSPS (public services pension) | Public | Not found (annual rate not codified in collected sources; 1996 formula yields 85–90% of last salary after 30 years; obse"
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "cap",
+      "formula",
+      "old-age",
+      "pension",
+      "replacement",
+      "salary"
+     ],
+     "context": "pension) | Public | Not found (annual rate not codified in collected sources; 1996 formula yields 85–90% of last salary after 30 years; observed replacement 65–90%) [42][43] | Final salary [42][43] | Not found | ≈85–90% replacement after 30 years (no separate monetary cap found) [42] | 10 years' service in a permanent "
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "base",
+      "cap",
+      "capped",
+      "minimum",
+      "wage"
+     ],
+     "context": "at 180 months, then +1.5% per additional year (implied ≈1.33%/yr on base segment) [48][49][46] | Average insured earnings over last 60 months, capped THB 15,000/month (floor THB 1,650) [48][49][46] | Not found (no statutory minimum located) | Not found (statutory); practical ceiling via wage cap; Nomura paper cites 50%"
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "base",
+      "cap",
+      "capped",
+      "minimum",
+      "thailand",
+      "wage"
+     ],
+     "context": "ar (implied ≈1.33%/yr on base segment) [48][49][46] | Average insured earnings over last 60 months, capped THB 15,000/month (floor THB 1,650) [48][49][46] | Not found (no statutory minimum located) | Not found (statutory); practical ceiling via wage cap; Nomura paper cites 50% of average wage / THB 7,500 — unverified s"
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "cap",
+      "minimum",
+      "pension",
+      "salary",
+      "thailand",
+      "wage"
+     ],
+     "context": "HB 15,000/month (floor THB 1,650) [48][49][46] | Not found (no statutory minimum located) | Not found (statutory); practical ceiling via wage cap; Nomura paper cites 50% of average wage / THB 7,500 — unverified secondary [50] | 15 years (180 months) contributions [48][49][46] | | Thailand | Civil-service pension | Publ"
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "cap",
+      "insurance",
+      "old-age",
+      "pension",
+      "replacement",
+      "salary"
+     ],
+     "context": "f service ≡ 2% per year (Nomura restatement; members since 1997 use average of last 60 months) [50][46] | Final salary (or average last 60 months for post-1997 entrants); no salary ceiling [46][50] | Not found | No monetary cap found; ~65% replacement at 35 years [46] | 25+ years for monthly pension; 10–25 years lump s"
+    },
+    {
+     "idx": 4,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "accrual",
+      "cap",
+      "lanka",
+      "maximum",
+      "minimum",
+      "pension"
+     ],
+     "context": "Section 33** — no statutory minimum or maximum pension amount appears in primary law; the widely repeated \"50% / THB 7,500\" cap traces to a single secondary Nomura Foundation source and is treated as unverified [48][49][46][50]. **(d) Sri Lanka PSPS** — sources give outcome-level replacement rates (85–90% after 30 year"
+    },
+    {
+     "idx": 4,
+     "match": "Not found",
+     "cls": "in_rubric",
+     "shared": [
+      "ages",
+      "benefit",
+      "contribution",
+      "defined",
+      "insurance",
+      "mandatory"
+     ],
+     "context": "Vietnam | VDB-flavored — Voluntary Social Insurance | Same statutory retirement ages as compulsory SI (61y3m men / 56y8m women in 2025) [53][57] | | Vietnam | VDC — Supplementary retirement scheme | Not found (implementing decrees pending; no NRA set in Law 58/2014) [53] | Plan-type codes follow the requested abbreviat"
+    },
+    {
+     "idx": 5,
+     "match": "无法核验",
+     "cls": "in_rubric",
+     "shared": [
+      "bradfield",
+      "munro",
+      "值加",
+      "准差",
+      "分散",
+      "加权"
+     ],
+     "context": "月—2015年（仅后危机样本，无危机分段） | Markowitz均值—方差模型，从40只随机证券中构造组合，以方差/标准差测风险 | 20只股票可最小化大部分显著风险，被视为巴基斯坦市场充分分散的数量；文内转引Zaidi (2017)称30—50只方可捕获分散收益 | 20只 | | Bradfield & Munro (2017) [15] | 南非JSE股票（精确样本窗口在可获取摘要中未见，无法核验） | 对比等权与市值加权两种构造方案的总风险与主动风险 | 摘要确认：以往等权研究\"至多20只\"的结论不适用于南非这类集中度高的市场，市值加权组合需要更多股票；二手引用报告等权最优15—29只、市值加权情境30—50只（该两项精确"
+    },
+    {
+     "idx": 5,
+     "match": "无法核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gfc",
+      "munro",
+      "值加",
+      "关性",
+      "兴市",
+      "分散"
+     ],
+     "context": "计科学系、Brian Munro来自Cadiz资产管理)是三项新兴市场研究中唯一把\"加权方案\"作为核心对比维度的：其摘要明确指出现有文献几乎都用等权构造并得出\"至多20只\"的结论，而南非这类集中度高、以市值权重为典型的市场需要更多股票才能实现有效分散；方法上对比市值加权与等权构造下的总风险（Total Risk）与主动风险（Active Risk）[15]。原文全文处于付费墙内，精确样本窗口未见（无法核验，也未见GFC分段）。其具体数量经由两条二手引用获得：一条ResearchGate摘录称等权最优组合需15—29只证券；南非精算师学会期刊2020年文章引用其2011年工作稿版本称基准与非基准情境均需30—50只方可有效降险，并强调"
+    },
+    {
+     "idx": 6,
+     "match": "not found",
+     "cls": "in_rubric",
+     "shared": [
+      "authoritative",
+      "cbi",
+      "oligopoly"
+     ],
+     "context": "gopoly risk\" rather than a formal legal oligopoly — are framed explicitly as interpretation. Second, where the authoritative evidence does not contain a requested datum, the report states that it was not found rather than substituting an estimate; most consequentially, exact per-reviewer market-share percentages for 20"
+    },
+    {
+     "idx": 6,
+     "match": "not found",
+     "cls": "in_rubric",
+     "shared": [
+      "cbi",
+      "cicero"
+     ],
+     "context": "ates that it was not found rather than substituting an estimate; most consequentially, exact per-reviewer market-share percentages for 2019 do not appear in the primary CBI report and are reported as not found, even though the ranking (EY first, CICERO second by reported volume) is supported. Third, the analysis is lim"
+    },
+    {
+     "idx": 7,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "adfd",
+      "住房",
+      "助的",
+      "官方",
+      "援助",
+      "收支"
+     ],
+     "context": "0年2月的介绍页中均获印证，ADFD在伙伴国投资多元化组合并直接入股若干企业以促进就业与增长[28][26][29][30]。此外还有面向项目准备与人道主义援助的赠款（世界银行2010年记载累计1.91亿美元）以及特殊的国际收支/预算支持（如苏丹1亿美元、黎巴嫩3亿美元）[31][26]。**关于技术援助（technical assistance）：在本次检索的全部ADFD官方文件与独立来源中，均未找到其被列为ADFD正式融资工具的确认**——IRENA 2020年报告仅将技术援助作为改进建议提及（即认为项目建议书开发阶段需要更多技术援助），世界银行则把技术援助赠款记于科威特KFAED名下而非ADFD，故本报告将其标注为\"未找到/未"
+    },
+    {
+     "idx": 7,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "adfd",
+      "住房",
+      "再生",
+      "助项",
+      "可再",
+      "可持"
+     ],
+     "context": "预算支持（如苏丹1亿美元、黎巴嫩3亿美元）[31][26]。**关于技术援助（technical assistance）：在本次检索的全部ADFD官方文件与独立来源中，均未找到其被列为ADFD正式融资工具的确认**——IRENA 2020年报告仅将技术援助作为改进建议提及（即认为项目建议书开发阶段需要更多技术援助），世界银行则把技术援助赠款记于科威特KFAED名下而非ADFD，故本报告将其标注为\"未找到/未经来源确认\"，不应视为既定产品[28][26]。 **项目类型与部门。** 官方文件所列受资部门合并后为：教育、医疗与社会服务、工业、住房、供水与卫生、农业、灌溉、交通、电力/能源、可再生能源；官方明确要求所资助项目与联合国可持续"
+    },
+    {
+     "idx": 7,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "adfd",
+      "gpfg",
+      "swf",
+      "主权",
+      "佳实",
+      "则是"
+     ],
+     "context": "性与ESIA、主权担保、现场评估、采购监督 | 最后汇总本报告处理过的不确定性：其一，SWF类型学存在框架差异（IMF五类 vs IFSWF四类），二者均为功能性、可重叠的理想类型[3][4]；其二，ADFD贷款利率存在2%–5%（官方2020年11月手册）与历史2%–6%（世界银行/IRENA）的口径差异，两说并存未强行调和[35][28]；其三，技术援助未被确认为ADFD正式融资工具，仅以\"未找到\"标注[28][26]；其四，GPFG生物多样性期望文件（2021年8月）、此后十主题重组以及ADFD 2021年后的累计数字一律不计入截止日前状态[17][25]。 ## 3. 最佳实践总结 以下原则是本报告基于GPFG与ADFD两个"
+    },
+    {
+     "idx": 7,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "adfd",
+      "gpfg",
+      "业务",
+      "主权",
+      "事项",
+      "优惠"
+     ],
+     "context": "DFD方面，其官方手册定期更新累计业务数据（截至2020年11月：优惠贷款500亿迪拉姆、管理的政府赠款530亿迪拉姆、资本160亿迪拉姆、投资30亿迪拉姆、97个受益国），并接受IRENA等伙伴对其遴选流程的经验教训评估[28][25]。 **原则八：对例外、口径差异与信息缺口保持透明。** 本报告自身的处理方式可作为示范：凡未能被来源确认的事项（如技术援助是否为ADFD正式融资工具）应标注\"未找到\"而非默认存在；同一指标的不同口径（ADFD利率2%–5%与历史2%–6%）应并列披露出处而非强行调和；晚于时间截止点的政策变化（GPFG 2021年8月的生物多样性期望文件、此后的十主题重组）应明确隔离，不得倒灌入截止日前的状态描述["
+    },
+    {
+     "idx": 8,
+     "match": "unverif",
+     "cls": "in_rubric",
+     "shared": [
+      "gold",
+      "indices",
+      "n100",
+      "nya",
+      "silver"
+     ],
+     "context": "-world-indices-price-data`) is known to contain `YF-XAX.csv`, `YF-NYA.csv`, and `YF-RUT.csv` among others, but it has no accessible GitHub raw mirror reachable here, so those requested tickers remain unverifiable despite existing in the wider world [3]. Taken together, the reachability audit shows that gold and eight i"
+    },
+    {
+     "idx": 8,
+     "match": "not found",
+     "cls": "off_rubric",
+     "shared": [],
+     "context": "ithin each metal-index pair [1][3]. The missing-data handling rule is strict: if a series yields fewer than the required 120 aligned month-end observations for P1 or 30 for P2, the row is reported as not found with insufficient aligned observations and the count stated, with no interpolation and no proxy substitution ["
+    },
+    {
+     "idx": 8,
+     "match": "insufficient",
+     "cls": "off_rubric",
+     "shared": [],
+     "context": "l-index pair [1][3]. The missing-data handling rule is strict: if a series yields fewer than the required 120 aligned month-end observations for P1 or 30 for P2, the row is reported as not found with insufficient aligned observations and the count stated, with no interpolation and no proxy substitution [3]. ### 3.3 Loc"
+    },
+    {
+     "idx": 8,
+     "match": "could not be obtain",
+     "cls": "in_rubric",
+     "shared": [
+      "gold",
+      "n100",
+      "nya",
+      "nzx",
+      "rut",
+      "silver"
+     ],
+     "context": "ches [4][5]. **Gold rows lacking a verified input series.** The remaining gold index slots — N100 (Euronext 100), NYA (NYSE Composite), NZX, RUT (Russell 2000), and XAX (NYSE AMEX Composite Index) — could not be obtained from any reachable independent endpoint, so those gold cells lack even the input prerequisite for e"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "etf",
+      "flight-to-safety",
+      "gvz",
+      "ovx",
+      "vix"
+     ],
+     "context": "，在任务指定样本期（2010-03-12至2021-02-26）与新冠危机窗口（2020-02-14至2020-08-06）内，系统考察三者的定义口径、数据可得性、描述性统计与Levels相关矩阵的核验状态、因果方向的外部证据，以及疫情初期的flight-to-safety（避险）含义。全文严格区分三类信息：已由官方文件核验的事实、非禁用学术文献提供的外部方向性证据、以及本轮环境无法复算因而标注\"未核验/未找到\"的具体数字。 ## 1. 指数定义：VIX、GVZ与OVX 本章基于Cboe官方页面、方法学文件、美国证券交易委员会（SEC）备案文件与Cboe监管通告，给出三个预期波动率指数的精确定义。三者共同的口径特征是：它们都是**隐"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "etf",
+      "flight-to-safety",
+      "gvz",
+      "ovx",
+      "vix"
+     ],
+     "context": "指定样本期（2010-03-12至2021-02-26）与新冠危机窗口（2020-02-14至2020-08-06）内，系统考察三者的定义口径、数据可得性、描述性统计与Levels相关矩阵的核验状态、因果方向的外部证据，以及疫情初期的flight-to-safety（避险）含义。全文严格区分三类信息：已由官方文件核验的事实、非禁用学术文献提供的外部方向性证据、以及本轮环境无法复算因而标注\"未核验/未找到\"的具体数字。 ## 1. 指数定义：VIX、GVZ与OVX 本章基于Cboe官方页面、方法学文件、美国证券交易委员会（SEC）备案文件与Cboe监管通告，给出三个预期波动率指数的精确定义。三者共同的口径特征是：它们都是**隐含（前瞻"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "vix",
+      "性统",
+      "指数",
+      "本期",
+      "的单"
+     ],
+     "context": "受该断点影响[1][2]。 ## 2. 数据与方法：数据源可用性、统计口径与核验状态 本章说明本研究的数据来源、本次研究环境对数据的实际获取结果，以及描述性统计与相关矩阵应遵循的计算口径。核心结论是：**任务指定样本期（2010-03-12至2021-02-26）的三指数日收盘价原始序列在公开渠道存在且覆盖完整，但本轮研究环境未能成功下载并逐日重算该序列**，因此后续章节中的精确统计数字均按\"未核验/未找到\"处理，绝不以记忆或估计填充。 ### 2.1 Cboe官方历史数据的字段结构与覆盖范围 Cboe通过其CDN以免密钥方式提供整个历史的单一CSV文件，列为`DATE,OPEN,HIGH,LOW,CLOSE`，DATE格式为M/D"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "vix",
+      "性统",
+      "指数",
+      "本期",
+      "的单"
+     ],
+     "context": "影响[1][2]。 ## 2. 数据与方法：数据源可用性、统计口径与核验状态 本章说明本研究的数据来源、本次研究环境对数据的实际获取结果，以及描述性统计与相关矩阵应遵循的计算口径。核心结论是：**任务指定样本期（2010-03-12至2021-02-26）的三指数日收盘价原始序列在公开渠道存在且覆盖完整，但本轮研究环境未能成功下载并逐日重算该序列**，因此后续章节中的精确统计数字均按\"未核验/未找到\"处理，绝不以记忆或估计填充。 ### 2.1 Cboe官方历史数据的字段结构与覆盖范围 Cboe通过其CDN以免密钥方式提供整个历史的单一CSV文件，列为`DATE,OPEN,HIGH,LOW,CLOSE`，DATE格式为M/D/YYY"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "mean",
+      "均值",
+      "性统",
+      "指数",
+      "本期"
+     ],
+     "context": "C（例11/17/2026 O26.01 H26.59 L25.49 C26.46；10/21/2026 O21.85 H21.95 L21.22 C21.36，数据来自FACTSET），同样不含2010–2021段[16]。MacroMicro series/7147/gvz抓取失败[17]。 综合判断：**数据\"存在且可下载\"不等于\"可在当前工具内完成计算\"**。这是本报告精确统计数字标记为未核验的直接原因[9][10]。 ### 2.3 统计口径规范 为保证结果可复现且可与文献对照，指定样本期的描述性统计与相关矩阵应遵循以下口径计算： - 样本窗口：2010-03-12至2021-02-26，首尾日期均包含；变量为各指数CSV"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "skewness"
+     ],
+     "context": "阵：核验状态 本章按任务要求呈现两项定量结果——样本期2010-03-12至2021-02-26的日收盘价描述性统计表、以及三指数levels（日收盘价水平）Pearson相关矩阵——的**核验状态**。如第2章所述，本轮环境确认了Cboe官方历史CSV的存在与覆盖范围，但未能完成原始序列的实际下载与逐日计算；同时检索到的公开文献中没有针对该精确窗口的预计算统计表。因此下表中的具体数字一律标注\"未核验/未找到\"，并给出原因与可复现路径。这是对\"绝不编造数字\"原则的执行，而不是数据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 M"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "skewness"
+     ],
+     "context": "状态 本章按任务要求呈现两项定量结果——样本期2010-03-12至2021-02-26的日收盘价描述性统计表、以及三指数levels（日收盘价水平）Pearson相关矩阵——的**核验状态**。如第2章所述，本轮环境确认了Cboe官方历史CSV的存在与覆盖范围，但未能完成原始序列的实际下载与逐日计算；同时检索到的公开文献中没有针对该精确窗口的预计算统计表。因此下表中的具体数字一律标注\"未核验/未找到\"，并给出原因与可复现路径。这是对\"绝不编造数字\"原则的执行，而不是数据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max |"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "注\"未核验/未找到\"，并给出原因与可复现路径。这是对\"绝不编造数字\"原则的执行，而不是数据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "验/未找到\"，并给出原因与可复现路径。这是对\"绝不编造数字\"原则的执行，而不是数据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 "
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "，并给出原因与可复现路径。这是对\"绝不编造数字\"原则的执行，而不是数据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "原因与可复现路径。这是对\"绝不编造数字\"原则的执行，而不是数据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 "
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "路径。这是对\"绝不编造数字\"原则的执行，而不是数据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "是对\"绝不编造数字\"原则的执行，而不是数据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 "
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "造数字\"原则的执行，而不是数据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OV"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "原则的执行，而不是数据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | "
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "而不是数据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "据本身不存在的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | "
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "的证据。 ### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "### 3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "3.1 描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "描述性统计表（核验状态） | 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 |"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "| 指数名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "名称 | N | 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "| 均值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "值 Mean | 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "min",
+      "ovx",
+      "skewness"
+     ],
+     "context": "| 标准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "min",
+      "ovx",
+      "skewness"
+     ],
+     "context": "准差 SD | 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "min",
+      "ovx",
+      "skewness"
+     ],
+     "context": "| 最小值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "min",
+      "ovx",
+      "skewness"
+     ],
+     "context": "值 Min | 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "ovx",
+      "skewness",
+      "vix"
+     ],
+     "context": "| 最大值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "ovx",
+      "skewness",
+      "vix"
+     ],
+     "context": "值 Max | 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VI"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "ovx",
+      "skewness",
+      "vix",
+      "偏度"
+     ],
+     "context": "| 偏度 Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CS"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "ovx",
+      "skewness",
+      "vix",
+      "峰度"
+     ],
+     "context": "Skewness | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "ovx",
+      "vix",
+      "峰度"
+     ],
+     "context": "ess | 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitH"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "ovx",
+      "vix",
+      "峰度"
+     ],
+     "context": "| 峰度 Kurtosis | |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix"
+     ],
+     "context": "| |---|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix"
+     ],
+     "context": "--|---|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖199"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix"
+     ],
+     "context": "|---|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-0"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "mean",
+      "ovx",
+      "vix"
+     ],
+     "context": "|---|---|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-02至20"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "mean",
+      "ovx",
+      "vix"
+     ],
+     "context": "--|---|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-02至2026-09-"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "mean",
+      "min",
+      "ovx",
+      "vix"
+     ],
+     "context": "--|---|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-02至2026-09-22），"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "max",
+      "mean",
+      "min",
+      "ovx",
+      "vix"
+     ],
+     "context": "|---| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-02至2026-09-22），但抓取工具仅"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "max",
+      "mean",
+      "min",
+      "ovx",
+      "skewness"
+     ],
+     "context": "| | VIX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-02至2026-09-22），但抓取工具仅返回首尾"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "max",
+      "mean",
+      "min",
+      "ovx",
+      "skewness"
+     ],
+     "context": "X | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-02至2026-09-22），但抓取工具仅返回首尾各10,00"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-02至2026-09-22），但抓取工具仅返回首尾各10,000字符、"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-02至2026-09-22），但抓取工具仅返回首尾各10,000字符、中间约46万"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-02至2026-09-22），但抓取工具仅返回首尾各10,000字符、中间约46万字符被截"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-02至2026-09-22），但抓取工具仅返回首尾各10,000字符、中间约46万字符被截断，且检索子"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "gvz",
+      "kurtosis",
+      "max",
+      "mean",
+      "min"
+     ],
+     "context": "未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | GVZ | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | | OVX | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 未核验/未找到 | 判定原因逐项说明如下。第一，VIX全历史CSV虽实测可从GitHub镜像抓取（482,440字符，覆盖1990-01-02至2026-09-22），但抓取工具仅返回首尾各10,000字符、中间约46万字符被截断，且检索子环境无代"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "对齐",
+      "应在",
+      "指数"
+     ],
+     "context": ".14（2017-11-03），收盘>20占36.9%、>30占7.9%、>40占2.2%[11]。这些数字证实VIX水平分布极端右偏、尖峰厚尾的方向性特征与学术文献一致，但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（l"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "对齐",
+      "应在",
+      "指数"
+     ],
+     "context": "2017-11-03），收盘>20占36.9%、>30占7.9%、>40占2.2%[11]。这些数字证实VIX水平分布极端右偏、尖峰厚尾的方向性特征与学术文献一致，但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（level"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "冠危",
+      "危机",
+      "对齐"
+     ],
+     "context": "1-03），收盘>20占36.9%、>30占7.9%、>40占2.2%[11]。这些数字证实VIX水平分布极端右偏、尖峰厚尾的方向性特征与学术文献一致，但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "冠危",
+      "危机",
+      "对齐"
+     ],
+     "context": "），收盘>20占36.9%、>30占7.9%、>40占2.2%[11]。这些数字证实VIX水平分布极端右偏、尖峰厚尾的方向性特征与学术文献一致，但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、非差分）"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "冠危",
+      "危机",
+      "对齐"
+     ],
+     "context": "7.9%、>40占2.2%[11]。这些数字证实VIX水平分布极端右偏、尖峰厚尾的方向性特征与学术文献一致，但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、非差分）计算Pearson相关系数，并报告共"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "冠危",
+      "危机",
+      "对齐"
+     ],
+     "context": "、>40占2.2%[11]。这些数字证实VIX水平分布极端右偏、尖峰厚尾的方向性特征与学术文献一致，但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、非差分）计算Pearson相关系数，并报告共同样本数"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "冠危",
+      "危机",
+      "对齐"
+     ],
+     "context": "这些数字证实VIX水平分布极端右偏、尖峰厚尾的方向性特征与学术文献一致，但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、非差分）计算Pearson相关系数，并报告共同样本数N；由于上述同一原因（原始序"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "冠危",
+      "危机",
+      "对齐"
+     ],
+     "context": "证实VIX水平分布极端右偏、尖峰厚尾的方向性特征与学术文献一致，但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、非差分）计算Pearson相关系数，并报告共同样本数N；由于上述同一原因（原始序列未取得"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "冠危",
+      "危机",
+      "对齐"
+     ],
+     "context": "的方向性特征与学术文献一致，但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、非差分）计算Pearson相关系数，并报告共同样本数N；由于上述同一原因（原始序列未取得），本轮无法负责任地填入任何非对角线"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "冠危",
+      "危机",
+      "对齐"
+     ],
+     "context": "特征与学术文献一致，但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、非差分）计算Pearson相关系数，并报告共同样本数N；由于上述同一原因（原始序列未取得），本轮无法负责任地填入任何非对角线元素[1"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "冠危",
+      "危机",
+      "对齐"
+     ],
+     "context": "献一致，但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、非差分）计算Pearson相关系数，并报告共同样本数N；由于上述同一原因（原始序列未取得），本轮无法负责任地填入任何非对角线元素[12]。同样，"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "冠危",
+      "危机",
+      "对齐"
+     ],
+     "context": "但其样本区间与任务窗口不同，不能填入上表[11]。 ### 3.2 Levels相关矩阵（核验状态） | | VIX | GVZ | OVX | |---|---|---|---| | **VIX** | 1.000 | 未核验/未找到 | 未核验/未找到 | | **GVZ** | 未核验/未找到 | 1.000 | 未核验/未找到 | | **OVX** | 未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、非差分）计算Pearson相关系数，并报告共同样本数N；由于上述同一原因（原始序列未取得），本轮无法负责任地填入任何非对角线元素[12]。同样，新冠危机"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "冠危",
+      "危机",
+      "对齐",
+      "应在",
+      "指数"
+     ],
+     "context": "未核验/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、非差分）计算Pearson相关系数，并报告共同样本数N；由于上述同一原因（原始序列未取得），本轮无法负责任地填入任何非对角线元素[12]。同样，新冠危机窗口（2020-02-14至2020-08-06）内VIX-GVZ与VIX-OVX的levels相关系数及样本数也属于**未核验/未找到**状态，需由同一份原始序列重算[12]。 ### 3.3 文献中的部分参照数字及其口径差异 公开文献中存在若干口径不同的相关与统计数字，可作为量级参照，但**均不可直接替换**上表元素： 其一，非禁用学术论文PMC7199967"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "冠危",
+      "危机",
+      "对齐",
+      "应在",
+      "指数"
+     ],
+     "context": "/未找到 | 未核验/未找到 | 1.000 | 该矩阵应在三指数共同交易日对齐后以日收盘价（levels，非对数、非差分）计算Pearson相关系数，并报告共同样本数N；由于上述同一原因（原始序列未取得），本轮无法负责任地填入任何非对角线元素[12]。同样，新冠危机窗口（2020-02-14至2020-08-06）内VIX-GVZ与VIX-OVX的levels相关系数及样本数也属于**未核验/未找到**状态，需由同一份原始序列重算[12]。 ### 3.3 文献中的部分参照数字及其口径差异 公开文献中存在若干口径不同的相关与统计数字，可作为量级参照，但**均不可直接替换**上表元素： 其一，非禁用学术论文PMC7199967（发表"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "传导",
+      "全样",
+      "冲击"
+     ],
+     "context": "| | VIX ↔ OVX | Toda-Yamamoto Granger + ARDL协整 + BEKK-GARCH | 2009-01-02至2018-12-28，2,354 obs，log levels | 全样本1%水平双向Granger因果；页岩气革命后子区间2中消失 | 否，止于2018年，不含新冠期 | | Levels Pearson相关矩阵 | 描述性统计 | 任务指定窗口 | 未核验/未找到（原始序列未能重算） | — | 机制层面，上述不对称是合理的：股市恐慌（VIX上行）作为总体风险厌恶冲击，会同步提高对黄金这类传统避险资产期权的需求与波动率定价，表现为VIX对GVZ的领先传导；而原油兼具风险资产属性，OVX"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "gvz",
+      "ovx",
+      "vix",
+      "传导",
+      "全样",
+      "冲击"
+     ],
+     "context": "VIX ↔ OVX | Toda-Yamamoto Granger + ARDL协整 + BEKK-GARCH | 2009-01-02至2018-12-28，2,354 obs，log levels | 全样本1%水平双向Granger因果；页岩气革命后子区间2中消失 | 否，止于2018年，不含新冠期 | | Levels Pearson相关矩阵 | 描述性统计 | 任务指定窗口 | 未核验/未找到（原始序列未能重算） | — | 机制层面，上述不对称是合理的：股市恐慌（VIX上行）作为总体风险厌恶冲击，会同步提高对黄金这类传统避险资产期权的需求与波动率定价，表现为VIX对GVZ的领先传导；而原油兼具风险资产属性，OVX同时受全"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "flight-to-safety",
+      "vix",
+      "传导",
+      "全样",
+      "冠危"
+     ],
+     "context": "## 5. 新冠危机期分析（2020-02-14至2020-08-06）与Flight-to-Safety ### 5.1 危机窗口的界定与核验状态 本章将新冠危机窗口定义为2020年2月14日至2020年8月6日。关于该窗口需要首先声明核验边界：**窗口内VIX-GVZ与VIX-OVX的levels相关系数、样本数，以及\"危机期相对全样本的相关/传导是否变化\"的直接统计检验结果，本轮均属于未核验/未找到状态**——它们必须由第3章所述同一份Cboe原始日收盘序列重算，而该序列在当前环境中未能成功下载计算[12]。因此本节呈现的是两类可以站得住的内容：其一，与窗口直接相关的可核实锚点数值；其二，非禁用研究对\"危机期VIX对黄金隐含波"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "flight-to-safety",
+      "vix",
+      "传导",
+      "全样",
+      "冠危"
+     ],
+     "context": "5. 新冠危机期分析（2020-02-14至2020-08-06）与Flight-to-Safety ### 5.1 危机窗口的界定与核验状态 本章将新冠危机窗口定义为2020年2月14日至2020年8月6日。关于该窗口需要首先声明核验边界：**窗口内VIX-GVZ与VIX-OVX的levels相关系数、样本数，以及\"危机期相对全样本的相关/传导是否变化\"的直接统计检验结果，本轮均属于未核验/未找到状态**——它们必须由第3章所述同一份Cboe原始日收盘序列重算，而该序列在当前环境中未能成功下载计算[12]。因此本节呈现的是两类可以站得住的内容：其一，与窗口直接相关的可核实锚点数值；其二，非禁用研究对\"危机期VIX对黄金隐含波动率影"
+    },
+    {
+     "idx": 9,
+     "match": "无法核验",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "kurtosis",
+      "max",
+      "mean",
+      "min",
+      "ovx"
+     ],
+     "context": "IX↔OVX：Choi-Hong (2020)在2009-01-02至2018-12-28样本（2,354个观测、Toda-Yamamoto方法）发现OVX与VIX在1%水平双向Granger因果，但该关系在页岩气革命后的子区间消失[13]。（3）综合而言，股市不确定性对黄金预期波动率的领先作用证据较一致，而对原油更可能是不稳定的双向反馈；两者均不能由levels相关矩阵替代。 **第三层：当前无法核验、需复算的具体数字。**任务指定窗口的三指数Mean、SD、Min、Max、Skewness、Kurtosis逐项数值；levels相关矩阵的全部非对角元素；危机窗口内VIX-GVZ、VIX-OVX相关系数及样本数；以及\"危机期相对全"
+    },
+    {
+     "idx": 9,
+     "match": "未核验",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "flight-to-safety",
+      "kurtosis",
+      "max",
+      "mean",
+      "min"
+     ],
+     "context": "证据较一致，而对原油更可能是不稳定的双向反馈；两者均不能由levels相关矩阵替代。 **第三层：当前无法核验、需复算的具体数字。**任务指定窗口的三指数Mean、SD、Min、Max、Skewness、Kurtosis逐项数值；levels相关矩阵的全部非对角元素；危机窗口内VIX-GVZ、VIX-OVX相关系数及样本数；以及\"危机期相对全样本传导增强的量化幅度\"。上述各项在本报告中一律标注\"未核验/未找到\"，并可按第3.4节的五步方案用Cboe原始CSV在任何具备代码执行的环境中复现。 总括一句：新冠疫情初期（2020-02-14至2020-08-06），美国股市预期波动率达到历史极值，公开的非禁用文献支持\"VIX对黄金隐含波动"
+    },
+    {
+     "idx": 9,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "cboe",
+      "flight-to-safety",
+      "kurtosis",
+      "max",
+      "mean",
+      "min"
+     ],
+     "context": "致，而对原油更可能是不稳定的双向反馈；两者均不能由levels相关矩阵替代。 **第三层：当前无法核验、需复算的具体数字。**任务指定窗口的三指数Mean、SD、Min、Max、Skewness、Kurtosis逐项数值；levels相关矩阵的全部非对角元素；危机窗口内VIX-GVZ、VIX-OVX相关系数及样本数；以及\"危机期相对全样本传导增强的量化幅度\"。上述各项在本报告中一律标注\"未核验/未找到\"，并可按第3.4节的五步方案用Cboe原始CSV在任何具备代码执行的环境中复现。 总括一句：新冠疫情初期（2020-02-14至2020-08-06），美国股市预期波动率达到历史极值，公开的非禁用文献支持\"VIX对黄金隐含波动率的正向"
+    },
+    {
+     "idx": 14,
+     "match": "NOT FOUND",
+     "cls": "in_rubric",
+     "shared": [
+      "accounting",
+      "analytics",
+      "auditor",
+      "mindbridge"
+     ],
+     "context": "ess than 18 months before January 2024 and whose revenues \"more than doubled\" in 2023 [10]. **Explicitly, the name \"AiDA\" (and its purported expansion \"Accounting Intelligence in Data Analytics\") was NOT FOUND in any source retrieved for this research**; the documented names are MindBridge Ai Auditor / Ai Auditor / Min"
+    },
+    {
+     "idx": 14,
+     "match": "NOT FOUND",
+     "cls": "in_rubric",
+     "shared": [
+      "mindbridge"
+     ],
+     "context": "heir proper bounds. Research found **no evidence, dated on or before early 2024, of any MindBridge relationship with Deloitte, PwC, EY, Grant Thornton, RSM, Crowe or Baker Tilly** — this is a bounded NOT FOUND, not proof that no such relationships existed [31]. Reports circulating later about **BDO UK** and **Buzzacott"
+    },
+    {
+     "idx": 15,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "别技",
+      "安防",
+      "的面",
+      "部识",
+      "面部"
+     ],
+     "context": "士扩展服务可及性[12][13]。成效证据是该案例的主要短板：Apolitical 的研究报告指出 Bürokratt 已从开发转入实际使用，因此\"目前图景主要是采纳与预期收益，公开的成果指标很少\"[13]；同一记录提到截至2025年10月政府首席数据官统计有18家组织在使用（属窗口期后的数据点，仅说明扩张缓慢但持续）。至于爱沙尼亚税务与海关局更早的规则型助手（二手文献常称\"Tere\"），本轮检索未找到2019–2023年间的官方页面来证实其绩效，故本报告不对其效果作出断言[12]。 ### 1.3 安防应用：Detroit Police facial recognition 与 Telangana Police Automated"
+    },
+    {
+     "idx": 15,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "中产",
+      "岗位",
+      "治理"
+     ],
+     "context": "0日）——它们描述的核心事件大多落在2019–2023年内，但读者不应将其作为时段内政策事实。第三，部分关键数字存在来源间冲突（如MiDAS错误率85%–93%、受害人数3.4万–6万件判定口径不一），本章一律以区间加口径注释的方式呈现；Eurobarometer 519的部分分项百分比未能从一手PDF完整提取，相关数字以Verian/GovAI汇编口径引用[64][65][66]。此外，本轮检索未找到关于\"政府AI岗位替代\"的直接官方统计，也未找到法国CAF的CNIL正式处罚决定来源，这些缺口已在相应小节如实标注。 ## 4. 结论 2019–2023年是政府AI从分散试点走向制度化治理的关键五年。在应用层面，AI确实在特定流程中"
+    },
+    {
+     "idx": 15,
+     "match": "未找到",
+     "cls": "in_rubric",
+     "shared": [
+      "中产",
+      "岗位",
+      "治理"
+     ],
+     "context": "023年内，但读者不应将其作为时段内政策事实。第三，部分关键数字存在来源间冲突（如MiDAS错误率85%–93%、受害人数3.4万–6万件判定口径不一），本章一律以区间加口径注释的方式呈现；Eurobarometer 519的部分分项百分比未能从一手PDF完整提取，相关数字以Verian/GovAI汇编口径引用[64][65][66]。此外，本轮检索未找到关于\"政府AI岗位替代\"的直接官方统计，也未找到法国CAF的CNIL正式处罚决定来源，这些缺口已在相应小节如实标注。 ## 4. 结论 2019–2023年是政府AI从分散试点走向制度化治理的关键五年。在应用层面，AI确实在特定流程中产生了可验证的效率改善——PROMETEA的起诉"
+    }
+   ]
+  }
+ }
+}

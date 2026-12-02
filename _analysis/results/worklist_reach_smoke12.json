@@ -1,0 +1,117 @@
+{
+ "runs": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_baseline/ms_deepresearch_v2_baseline",
+ "tasks_touched": 12,
+ "cell": 41,
+ "reach_all": 38,
+ "reach_120": 29,
+ "per_task": [
+  {
+   "idx": 1,
+   "task_id": "task7",
+   "compliance": 10,
+   "reach_all": 9,
+   "reach_120": 9,
+   "worklist_chars": 16774,
+   "notes_files": 24
+  },
+  {
+   "idx": 2,
+   "task_id": "task1+",
+   "compliance": 16,
+   "reach_all": 15,
+   "reach_120": 9,
+   "worklist_chars": 37857,
+   "notes_files": 70
+  },
+  {
+   "idx": 3,
+   "task_id": "task51",
+   "compliance": 3,
+   "reach_all": 3,
+   "reach_120": 3,
+   "worklist_chars": 29144,
+   "notes_files": 17
+  },
+  {
+   "idx": 4,
+   "task_id": "task2+",
+   "compliance": 4,
+   "reach_all": 4,
+   "reach_120": 2,
+   "worklist_chars": 29878,
+   "notes_files": 30
+  },
+  {
+   "idx": 5,
+   "task_id": "task52",
+   "compliance": 0,
+   "reach_all": 0,
+   "reach_120": 0,
+   "worklist_chars": 26383,
+   "notes_files": 25
+  },
+  {
+   "idx": 6,
+   "task_id": "task3+",
+   "compliance": 5,
+   "reach_all": 5,
+   "reach_120": 4,
+   "worklist_chars": 29726,
+   "notes_files": 42
+  },
+  {
+   "idx": 7,
+   "task_id": "task53",
+   "compliance": 1,
+   "reach_all": 1,
+   "reach_120": 1,
+   "worklist_chars": 24997,
+   "notes_files": 26
+  },
+  {
+   "idx": 8,
+   "task_id": "task4",
+   "compliance": 0,
+   "reach_all": 0,
+   "reach_120": 0,
+   "worklist_chars": 20579,
+   "notes_files": 13
+  },
+  {
+   "idx": 9,
+   "task_id": "task4+",
+   "compliance": 1,
+   "reach_all": 1,
+   "reach_120": 1,
+   "worklist_chars": 25904,
+   "notes_files": 18
+  },
+  {
+   "idx": 10,
+   "task_id": "task54",
+   "compliance": 0,
+   "reach_all": 0,
+   "reach_120": 0,
+   "worklist_chars": 29822,
+   "notes_files": 40
+  },
+  {
+   "idx": 11,
+   "task_id": "task5+",
+   "compliance": 1,
+   "reach_all": 0,
+   "reach_120": 0,
+   "worklist_chars": 31520,
+   "notes_files": 35
+  },
+  {
+   "idx": 12,
+   "task_id": "task55",
+   "compliance": 0,
+   "reach_all": 0,
+   "reach_120": 0,
+   "worklist_chars": 32519,
+   "notes_files": 37
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "chapter_id": 4,
+  "chapter_title": "转型方案的总体框架：从增量到增量—存量协同",
+  "chapter_goals": [
+    "说明两项关键转变：土地出让金征收对象由普通住房转向改善型住房；对存量住房引入房产税",
+    "交代方案的可追溯性与政策现状边界"
+  ],
+  "sections_description": "1. 两项关键转变\n- 增量端：土地出让金征收重点转向改善型住房\n- 存量端：对既有住房存量开征房产税\n2. 方案的来源分层与可追溯性\n- 第一方学术方案支持渐进对存量财产征税、增量维持土地财政并推行先租后售保障房\n- 逐项溯源未发现利润税、改善型住房专向、住房券财源化等条款的权威原始出处\n- 2021年人大授权五年期房地产税试点办法未印发并于2026年10月期满\n3. 现实约束基线\n- 宽税基房产税替代测算（覆盖地方土地出让收入16.7%至100%以上）\n- 其他真实方案要素参照（年租制、土地开发金与使用金双轨制、六项转型建议）",
+  "candidate_evidence": [
+    "3bf678",
+    "a6fce1",
+    "21d439",
+    "87eeeb",
+    "da4982",
+    "a71c5e",
+    "8014be",
+    "668ba6"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:59:16",
+  "reranked_evidence": [
+    "8014be",
+    "3bf678",
+    "a6fce1",
+    "da4982",
+    "21d439",
+    "668ba6",
+    "a71c5e",
+    "87eeeb"
+  ],
+  "cited_urls": [
+    "https://www.sohu.com/a/692307880_828724",
+    "https://www.sifl.org.cn/show.asp?id=1482",
+    "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+    "http://www.crfoundation.org/filesCser/201202.pdf",
+    "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+    "http://www.news.cn/politics/2021-10/23/c_1127988515.htm",
+    "https://www.shui5.cn/article/87/141326.html",
+    "https://m.21jingji.com/article/20260727/herald/f343668eb0ea77126e5dd91cffb6e432.html",
+    "https://news.qq.com/rain/a/20261118A0AXKJ00",
+    "https://www.guancha.cn/zhaoyanjing/2022_12_09_670449.shtml",
+    "https://www.aisixiang.com/data/184897.html",
+    "https://ghzyj.sh.gov.cn/ddsqzl/2025zxh/zjgd/20251211/4d9bd903fceb453a866d952b6d630301.html",
+    "https://www.guancha.cn/zhaoyanjing/2026_06_26_821696.shtml"
+  ]
+}

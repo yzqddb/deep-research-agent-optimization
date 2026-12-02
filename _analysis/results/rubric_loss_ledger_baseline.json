@@ -1,0 +1,1264 @@
+{
+ "runs": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_baseline/ms_deepresearch_v2_baseline",
+ "result": "result_ms_deepresearch_v2_baseline.jsonl",
+ "tasks_path": "tasks_and_rubrics.jsonl",
+ "max_df": 5,
+ "tally": {
+  "zero": 5493,
+  "report": 4395,
+  "earned": 3922,
+  "notes_only": 341,
+  "nowhere": 475,
+  "no_token": 464,
+  "no_token_earned": 247,
+  "no_token_nowhere": 217,
+  "bodies_only": 282
+ },
+ "total_scored": 9415,
+ "by_dim": {
+  "info_recall": {
+   "zero": 4382,
+   "report": 3381,
+   "earned": 2601,
+   "notes_only": 313,
+   "nowhere": 459,
+   "no_token": 449,
+   "no_token_nowhere": 202,
+   "bodies_only": 229
+  },
+  "analysis": {
+   "earned": 706,
+   "zero": 980,
+   "report": 893,
+   "bodies_only": 53,
+   "notes_only": 18,
+   "no_token": 15,
+   "nowhere": 16,
+   "no_token_nowhere": 15
+  },
+  "presentation": {
+   "earned": 615,
+   "zero": 131,
+   "report": 121,
+   "notes_only": 10
+  }
+ },
+ "tasks_missing_corpus": [],
+ "criteria_without_tokens": 464,
+ "per_task": [
+  {
+   "idx": 1,
+   "id": "task7",
+   "ledger": {
+    "report": 36
+   },
+   "scored": 58
+  },
+  {
+   "idx": 2,
+   "id": "task1+",
+   "ledger": {
+    "report": 69,
+    "notes_only": 7,
+    "nowhere": 9,
+    "bodies_only": 4
+   },
+   "scored": 109
+  },
+  {
+   "idx": 3,
+   "id": "task51",
+   "ledger": {
+    "report": 55
+   },
+   "scored": 83
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "ledger": {
+    "notes_only": 2,
+    "report": 37,
+    "nowhere": 3,
+    "bodies_only": 1
+   },
+   "scored": 72
+  },
+  {
+   "idx": 5,
+   "id": "task52",
+   "ledger": {
+    "report": 38
+   },
+   "scored": 48
+  },
+  {
+   "idx": 6,
+   "id": "task3+",
+   "ledger": {
+    "report": 21,
+    "nowhere": 4,
+    "bodies_only": 2
+   },
+   "scored": 86
+  },
+  {
+   "idx": 7,
+   "id": "task53",
+   "ledger": {
+    "report": 22
+   },
+   "scored": 75
+  },
+  {
+   "idx": 8,
+   "id": "task4",
+   "ledger": {
+    "nowhere": 13,
+    "notes_only": 17,
+    "report": 28,
+    "bodies_only": 6
+   },
+   "scored": 72
+  },
+  {
+   "idx": 9,
+   "id": "task4+",
+   "ledger": {
+    "report": 19
+   },
+   "scored": 63
+  },
+  {
+   "idx": 10,
+   "id": "task54",
+   "ledger": {
+    "report": 31,
+    "nowhere": 1
+   },
+   "scored": 67
+  },
+  {
+   "idx": 11,
+   "id": "task5+",
+   "ledger": {
+    "report": 12
+   },
+   "scored": 60
+  },
+  {
+   "idx": 12,
+   "id": "task55",
+   "ledger": {
+    "report": 19,
+    "notes_only": 1
+   },
+   "scored": 56
+  },
+  {
+   "idx": 13,
+   "id": "task6+",
+   "ledger": {
+    "notes_only": 7,
+    "report": 41,
+    "nowhere": 23,
+    "bodies_only": 1
+   },
+   "scored": 127
+  },
+  {
+   "idx": 14,
+   "id": "task57",
+   "ledger": {
+    "report": 22,
+    "notes_only": 1
+   },
+   "scored": 53
+  },
+  {
+   "idx": 15,
+   "id": "task57+",
+   "ledger": {
+    "report": 23
+   },
+   "scored": 55
+  },
+  {
+   "idx": 16,
+   "id": "task8",
+   "ledger": {
+    "report": 29,
+    "bodies_only": 1
+   },
+   "scored": 52
+  },
+  {
+   "idx": 17,
+   "id": "task8+",
+   "ledger": {
+    "report": 34,
+    "notes_only": 7,
+    "nowhere": 13,
+    "bodies_only": 8
+   },
+   "scored": 90
+  },
+  {
+   "idx": 18,
+   "id": "task58",
+   "ledger": {
+    "report": 36,
+    "bodies_only": 1
+   },
+   "scored": 65
+  },
+  {
+   "idx": 19,
+   "id": "task9",
+   "ledger": {
+    "report": 27
+   },
+   "scored": 47
+  },
+  {
+   "idx": 20,
+   "id": "task59",
+   "ledger": {
+    "report": 9
+   },
+   "scored": 44
+  },
+  {
+   "idx": 21,
+   "id": "task59+",
+   "ledger": {
+    "report": 16
+   },
+   "scored": 53
+  },
+  {
+   "idx": 22,
+   "id": "task10",
+   "ledger": {
+    "bodies_only": 7,
+    "notes_only": 3,
+    "report": 42
+   },
+   "scored": 65
+  },
+  {
+   "idx": 23,
+   "id": "task10+",
+   "ledger": {
+    "report": 43,
+    "notes_only": 5,
+    "nowhere": 2,
+    "bodies_only": 3
+   },
+   "scored": 75
+  },
+  {
+   "idx": 24,
+   "id": "task60",
+   "ledger": {
+    "report": 58,
+    "notes_only": 2,
+    "bodies_only": 2
+   },
+   "scored": 96
+  },
+  {
+   "idx": 25,
+   "id": "task11",
+   "ledger": {
+    "report": 57,
+    "nowhere": 22,
+    "bodies_only": 15,
+    "notes_only": 4
+   },
+   "scored": 102
+  },
+  {
+   "idx": 26,
+   "id": "task11+",
+   "ledger": {
+    "bodies_only": 4,
+    "report": 30,
+    "nowhere": 2
+   },
+   "scored": 66
+  },
+  {
+   "idx": 27,
+   "id": "task61",
+   "ledger": {
+    "report": 38,
+    "notes_only": 14,
+    "nowhere": 3,
+    "bodies_only": 11
+   },
+   "scored": 78
+  },
+  {
+   "idx": 28,
+   "id": "task12+",
+   "ledger": {
+    "report": 21,
+    "notes_only": 2,
+    "nowhere": 6
+   },
+   "scored": 80
+  },
+  {
+   "idx": 29,
+   "id": "task62",
+   "ledger": {
+    "report": 37
+   },
+   "scored": 67
+  },
+  {
+   "idx": 30,
+   "id": "task13",
+   "ledger": {
+    "report": 48,
+    "notes_only": 10
+   },
+   "scored": 76
+  },
+  {
+   "idx": 31,
+   "id": "task13+",
+   "ledger": {
+    "report": 36,
+    "nowhere": 3
+   },
+   "scored": 103
+  },
+  {
+   "idx": 32,
+   "id": "task63",
+   "ledger": {
+    "report": 60,
+    "nowhere": 19,
+    "notes_only": 6,
+    "bodies_only": 2
+   },
+   "scored": 106
+  },
+  {
+   "idx": 33,
+   "id": "task14",
+   "ledger": {
+    "report": 45,
+    "notes_only": 2
+   },
+   "scored": 73
+  },
+  {
+   "idx": 34,
+   "id": "task64",
+   "ledger": {
+    "report": 35,
+    "nowhere": 6
+   },
+   "scored": 88
+  },
+  {
+   "idx": 35,
+   "id": "task64+",
+   "ledger": {
+    "report": 68,
+    "nowhere": 30,
+    "notes_only": 9
+   },
+   "scored": 176
+  },
+  {
+   "idx": 36,
+   "id": "task15",
+   "ledger": {
+    "report": 16
+   },
+   "scored": 59
+  },
+  {
+   "idx": 37,
+   "id": "task15+",
+   "ledger": {
+    "report": 20
+   },
+   "scored": 46
+  },
+  {
+   "idx": 38,
+   "id": "task65+",
+   "ledger": {
+    "report": 50,
+    "bodies_only": 4,
+    "nowhere": 5,
+    "notes_only": 1
+   },
+   "scored": 92
+  },
+  {
+   "idx": 39,
+   "id": "task16",
+   "ledger": {
+    "report": 70,
+    "bodies_only": 5,
+    "notes_only": 17,
+    "nowhere": 5
+   },
+   "scored": 112
+  },
+  {
+   "idx": 40,
+   "id": "task16+",
+   "ledger": {
+    "report": 66,
+    "notes_only": 7,
+    "nowhere": 31,
+    "bodies_only": 6
+   },
+   "scored": 137
+  },
+  {
+   "idx": 41,
+   "id": "task17",
+   "ledger": {
+    "report": 22,
+    "nowhere": 1,
+    "bodies_only": 2,
+    "notes_only": 3
+   },
+   "scored": 57
+  },
+  {
+   "idx": 42,
+   "id": "task17+",
+   "ledger": {
+    "report": 52,
+    "bodies_only": 2,
+    "notes_only": 4
+   },
+   "scored": 75
+  },
+  {
+   "idx": 43,
+   "id": "task67",
+   "ledger": {
+    "report": 24,
+    "notes_only": 7,
+    "nowhere": 2
+   },
+   "scored": 92
+  },
+  {
+   "idx": 44,
+   "id": "task18",
+   "ledger": {
+    "report": 17,
+    "bodies_only": 1
+   },
+   "scored": 50
+  },
+  {
+   "idx": 45,
+   "id": "task68",
+   "ledger": {
+    "report": 31
+   },
+   "scored": 47
+  },
+  {
+   "idx": 46,
+   "id": "task68+",
+   "ledger": {
+    "report": 25,
+    "bodies_only": 1
+   },
+   "scored": 54
+  },
+  {
+   "idx": 47,
+   "id": "task19",
+   "ledger": {
+    "report": 10,
+    "nowhere": 36,
+    "notes_only": 6,
+    "bodies_only": 9
+   },
+   "scored": 130
+  },
+  {
+   "idx": 48,
+   "id": "task69",
+   "ledger": {
+    "report": 50
+   },
+   "scored": 70
+  },
+  {
+   "idx": 49,
+   "id": "task20",
+   "ledger": {
+    "report": 22
+   },
+   "scored": 79
+  },
+  {
+   "idx": 50,
+   "id": "task20+",
+   "ledger": {
+    "report": 30,
+    "nowhere": 2
+   },
+   "scored": 56
+  },
+  {
+   "idx": 51,
+   "id": "task70",
+   "ledger": {
+    "bodies_only": 3,
+    "nowhere": 23,
+    "report": 8,
+    "notes_only": 1
+   },
+   "scored": 126
+  },
+  {
+   "idx": 52,
+   "id": "task21",
+   "ledger": {
+    "report": 29
+   },
+   "scored": 55
+  },
+  {
+   "idx": 53,
+   "id": "task21+",
+   "ledger": {
+    "report": 58,
+    "nowhere": 1
+   },
+   "scored": 74
+  },
+  {
+   "idx": 54,
+   "id": "task71",
+   "ledger": {
+    "report": 52,
+    "bodies_only": 1
+   },
+   "scored": 68
+  },
+  {
+   "idx": 55,
+   "id": "task22",
+   "ledger": {
+    "report": 20
+   },
+   "scored": 49
+  },
+  {
+   "idx": 56,
+   "id": "task72",
+   "ledger": {
+    "report": 63,
+    "notes_only": 1
+   },
+   "scored": 70
+  },
+  {
+   "idx": 57,
+   "id": "task72+",
+   "ledger": {
+    "report": 36
+   },
+   "scored": 55
+  },
+  {
+   "idx": 58,
+   "id": "task23",
+   "ledger": {
+    "bodies_only": 21,
+    "nowhere": 70,
+    "report": 18
+   },
+   "scored": 126
+  },
+  {
+   "idx": 59,
+   "id": "task23+",
+   "ledger": {
+    "report": 43,
+    "notes_only": 2,
+    "bodies_only": 2
+   },
+   "scored": 66
+  },
+  {
+   "idx": 60,
+   "id": "task24",
+   "ledger": {
+    "report": 29,
+    "notes_only": 4
+   },
+   "scored": 59
+  },
+  {
+   "idx": 61,
+   "id": "task74",
+   "ledger": {
+    "report": 42
+   },
+   "scored": 51
+  },
+  {
+   "idx": 62,
+   "id": "task75",
+   "ledger": {
+    "report": 32,
+    "notes_only": 2
+   },
+   "scored": 39
+  },
+  {
+   "idx": 63,
+   "id": "task25",
+   "ledger": {
+    "report": 36,
+    "bodies_only": 1
+   },
+   "scored": 64
+  },
+  {
+   "idx": 64,
+   "id": "task26",
+   "ledger": {
+    "report": 28,
+    "bodies_only": 4,
+    "nowhere": 3,
+    "notes_only": 3
+   },
+   "scored": 71
+  },
+  {
+   "idx": 65,
+   "id": "task75+",
+   "ledger": {
+    "report": 38
+   },
+   "scored": 55
+  },
+  {
+   "idx": 66,
+   "id": "task76",
+   "ledger": {
+    "notes_only": 32,
+    "report": 20
+   },
+   "scored": 68
+  },
+  {
+   "idx": 67,
+   "id": "task26+",
+   "ledger": {
+    "report": 20
+   },
+   "scored": 65
+  },
+  {
+   "idx": 68,
+   "id": "task27+",
+   "ledger": {
+    "report": 41
+   },
+   "scored": 60
+  },
+  {
+   "idx": 69,
+   "id": "task27",
+   "ledger": {
+    "report": 29,
+    "notes_only": 1
+   },
+   "scored": 66
+  },
+  {
+   "idx": 70,
+   "id": "task28",
+   "ledger": {
+    "report": 66,
+    "nowhere": 1,
+    "notes_only": 5,
+    "bodies_only": 2
+   },
+   "scored": 88
+  },
+  {
+   "idx": 71,
+   "id": "task77",
+   "ledger": {
+    "report": 25,
+    "notes_only": 1
+   },
+   "scored": 53
+  },
+  {
+   "idx": 72,
+   "id": "task78",
+   "ledger": {
+    "report": 22
+   },
+   "scored": 62
+  },
+  {
+   "idx": 73,
+   "id": "task28+",
+   "ledger": {
+    "report": 24,
+    "nowhere": 12,
+    "bodies_only": 3,
+    "notes_only": 4
+   },
+   "scored": 91
+  },
+  {
+   "idx": 74,
+   "id": "task29+",
+   "ledger": {
+    "report": 20,
+    "bodies_only": 13,
+    "notes_only": 16
+   },
+   "scored": 74
+  },
+  {
+   "idx": 75,
+   "id": "task29",
+   "ledger": {
+    "report": 23
+   },
+   "scored": 48
+  },
+  {
+   "idx": 76,
+   "id": "task30",
+   "ledger": {
+    "report": 26
+   },
+   "scored": 65
+  },
+  {
+   "idx": 77,
+   "id": "task79",
+   "ledger": {
+    "report": 24
+   },
+   "scored": 60
+  },
+  {
+   "idx": 78,
+   "id": "task80+",
+   "ledger": {
+    "report": 39
+   },
+   "scored": 60
+  },
+  {
+   "idx": 79,
+   "id": "task80",
+   "ledger": {
+    "report": 38
+   },
+   "scored": 48
+  },
+  {
+   "idx": 80,
+   "id": "task81",
+   "ledger": {
+    "report": 12
+   },
+   "scored": 37
+  },
+  {
+   "idx": 81,
+   "id": "task31",
+   "ledger": {
+    "report": 31
+   },
+   "scored": 42
+  },
+  {
+   "idx": 82,
+   "id": "task32",
+   "ledger": {
+    "report": 26,
+    "notes_only": 21
+   },
+   "scored": 58
+  },
+  {
+   "idx": 83,
+   "id": "task81+",
+   "ledger": {
+    "report": 12
+   },
+   "scored": 46
+  },
+  {
+   "idx": 84,
+   "id": "task82",
+   "ledger": {
+    "report": 21
+   },
+   "scored": 62
+  },
+  {
+   "idx": 85,
+   "id": "task32+",
+   "ledger": {
+    "report": 42
+   },
+   "scored": 56
+  },
+  {
+   "idx": 86,
+   "id": "task33+",
+   "ledger": {
+    "report": 25,
+    "bodies_only": 2
+   },
+   "scored": 63
+  },
+  {
+   "idx": 87,
+   "id": "task33",
+   "ledger": {
+    "report": 32
+   },
+   "scored": 59
+  },
+  {
+   "idx": 88,
+   "id": "task34",
+   "ledger": {
+    "nowhere": 7,
+    "report": 48,
+    "bodies_only": 1,
+    "notes_only": 1
+   },
+   "scored": 90
+  },
+  {
+   "idx": 89,
+   "id": "task83",
+   "ledger": {
+    "report": 32,
+    "bodies_only": 1,
+    "notes_only": 1
+   },
+   "scored": 74
+  },
+  {
+   "idx": 90,
+   "id": "task84+",
+   "ledger": {
+    "report": 29,
+    "notes_only": 1,
+    "nowhere": 36,
+    "bodies_only": 10
+   },
+   "scored": 101
+  },
+  {
+   "idx": 91,
+   "id": "task84",
+   "ledger": {
+    "report": 42,
+    "nowhere": 14,
+    "notes_only": 5,
+    "bodies_only": 1
+   },
+   "scored": 91
+  },
+  {
+   "idx": 92,
+   "id": "task35",
+   "ledger": {
+    "bodies_only": 2,
+    "report": 39,
+    "notes_only": 2
+   },
+   "scored": 84
+  },
+  {
+   "idx": 93,
+   "id": "task85",
+   "ledger": {
+    "report": 49,
+    "nowhere": 5,
+    "bodies_only": 2,
+    "notes_only": 3
+   },
+   "scored": 76
+  },
+  {
+   "idx": 94,
+   "id": "task35+",
+   "ledger": {
+    "report": 22,
+    "nowhere": 17,
+    "bodies_only": 49,
+    "notes_only": 4
+   },
+   "scored": 93
+  },
+  {
+   "idx": 95,
+   "id": "task86",
+   "ledger": {
+    "report": 38
+   },
+   "scored": 74
+  },
+  {
+   "idx": 96,
+   "id": "task36",
+   "ledger": {
+    "report": 56
+   },
+   "scored": 69
+  },
+  {
+   "idx": 97,
+   "id": "task37+",
+   "ledger": {
+    "report": 37
+   },
+   "scored": 62
+  },
+  {
+   "idx": 98,
+   "id": "task37",
+   "ledger": {
+    "report": 30
+   },
+   "scored": 57
+  },
+  {
+   "idx": 99,
+   "id": "task88",
+   "ledger": {
+    "report": 37,
+    "notes_only": 1
+   },
+   "scored": 65
+  },
+  {
+   "idx": 100,
+   "id": "task87",
+   "ledger": {
+    "report": 25,
+    "notes_only": 3
+   },
+   "scored": 67
+  },
+  {
+   "idx": 101,
+   "id": "task89",
+   "ledger": {
+    "report": 20
+   },
+   "scored": 39
+  },
+  {
+   "idx": 102,
+   "id": "task39+",
+   "ledger": {
+    "report": 37,
+    "notes_only": 5,
+    "nowhere": 1,
+    "bodies_only": 1
+   },
+   "scored": 56
+  },
+  {
+   "idx": 103,
+   "id": "task90",
+   "ledger": {
+    "report": 13
+   },
+   "scored": 45
+  },
+  {
+   "idx": 104,
+   "id": "task40",
+   "ledger": {
+    "report": 20
+   },
+   "scored": 40
+  },
+  {
+   "idx": 105,
+   "id": "task91",
+   "ledger": {
+    "report": 41,
+    "nowhere": 2
+   },
+   "scored": 56
+  },
+  {
+   "idx": 106,
+   "id": "task41",
+   "ledger": {
+    "nowhere": 4,
+    "report": 29,
+    "notes_only": 1,
+    "bodies_only": 3
+   },
+   "scored": 102
+  },
+  {
+   "idx": 107,
+   "id": "task44",
+   "ledger": {
+    "nowhere": 5,
+    "notes_only": 24,
+    "bodies_only": 12,
+    "report": 8
+   },
+   "scored": 124
+  },
+  {
+   "idx": 108,
+   "id": "task44+",
+   "ledger": {
+    "report": 30,
+    "nowhere": 11,
+    "bodies_only": 1
+   },
+   "scored": 76
+  },
+  {
+   "idx": 109,
+   "id": "task94",
+   "ledger": {
+    "report": 37,
+    "notes_only": 3
+   },
+   "scored": 67
+  },
+  {
+   "idx": 110,
+   "id": "task42",
+   "ledger": {
+    "report": 33,
+    "notes_only": 10
+   },
+   "scored": 62
+  },
+  {
+   "idx": 111,
+   "id": "task42+",
+   "ledger": {
+    "report": 51
+   },
+   "scored": 67
+  },
+  {
+   "idx": 112,
+   "id": "task92",
+   "ledger": {
+    "notes_only": 4,
+    "report": 41,
+    "bodies_only": 7
+   },
+   "scored": 73
+  },
+  {
+   "idx": 113,
+   "id": "task43",
+   "ledger": {
+    "report": 34
+   },
+   "scored": 61
+  },
+  {
+   "idx": 114,
+   "id": "task93",
+   "ledger": {
+    "notes_only": 10,
+    "report": 15
+   },
+   "scored": 50
+  },
+  {
+   "idx": 115,
+   "id": "task45",
+   "ledger": {
+    "report": 26
+   },
+   "scored": 46
+  },
+  {
+   "idx": 116,
+   "id": "task45+",
+   "ledger": {
+    "report": 42
+   },
+   "scored": 56
+  },
+  {
+   "idx": 117,
+   "id": "task95",
+   "ledger": {
+    "report": 29
+   },
+   "scored": 62
+  },
+  {
+   "idx": 118,
+   "id": "task95+",
+   "ledger": {
+    "report": 34
+   },
+   "scored": 57
+  },
+  {
+   "idx": 119,
+   "id": "task47",
+   "ledger": {
+    "report": 17,
+    "nowhere": 5,
+    "bodies_only": 1,
+    "notes_only": 1
+   },
+   "scored": 59
+  },
+  {
+   "idx": 120,
+   "id": "task47+",
+   "ledger": {
+    "notes_only": 13,
+    "bodies_only": 28,
+    "report": 14,
+    "nowhere": 1
+   },
+   "scored": 195
+  },
+  {
+   "idx": 121,
+   "id": "task97",
+   "ledger": {
+    "report": 20
+   },
+   "scored": 38
+  },
+  {
+   "idx": 122,
+   "id": "task46",
+   "ledger": {
+    "report": 25,
+    "nowhere": 4,
+    "bodies_only": 2
+   },
+   "scored": 87
+  },
+  {
+   "idx": 123,
+   "id": "task46+",
+   "ledger": {
+    "report": 29,
+    "nowhere": 1
+   },
+   "scored": 57
+  },
+  {
+   "idx": 124,
+   "id": "task96",
+   "ledger": {
+    "report": 51,
+    "notes_only": 3
+   },
+   "scored": 79
+  },
+  {
+   "idx": 125,
+   "id": "task50",
+   "ledger": {
+    "report": 33,
+    "nowhere": 2,
+    "bodies_only": 1,
+    "notes_only": 1
+   },
+   "scored": 67
+  },
+  {
+   "idx": 126,
+   "id": "task50+",
+   "ledger": {
+    "report": 35,
+    "notes_only": 5,
+    "nowhere": 1
+   },
+   "scored": 73
+  },
+  {
+   "idx": 127,
+   "id": "task100",
+   "ledger": {
+    "report": 34
+   },
+   "scored": 62
+  },
+  {
+   "idx": 128,
+   "id": "task48",
+   "ledger": {
+    "report": 37
+   },
+   "scored": 65
+  },
+  {
+   "idx": 129,
+   "id": "task98",
+   "ledger": {
+    "report": 40
+   },
+   "scored": 59
+  },
+  {
+   "idx": 130,
+   "id": "task98+",
+   "ledger": {
+    "report": 35,
+    "notes_only": 1,
+    "bodies_only": 2,
+    "nowhere": 1
+   },
+   "scored": 75
+  },
+  {
+   "idx": 131,
+   "id": "task49",
+   "ledger": {
+    "report": 61,
+    "bodies_only": 8,
+    "nowhere": 7,
+    "notes_only": 2
+   },
+   "scored": 85
+  },
+  {
+   "idx": 132,
+   "id": "task99",
+   "ledger": {
+    "report": 43
+   },
+   "scored": 71
+  }
+ ]
+}

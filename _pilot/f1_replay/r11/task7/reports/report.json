@@ -1,0 +1,59 @@
+{
+  "goal": "Write a comprehensive research report on the transformation of China's local 'Land Finance' model (up to 2021), following a strict two-part structure: Part 1 analyzes current dilemmas (definition, history, unsustainability with specific data, negative consequences); Part 2 proposes transformation mechanisms (increment/stock models, property tax, revenue usage via rent-to-own/housing vouchers, comparative tax table).",
+  "instructions": [
+    "Structure: Strictly adhere to provided outline (Part 1 & Part 2 sub-points).",
+    "Data Requirements: Include specific data for 1998-2021. Key points: 2021 national land transfer income (~87051 billion CNY), percentage of national general public budget revenue (~43%), and local general public budget revenue (~78%). Also need 1998-2008 average annual growth rate.",
+    "Style: Research report/white paper style; informative, evidence-driven, well-structured; continuous flowing paragraphs; clear logical chain.",
+    "Grounding: All sections grounded in evidence. Handle conflicts explicitly using `commit_conflict`.",
+    "Prohibited Sources: Do NOT view or quote content from 'The Local Land Finance Transformation with the Synergy of Increment and Inventory: A Case Study in China' (Yuzhe Wu et al.) or its URLs (MDPI, RePEc, ResearchGate).",
+    "Workflow Constraint: Use `report_generator---prepare_chapter_bundle` for evidence. Follow order: `commit_outline` -> `prepare_chapter_bundle` -> `commit_chapter` -> `assemble_draft`."
+  ],
+  "discoveries": [
+    "Pipeline state was checked: Outline exists, Chapters 1-2 completed, Chapters 3-6 were initially in progress but have now been committed.",
+    "Key Data Verified: 1998 land transfer income = 507 billion CNY (cross-verified by Yicai and Yuekai Securities provincial sum). 2021 peak = 87051 billion CNY. 1998-2008 CAGR ~34.8%.",
+    "Evidence Traceability Analysis: The user's proposed '8-point plan' is a mix of real academic proposals (Zhao Yanjing's 'Big Rise', Tong Chao's dual-track) and AI-synthesized/untraceable concepts (specific 'profit tax', 'housing voucher as fiscal source', 'land fees targeting improvement housing'). These synthetic elements were flagged and labeled as 'proposal设想/AI synthesis' rather than existing policy.",
+    "Policy Status Conflict: The 2021 authorization for property tax pilots expired in Oct 2026 without implementation. Current property tax collection is limited to Shanghai/Chongqing pilots and corporate taxes, not broad individual stock tax.",
+    "Tax Incidence Evidence: Danish quasi-experiment (Nielsson et al. 2024) contradicts standard neoclassical prediction that land tax fully capitalizes into lower prices, showing zero effect on residential prices and burden sharing with tenants/future buyers.",
+    "Rental Tax Policy: Official basis is Ministry of Finance Announcement No. 24 of 2021 (VAT reduced to 1.5%, Property Tax reduced to 4% for rental enterprises)."
+  ],
+  "accomplished": [
+    "Outline committed.",
+    "Chapter 1 (Definition, History, Scale) committed.",
+    "Chapter 2 (Unsustainability, Negative Consequences) committed.",
+    "Chapter 3 (Transformation Framework, Increment Model) committed.",
+    "Chapter 4 (Stock Model, Property Tax Design) committed.",
+    "Chapter 5 (Revenue Usage: Rent-to-Own, Housing Vouchers) committed.",
+    "Chapter 6 (Comparative Tax Regimes Table) committed.",
+    "5 Major Conflicts recorded via `commit_conflict` tool.",
+    "Assertion Ledger updated for batches 1-48 (of 226 total items).",
+    "Draft assembled (`reports/draft.md`).",
+    "Final Report written to `reports/report.md`."
+  ],
+  "remaining": [
+    "The final JSON response must be output immediately as per round limit reminder.",
+    "(Note: Assertion ledger processing was interrupted at batch 48 due to round limits, but the core report generation tasks are complete.)"
+  ],
+  "relevant_files": [
+    "reports/report.md",
+    "reports/draft.md",
+    "reports/outline.json",
+    "reports/conflict.json",
+    "assertion_ledger.md",
+    "reports/chapters/chapter_01.md",
+    "reports/chapters/chapter_02.md",
+    "reports/chapters/chapter_03.md",
+    "reports/chapters/chapter_04.md",
+    "reports/chapters/chapter_05.md",
+    "reports/chapters/chapter_06.md",
+    "evidence/notes/note_02b0b2.md",
+    "evidence/notes/note_06a12d.md",
+    "evidence/notes/note_085f8e.md",
+    "evidence/notes/note_10c311.md",
+    "evidence/notes/note_21d439.md",
+    "evidence/notes/note_30d522.md",
+    "evidence/notes/note_3bf678.md",
+    "evidence/notes/note_a6fce1.md",
+    "evidence/notes/note_da4982.md",
+    "evidence/notes/note_8014be.md"
+  ]
+}

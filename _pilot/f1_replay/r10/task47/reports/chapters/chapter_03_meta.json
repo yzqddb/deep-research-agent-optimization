@@ -1,0 +1,25 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "七类活动关键影响因素覆盖矩阵",
+  "chapter_goals": [
+    "按用户要求的表格列结构逐项呈现覆盖状态",
+    "标注每个格子的失败归因",
+    "列出未能定位的具体研究类型"
+  ],
+  "sections_description": "### 1. 主覆盖矩阵\n- 表格列：活动类别、高温影响方向、具体摄氏温度阈值、降雨影响、降雪影响、补充说明、证据状态。\n- 行：一般性游览/国家公园访问、钓鱼、雪上活动/滑雪、水上活动、露营—帐篷、露营—房车、自行车、高尔夫。\n- 每格填 not found，并在脚注统一说明语义为“检索不可用，证据状态未知”。\n\n### 2. 专项检索目标的落空情况\n- 高温参与度下降/过热阈值的实证研究：not found。\n- 降水量与形态（雨量 mm/inch、积雪深度 inch）弹性研究：not found。\n- 帐篷 vs 房车敏感度差异证据：not found。\n- 可引用的标题/作者/年份/DOI/非禁用 URL：零条。\n- 华氏原始读数及摄氏换算标注：不适用（无原始读数可换算）。\n\n### 3. 原计划检索的证据类型（供重试对齐）\n- 列举型来源：NPS 访问统计、Ski Area Management Information System 类雪场经营数据、bike-share 出行日志、高尔夫回合数统计、露营地入住率。\n- 需保留的原始单位：°F、inch、mm、visits/day、rounds、ski days、trips。",
+  "candidate_evidence": [
+    "674e8b",
+    "444eeb"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:16",
+  "reranked_evidence": [
+    "674e8b",
+    "444eeb"
+  ],
+  "cited_urls": [
+    "local:ms_agent.log",
+    "local:.ms_agent/memory/deep-research-researcher-searcher_tool-0e54cc69.json"
+  ]
+}

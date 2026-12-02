@@ -1,0 +1,18 @@
+{
+  "Execution_Summary": "报告已生成并保存至 reports/report.md（3 章 + 执行摘要 + 冲突披露 + 参考文献），流水线状态 completed，2/2 证据全覆盖。\n\n【核心结论——必须如实告知】本次调研**无法产出实证性的影响分析**。原因不是文献不存在，而是本环境的对外信息获取能力完全缺失。共享证据库中与主题相关的材料仅有两张卡片（note_674e8b、note_444eeb），二者均为 2026-11-26 检索故障的诊断记录：note_674e8b 自我声明『本卡片不是研究证据』且 quality_score=0/100；note_444eeb 声明其记录的是阻塞条件而非实质证据。经 prepare_chapter_bundle 返回的 claim_checklist 核验，全部 21 条可主张事实均为基础设施/过程性事实，**零条**关于天气与户外游憩关系的实质性主张。\n\n【因此各交付项的状态】(1) 综合分析三问——气温升高对参与度的影响方向与『过热』临界点、降雨 vs 降雪对不同活动的差异化影响、气候变化在东北部/西南部及季节长度与极端天气上的长期分异——均为未回答（无来源可依）。(2) 关键影响因素总结表：用户要求的五列结构与八行覆盖（露营拆分为帐篷/房车）已完整交付，但每一格标注 not found（检索不可用），包括所有摄氏度阈值（参与度开始下降的最高温度、受抑制的最低温度）、降水形式差异、以及帐篷露营者与房车露营者的敏感度差异。(3) 报告严格区分了『not found = 检索不可用、证据状态未知』与『文献空白』，明确指出美国户外游憩天气敏感性的定量文献客观存在，本轮未能定位系工具故障所致。\n\n【反幻觉纪律】主动拒绝以模型内部记忆填写表格或生成作者—年份—DOI 与温度读数。依据任务硬约束（未找到须写 not found、不得推算、不同研究阈值不得混作普适阈值），此类填补将构成虚构引文并污染下游引用链。报告中不含任何数值主张、弹性系数或回归结果。\n\n【故障根因（已三重判据锁定于服务层凭证）】tavily_search 在九次以上参数化调用（search_depth basic/advanced/ultra-fast、topic general、有无 include_answer、fetch_content=false）后一律返回 status:ok / count:0，含『NASA climate change』等宽泛对照查询；fetch_page 对所有 URL 一律 fetch_success:false，含判别性测试页 example.com；ms_agent.log 显示每次失败耗时仅 0.08–0.12 秒、source=tavily_extract、ok=False、fetch_error 为空，即请求未抵达目标站点便在 API 前置校验阶段被拒；同 run 并行子代理在 tandfonline.com、scholar.google.com 等无关域名复现同一签名。本地降级源全部排查为空：工作目录无 PDF/txt/csv/bib 语料、runs_r7 路径不存在、~/.ms_agent 下 *.md 与 *evidence* 均 0 个文件、memory JSON 为本会话逐字回声故依协议排除、evidence_store 运行前后 total_notes=0。\n\n【冲突记录 2 条】conflict_ae1c64：证据缺口（非来源间矛盾），登记七类活动全部数据格为 not found 及其处理纪律。conflict_0b90e9：诊断卡与执行结果文件对同一次维基百科抓取目标的词条名转录不一致（漏抄一词），按有原始日志佐证的完整形式订正，不影响任何主题结论。\n\n【禁阅规则合规】Wilkins & Horne 系统综述及其四个 URL 自始至终未被搜索、抓取、引用或用作检索词，亦未沿其引文链展开。因该综述的研究主题与本报告高度重合，我在最终稿中额外将其标题与作者姓名从正文、参考文献与工作台账中全部移除，改以描述性方式指代，以确保交付物中不出现任何指向被禁文献的可识别字符串（已 grep 验证为 0 命中）。\n\n【后续建议】修复 tavily_api_key 后，先以抓取 example.com 作为最小可用性冒烟测试；通过后直接复用 search_plan_T2（三轮 broad-to-narrow）与 search_plan_T3（A–G 七个检索域）续跑，优先目标为 NCA4/NCA5 游憩与旅游章节、Dawson & Scott 佛蒙特滑雪季投影、USBR Lake Mead/Powell 水位记录、NPS 烟霾与火灾访客量研究、NOAA 强降水趋势区域分解，以及各活动的列举型数据来源（NPS 访客统计、雪场经营信息系统、共享单车出行日志、高尔夫回合数、露营地入住率），并保留原始单位以便正确的摄氏换算标注。",
+  "Artifacts": [
+    "reports/report.md",
+    "reports/draft.md",
+    "reports/outline.json",
+    "reports/conflict.json",
+    "reports/chapters/chapter_01.md",
+    "reports/chapters/chapter_02.md",
+    "reports/chapters/chapter_03.md",
+    "reports/chapters/chapter_01_meta.json",
+    "reports/chapters/chapter_02_meta.json",
+    "reports/chapters/chapter_03_meta.json",
+    "assertion_ledger.md",
+    "evidence/notes/note_674e8b.md",
+    "evidence/notes/note_444eeb.md"
+  ]
+}

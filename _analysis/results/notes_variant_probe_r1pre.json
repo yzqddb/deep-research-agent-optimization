@@ -1,0 +1,97 @@
+{
+ "census": "_analysis/results/doi_abstention_census_r1pre.json",
+ "rows_scanned": 451,
+ "candidates": 199,
+ "stages": {
+  "integer_only": 100,
+  "fewer_decimals_1": 76,
+  "absent": 13,
+  "exact": 10
+ },
+ "real": 113,
+ "by_dim": {
+  "info_recall": {
+   "integer_only": 81,
+   "fewer_decimals_1": 76,
+   "absent": 11,
+   "exact": 9
+  },
+  "analysis": {
+   "exact": 1,
+   "integer_only": 19,
+   "absent": 2
+  }
+ },
+ "detail": [
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "1000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "10000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "10000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "15000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "15000",
+   "stage": "exact",
+   "dim": "analysis"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "20000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "30000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "300000",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 4,
+   "id": "task2+",
+   "claim": "3600",
+   "stage": "exact",
+   "dim": "info_recall"
+  },
+  {
+   "idx": 5,
+   "id": "task52",
+   "claim": "10000",
+   "stage": "exact",
+   "dim": "info_recall"
+  }
+ ]
+}

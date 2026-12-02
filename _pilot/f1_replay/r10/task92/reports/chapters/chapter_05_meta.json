@@ -1,0 +1,30 @@
+{
+  "chapter_id": 5,
+  "chapter_title": "Performance Comparison Tables and Their Evidentiary Limits",
+  "chapter_goals": [
+    "Present Table 5 'Accuracy on UCF101, HMDB51, Weizmann' with empty cells where no score exists, exactly as instructed.",
+    "Consolidate all missing quantitative values into a single auditable gap register.",
+    "Confirm that no cell was filled by inference from prior knowledge."
+  ],
+  "sections_description": "1. Table 5: Accuracy on UCF101, HMDB51, Weizmann (Method with citation | UCF101 % | HMDB51 % | Weizmann %)\n- Include hand-crafted and deep learning methods; leave cells empty where no score is available.\n- The Two-Stream row: all three cells empty because the retrieved abstract page reports no numeric accuracy and no protocol.\n2. Consolidated gap register\n- Zero MSRAction3D scores obtained; zero UCF101/HMDB51/Weizmann scores obtained; root cause = search index returned zero results for all queries and fetch_page succeeded 1 of 16 attempts, including a failed re-fetch of the previously successful URL.\n3. Integrity rules applied\n- No fabrication of percentages, years, citations or dataset attributions; unsupported cells remain empty rather than hedged.",
+  "candidate_evidence": [
+    "8956b5",
+    "4dd213",
+    "a75c6f",
+    "0996a6"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:21",
+  "reranked_evidence": [
+    "8956b5",
+    "4dd213",
+    "a75c6f",
+    "0996a6"
+  ],
+  "cited_urls": [
+    "https://arxiv.org/abs/1406.2199",
+    "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_Non-Local_Compact_Bilinear_CVPR_2017_paper.pdf",
+    "https://en.wikipedia.org/wiki/Action_recognition"
+  ]
+}

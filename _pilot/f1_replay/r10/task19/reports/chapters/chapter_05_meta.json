@@ -1,0 +1,54 @@
+{
+  "chapter_id": 5,
+  "chapter_title": "工业界开源与商业解决方案",
+  "chapter_goals": [
+    "分别刻画 Prometheus、Jaeger、OpenTelemetry、ELK/Elastic Stack 四个开源方案的定位、信号覆盖、多租户与许可",
+    "分别刻画 Instana、Splunk、Dynatrace、Datadog 四个商业平台的同类属性",
+    "说明 2021—2022 年的许可变化（Elastic SSPL、Datadog Agent BSL）"
+  ],
+  "sections_description": "1. 开源阵营\n   - Prometheus：CNCF、Apache 2.0、仅指标、TSDB+PromQL+Alertmanager；多租户需 Cortex/Thanos/prom-label-proxy\n   - Jaeger：CNCF 毕业项目、Apache 2.0、仅追踪、Uber 起源；设计上单租户\n   - OpenTelemetry：CNCF、Apache 2.0、APIs/SDKs/OTLP/Collector；只生产与收集不做存储，故多租户不适用\n   - ELK/Elastic Stack：Elasticsearch+Logstash+Kibana；日志/指标/追踪/APM；Kibana Spaces + ES RBAC；2021-01 v7.11 起改为 Elastic License/SSPL，非 OSI 开源\n2. 商业阵营\n   - IBM Instana Observability：专有 SaaS 全栈 APM；自动发现、零采样追踪、1 秒指标；RBAC/组织范围\n   - Splunk Enterprise/Cloud（Observability Cloud、ITSI）：以日志为中心的统一平台；SPL 与索引器；多租户依部署版本而定\n   - Dynatrace：OneAgent 自动发现、Davis AIOps、Smartscape 拓扑、Grail 统一数据模型；MELT 四类信号\n   - Datadog：SaaS 集成平台；Agent 于 2021 年改 BSL 许可；原生父子组织 + RBAC/标签\n3. 开源与商业在可观测性要求上的取舍",
+  "candidate_evidence": [
+    "cfd810",
+    "54a30b",
+    "47e508",
+    "df204a",
+    "724a6e",
+    "4edebf",
+    "b869cc",
+    "7771f9",
+    "794723",
+    "bf2607"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:30",
+  "reranked_evidence": [
+    "cfd810",
+    "54a30b",
+    "47e508",
+    "df204a",
+    "724a6e",
+    "4edebf",
+    "b869cc",
+    "7771f9",
+    "794723",
+    "bf2607"
+  ],
+  "cited_urls": [
+    "https://prometheus.io/",
+    "https://prometheus.io/docs/introduction/faq",
+    "https://cortexmetrics.io/docs",
+    "https://github.com/jaegertracing/jaeger",
+    "https://www.cncf.io/blog/2017-09-13/cncf-hosts-jaeger",
+    "https://medium.com/jaegertracing/jaeger-and-multitenancy-99dfa1d49dc0",
+    "https://opentelemetry.io/docs/specs/status",
+    "https://www.cncf.io/blog/2022-05-25/the-components-of-opentelemetry",
+    "https://aws.amazon.com/what-is/elk-stack",
+    "https://github.com/elastic/kibana/issues/96101",
+    "https://www.ibm.com/products/instana/application-performance-monitoring",
+    "https://www.splunk.com/en_us/products/splunk-enterprise-explainer.html",
+    "https://docs.citrix.com/us/en/uberagent/current-release/advanced-topics/multi-tenancy.html",
+    "https://www.dynatrace.com/hub/detail/oneagent",
+    "https://docs.datadoghq.com/account_management/multi_organization"
+  ]
+}

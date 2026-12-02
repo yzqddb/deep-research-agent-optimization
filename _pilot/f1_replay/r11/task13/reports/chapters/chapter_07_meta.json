@@ -1,0 +1,61 @@
+{
+  "chapter_id": 7,
+  "chapter_title": "Quantitative Analysis (MTV/TMTV) and Radiotherapy Planning",
+  "chapter_goals": [
+    "Describe automated MTV/TMTV quantification tools and their prognostic value.",
+    "Describe DL auto-contouring for GTV/OAR delineation and radiotherapy workflow time savings."
+  ],
+  "sections_description": "1. TMTV automation platforms\n   - LYSA VNET n=2030 mean Dice 0.76-0.84, Spearman r up to 0.98; PARS CNN uptake classification REMARC n=301 rho=0.76; RECOMIA 3D U-Net within inter-observer variability in 85% (100/117), median physician difference 26 cm3; CE-marked Pionus PAIRE nnU-Net 41% faster (152 s vs 255 s), ICC 0.91-0.97, LBCL n=56; LYSA 733-patient CNN DSC 0.73 with 2.8-20.8% TMTV underestimation.\n2. Prognostic value of automated volumes\n   - 3D U-Net external DSC 0.78 with pTMTV >=201.2 cm3 predicting PFS HR 3.10 and OS HR 6.60; GOYA cascaded 2D/3D CNN n=1268 PFS HR 1.87 vs 1.38 and 17.1% CNS-relapse subgroup.\n3. GTV delineation for radiotherapy\n   - nnU-Net HNC PET GTV DSC 0.80 statistically indistinguishable from expert interobserver variability (0.78 vs 0.82, P=0.12) in 1,220 FDG-PET/CT scans.\n4. Auto-segmentation generations and commercial systems\n   - NRG Oncology / Rong et al. assessment of DL auto-segmentation generations and named commercial contouring systems.\n5. Workflow time savings\n   - Cervical cancer contouring 82 to 51 min, inter-physician DSC 0.76 to 0.82; HNC RT workflow review contouring time savings up to 93%.\n   Expected output: tool-by-tool quantification table and RT planning table.",
+  "candidate_evidence": [
+    "28e02c",
+    "5103c0",
+    "d75784",
+    "af9b55",
+    "796c29",
+    "6b42ae",
+    "b7cfc8",
+    "0c7fa6",
+    "571c0e",
+    "afad67",
+    "9a7759",
+    "b37001",
+    "e115bc",
+    "c13bf3"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:02:55",
+  "reranked_evidence": [
+    "28e02c",
+    "5103c0",
+    "796c29",
+    "6b42ae",
+    "d75784",
+    "af9b55",
+    "b7cfc8",
+    "0c7fa6",
+    "571c0e",
+    "afad67",
+    "9a7759",
+    "b37001",
+    "e115bc"
+  ],
+  "cited_urls": [
+    "https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.12124",
+    "https://jnm.snmjournals.org/content/62/1/30",
+    "https://link.springer.com/article/10.1186/s40644-022-00476-0",
+    "https://link.springer.com/article/10.1007/s00259-022-05891-w",
+    "https://pubmed.ncbi.nlm.nih.gov/36870800/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8870809",
+    "https://pubmed.ncbi.nlm.nih.gov/35166895",
+    "https://doi.org/10.2967/jnumed.120.242412",
+    "https://doi.org/10.1186/s40644-022-00476-0",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13048871",
+    "https://link.springer.com/article/10.1186/s40658-026-00923-y",
+    "https://jnm.snmjournals.org/content/65/4/623",
+    "https://link.springer.com/article/10.1186/s13014-023-02388-0",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11023777",
+    "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2023.1119008/full",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10301548"
+  ]
+}

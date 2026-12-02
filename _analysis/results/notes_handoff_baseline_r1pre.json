@@ -1,0 +1,76 @@
+{
+ "per_criterion": 0.0002577319587628866,
+ "total_criteria": 3880,
+ "arms": [
+  {
+   "label": "baseline",
+   "tasks": 111,
+   "rows": 3092,
+   "all": {
+    "name": "all",
+    "missed": 2194,
+    "in_bodies": 2064,
+    "with_doi": 1705,
+    "not_in_notes": 475,
+    "already_in_report": 5,
+    "never_in_report": 470,
+    "by_dim": {
+     "info_recall": 399,
+     "analysis": 76
+    },
+    "pts_upper_bound": 0.1224,
+    "pts_upper_bound_never_in_report": 0.1211
+   },
+   "strict": {
+    "name": "strict (non-yearish, bodies<=500)",
+    "missed": 783,
+    "in_bodies": 653,
+    "with_doi": 326,
+    "not_in_notes": 422,
+    "already_in_report": 5,
+    "never_in_report": 417,
+    "by_dim": {
+     "info_recall": 350,
+     "analysis": 72
+    },
+    "pts_upper_bound": 0.1088,
+    "pts_upper_bound_never_in_report": 0.1075
+   }
+  },
+  {
+   "label": "r1pre",
+   "tasks": 13,
+   "rows": 451,
+   "all": {
+    "name": "all",
+    "missed": 364,
+    "in_bodies": 362,
+    "with_doi": 175,
+    "not_in_notes": 196,
+    "already_in_report": 3,
+    "never_in_report": 193,
+    "by_dim": {
+     "info_recall": 174,
+     "analysis": 22
+    },
+    "pts_upper_bound": 0.0505,
+    "pts_upper_bound_never_in_report": 0.0497
+   },
+   "strict": {
+    "name": "strict (non-yearish, bodies<=500)",
+    "missed": 211,
+    "in_bodies": 209,
+    "with_doi": 28,
+    "not_in_notes": 190,
+    "already_in_report": 0,
+    "never_in_report": 190,
+    "by_dim": {
+     "info_recall": 168,
+     "analysis": 22
+    },
+    "pts_upper_bound": 0.049,
+    "pts_upper_bound_never_in_report": 0.049
+   }
+  }
+ ]
+}

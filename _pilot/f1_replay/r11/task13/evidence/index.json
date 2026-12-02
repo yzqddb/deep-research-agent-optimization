@@ -1,0 +1,1794 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-11-26T03:36:39",
+  "notes": {
+    "3e3e6f": {
+      "title": "nnU-Net lung tumour segmentation on PET/CT with and without respiratory motion compensation (Carles 2024)",
+      "task_id": "T5",
+      "summary": "Multicentre nnU-Net lung tumour segmentation on FDG-PET achieved DSC 0.74 (4D) and 0.82 (3D), exceeding inter-expert contour variability, with prospective external validation at 9 centres.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s00330-024-10751-2",
+          "source_tier": "primary",
+          "published_at": "2024"
+        },
+        {
+          "url": "https://doi.org/10.1007/s00330-024-10751-2",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "segmentation",
+        "lung",
+        "NSCLC",
+        "nnU-Net",
+        "PET-CT",
+        "4D-PET",
+        "radiotherapy",
+        "multicentre"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T03:20:39"
+    },
+    "28e02c": {
+      "title": "VNET CNN for methodology-independent TMTV automation in FDG-avid lymphoma (LYSA, 2030 PET/CT)",
+      "task_id": "T5",
+      "summary": "A 3D VNET trained on 2030 LYSA lymphoma FDG-PET/CT automates TMTV with mean Dice 0.76–0.84 and Spearman r up to 0.98 versus manual delineation, irrespective of thresholding rule.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8870809",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35204515",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://lilloa.hal.science/hal-04609336",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "TMTV",
+        "lymphoma",
+        "DLBCL",
+        "Hodgkin",
+        "follicular",
+        "VNET",
+        "segmentation",
+        "quantification"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T03:20:39"
+    },
+    "46b515": {
+      "title": "CNN event positioning: crystal identification & DOI (Labella et al. 2020; prismatoid light guide CNN 2021)",
+      "task_id": "T2-T4",
+      "summary": "CNN/DNN event-positioning methods substantially beat Anger-logic centroiding on crystal identification, sub-crystal localization and DOI resolution, but almost all evidence is Monte-Carlo simulation.",
+      "sources": [
+        {
+          "url": "https://researchconnect.suny.edu/en/publications/convolutional-neural-network-for-crystal-identification-and-gamma",
+          "published_at": "2020-07",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11025679",
+          "published_at": "2021-02-02",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://arxiv.org/abs/2403.18240",
+          "published_at": "2024-03-27",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://iopscience.iop.org/article/10.1088/1361-6560/ad682e",
+          "published_at": "2024-08-05",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://paperhost.org/proceedings/embs/EMBC21/files/1014.pdf",
+          "published_at": "2021",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "acquisition",
+        "event_positioning",
+        "DOI",
+        "CNN",
+        "detector",
+        "inter_crystal_scatter"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T03:20:49"
+    },
+    "daa206": {
+      "title": "Stacked 3D CNN for benign/malignant pulmonary nodule classification on FDG-PET (AUC 0.8385)",
+      "task_id": "T5",
+      "summary": "A Stacked 3D CNN on FDG-PET alone differentiated benign from malignant pulmonary nodules with AUC 0.8385, sensitivity 80%, specificity 69%, modestly exceeding SUVmax without statistical significance.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s13139-023-00821-6",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "lesion_classification",
+        "pulmonary_nodule",
+        "benign_malignant",
+        "3D_CNN",
+        "ResNet-50",
+        "AUC",
+        "FDG-PET"
+      ],
+      "quality_score": 80,
+      "created_at": "2026-11-26T03:20:52"
+    },
+    "b7cfc8": {
+      "title": "nnU-Net HNC PET GTV delineation: DSC 0.80, equivalent to expert interobserver variability (JNM 2024)",
+      "task_id": "T5",
+      "summary": "In 1,220 HNC FDG-PET/CT scans, nnU-Net PET GTV delineation reached DSC 0.80 and was statistically indistinguishable from expert interobserver variability (0.78 vs 0.82, P=0.12), including external validation.",
+      "sources": [
+        {
+          "url": "https://jnm.snmjournals.org/content/65/4/623",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "GTV",
+        "radiotherapy",
+        "head_and_neck",
+        "nnU-Net",
+        "segmentation",
+        "interobserver_variability",
+        "biomarker"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T03:21:17"
+    },
+    "246e1e": {
+      "title": "Deep-dose CNN voxel dosimetry: 2.54% voxel error vs Monte Carlo, 235 h reduced to 3.6 min",
+      "task_id": "T5",
+      "summary": "Deep-dose CNN voxel dosimetry matched direct Monte Carlo within 2.54%±2.09% voxel error and cut computation from 235.2 h to 3.6 min, beating VSV (9.97%) and OLINDA/EXM (34.22% organ error).",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6635490",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "dosimetry",
+        "voxel_dosimetry",
+        "CNN",
+        "U-Net",
+        "Monte_Carlo",
+        "Ga-68",
+        "personalized_medicine"
+      ],
+      "quality_score": 82,
+      "created_at": "2026-11-26T03:21:50"
+    },
+    "8faf26": {
+      "title": "Unified DL framework for 90Y radioembolization dosimetry (DblurDoseNet): NMAE 8.6% lesions, ~20 s runtime",
+      "task_id": "T5",
+      "summary": "A unified CNN framework (scatter estimation + DblurDoseNet) for 90Y radioembolization dosimetry cut dose-rate NMAE to 8.6% in lesions versus 24.0% for Monte Carlo on SPECT, generating maps in ~20 s.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1186/s40658-023-00598-9",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10719178",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "dosimetry",
+        "Y-90",
+        "radioembolization",
+        "DblurDoseNet",
+        "SPECT",
+        "scatter_correction",
+        "U-Net"
+      ],
+      "quality_score": 80,
+      "created_at": "2026-11-26T03:21:50"
+    },
+    "6fce36": {
+      "title": "Supervised vs unsupervised whole-body PET denoising benchmark (Kruzhilov 2024): architectures + SUV/SSIM numbers",
+      "task_id": "T2-T4",
+      "summary": "Benchmark of supervised (ResNet/Unet/SwinIR/3D MedNeXt/UX-Net) vs unsupervised (CycleGAN/pix2pix) whole-body PET denoisers at 30/60/90 s per bed, with 3D MedNeXt best (+38.2% SSIM, +28.1% RMSE at 30 s).",
+      "sources": [
+        {
+          "published_at": "2024-09-30",
+          "source_tier": "primary",
+          "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2024.1415058/full"
+        }
+      ],
+      "tags": [
+        "post_processing",
+        "denoising",
+        "supervised",
+        "unsupervised",
+        "CycleGAN",
+        "MedNeXt",
+        "quantitative"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T03:21:52"
+    },
+    "553134": {
+      "title": "Data-driven vs model-driven/unrolled PET reconstruction: LPD, MoDL, LEARN lineage + LMPDnet TOF list-mode network",
+      "task_id": "T2-T4",
+      "summary": "Data-driven vs model-driven PET reconstruction taxonomy anchored in unrolled learned-primal-dual methods; LMPDnet embeds TOF list-mode projectors and beats LM-OSEM/LM-SPDHG(-TV)/FastPET in simulation.",
+      "sources": [
+        {
+          "published_at": "2024-10-15",
+          "source_tier": "primary",
+          "url": "https://arxiv.org/html/2410.11148v1"
+        },
+        {
+          "published_at": "2021-01",
+          "source_tier": "primary",
+          "url": "https://ieeexplore.ieee.org/document/9161006"
+        }
+      ],
+      "tags": [
+        "reconstruction",
+        "model_driven",
+        "data_driven",
+        "unrolled",
+        "learned_primal_dual",
+        "TOF",
+        "list_mode",
+        "MoDL"
+      ],
+      "quality_score": 87,
+      "created_at": "2026-11-26T03:22:12"
+    },
+    "44b74d": {
+      "title": "DL respiratory motion correction (uExcel OncoFocus) prospective test-retest study in lung cancer PET/CT",
+      "task_id": "T2-T4",
+      "summary": "Prospective 31-patient lung-cancer test-retest study: uExcel OncoFocus DL respiratory motion correction derived from PET list-mode data improves SUVmax/SUVmean/MTV/TLG reproducibility and image quality without external gating or longer scans.",
+      "sources": [
+        {
+          "published_at": "2026-01",
+          "source_tier": "primary",
+          "url": "https://www.mdpi.com/2227-9059/14/1/245"
+        }
+      ],
+      "tags": [
+        "motion_correction",
+        "respiratory",
+        "prospective",
+        "uExcel_OncoFocus",
+        "list_mode",
+        "SUV",
+        "test_retest"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T03:22:40"
+    },
+    "73debb": {
+      "title": "AutoPET II domain-generalization challenge: best Dice 0.5038, collapse on pediatric (0.32) and PSMA (0.18)",
+      "task_id": "T5",
+      "summary": "AutoPET II (MICCAI 2023, 17 teams) showed nnU-Net-based whole-body PET/CT lesion segmentation drops from in-domain Dice 0.74 to 0.32 in pediatrics and 0.18 with PSMA tracer, exposing domain-generalisation failure.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955503",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://autopet-ii.grand-challenge.org/eval",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "segmentation",
+        "AutoPET",
+        "challenge",
+        "nnU-Net",
+        "domain_generalization",
+        "whole_body",
+        "PSMA",
+        "pediatric"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T03:23:06"
+    },
+    "6b2d64": {
+      "title": "FDG-PET/CT radiogenomics for EGFR/KRAS genotyping in NSCLC: AUC 0.82 / 0.83 (Shiri 2020)",
+      "task_id": "T5",
+      "summary": "PET/CT radiomics plus SGD machine learning reached AUC 0.82 for EGFR and 0.83 for KRAS mutation status in 150 NSCLC patients, clearly exceeding conventional SUVpeak (0.69) and MTV (0.55).",
+      "sources": [
+        {
+          "url": "https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/mib2020.pdf",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.1007/s11307-020-01487-8",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "radiogenomics",
+        "EGFR",
+        "KRAS",
+        "NSCLC",
+        "radiomics",
+        "machine_learning",
+        "AUC"
+      ],
+      "quality_score": 84,
+      "created_at": "2026-11-26T03:23:06"
+    },
+    "947e0b": {
+      "title": "PET motion correction: hardware vs data-driven gating quantified effects + Li/Qi 2020 DL registration recon",
+      "task_id": "T2-T4",
+      "summary": "Whole-body PET motion-correction landscape (hardware vs data-driven gating) with quantified effects (+28.6% SUVmax from frequency-based gating, multi-bin > end-expiration binning, adaptive binning noise/resolution gains) plus Li et al. 2020 ground-truth-free DL registration for gated PET.",
+      "sources": [
+        {
+          "published_at": "2024-02-07",
+          "source_tier": "primary",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11308502"
+        },
+        {
+          "published_at": "2024-02-07",
+          "source_tier": "primary",
+          "url": "https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2024.1257880/full"
+        },
+        {
+          "published_at": "2020-07-28",
+          "source_tier": "primary",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7446936"
+        }
+      ],
+      "tags": [
+        "motion_correction",
+        "respiratory_gating",
+        "cardiac_gating",
+        "data_driven_gating",
+        "registration",
+        "review"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T03:23:07"
+    },
+    "6f70cf": {
+      "title": "Gong, Berg, Cherry & Qi — Machine Learning in PET: from Photon Detection to Quantitative Image Reconstruction (Proc. IEEE) — full enumerative taxonomy with effect figures",
+      "task_id": "T1",
+      "summary": "Proc. IEEE 108(1):51-68 review by Gong/Berg/Cherry/Qi enumerates ML applications across PET detectors (event positioning, DOI, TOF timing, inter-crystal scatter) and quantitative reconstruction (AC from MRI, scatter estimation, denoising, reconstruction), with concrete effect figures.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10691821",
+          "published_at": "2019-09-19",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://escholarship.org/content/qt5ss790gb/qt5ss790gb.pdf",
+          "published_at": "2020-01-01",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "PET",
+        "deep-learning",
+        "event-positioning",
+        "DOI",
+        "TOF",
+        "scatter-correction",
+        "attenuation-correction",
+        "denoising",
+        "enumerative-review",
+        "ProcIEEE"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T03:23:25"
+    },
+    "4eb5bb": {
+      "title": "DL TOF synthesis/generation: Deep-TOF-PET (CycleGAN, HBM 2022) and DeepTOFSino (ResNet, NeuroImage 2021) with SNR/noise/bias numbers",
+      "task_id": "T2-T4",
+      "summary": "CycleGAN/ResNet synthesis of TOF information from non-TOF or low-dose PET yields measured SNR (+3-10%), noise (-7-22%), contrast (+4-15%) and sub-1.5% SUV-bias gains in 140-study retrospective brain PET cohorts.",
+      "sources": [
+        {
+          "published_at": "2022-09-10",
+          "source_tier": "primary",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9582376"
+        },
+        {
+          "published_at": "2021-12",
+          "source_tier": "primary",
+          "url": "https://www.sciencedirect.com/science/article/pii/S105381192100811X"
+        },
+        {
+          "published_at": "2022-11",
+          "source_tier": "secondary",
+          "url": "https://www.diagnosticradphys.com/physicspulse/nuclear-medical-physics/pet-randoms-dead-time-necr"
+        }
+      ],
+      "tags": [
+        "acquisition",
+        "TOF",
+        "noise_suppression",
+        "CycleGAN",
+        "ResNet",
+        "sinogram_space",
+        "quantitative"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T03:23:41"
+    },
+    "5103c0": {
+      "title": "PARS deep-learning CNN uptake classification enables automated TMTV in DLBCL (Capobianco, JNM 2021, REMARC n=301)",
+      "task_id": "T5",
+      "summary": "A CNN-based whole-body FDG uptake-classification pipeline (prototype PARS software) produced fully automated TMTV in 301 REMARC DLBCL patients that correlated with expert TMTV (rho=0.76) and remained independently prognostic for PFS and OS.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8679589",
+          "published_at": "2021-01-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://jnm.snmjournals.org/content/62/1/30",
+          "published_at": "2021-01-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.2967/jnumed.120.242412",
+          "published_at": "2021-01-01",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "TMTV",
+        "DLBCL",
+        "lymphoma",
+        "quantification",
+        "CNN",
+        "prognosis",
+        "Siemens_PARS",
+        "REMARC"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T03:24:05"
+    },
+    "6e1218": {
+      "title": "DL scatter estimation in PET: DSE (U-Net, NMAE + 40x speedup vs SSS) and DLSE (Laurent 2023 PMB)",
+      "task_id": "T2-T4",
+      "summary": "Two U-Net scatter-estimation lines: DKFZ DSE reproduces SSS ~40x faster (5.3 s vs 3.5 min/bed) with 7.1% scatter / 3.6% recon NMAE; Laurent 2023 DLSE models all scatter and beats SSS toward scatter-free truth.",
+      "sources": [
+        {
+          "published_at": "2018",
+          "source_tier": "primary",
+          "url": "https://www.dkfz.de/fileadmin/user_upload/Abteilungen/E025/Conf2018/MIC_Berker.pdf"
+        },
+        {
+          "published_at": "2023-03-21",
+          "source_tier": "primary",
+          "url": "https://portal.fis.tum.de/en/publications/pet-scatter-estimation-using-deep-learning-u-net-architecture"
+        },
+        {
+          "published_at": "2023-03-21",
+          "source_tier": "primary",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36240745"
+        }
+      ],
+      "tags": [
+        "acquisition",
+        "scatter_correction",
+        "U-Net",
+        "sinogram",
+        "DSE",
+        "DLSE",
+        "quantitative"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T03:24:22"
+    },
+    "6b42ae": {
+      "title": "Cascaded 2D/3D CNN fully automated TMTV in GOYA DLBCL (n=1268): PFS HR 1.87 vs 1.38, 17.1% CNS-relapse subgroup",
+      "task_id": "T5",
+      "summary": "A cascaded 2D/3D CNN fully automated TMTV extraction in 1268 GOYA-trial DLBCL patients, adding prognostic value over clinical-only models (PFS HR 1.87 vs 1.38) and flagging a subgroup with 17.1% 2-year CNS relapse probability.",
+      "sources": [
+        {
+          "published_at": "2022",
+          "source_tier": "primary",
+          "url": "https://link.springer.com/article/10.1186/s40644-022-00476-0"
+        },
+        {
+          "url": "https://doi.org/10.1186/s40644-022-00476-0",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9102337",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "TMTV",
+        "DLBCL",
+        "GOYA",
+        "quantification",
+        "cascaded_CNN",
+        "prognosis",
+        "CNS_relapse",
+        "Roche"
+      ],
+      "quality_score": 87,
+      "created_at": "2026-11-26T03:24:22"
+    },
+    "b197b3": {
+      "title": "LARS ResNet34 FDG-PET/CT lymphoma classification (n=16,583 scans): AUC 0.949-0.953, sens 87-91%, spec 83-95%",
+      "task_id": "T5",
+      "summary": "ResNet34-based LARS classified FDG-PET/CT of 5072 lymphoma patients as Deauville 1-3 vs 4-5 with AUC 0.949-0.953 and 87-91% sensitivity, externally validated on 1000 scans at a second centre.",
+      "sources": [
+        {
+          "published_at": "2023-12-21",
+          "source_tier": "primary",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10972536"
+        },
+        {
+          "url": "https://doi.org/10.1016/S2589-7500(23)00203-0",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38135556/",
+          "published_at": "2023-12-21",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "lesion_detection",
+        "classification",
+        "lymphoma",
+        "Deauville",
+        "ResNet34",
+        "LARS",
+        "Lancet_Digital_Health",
+        "external_validation"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T03:24:45"
+    },
+    "382a04": {
+      "title": "U-Net + 3D CNN mediastinal node detection on whole-body FDG-PET/CT: sens 0.87, transfer learning needed cross-scanner",
+      "task_id": "T5",
+      "summary": "A U-Net + 3D CNN pipeline detected pathological mediastinal nodes on whole-body FDG-PET/CT with sensitivity 0.87 (0.41 FP/patient), rising to 0.88 on a different scanner only after transfer learning.",
+      "sources": [
+        {
+          "published_at": "2022",
+          "source_tier": "primary",
+          "url": "https://link.springer.com/article/10.1007/s00259-021-05513-x"
+        },
+        {
+          "url": "https://doi.org/10.1007/s00259-021-05513-x",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "lesion_detection",
+        "lung_cancer",
+        "mediastinal_lymph_nodes",
+        "U-Net",
+        "3D_CNN",
+        "transfer_learning",
+        "staging",
+        "cross_scanner"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T03:24:59"
+    },
+    "443ac0": {
+      "title": "Fourfold reduced-count whole-body PET + DL enhancement: lesion sens 0.94/spec 0.98, noninferior DIQ (Chaudhari npj Digit Med 2021)",
+      "task_id": "T5",
+      "summary": "Deep-learning enhancement of fourfold reduced-count whole-body FDG-PET was noninferior to standard scans with patient-level lesion detection sensitivity 0.94 / specificity 0.98 and CCC >= 0.94 for SUV, across multiple centres and scanners.",
+      "sources": [
+        {
+          "published_at": "2021",
+          "source_tier": "primary",
+          "url": "https://www.nature.com/articles/s41746-021-00497-2"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41746-021-00497-2",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "lesion_detection",
+        "low_count_PET",
+        "deep_learning_reconstruction",
+        "Subtle_Medical",
+        "multicentre",
+        "external_validation",
+        "SUV_quantification",
+        "dose_reduction"
+      ],
+      "quality_score": 86,
+      "created_at": "2026-11-26T03:25:11"
+    },
+    "343ad1": {
+      "title": "Hashimoto et al. — Deep learning-based PET image denoising and reconstruction: a review (Radiol Phys Technol 2024) — supervised/self-supervised/unsupervised restoration + direct/iterative reconstruction enumerations",
+      "task_id": "T1",
+      "summary": "",
+      "sources": [
+        {
+          "published_at": "2024-02-06",
+          "source_tier": "primary",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902118"
+        },
+        {
+          "published_at": "2024-02-06",
+          "source_tier": "official",
+          "url": "https://doi.org/10.1007/s12194-024-00780-3"
+        }
+      ],
+      "tags": [
+        "PET",
+        "denoising",
+        "supervised",
+        "unsupervised",
+        "self-supervised",
+        "Noise2Noise",
+        "Noise2Void",
+        "reconstruction",
+        "transformer",
+        "diffusion",
+        "enumerative-review"
+      ],
+      "quality_score": 94,
+      "created_at": "2026-11-26T03:25:29"
+    },
+    "610181": {
+      "title": "Reader & Pan — AI for PET image reconstruction (Br J Radiol 2023) — three-family data-driven / unrolled / training-data-free taxonomy with Table 1 method attributes",
+      "task_id": "T1",
+      "summary": "Reader & Pan (BJR 2023) enumerate three AI PET reconstruction families — direct data-driven supervised, iterative/unrolled model-driven, and training-data-free model-based — with a detailed Table 1 of named methods (AUTOMAP, DeepPET, DPIR-Net, FastPET, DL-FBP/DL-BPF/DL-FBP-F) and their architectures, losses and sample counts.",
+      "sources": [
+        {
+          "published_at": "2023-10-01",
+          "source_tier": "primary",
+          "url": "https://academic.oup.com/bjr/article/96/1150/20230292/7499053"
+        },
+        {
+          "published_at": "2020-08-01",
+          "source_tier": "primary",
+          "url": "https://ieeexplore.ieee.org/document/9161006"
+        },
+        {
+          "published_at": "2023-02-25",
+          "source_tier": "primary",
+          "url": "https://arxiv.org/pdf/2302.13086"
+        }
+      ],
+      "tags": [
+        "PET",
+        "reconstruction",
+        "data-driven",
+        "model-driven",
+        "supervised",
+        "self-supervised",
+        "unrolled",
+        "BJR",
+        "enumerative-review",
+        "AUTOMAP",
+        "DeepPET",
+        "FastPET"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T03:25:29"
+    },
+    "af9b55": {
+      "title": "CE-marked Pionus (PAIRE, nnU-Net) AI-assisted TMTV/Dmax: 41% faster (152 s vs 255 s), ICC 0.91-0.97, LBCL n=56",
+      "task_id": "T5",
+      "summary": "Using the CE-marked nnU-Net-based Pionus v1.1.0 (PAIRE) in 56 LBCL patients, AI-assisted TMTV/Dmax quantification was 41% faster (152 s vs 255 s, 104 s saved per patient, p<0.001) with no loss of accuracy and ICCs 0.91-0.97.",
+      "sources": [
+        {
+          "published_at": "2026",
+          "source_tier": "primary",
+          "url": "https://link.springer.com/article/10.1186/s40658-026-00923-y"
+        },
+        {
+          "url": "https://doi.org/10.1186/s40658-026-00923-y",
+          "source_tier": "primary"
+        },
+        {
+          "published_at": "2026",
+          "source_tier": "secondary",
+          "url": "https://welcome.ai/content/ai-segmentation-reduces-tumor-quantification-time-in-lymphoma-care"
+        }
+      ],
+      "tags": [
+        "time_savings",
+        "TMTV",
+        "Dmax",
+        "lymphoma",
+        "Pionus_PAIRE",
+        "nnU-Net",
+        "commercial_deployment",
+        "CE_mark",
+        "reproducibility",
+        "quantification"
+      ],
+      "quality_score": 80,
+      "created_at": "2026-11-26T03:25:48"
+    },
+    "d75784": {
+      "title": "RECOMIA 3D U-Net automated tMTV in lymphoma: within inter-observer variability in 85% (100/117), median physician diff 26 cm3",
+      "task_id": "T5",
+      "summary": "The RECOMIA 3D U-Net (trained on 1,500 FDG PET/CT) matched expert inter-observer tMTV variability in 85% (100/117) of untreated lymphoma patients, against a median inter-physician tMTV difference of 26 cm3.",
+      "sources": [
+        {
+          "published_at": "2026-02-27",
+          "source_tier": "primary",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13048871"
+        },
+        {
+          "url": "https://doi.org/10.1186/s13550-026-01403-1",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "TMTV",
+        "lymphoma",
+        "quantification",
+        "3D_U-Net",
+        "RECOMIA",
+        "MONAI",
+        "interobserver_variability",
+        "multi-scanner"
+      ],
+      "quality_score": 82,
+      "created_at": "2026-11-26T03:26:06"
+    },
+    "505157": {
+      "title": "Clinical deployment vs research prototypes: FDA AI/ML device counts (694 total, 1 NM PET post-processing) + named cleared PET products",
+      "task_id": "T5",
+      "summary": "As of mid-2023 only ~1 nuclear-medicine AI post-processing device (of 694 FDA-listed AI/ML devices, 76% radiology) supported PET dose/time reduction; cleared PET products include SubtlePET/SubtleHD, GE Precision DL, aPROMISE, while Pionus (CE) and Pixilib serve volumetric quantification, with most PET segmentation/dosimetry tools remaining research prototypes.",
+      "sources": [
+        {
+          "source_tier": "secondary",
+          "url": "https://charles-metzger-yfm5.squarespace.com/s/FRIDAY-9am-Soc-Nuc-Med.pdf"
+        },
+        {
+          "published_at": "2025",
+          "source_tier": "secondary",
+          "url": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-ge-healthcare-ai-solution-petct"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.prnewswire.com/news-releases/subtle-medical-receives-ce-mark-for-subtlepet-2-0-to-expand-improved-pet-imaging-capabilities-301308709.html"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.diagnosticimaging.com/view/fda-clears-next-generation-ai-powered-pet-imaging-software"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://gaelo.fr/en/algorithms/pet-segmentation/fdg"
+        },
+        {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "deployment_status",
+        "commercial_products",
+        "FDA_clearance",
+        "CE_mark",
+        "SubtlePET",
+        "Precision_DL",
+        "aPROMISE",
+        "Pionus_PAIRE",
+        "Pixilib",
+        "uExcel_OncoFocus",
+        "regulatory"
+      ],
+      "quality_score": 80,
+      "created_at": "2026-11-26T03:26:24"
+    },
+    "29f56f": {
+      "title": "Lamare et al. — PET Respiratory Motion Correction: Quo Vadis? (Phys Med Biol) — full enumeration of external-device vs data-driven gating, motion models, MCBR/MCIR correction",
+      "task_id": "T1",
+      "summary": "Lamare et al.'s PMB review (UCL Discovery copy) enumerates respiratory/cardiac/body motion correction for PET across external-device surrogates, data-driven gating (COM, SAM, PCA, Laplacian eigenmaps, COD), gating schemes, and MCBR vs MCIR/JRM correction frameworks.",
+      "sources": [
+        {
+          "published_at": "2019-01-01",
+          "source_tier": "primary",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10141008/7/Thielemans_INCIA_PMB_2022_Lamare_extracted.pdf"
+        }
+      ],
+      "tags": [
+        "PET",
+        "motion-correction",
+        "respiratory",
+        "cardiac",
+        "data-driven-gating",
+        "COD",
+        "PCA",
+        "MCIR",
+        "enumerative-review"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T03:27:13"
+    },
+    "a736e1": {
+      "title": "Gong et al. Proc IEEE 2020 — ML in PET from photon detection to reconstruction (event positioning, timing, denoising, unrolled recon)",
+      "task_id": "task13",
+      "summary": "Authoritative Proc. IEEE 2020 review (Gong/Cherry/Qi) documenting ML across the full PET chain: waveform-level event positioning/timing (~200 ps≈3 cm TOF), DL scatter & attenuation estimation, data-driven (DeepPET) vs unrolled model-driven (MAPEM-Net) reconstruction, and supervised (200x low-dose, cGAN) plus unsupervised (Deep Image Prior, CT-guided no-training DNN) denoising.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10691821/",
+          "published_at": "2019-09-19",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "PET",
+        "deep-learning",
+        "acquisition",
+        "event-positioning",
+        "TOF",
+        "scatter",
+        "attenuation",
+        "reconstruction",
+        "denoising",
+        "unsupervised",
+        "review"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T03:27:14"
+    },
+    "25eae6": {
+      "title": "autoPET Challenge 2022 (MICCAI/ESHI): whole-body FDG-PET/CT lesion segmentation — dataset, metrics, leaderboard results",
+      "task_id": "task13",
+      "summary": "autoPET 2022 challenge benchmark: 1014-study FDG-PET/CT lesion segmentation dataset; winner Dice 0.6226, nnU-Net baseline Dice 0.6620 but poor false-positive control; Nat Mach Intell 2024 summary; follow-up shows out-of-domain Dice drops to 0.5038.",
+      "sources": [
+        {
+          "url": "https://www.eshi-society.org/autopet-2022",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.autopet.org/autopeti.html",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://arxiv.org/abs/2209.01212",
+          "published_at": "2022-08-31",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955503",
+          "published_at": "2026-03-01",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "PET",
+        "deep-learning",
+        "segmentation",
+        "challenge",
+        "autoPET",
+        "nnU-Net",
+        "FDG"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T03:27:14"
+    },
+    "4b7cd9": {
+      "title": "Azimi et al. 2024 — U-Net joint partial-volume correction + denoising for standard/low-dose PET/CT (quantitative results)",
+      "task_id": "task13",
+      "summary": "U-Net framework for joint DL partial volume correction + low-dose denoising of PET/CT without anatomical data, with per-method SSIM/RMSE results (RVC best: SSIM 0.89-0.94; RL worst: RMSE 5.0).",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10963814/",
+          "published_at": "2024-01-04",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "PET",
+        "deep-learning",
+        "partial-volume-correction",
+        "denoising",
+        "U-Net",
+        "low-dose"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T03:27:14"
+    },
+    "f7b004": {
+      "title": "McMillan & Bradshaw 2021 — AI-based attenuation and scatter corrections for PET/SPECT (acquisition-stage review, limitations)",
+      "task_id": "task13",
+      "summary": "McMillan & Bradshaw review establishing AI-based attenuation/scatter correction removes need for CT transmission, speeds reconstruction, while flagging generalization/hallucination limits.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2108.12412",
+          "published_at": "2021-08-27",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "PET",
+        "AI",
+        "scatter-correction",
+        "attenuation-correction",
+        "acquisition",
+        "review",
+        "limitations"
+      ],
+      "quality_score": 80,
+      "created_at": "2026-11-26T03:27:14"
+    },
+    "d1d70c": {
+      "title": "## Content",
+      "task_id": "task13",
+      "summary": "Consolidated checklist card mapping every workflow point (acquisition/TOF/scatter, reconstruction, denoising, motion) to stored notes with exact figures, plus explicit UNKNOWN labels for unverified items (waveform ps gains, cardiac PET DL numbers, Noise2Noise-in-PET).",
+      "sources": [],
+      "tags": [
+        "PET",
+        "consolidated",
+        "checklist",
+        "deep-learning",
+        "motion-correction",
+        "denoising",
+        "reconstruction"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T03:27:36"
+    },
+    "a59aa8": {
+      "title": "Lamare et al. — PET Respiratory Motion Correction: Quo Vadis? (enumeration of motion-correction strategies)",
+      "task_id": "task13",
+      "summary": "Lamare et al.'s \"PET Respiratory Motion Correction: Quo Vadis?\" gives a three-stage enumeration (synchronisation, estimation, correction) of PET respiratory motion handling with named method classes.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lamare+PET+Respiratory+Motion+Correction+Quo+Vadis",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "pet",
+        "motion-correction",
+        "respiratory",
+        "review",
+        "enumerative-source",
+        "pre-cutoff"
+      ],
+      "quality_score": 78,
+      "created_at": "2026-11-26T03:27:48"
+    },
+    "fdda1f": {
+      "title": "Gong/Berg/Cherry/Qi, Proc. IEEE 2020 — full PET workflow ML enumeration (detector → reconstruction)",
+      "task_id": "task13",
+      "summary": "Gong et al. (Proc. IEEE 2020) enumerates ML/DL methods for every PET stage from event positioning and TOF timing through attenuation, scatter and randoms correction to learned reconstruction, naming ZeDD CT, DIVIDE, Deep-DAC, SVM/ANN ICS rejection and CNN waveform timing.",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1109/JPROC.2019.2936809",
+          "published_at": "2020-01-01",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "pet",
+        "workflow",
+        "event-positioning",
+        "tof",
+        "attenuation-correction",
+        "scatter",
+        "reconstruction",
+        "enumerative-source",
+        "pre-cutoff",
+        "review"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T03:28:01"
+    },
+    "b37001": {
+      "title": "Visvikis/Lambin et al., EJNMMI 2022 — \"physics\" vs \"clinical\" AI enumeration for PET/NM (named methods per stage)",
+      "task_id": "task13",
+      "summary": "Visvikis et al. (EJNMMI 2022) is a pre-cutoff independent review whose physics/clinical split enumerates direct reconstruction (DUG-RECON), DL attenuation and scatter correction, denoising/super-resolution, MICCAI PET segmentation challenge results, total metabolic tumour volume, deep features radiomics and DL voxel-wise dosimetry (Deep-dose, 177Lu-PSMA I&T).",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s00259-022-05891-w",
+          "published_at": "2022-11-15",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "pet",
+        "review",
+        "enumerative-source",
+        "pre-cutoff",
+        "reconstruction",
+        "attenuation-correction",
+        "scatter",
+        "denoising",
+        "super-resolution",
+        "segmentation",
+        "tmtv",
+        "radiomics",
+        "dosimetry",
+        "harmonization"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T03:29:31"
+    },
+    "0b282c": {
+      "title": "Pre-2024 enumerative sources for PET lesion detection, radiomics/radiogenomics feature classes, and DL internal dosimetry (with effect figures)",
+      "task_id": "task13",
+      "summary": "Pre-2024 enumerative sources now cover the last PET clinical seeds: LiDAR for automated lesion detection, four radiomics/radiogenomics feature-class taxonomies with exact family counts, and three named DL internal-dosimetry methods with quantified accuracy and speed gains.",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41598-017-00426-y",
+          "published_at": "2017-04-06",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.mdpi.com/2072-6694/14/15/3656",
+          "published_at": "2022-07-27",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.3389/fonc.2022.965773",
+          "published_at": "2022-11-03",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.1007/s00330-022-09034-5",
+          "published_at": "2022-11-30",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.nature.com/articles/srep11075",
+          "published_at": "2015-06-16",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41598-019-46620-y",
+          "published_at": "2019-07-15",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.1007/s00259-020-05013-4",
+          "published_at": "2020-09-30",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.1088/1361-6560/acc4a5",
+          "published_at": "2023-04-04",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://jnm.snmjournals.org/content/64/6/951",
+          "published_at": "2023-06-01",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "pet",
+        "radiomics",
+        "radiogenomics",
+        "dosimetry",
+        "lesion-detection",
+        "enumerative-source",
+        "pre-cutoff"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T03:30:08"
+    },
+    "0c7fa6": {
+      "title": "NRG Oncology assessment on AI deep-learning auto-segmentation for radiotherapy (Rong et al., IJROBP 2023) — method generations + named commercial contouring systems",
+      "task_id": "T1",
+      "summary": "NRG Oncology consensus (IJROBP 2023) enumerates four generations of radiotherapy auto-segmentation (low-level, model-based, atlas-based, DL/CNN) plus seven named commercial AI contouring systems (Mirada DLC, Radformation AutoContour, Contour ProtegeAI, INTContour, Limbus AI, RayStation, Syngo.via).",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11023777",
+          "published_at": "2023-11-14",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.ijrobp.2023.10.033",
+          "published_at": "2023-11-14",
+          "source_tier": "official"
+        }
+      ],
+      "tags": [
+        "radiotherapy",
+        "auto-segmentation",
+        "GTV",
+        "CTV",
+        "OAR",
+        "enumerative-review",
+        "pre-cutoff",
+        "commercial-AI",
+        "consensus"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T03:32:13"
+    },
+    "a720a9": {
+      "title": "TOF/noise DL enumeration: DL-ToF (Mehranian EJNMMI 2022), Deep-TOF-PET (Sanaat HBM 2022), Berg & Cherry CNN TOF timing — non-TOF→TOF synthesis and CTR gain figures",
+      "task_id": "T1",
+      "summary": "Pre-2024 independent sources enumerate DL TOF/noise methods with exact names and figures: DL-ToF U-Net non-ToF→To",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399038",
+          "published_at": "2022-05-04",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.1007/s00259-022-05824-7",
+          "published_at": "2022-05-04",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9582376",
+          "published_at": "2022-09-10",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://digital.csic.es/bitstream/10261/394566/1/timing_resolution_BGO.pdf",
+          "published_at": "2023-01-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://jnm.snmjournals.org/content/56/1/98",
+          "published_at": "2015-01-01",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "TOF",
+        "noise",
+        "denoising",
+        "BSREM",
+        "U-Net",
+        "DL-ToF",
+        "Deep-TOF-PET",
+        "enumerative-source",
+        "pre-cutoff"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T03:32:13"
+    },
+    "85fd00": {
+      "title": "Noise2Noise / Noiser2Noise self-supervised PET denoising (Yie et al., NMMI 2020) — U-Net, 14 FDG brain patients",
+      "task_id": "T2-T4",
+      "summary": "Noise2Noise/Noiser2Noise self-supervised PET denoising validated on measured data: same U-Net trained with noisy-noisy pairs matched supervised noise2clean PSNR at all noise levels (14 FDG brain PET patients, 2020).",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7704825",
+          "published_at": "2020-10-20",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.snu.elsevierpure.com/en/publications/self-supervised-pet-denoising",
+          "published_at": "2020-10-20",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "post_processing",
+        "denoising",
+        "self_supervised",
+        "Noise2Noise",
+        "Noiser2Noise",
+        "U-Net",
+        "brain_PET"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T03:32:32"
+    },
+    "b12dca": {
+      "title": "CNN waveform TOF timing estimation: BGO 115 ps FWHM vs LED (Loignon-Houle 2025), Berg & Cherry 2018 ~20% CTR gain, Onishi 2022 ~10%",
+      "task_id": "T2-T4",
+      "summary": "CNNs on digitized SiPM waveforms improve PET coincidence time resolution: 115±2 ps FWHM for 2×2×3 mm³ BGO (+26% vs leading-edge discrimination), ~20% gain in Berg & Cherry 2018 LFS/PMT, ~10% in Onishi 2022 LYSO/MPPC — though the DL edge disappears for longer crystals where simple two-threshold TWC matches it.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11739447",
+          "published_at": "2025-01-17",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.1088/1361-6560/aa9dc5",
+          "published_at": "2018-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.1088/1361-6560/ac508f",
+          "published_at": "2022-02",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://iopscience.iop.org/article/10.1088/2632-2153/acfd09",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "acquisition",
+        "TOF",
+        "timing_resolution",
+        "CNN",
+        "SiPM",
+        "waveform",
+        "event_positioning",
+        "quantitative"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T03:32:32"
+    },
+    "6e4c3a": {
+      "title": "PET/CT radiomics AI in NSCLC — enumerated per-study metrics (Front Oncol 2023 review of 39 studies)",
+      "task_id": "T5",
+      "summary": "Enumerative 2023 review of 39 PET/CT radiomics AI studies in NSCLC tabulating named models (SVM, RF, VGG16, SResNet DLS, CNN, LASSO, XgBoost) with exact AUC/accuracy/sensitivity values for detection, histology, staging, genotyping and survival.",
+      "sources": [
+        {
+          "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2023.1133164/full",
+          "source_tier": "primary",
+          "published_at": "2023"
+        }
+      ],
+      "tags": [
+        "radiomics",
+        "radiogenomics",
+        "NSCLC",
+        "review",
+        "enumerative-source",
+        "AUC",
+        "prognosis",
+        "pre-cutoff"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T03:32:32"
+    },
+    "571c0e": {
+      "title": "Cervical cancer DL auto-segmentation (13 OARs + 3 CTVs): DSC 0.67-0.93, contouring 82→51 min, inter-physician DSC 0.76→0.82",
+      "task_id": "T5",
+      "summary": "DL auto-segmentation of 13 OARs + 3 CTVs in cervical cancer (180 CT, 165/15 split) reached DSC 0.75-0.93, raised inter-physician mean DSC from 0.76 to 0.82 with tighter SD, and cut median contouring time from 82 to 51 minutes.",
+      "sources": [
+        {
+          "published_at": "2023",
+          "source_tier": "primary",
+          "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2023.1119008/full"
+        }
+      ],
+      "tags": [
+        "radiotherapy",
+        "GTV",
+        "CTV",
+        "OAR",
+        "auto-segmentation",
+        "cervical_cancer",
+        "time_savings",
+        "interobserver_variability",
+        "Dice"
+      ],
+      "quality_score": 82,
+      "created_at": "2026-11-26T03:32:32"
+    },
+    "1e5c7a": {
+      "title": "Pretherapeutic ML dosimetry from 68Ga-PSMA PET for 177Lu-PSMA I&T: kidney MAPE 15.8% vs 29.6% population-based (n=23, 43 cycles)",
+      "task_id": "T5",
+      "summary": "ML on pre-therapeutic 68Ga-PSMA PET organ SUVs predicted 177Lu-PSMA I&T organ doses with ~16-32% MAPE versus 54-139% for population-based estimates (p<0.01) in 23 mCRPC patients / 43 cycles.",
+      "sources": [
+        {
+          "published_at": "2022",
+          "source_tier": "primary",
+          "url": "https://doi.org/10.1007/s00259-022-05883-w"
+        },
+        {
+          "published_at": "2022",
+          "source_tier": "primary",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9525373"
+        }
+      ],
+      "tags": [
+        "dosimetry",
+        "personalized_medicine",
+        "PSMA",
+        "Lu-177",
+        "machine_learning",
+        "MAPE",
+        "prostate_cancer",
+        "pre_therapy_prediction"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T03:32:32"
+    },
+    "6618dd": {
+      "title": "## Content",
+      "task_id": "T2-T4",
+      "summary": "Deep-JASC (Shiri 2020, EJNMMI): deep residual networks (DL-2DS/3DS/3DP) jointly estimate attenuation+scatter from emission-only whole-body FDG PET on 1150 studies, achieving -1.72±4.22% voxel SUV error vs CTAC but generating pseudo hot/cold spots from noise vulnerability.",
+      "sources": [
+        {
+          "url": "http://pardis-ghafarian.net/Files/File/Publications/325.pdf",
+          "published_at": "2020-05-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32415552",
+          "published_at": "2020-05-01",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "acquisition",
+        "scatter_correction",
+        "attenuation_correction",
+        "residual_network",
+        "whole_body",
+        "FDG",
+        "quantitative",
+        "Deep-JASC"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T03:33:20"
+    },
+    "106d17": {
+      "title": "## Content",
+      "task_id": "T2-T4",
+      "summary": "DeepMC (Shi et al., IEEE TMI 2021) — bidirectional 3D LSTM for inter-frame motion correction in dynamic 82Rb cardiac PET: trained on 1M samples/65 scans, lowest motion error and MBF bias vs registration and CNN baselines, fixing registration's complete failure in early blood-pool frames.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8670362",
+          "published_at": "2021-11-30",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://inviasolutions.com/published-research/reducing-motion-correction-induced-variability-in-82rubidium-myocardial-blood-flow-quantification",
+          "published_at": "2020",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://catanalab.martinos.org/moco-heart-imaging",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "motion_correction",
+        "cardiac_PET",
+        "LSTM",
+        "DeepMC",
+        "82Rb",
+        "myocardial_blood_flow",
+        "dynamic_PET",
+        "quantitative"
+      ],
+      "quality_score": 92,
+      "created_at": "2026-11-26T03:33:20"
+    },
+    "52c8e9": {
+      "title": "HNC PET/CT GTV auto-localisation+segmentation (Retina U-Net vs U-Net): CV DSC 0.74 → external 0.52-0.63 → 0.67-0.76 after site-specific transfer learning",
+      "task_id": "T5",
+      "summary": "Multi-centre HNC PET/CT GTV study: Retina U-Net + U-Net pipelines reach in-domain DSC 0.71-0.74 but drop >10% (to 0.52-0.63) on three external centres, recovering to DSC 0.67-0.76 only after facility-specific transfer learning.",
+      "sources": [
+        {
+          "published_at": "2023",
+          "source_tier": "primary",
+          "url": "https://link.springer.com/article/10.1186/s13014-023-02388-0"
+        }
+      ],
+      "tags": [
+        "radiotherapy",
+        "GTV",
+        "head_and_neck",
+        "Retina_U-Net",
+        "U-Net",
+        "external_validation",
+        "transfer_learning",
+        "HECKTOR",
+        "domain_shift",
+        "Dice"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T03:33:22"
+    },
+    "afad67": {
+      "title": "HNC radiotherapy workflow AI systematic review (JPM 2023): enumerated contouring time savings up to 93% and DSC/gamma metrics",
+      "task_id": "T5",
+      "summary": "Systematic review enumerating HNC radiotherapy AI: 93% contouring time reduction (Oktay), 52→35 min nodal levels (Van der Veen), 3D U-Net DSC 0.87 (Gurney-Champion), 664-patient CNN OAR DSC>0.7, plus gamma-passing and adaptive-RT figures.",
+      "sources": [
+        {
+          "published_at": "2023",
+          "source_tier": "primary",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10301548"
+        }
+      ],
+      "tags": [
+        "radiotherapy",
+        "GTV",
+        "OAR",
+        "head_and_neck",
+        "time_savings",
+        "systematic_review",
+        "enumerative-source",
+        "U-Net",
+        "CycleGAN",
+        "adaptive_RT"
+      ],
+      "quality_score": 86,
+      "created_at": "2026-11-26T03:33:22"
+    },
+    "e115bc": {
+      "title": "AAPM Task Group 211 (Hatt et al., Med Phys 2017) — canonical enumeration of PET auto-segmentation algorithms: FTS/ATS thresholding, watershed, FCM, FLAB, active contours, graph cut, random walk, decision tree, STAPLE",
+      "task_id": "T1",
+      "summary": "AAPM Task Group 211 (Hatt et al., Medical Physics 2017) is the canonical pre-2024 enumeration of PET auto-segmentation methods, naming FTS/ATS thresholding plus ~30 advanced algorithms (FLAB, improved/generalized FCM, watershed, region growing, active contours/snakes, level sets, Markov field, graph cut, random walk, possibility theory, Gaussian mixture, decision tree, neural network, STAPLE consensus) with a validation and metric taxonomy.",
+      "sources": [
+        {
+          "published_at": "2017-06",
+          "source_tier": "official",
+          "url": "https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.12124"
+        }
+      ],
+      "tags": [
+        "segmentation",
+        "PET-AS",
+        "AAPM",
+        "taxonomy",
+        "enumerative-source",
+        "pre-cutoff",
+        "MTV",
+        "TLG",
+        "thresholding"
+      ],
+      "quality_score": 95,
+      "created_at": "2026-11-26T03:33:24"
+    },
+    "d8ff17": {
+      "title": "## Content",
+      "task_id": "T2-T4",
+      "summary": "Song/Yang/Dutta PMB 2021 adapted Noise2Void blind-spot U-Net to PET: single-noisy-image training with pretraining/MR guidance reached clinical mean PSNR 32.42 dB (N2V-PT-MR) beating BM4D 32.06/NLM-MR 31.75/Gaussian 30.68 dB, and highest SSIM in simulation.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8563445",
+          "published_at": "2021-11-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Krull_Noise2Void_-_Learning_Denoising_From_Single_Noisy_Images_CVPR_2019_paper.pdf",
+          "published_at": "2019-06",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "post_processing",
+        "denoising",
+        "unsupervised",
+        "Noise2Void",
+        "blind_spot",
+        "U-Net",
+        "transfer_learning",
+        "MR_guided",
+        "brain_PET",
+        "quantitative"
+      ],
+      "quality_score": 94,
+      "created_at": "2026-11-26T03:34:21"
+    },
+    "5ee71f": {
+      "title": "68Ga-DOTATATE → 177Lu-DOTATATE PRRT AI dosimetry: RF tumor-dose prediction R2=0.64/MAE 0.73 Gy/GBq; residual CNN voxel dosimetry 5.5% tumor error in ~2 s GPU",
+      "task_id": "T5",
+      "summary": "DOTATATE theranostics AI dosimetry: trivariate random forest on pretherapy 68Ga-DOTATATE PET predicts 177Lu tumor dose (R2=0.64, MAE 0.73 Gy/GBq, n=25/90 lesions), and a residual CNN cuts 177Lu-DOTATATE voxel dose-rate error to 5.5% mean in tumors vs 13.7% VDK at ~2 s GPU vs 40 min MC.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37171633",
+          "published_at": "2023-05-12",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10981963",
+          "published_at": "2023",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://web.eecs.umich.edu/~fessler/papers/files/proc/20/web/li-20-adr.pdf",
+          "published_at": "2020-12",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "dosimetry",
+        "DOTATATE",
+        "NET",
+        "random_forest",
+        "residual_CNN",
+        "voxel_dosimetry",
+        "personalized_medicine",
+        "pre-cutoff"
+      ],
+      "quality_score": 88,
+      "created_at": "2026-11-26T03:34:34"
+    },
+    "796c29": {
+      "title": "MTV/TMTV DL automation & prognostics in lymphoma FDG-PET: V-Net Dice 0.76-0.84/r 0.98, 3D U-Net DSC 0.78 with PFS HR 3.10 & OS HR 6.60, LYSA CNN DSC 0.73",
+      "task_id": "T5",
+      "summary": "Quantified DL automation of MTV/TMTV in FDG-PET lymphoma: V-Net Dice 0.76-0.84 with r up to 0.98 vs manual (n=2030), 3D U-Net external DSC 0.78 with pTMTV≥201.2 cm3 predicting PFS HR 3.10/OS HR 6.60, LYSA 733-patient CNN DSC 0.73 with 2.8-20.8% TMTV underestimation.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35204515",
+          "published_at": "2022-02-06",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8870809",
+          "published_at": "2022",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35166895",
+          "published_at": "2022-02-15",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s00259-020-05080-7",
+          "published_at": "2021",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://jnm.snmjournals.org/content/62/1/30",
+          "published_at": "2022-01",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1186/s13550-025-01333-4",
+          "published_at": "2025",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "TMTV",
+        "MTV",
+        "lymphoma",
+        "DLBCL",
+        "V-Net",
+        "U-Net",
+        "prognosis",
+        "external_validation",
+        "LYSA",
+        "pre-cutoff"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T03:34:54"
+    },
+    "d7a9c9": {
+      "title": "Automated PET lesion detection/classification primaries: LiDAR (FDG), cascaded CNN Pentixafor myeloma, 3D CNN nodule AUC 0.8385, nnU-Net F1 0.91",
+      "task_id": "T5",
+      "summary": "Lesion detection/classification primary evidence: LiDAR whole-body FDG CNN pipeline, cascaded CNN 68Ga-Pentixafor myeloma bone lesions, stacked 3D CNN nodule AUC 0.8385, nnU-Net F1 0.91/NPV 96%/PPV 74%, with AutoPET II showing PSMA/pediatric domain collapse.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5817261",
+          "published_at": "2018-01-08",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33527089",
+          "published_at": "2021-02",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://www.springermedicine.com/multiple-myeloma/the-deep-learning-radiomics-nomogram-for-risk-stratification-in-/53030730",
+          "published_at": "2023",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://autopet-v.grand-challenge.org/datasets",
+          "published_at": "2024",
+          "source_tier": "official"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1186/s13550-025-01333-4",
+          "published_at": "2025",
+          "source_tier": "secondary"
+        }
+      ],
+      "tags": [
+        "lesion_detection",
+        "classification",
+        "myeloma",
+        "Pentixafor",
+        "LiDAR",
+        "cascaded_CNN",
+        "domain_shift",
+        "pre-cutoff"
+      ],
+      "quality_score": 84,
+      "created_at": "2026-11-26T03:35:07"
+    },
+    "55628a": {
+      "title": "Low-count whole-body PET/MRI reconstruction benchmark: five AI algorithms (U-Net, EDSR, EDSR-ViT, GAN, SwinIR) across 75%→1% dose spectrum (Wang et al., EJNMMI 2023)",
+      "task_id": "T2-T4",
+      "summary": "Multicentre benchmark (Wang et al., EJNMMI 2023) of five AI algorithms restoring low-count whole-body PET/MRI across 75%→1% of the 3 MBq/kg FDG dose: SwinIR best (SSIM 0.910, PSNR 39.9 dB at 6.25% dose, ΔSSIM +0.106/+0.211 internal/external), with hallucination and erroneous upstaging at 1% dose.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10387227",
+          "published_at": "2023-01-12",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.1007/s00259-022-06097-w",
+          "published_at": "2023-01-12",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "reconstruction",
+        "low_count",
+        "dose_reduction",
+        "benchmark",
+        "SwinIR",
+        "U-Net",
+        "EDSR",
+        "EDSR-ViT",
+        "GAN",
+        "transformer",
+        "PET-MRI",
+        "quantitative",
+        "SSIM",
+        "PSNR"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T03:35:20"
+    },
+    "9a7759": {
+      "title": "Veziroglu et al Semin Nucl Med 2023: named AI segmentation/detection models & software for lymphoma PET/CT (PARS, RECOMIA, DeepMedic, DenseX-Net, DBSCAN, FC CRF, LIFEx, MIM, IBEX, PETSTAT, RaCat)",
+      "task_id": "task13",
+      "summary": "Pre-2024 enumerative review table naming specific DL models and software for lymphoma PET/CT segmentation, detection, TMTV quantification and radiomics (PARS, RECOMIA, DeepMedic, DenseX-Net, DBSCAN, FC CRF, cellular automata, UNet variants, LIFEx, MIM, IBEX, PETSTAT, RaCat).",
+      "sources": [
+        {
+          "published_at": "2023-03-01",
+          "source_tier": "secondary",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36870800/"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://geiselmed.dartmouth.edu/student-research/wp-content/uploads/sites/103/2023/12/Farhadi-Faraz-4.pdf"
+        }
+      ],
+      "tags": [
+        "T1",
+        "segmentation",
+        "MTV-TMTV",
+        "detection-classification",
+        "named-models",
+        "enumerative-source",
+        "lymphoma",
+        "radiomics"
+      ],
+      "quality_score": 85,
+      "created_at": "2026-11-26T03:35:25"
+    },
+    "f7c901": {
+      "title": "Fallahpoor et al 2023/2024 CMPB: DL techniques in PET/CT from sinogram to image space (99 studies 2017-2022; application & model-family enumeration)",
+      "task_id": "task13",
+      "summary": "Pre-2024 systematic review (99 studies, 2017–2022) enumerating DL applications across the PET/CT pipeline from sinogram to image space: attenuation correction, denoising/image enhancement, reconstruction, detection, segmentation, classification, radiomics, with named model families (U-Net, ResNet, VGG, DenseNet, GANs, transformers, GCNs).",
+      "sources": [
+        {
+          "published_at": "2023-10-21",
+          "source_tier": "secondary",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37924769/"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0010482523005461"
+        },
+        {
+          "source_tier": "secondary",
+          "url": "https://researchers.une.edu.au/en/publications/deep-learning-techniques-in-petct-imaging-a-comprehensive-review-"
+        }
+      ],
+      "tags": [
+        "T1",
+        "enumerative-source",
+        "attenuation",
+        "denoising",
+        "reconstruction",
+        "detection-classification",
+        "segmentation",
+        "radiomics",
+        "sinogram"
+      ],
+      "quality_score": 75,
+      "created_at": "2026-11-26T03:35:55"
+    },
+    "fd6098": {
+      "title": "ANN coincidence sorter for random-coincidence reduction in PET list-mode data (Oliver et al., Rafecas group): RF 69%→53% at matched efficiency",
+      "task_id": "T2-T4",
+      "summary": "Supervised 4-2x4-1 ANN coincidence sorter on singles list-mode data cut the randoms fraction from 69% to 53% at matched 94% efficiency (simulated small-animal LSO scanner, 1 mCi IQ phantom), improving CRC 0.72→0.79 and spill-over ratio 65%→60%.",
+      "sources": [
+        {
+          "url": "https://digital.csic.es/bitstream/10261/412617/1/XarNeu_FinalVersion.pdf",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "acquisition",
+        "randoms",
+        "coincidence_sorting",
+        "ANN",
+        "MLP",
+        "list_mode",
+        "delayed_window",
+        "quantitative",
+        "simulation_only"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T03:36:06"
+    },
+    "c13bf3": {
+      "title": "T1 CONSOLIDATED enumerative checklist: named PET AI/DL methods by workflow category with sources & gaps",
+      "task_id": "task13",
+      "summary": "Master consolidated exact-name checklist of pre-early-2024 independent enumerative sources covering all 12 requested PET workflow categories, with per-category named methods/tools and explicitly disclosed remaining gaps.",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1109/JPROC.2019.2936809",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36870800/",
+          "published_at": "2023-03-01",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37924769/",
+          "published_at": "2023-10-21",
+          "source_tier": "secondary"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s00259-022-05891-w",
+          "published_at": "2022-11-15",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11023777/",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://doi.org/10.1002/mp.12490",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "T1",
+        "consolidated",
+        "checklist",
+        "enumerative-source",
+        "named-models",
+        "gaps-disclosed"
+      ],
+      "quality_score": 90,
+      "created_at": "2026-11-26T03:36:17"
+    },
+    "9cdda8": {
+      "title": "LMPDnet deep unrolled primal-dual TOF list-mode PET reconstruction: full comparison tables vs LM-OSEM/LM-EMTV/LM-SPDHG(-TV)/FastPET-2D",
+      "task_id": "T2-T4",
+      "summary": "LMPDnet deep unrolled primal-dual network for TOF list-mode PET beats LM-OSEM/LM-EMTV/LM-SPDHG(-TV)/FastPET-2D across count levels (PSNR 24.30 dB/SSIM 0.957 at 1e6 counts), TOF resolutions and bin numbers, with mean CNR 5.983 vs 4.249-4.930 on 40 Siemens Quadra patient studies.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2410.11148v1",
+          "published_at": "2024-10-15",
+          "source_tier": "primary"
+        },
+        {
+          "url": "https://github.com/RickHH/LMPDnet",
+          "source_tier": "primary"
+        }
+      ],
+      "tags": [
+        "reconstruction",
+        "unrolled",
+        "learned_primal_dual",
+        "TOF",
+        "list_mode",
+        "LMPDnet",
+        "FastPET",
+        "quantitative",
+        "CNRS",
+        "Siemens_Quadra"
+      ],
+      "quality_score": 93,
+      "created_at": "2026-11-26T03:36:39"
+    }
+  },
+  "analyses": {}
+}

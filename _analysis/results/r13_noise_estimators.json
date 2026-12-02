@@ -1,0 +1,123 @@
+{
+  "experiment": "P3.1 follow-up: judge-noise estimators (POST-HOC)",
+  "post_hoc": true,
+  "note": "Not pre-registered. r13_judge_stability.py and the P3.1 design in r13_design.json are unchanged; this only decomposes the same paired sample by estimator.",
+  "pre_registered_instrument": "r13_judge_stability.py",
+  "run1_label": "baseline_cs8",
+  "run2_label": "baseline_cs8_self",
+  "sample_n": 40,
+  "sample_seed": 20261202,
+  "sample_matches_design": true,
+  "paired_n": 39,
+  "pooled": {
+    "n": 39,
+    "mean_delta": 0.002985336446615925,
+    "sd": 0.0456966101490219,
+    "sd_ci95": [
+      0.037345374911642824,
+      0.05889341729938578
+    ],
+    "exact_n": 9,
+    "exact": 0.23076923076923078,
+    "max_abs_delta": 0.1694915254237288
+  },
+  "official_macro": {
+    "n": 39,
+    "mean_delta": -0.010371610039882266,
+    "sd": 0.0653581325079723,
+    "sd_ci95": [
+      0.05341367672733817,
+      0.08423302645749867
+    ],
+    "exact_n": 4,
+    "exact": 0.10256410256410256,
+    "max_abs_delta": 0.2555555555555556
+  },
+  "per_dimension": {
+    "info_recall": {
+      "n": 39,
+      "mean_delta": 0.008781288509503556,
+      "sd": 0.049936264479407945,
+      "sd_ci95": [
+        0.040810215737859465,
+        0.06435744911422528
+      ],
+      "exact_n": 12,
+      "exact": 0.3076923076923077,
+      "max_abs_delta": 0.17777777777777776,
+      "criteria_total": 2053,
+      "criteria_per_task": 52.64102564102564
+    },
+    "analysis": {
+      "n": 39,
+      "mean_delta": -0.01831492204795372,
+      "sd": 0.1143010443490652,
+      "sd_ci95": [
+        0.09341207892856183,
+        0.1473102508184446
+      ],
+      "exact_n": 18,
+      "exact": 0.46153846153846156,
+      "max_abs_delta": 0.2857142857142857,
+      "criteria_total": 461,
+      "criteria_per_task": 11.820512820512821
+    },
+    "presentation": {
+      "n": 39,
+      "mean_delta": -0.021581196581196584,
+      "sd": 0.12628861374261738,
+      "sd_ci95": [
+        0.1032088728662654,
+        0.16275973217816697
+      ],
+      "exact_n": 31,
+      "exact": 0.7948717948717948,
+      "max_abs_delta": 0.6666666666666667,
+      "criteria_total": 227,
+      "criteria_per_task": 5.82051282051282
+    }
+  },
+  "criterion_flips": {
+    "total_criteria": 2741,
+    "flips": 184,
+    "rate": 0.06712878511492155,
+    "by_dim": {
+      "info_recall": {
+        "criteria": 2053,
+        "flips": 125,
+        "rate": 0.06088650754992694
+      },
+      "analysis": {
+        "criteria": 461,
+        "flips": 44,
+        "rate": 0.09544468546637744
+      },
+      "presentation": {
+        "criteria": 227,
+        "flips": 15,
+        "rate": 0.06607929515418502
+      }
+    }
+  },
+  "task_clustering": {
+    "mean_flips": 4.717948717948718,
+    "var_flips": 11.102564102564102,
+    "poisson_var": 4.717948717948718,
+    "binomial_var": 4.401238552278318,
+    "overdispersion_poisson": 2.3532608695652173,
+    "overdispersion_binomial": 2.522599938786962,
+    "worst5_share": 0.29347826086956524,
+    "worst10_share": 0.5,
+    "zero_flip_tasks": 2,
+    "max_flips": 14
+  },
+  "superseded": {
+    "figure": 0.0282,
+    "n": 9,
+    "sd_ci95": [
+      0.01904791343097034,
+      0.054025119939137806
+    ],
+    "reason": "the n=39 estimate's 95% CI excludes this point value; the n=9 estimate's own CI is very wide and its estimator was never recorded"
+  }
+}

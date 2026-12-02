@@ -1,0 +1,26 @@
+{
+  "chapter_id": 6,
+  "chapter_title": "Advantages and Disadvantages of the Three Categories",
+  "chapter_goals": [
+    "Deliver the required qualitative comparison table, clearly labelled as general considerations rather than evidence-backed findings"
+  ],
+  "sections_description": "### 1. Table 6 - Advantages and Disadvantages of Various Techniques\n- Rows: Hand-crafted Motion Features; Depth Information; Deep Learning; columns Advantages and Disadvantages.\n- 1.1 Grounding available from evidence: two-stream abstract states limited training data and the goal of generalising best-performing hand-crafted features; local records confirm the requirement for per-category advantages and disadvantages.\n- 1.2 Status label: considerations are generic and not attributed to any retrieved comparative study.\n### 2. Consequences for interpretation\n- No quantitative basis exists for ranking the categories against one another.\nExpected output form: qualitative table with an explicit status qualification plus supporting narrative.",
+  "candidate_evidence": [
+    "8956b5",
+    "d7c690",
+    "8fabc6",
+    "0996a6"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:58:30",
+  "reranked_evidence": [
+    "d7c690",
+    "8956b5",
+    "0996a6",
+    "8fabc6"
+  ],
+  "cited_urls": [
+    "https://arxiv.org/abs/1406.2199"
+  ]
+}

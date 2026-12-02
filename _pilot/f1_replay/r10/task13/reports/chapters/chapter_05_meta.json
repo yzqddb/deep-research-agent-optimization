@@ -1,0 +1,54 @@
+{
+  "chapter_id": 5,
+  "chapter_title": "Clinical Tasks I: Segmentation and Lesion Detection/Classification",
+  "chapter_goals": [
+    "Describe AI auto-segmentation of tumors/organs including thresholding lineage and DL architectures",
+    "Describe lesion detection and benign/malignant classification with performance metrics",
+    "Address domain generalization limits via AutoPET challenges"
+  ],
+  "sections_description": "1. Segmentation paradigms\n - AAPM TG-211 classical automation: FTS/ATS, watershed, FCM, FLAB, active contours, graph cut, random walk, decision tree, STAPLE\n - DL architectures: U-Net, V-Net, nnU-Net, DeepMedic, DenseX-Net; tools PARS, RECOMIA\n2. Whole-body lesion segmentation challenges\n - AutoPET 2022 and AutoPET II: best Dice 0.5038, collapse pediatric 0.32 PSMA 0.18; nnU-Net F1 0.91 NPV 96 PPV 74\n3. Organ/tumor specific segmentation\n - nnU-Net lung tumour DSC 0.74 (4D)/0.82 (3D)\n4. Lesion detection\n - LiDAR whole-body FDG pipeline; U-Net+3D CNN mediastinal node sens 0.87; cascaded CNN Pentixafor myeloma\n5. Benign/malignant classification\n - Stacked 3D CNN pulmonary nodule AUC 0.8385; LARS ResNet34 lymphoma AUC 0.949-0.953",
+  "candidate_evidence": [
+    "e115bc",
+    "9a7759",
+    "73debb",
+    "25eae6",
+    "3e3e6f",
+    "d7a9c9",
+    "daa206",
+    "b197b3",
+    "382a04",
+    "f7c901",
+    "c13bf3",
+    "0c7fa6"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:02:13",
+  "reranked_evidence": [
+    "e115bc",
+    "3e3e6f",
+    "9a7759",
+    "25eae6",
+    "73debb",
+    "0b282c",
+    "d7a9c9",
+    "daa206",
+    "382a04",
+    "b197b3",
+    "f7c901"
+  ],
+  "cited_urls": [
+    "https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.12124",
+    "https://link.springer.com/article/10.1007/s00330-024-10751-2",
+    "https://pubmed.ncbi.nlm.nih.gov/36870800/",
+    "https://www.autopet.org/autopeti.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12955503",
+    "https://www.nature.com/articles/s41598-017-00426-y",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5817261",
+    "https://link.springer.com/article/10.1007/s13139-023-00821-6",
+    "https://link.springer.com/article/10.1007/s00259-021-05513-x",
+    "https://doi.org/10.1016/S2589-7500(23)00203-0",
+    "https://pubmed.ncbi.nlm.nih.gov/37924769/",
+    "https://www.eshi-society.org/autopet-2022"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "转型方案的总体框架与'增量模式'新设计",
+  "chapter_goals": [
+    "说明两大关键转变：土地出让金征收对象转向改善型住房、对存量住房引入房产税",
+    "阐述增量模式：对新增普通商品房征收利润税、土地出让金重点转向容积率低于1.0或建筑面积超过144平方米的改善型住房",
+    "标注方案要素的可追溯性与政策状态"
+  ],
+  "sections_description": "### 3.1 两大关键转变的总体框架\n- 转变一：土地出让金征收对象从普通住房转向'改善型住房'。\n- 转变二：对现有住房存量（'存量'）引入房产税。\n- 学术依据：赵燕菁'存量逐步过渡到财产税，增量还是走原来的路'二元框架；童超(2014)新旧房分类管理双轨制。\n### 3.2 增量模式的具体内容\n- 对新增普通商品房征收利润税。\n- 土地出让金征收重点转向改善型住房（题设定义：容积率低于1.0或建筑面积超过144平方米）。\n### 3.3 可追溯性与政策状态校勘\n- '利润税''土地出让金转向改善型住房'在人类权威来源中未见完整条款，属待论证的规范性方案；现行涉及开发利润的税种为土地增值税与企业所得税。\n- 2021年10月23日人大常委会授权国务院房地产税试点五年，截至证据时点试点办法从未印发。",
+  "candidate_evidence": [
+    "3bf678",
+    "a6fce1",
+    "8014be",
+    "da4982",
+    "21d439",
+    "87eeeb"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T22:59:33",
+  "reranked_evidence": [
+    "a6fce1",
+    "da4982",
+    "21d439",
+    "87eeeb",
+    "3bf678"
+  ],
+  "cited_urls": [
+    "https://www.sohu.com/a/692307880_828724",
+    "https://www.guancha.cn/zhaoyanjing/2022_12_09_670449.shtml",
+    "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/201404/t20140414_1065183.shtml",
+    "http://www.crfoundation.org/filesCser/201202.pdf",
+    "https://www.ykzq.com/products/download-new/rpt/2025-03-23/af1c7d694d8049a59c04d06b9826704e.pdf",
+    "https://ghzyj.sh.gov.cn/ddsqzl/2025zxh/zjgd/20251211/4d9bd903fceb453a866d952b6d630301.html",
+    "https://www.aisixiang.com/data/184897.html",
+    "https://www.guancha.cn/zhaoyanjing/2026_06_26_821696.shtml",
+    "http://jjckb.xinhuanet.com/20250220/b7bd9890681248eea534f5f90d1f2e02/c.html",
+    "https://pic.bankofchina.com/bocappd/rareport/202007/P020200727517905196161.pdf"
+  ]
+}

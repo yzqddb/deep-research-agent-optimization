@@ -1,0 +1,40 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "补充性方法之二：标记语言与工具",
+  "chapter_goals": [
+    "介绍 Machinations、Cook 的 skill atoms、Koster 的游戏语法、game atoms、Ludocore/Sketch-It-Up、UML/Petri 网、GDD 等",
+    "说明每种标记/工具关注的侧面及其局限"
+  ],
+  "sections_description": "### 3.1 Machinations（Dormans）\n- 可执行的可视化记号：sources/drains/converters/pools/registers/gates/modifiers/activators/queues/triggers 等原语；模拟内部经济与反馈结构；\"1,000 runs in a few seconds\"\n- 局限：仅面向系统性机制与资源流；无叙事/美学/玩家动机覆盖；学习曲线陡峭；2012 工具依赖 Adobe Flash；缺乏有效性系统评估\n### 3.2 Dan Cook 的 skill atoms / interaction loops (2007)\n- 五要素 Decision/Action/Simulation/Feedback/Modeling；skill chain 有向图；五种原子状态（Mastered/Partially mastered/Unexercised/Active/Burned out）；burnout、pre-existing skills、arcs\n- 局限：作者自称只描述了最基本方面、是\"foundational starting point\"；聚焦学习与技能获得\n### 3.3 其他记号与工具\n- Koster \"The Science of Play\"/游戏语法（fun = learning 的新奇度消耗模型）；Smith & Maglio game atoms (MDA 映射)；Hohlfeld Sketch-It-Up；Bissell et al. UML；Petri 网；Valente Ludocore；Costikyan 资源流/Rollings & Adams 资源流模型；Caillette 游戏文法\n- 综合局限：均偏重单一子系统（经济、技能、静态结构），缺少端到端规定性流程与实证评估",
+  "candidate_evidence": [
+    "7ff12c",
+    "e65e5f",
+    "63ce9f",
+    "9fa5bc",
+    "c5f563",
+    "a533b0",
+    "4ac114"
+  ],
+  "need_raw_chunks": false,
+  "loaded_chunks": [],
+  "created_at": "2026-12-01T23:05:16",
+  "reranked_evidence": [
+    "63ce9f",
+    "7ff12c",
+    "c5f563",
+    "e65e5f",
+    "9fa5bc",
+    "a533b0",
+    "4ac114"
+  ],
+  "cited_urls": [
+    "https://dl.digra.org/index.php/dl/article/download/606/606",
+    "https://jorisdm.github.io/files/Dormans-Thesis-online-version.pdf",
+    "https://machinations.io/",
+    "https://ptgmedia.pearsoncmg.com/images/9780321820273/samplepages/0321820274.pdf",
+    "https://www.gamedeveloper.com/design/the-machinations-workshop-exploring-systems-through-play-",
+    "https://lostgarden.com/2021-03-13/the-chemistry-of-game-design-2",
+    "https://www.sbgames.org/sbgames2013/proceedings/artedesign/33-dt-paper.pdf",
+    "https://www.gamasutra.com/view/feature/3094/formal_abstract_design_tools.php"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "title": "游戏设计方法论的困境与探索：补充性方法与核心方法（截至2021年中期）",
+  "created_at": "2026-12-01T22:58:23",
+  "updated_at": "2026-12-01T23:01:37",
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "title": "方法论的困境：游戏设计与游戏开发的区分及方法空白",
+      "goals": [
+        "说明 Game Design 与 Game Development 的分析性区分",
+        "梳理行业缺乏统一设计流程共识、以轶事代话语、GDD 局限等困境证据",
+        "呈现各系统相互竞争且无验证导致的碎片化局面"
+      ],
+      "sections_description": "### 1. 概念区分\n- 游戏设计的对象：规则、内容、机制与玩家体验的构想与塑造\n- 游戏开发的外延：程序、美术、音频、制作管理、测试与交付\n- 团队实践中两者交织，故为分析性区分而非阶段边界\n**产出形式**：连续段落 + 一段界定说明\n\n### 2. 为什么说是\"方法论困境\"\n- Church 1999：缺乏共同设计词汇是\"设计演进的主要抑制因素\"\n- Barwood GDC 2001：游戏设计是\"不确定而模糊的事业\"，与艺术、建筑、写作、电影、工程、医学、法律类似\n- Kreimeier 2003：不存在被普遍接受的设计过程；\"discourse by anecdote\"；GDD 作为主要交付物的局限（含 Rollings 关于 GDD 会随实现而过时、以及 GDD 模板/结构问题的引述）\n- Adams & Dormans：设计实践仍处前范式阶段\n**产出形式**：论证性段落，保留原文关键措辞并加引号\n\n### 3. 碎片化的表现\n- 平行系统并存：FADT、400 Project、Game Design Patterns、IC2 Lexicon、Machinations、skill atoms、MDA\n- 术语不统一（如 \"game mechanics\" 的多义）\n- 缺少有效性验证研究（Neil 2012 呼吁评估）\n**产出形式**：简短清单式段落，指向后续章节",
+      "candidate_evidence": [
+        "dad6eb",
+        "e20d3d",
+        "4ac114",
+        "0aa265",
+        "d60e40",
+        "63ce9f",
+        "b7f693",
+        "374ab4"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey",
+        "https://www.yumpu.com/en/document/view/24588533/gamasutra-features-formal-abstract-design-tools-071699",
+        "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+        "https://gameactive.org/dist/ACGD.pdf",
+        "https://mitpress.mit.edu/9780262240451/rules-of-play",
+        "https://dl.digra.org/index.php/dl/article/download/606/606",
+        "https://www.jesperjuul.net/ludologist/2006-04-06/the-400-project-now-at-112",
+        "https://www.finitearts.com/Pages/400page.html"
+      ]
+    },
+    {
+      "chapter_id": 2,
+      "title": "补充性方法之一：经典游戏设计书籍",
+      "goals": [
+        "介绍 Chris Crawford、Salen & Zimmerman、Ernest Adams、Adams & Dormans 等代表性著作的主要内容",
+        "说明每本书为何未能成为统一方法论"
+      ],
+      "sections_description": "### 1. 早期奠基：Crawford\n- The Art of Computer Game Design (1984, 1997 网络再版) 的定位与贡献\n- 第 6 章中的八步 Game Design Sequence\n- 局限：面向电子游戏早期语境、非通用可复用体系\n**产出形式**：叙述段落 + 步骤列举\n\n### 2. 理论化路径：Rules of Play\n- Salen & Zimmerman 2003（MIT Press）的核心概念（如 games as rule-based systems、meaningful play、design space 等按笔记所载）\n- 局限：偏理论框架与概念辨析，不提供端到端设计流程\n**产出形式**：叙述段落\n\n### 3. 工程化路径：Fundamentals of Game Design 与 Game Mechanics\n- Ernest Adams（含与 Dormans 合作的版本）教材式知识组织\n- Game Mechanics: Advanced Game Design (2012) 的关注点（内部经济、系统性机制）\n- 局限：教材性质、经验启发式为主，不构成统一方法\n**产出形式**：叙述段落 + 对比小结\n\n### 4. 为何书籍层无法统一方法论\n- 取向差异、抽象层级不同、缺乏共享词汇与验证\n**产出形式**：总结段",
+      "candidate_evidence": [
+        "375dea",
+        "b7f693",
+        "a533b0",
+        "c5f563",
+        "4b9234",
+        "7ff12c",
+        "374ab4",
+        "61a37d"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://gameactive.org/dist/ACGD.pdf",
+        "https://mitpress.mit.edu/9780262240451/rules-of-play",
+        "https://www.designersnotebook.com/Books/Fundamentals3e/fundamentals3e.htm",
+        "https://ptgmedia.pearsoncmg.com/images/9780321820273/samplepages/0321820274.pdf",
+        "https://dl.digra.org/index.php/dl/article/download/606/606",
+        "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+        "https://dl.digra.org/index.php/dl/article/download/1935/1934",
+        "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey"
+      ]
+    },
+    {
+      "chapter_id": 3,
+      "title": "补充性方法之二：标记语言与设计工具",
+      "goals": [
+        "介绍 Machinations 的符号元素、用途与自陈局限",
+        "介绍 Dan Cook 的 skill atoms / 交互循环及其适用范围",
+        "概览其他形式化模型与工具（UML、Petri 网、Ludocore、Sketch-It-Up、Koster 的 game grammar、Rollings/Adams 资源流模型等）"
+      ],
+      "sections_description": "### 1. Machinations（Dormans）\n- 出处：Engineering Emergence 博士论文（2012）与 Game Mechanics（2012）\n- 符号元素：pools/sources/drains/converters/inverters/counters；可执行模拟资源流经济\n- 关注面：内部经济与涌现；局限：仅覆盖系统性机制，无叙事/美学/动机覆盖，学习曲线陡，原 Flash 工具失传，缺乏系统有效性评估\n**产出形式**：叙述段落 + 符号元素表\n\n### 2. Skill atoms（Daniel Cook, 2007）\n- 五要素：Decision、Action、Simulation、Feedback、Modeling\n- skill chain 有向图、五种原子状态、pre-existing skills 与 arcs\n- Cook 自评仅为\"最基础方面\"\"起点\"\n**产出形式**：叙述段落 + 状态列举\n\n### 3. 其他标记与工具\n- Neil 2012 列举的形式模型/图形标记/软件工具清单\n- Almeida & da Silva 2013 系统综述的分类（词汇表、规则集、本体/分类法、视觉标记）与 14 项工具需求\n**产出形式**：表格汇总（名称—关注面—局限）",
+      "candidate_evidence": [
+        "7ff12c",
+        "e65e5f",
+        "63ce9f",
+        "9fa5bc",
+        "b7f693",
+        "374ab4"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://jorisdm.github.io/files/Dormans-Thesis-online-version.pdf",
+        "https://ptgmedia.pearsoncmg.com/images/9780321820273/samplepages/0321820274.pdf",
+        "https://www.gamedeveloper.com/design/the-designer-s-notebook-machinations-a-new-way-to-design-game-mechanics",
+        "https://lostgarden.com/2021-03-13/the-chemistry-of-game-design-2",
+        "https://www.gamasutra.com/view/feature/129948/the_chemistry_of_game_design.php",
+        "https://dl.digra.org/index.php/dl/article/download/606/606",
+        "https://www.sbgames.org/sbgames2013/proceedings/artedesign/33-dt-paper.pdf",
+        "https://petrilankoski.com/2017-12-20/game-design-research-an-overview"
+      ]
+    },
+    {
+      "chapter_id": 4,
+      "title": "补充性方法之三：分析框架（以 MDA 为代表）",
+      "goals": [
+        "准确陈述 MDA 三组件与八类美学",
+        "解释描述性与规定性的区别，以及 MDA 为何主要用于分析而非直接指导设计",
+        "补充其他分析性框架与本体（GOP、GameFlow、Zagal/Lindley 分类等）"
+      ],
+      "sections_description": "### 1. MDA 的内容\n- Hunicke、LeBlanc、Zubek（2004，AAAI Workshop on Narrative Intelligence at IAGIS / GDC 相关）\n- Mechanics-Dynamics-Aesthetics 定义与三者关系、设计者与玩家相反方向的视角\n- 八类美学逐条列出：Sensation、Fantasy、Narrative、Challenge、Fellowship、Discovery、Expression、Submission\n**产出形式**：叙述段落 + 八美学表\n\n### 2. 描述性 vs 规定性\n- 原论文自我定位：理解游戏的形式化方法、帮助描述与分析\n- 不提供从目标体验反推具体机制的完备配方\n- 引用 Revisiting MDA 等后续讨论\n**产出形式**：论证段落\n\n### 3. 同类分析框架\n- Game Ontology Project、GameFlow、Zagal 的分类、Lindley 等\n- 这些框架的共同特征与局限\n**产出形式**：短段落 + 对照",
+      "candidate_evidence": [
+        "dd9ee3",
+        "ecf116",
+        "b7f693",
+        "374ab4",
+        "9fa5bc",
+        "63ce9f"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://users.cs.northwestern.edu/~hunicke/pubs/MDA.pdf",
+        "https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/",
+        "https://www.cs.northwestern.edu/itc/media/hunicke04mda.pdf",
+        "https://www.gamedeveloper.com/design/revisiting-the-mda-framework",
+        "petrilankoski.com",
+        "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+        "https://www.sbgames.org/sbgames2013/proceedings/artedesign/33-dt-paper.pdf",
+        "https://dl.digra.org/index.php/dl/article/download/60/60/57"
+      ]
+    },
+    {
+      "chapter_id": 5,
+      "title": "核心方法：游戏设计模式（Game Design Patterns）",
+      "goals": [
+        "追溯设计模式的建筑学起源（Christopher Alexander）与早期计算机界尝试",
+        "厘清关键推动者 Björk、Holopainen、Sus Lundgren、Kreimeier 的角色与时间线",
+        "说明模式模板、命名模式与模式集合规模",
+        "分析未被行业广泛采纳的原因，并与 400 Project、FADT 等平行系统对照"
+      ],
+      "sections_description": "### 1. 思想起源\n- Christopher Alexander《A Pattern Language》(1977) 与《The Timeless Way of Building》(1979)，253 个模式\n- 软件工程模式（Gamma 等）与 Zachary Booth Simpson 1998/1999 \"Design Patterns for Computer Games\"、Hecker & Simpson 2000\n- Kreimeier 自 1997 年起关注该主题；2002-03-13 Gamasutra \"The Case For Game Design Patterns\"\n**产出形式**：叙述段落 + 时间线\n\n### 2. 关键推动者与产出\n- Björk（Interactive Institute PLAY 组）、Holopainen（Nokia Research Center）、Sus Lundgren（Chalmers）的身份与机构\n- 2002 Computer Game Design Patterns workshop；DiGRA 2003 \"Level Up\" 论文；GDC 2003 讲座讲义；Patterns in Game Design（Charles River Media，ISBN 1-58450-354-8，2004/2005）；gdp3 wiki 与 gameplaydesignpatterns.org\n- 结构性框架层次（game instance/game session/play session）与三类组件；超过 200 个模式候选；对 9 名职业设计师的访谈\n**产出形式**：叙述段落 + 里程碑表\n\n### 3. 模式本身的结构与示例\n- GDC 2003 讲义中的模式模板字段\n- 命名模式示例：WEENIE、WEENIE CHAIN、FILTER、PREDICTABLE CONSEQUENCE、PAPER-ROCK-SCISSORS、PRIVILEGED MOVE、PROXY\n- PAPER ROCK SCISSORS 的上位/子模式与示例游戏\n- 书的 12 个模式收集章节与 gdp3 wiki 分类\n**产出形式**：模板列举 + 示例段落\n\n### 4. 采纳障碍与作者自陈的批评\n- 作者预先列举的批评（时尚/过于形式/不够形式/任意）\n- 成功标准设定得很温和（设计师主观帮助而非销量；允许多个模式集合）\n- 读者与 Schreiber 2007 评价：作为分类法有价值但过于学术、枯燥\n- 模板与 Alexander 式问题—解决方案结构的张力；库间不兼容与分类碎片化；抽象性与填写成本；缺乏系统验证\n- 标题拥挤现象：Rollings & Adams 同名书、Kreimeier 预告但未出版的书\n**产出形式**：分点小节 + 论证段落",
+      "candidate_evidence": [
+        "75f75d",
+        "432ff5",
+        "f84b08",
+        "0dd308",
+        "1b073f",
+        "520794",
+        "0aa265",
+        "4ac114",
+        "d60e40"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf",
+        "https://dl.digra.org/index.php/dl/article/view/60",
+        "https://dl.digra.org/index.php/dl/article/download/60/60/57",
+        "https://research.chalmers.se/en/publication/9284",
+        "https://www.patternlanguage.com/bookstore/pattern-language.html",
+        "https://en.wikipedia.org/wiki/The_Timeless_Way_of_Building",
+        "https://www.gamedeveloper.com/design/the-case-for-game-design-patterns",
+        "https://www.gbv.de/dms/ilmenau/toc/396957099.PDF",
+        "https://gdp.cse.chalmers.se/index.php?title=Category%3APatterns",
+        "http://teachingdesign.blogspot.com/2007/07/textbook-review-patterns-in-game-design.html",
+        "http://www.fdg2013.org/program/workshops/papers/DPG2013/b3-dormans.pdf",
+        "https://tt.utu.fi/ar/wp-content/uploads/2016/09/Comparative-Analysis-on-Game-Design-Pattern-Collections-final_typokorjaus.pdf",
+        "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey"
+      ]
+    },
+    {
+      "chapter_id": 6,
+      "title": "总结：核心方法论为何难以普及",
+      "goals": [
+        "综合前述证据回答用户第四问",
+        "给出谨慎的证据结论：未形成统一行业标准而非从业者普遍拒绝"
+      ],
+      "sections_description": "### 1. 三重叠加的解释\n- 跨领域概念与词汇未统一\n- 设计活动的迭代性与语境依赖性\n- 知识表达形式各自只覆盖局部层面\n**产出形式**：论证段落\n\n### 2. 模式路线的特定困难\n- 半形式知识语言不等于端到端流程\n- 缺乏量化采纳证据与有效性研究\n- 平行系统竞争与整合缺失\n**产出形式**：总结段落 + 展望（截至 2021 年中的状态）",
+      "candidate_evidence": [
+        "dad6eb",
+        "e20d3d",
+        "0dd308",
+        "0aa265",
+        "b7f693",
+        "61a37d",
+        "db022f",
+        "cfd64c",
+        "47f1c0",
+        "89df6c"
+      ],
+      "status": "completed",
+      "cited_urls": [
+        "https://petrilankoski.com/2017-12-20/game-design-research-an-overview",
+        "https://www.gamedeveloper.com/design/game-design-methods-a-2003-survey",
+        "https://dl.digra.org/index.php/dl/article/download/606/606",
+        "https://www.sbgames.org/sbgames2013/proceedings/artedesign/33-dt-paper.pdf",
+        "http://www.fdg2013.org/program/workshops/papers/DPG2013/b3-dormans.pdf",
+        "https://tt.utu.fi/ar/wp-content/uploads/2016/09/Comparative-Analysis-on-Game-Design-Pattern-Collections-final_typokorjaus.pdf",
+        "https://www.gents.it/FILES/ebooks/Game_Design_Patterns.pdf",
+        "https://gameactive.org/dist/ACGD.pdf",
+        "https://mitpress.mit.edu/9780262240451/rules-of-play",
+        "https://dl.digra.org/index.php/dl/article/download/1935/1934"
+      ]
+    }
+  ]
+}

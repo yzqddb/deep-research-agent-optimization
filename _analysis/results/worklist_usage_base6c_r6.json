@@ -1,0 +1,83 @@
+{
+ "token": "get_assertion_worklist",
+ "arms": {
+  "r6": {
+   "root": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r6/ms_deepresearch_v2_r6",
+   "tasks": [
+    {
+     "task": "task1+",
+     "calls": 3,
+     "numbered_lines": 6
+    },
+    {
+     "task": "task10",
+     "calls": 1,
+     "numbered_lines": 0
+    },
+    {
+     "task": "task19",
+     "calls": 1,
+     "numbered_lines": 0
+    },
+    {
+     "task": "task27+",
+     "calls": 2,
+     "numbered_lines": 3
+    },
+    {
+     "task": "task67",
+     "calls": 2,
+     "numbered_lines": 0
+    },
+    {
+     "task": "task80+",
+     "calls": 2,
+     "numbered_lines": 9
+    }
+   ],
+   "n_tasks": 6,
+   "tasks_with_calls": 6,
+   "calls_total": 11,
+   "numbered_lines_total": 18
+  },
+  "base6c": {
+   "root": "<HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_base6c/ms_deepresearch_v2_base6c",
+   "tasks": [
+    {
+     "task": "task1+",
+     "calls": 0,
+     "numbered_lines": 0
+    },
+    {
+     "task": "task10",
+     "calls": 0,
+     "numbered_lines": 0
+    },
+    {
+     "task": "task19",
+     "calls": 0,
+     "numbered_lines": 0
+    },
+    {
+     "task": "task27+",
+     "calls": 0,
+     "numbered_lines": 0
+    },
+    {
+     "task": "task67",
+     "calls": 0,
+     "numbered_lines": 0
+    },
+    {
+     "task": "task80+",
+     "calls": 0,
+     "numbered_lines": 0
+    }
+   ],
+   "n_tasks": 6,
+   "tasks_with_calls": 0,
+   "calls_total": 0,
+   "numbered_lines_total": 0
+  }
+ }
+}

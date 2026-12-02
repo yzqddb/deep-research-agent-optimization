@@ -1,0 +1,125 @@
+[criterion-watch 20:09:05] armed; waiting for r1b and r2b judge runs
+[criterion-watch 21:53:07] judge runs finished (r1b=12 rows, r2b=12 rows)
+[criterion-watch 21:53:07] r1b: criterion_layer_score.py
+12 judged task(s) in <HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r1b/ms_deepresearch_v2_r1b
+--- r1b (12 tasks, 392 criteria)
+  __all__       n=392   mean=+0.4311
+      outermost=report      n=241   mean=+0.4772  1:115  0:126  -1:0
+      outermost=notes_only  n=17    mean=+0.2941  1:5    0:12   -1:0
+      outermost=bodies_only n=46    mean=+0.1957  1:9    0:37   -1:0
+      outermost=absent      n=88    mean=+0.4545  1:40   0:48   -1:0
+      >>> delivered-but-zero: 126/241 = 52.3%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 40
+  info_recall   n=289   mean=+0.4533
+      outermost=report      n=176   mean=+0.5057  1:89   0:87   -1:0
+      outermost=notes_only  n=14    mean=+0.3571  1:5    0:9    -1:0
+      outermost=bodies_only n=35    mean=+0.2000  1:7    0:28   -1:0
+      outermost=absent      n=64    mean=+0.4688  1:30   0:34   -1:0
+      >>> delivered-but-zero: 87/176 = 49.4%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 30
+  analysis      n=72    mean=+0.2500
+      outermost=report      n=46    mean=+0.2609  1:12   0:34   -1:0
+      outermost=notes_only  n=2     mean=+0.0000  1:0    0:2    -1:0
+      outermost=bodies_only n=10    mean=+0.1000  1:1    0:9    -1:0
+      outermost=absent      n=14    mean=+0.3571  1:5    0:9    -1:0
+      >>> delivered-but-zero: 34/46 = 73.9%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 5
+  presentation  n=31    mean=+0.6452
+      outermost=report      n=19    mean=+0.7368  1:14   0:5    -1:0
+      outermost=notes_only  n=1     mean=+0.0000  1:0    0:1    -1:0
+      outermost=bodies_only n=1     mean=+1.0000  1:1    0:0    -1:0
+      outermost=absent      n=10    mean=+0.5000  1:5    0:5    -1:0
+      >>> delivered-but-zero: 5/19 = 26.3%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 5
+  strict(all spans in report): n=188   mean=+0.5319  delivered-but-zero=88/188
+  strict+longest-span>=8   n=139   mean=+0.4532  1:63   0:76  (54.7% zero)
+  strict+longest-span>=12  n=106   mean=+0.4245  1:45   0:61  (57.5% zero)
+  strict+longest-span>=16  n=83    mean=+0.4458  1:37   0:46  (55.4% zero)
+wrote <HOST_WORKSPACE>/_analysis/results/criterion_layer_r1b.json
+[criterion-watch 21:53:16] r2b: criterion_layer_score.py
+12 judged task(s) in <HOST_WORKSPACE>/ms-agent/ms-agent/eval/dr_bench/results/runs_r2b/ms_deepresearch_v2_r2b
+--- r2b (12 tasks, 392 criteria)
+  __all__       n=392   mean=+0.4694
+      outermost=report      n=261   mean=+0.5402  1:141  0:120  -1:0
+      outermost=notes_only  n=13    mean=+0.3846  1:5    0:8    -1:0
+      outermost=bodies_only n=40    mean=+0.2000  1:8    0:32   -1:0
+      outermost=absent      n=78    mean=+0.3846  1:30   0:48   -1:0
+      >>> delivered-but-zero: 120/261 = 46.0%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 30
+  info_recall   n=289   mean=+0.4810
+      outermost=report      n=193   mean=+0.5492  1:106  0:87   -1:0
+      outermost=notes_only  n=11    mean=+0.3636  1:4    0:7    -1:0
+      outermost=bodies_only n=30    mean=+0.2333  1:7    0:23   -1:0
+      outermost=absent      n=55    mean=+0.4000  1:22   0:33   -1:0
+      >>> delivered-but-zero: 87/193 = 45.1%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 22
+  analysis      n=72    mean=+0.2917
+      outermost=report      n=48    mean=+0.3542  1:17   0:31   -1:0
+      outermost=bodies_only n=10    mean=+0.1000  1:1    0:9    -1:0
+      outermost=absent      n=14    mean=+0.2143  1:3    0:11   -1:0
+      >>> delivered-but-zero: 31/48 = 64.6%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 3
+  presentation  n=31    mean=+0.7742
+      outermost=report      n=20    mean=+0.9000  1:18   0:2    -1:0
+      outermost=notes_only  n=2     mean=+0.5000  1:1    0:1    -1:0
+      outermost=absent      n=9     mean=+0.5556  1:5    0:4    -1:0
+      >>> delivered-but-zero: 2/20 = 10.0%  (evidence was in the report and the criterion still scored 0)
+      >>> earned-but-never-retrieved: 5
+  strict(all spans in report): n=213   mean=+0.6150  delivered-but-zero=82/213
+  strict+longest-span>=8   n=156   mean=+0.5641  1:88   0:68  (43.6% zero)
+  strict+longest-span>=12  n=123   mean=+0.5447  1:67   0:56  (45.5% zero)
+  strict+longest-span>=16  n=97    mean=+0.5979  1:58   0:39  (40.2% zero)
+wrote <HOST_WORKSPACE>/_analysis/results/criterion_layer_r2b.json
+[criterion-watch 21:53:26] matched comparison: --arm baseline=<HOST_WORKSPACE>/_analysis/results/criterion_layer_baseline.json --arm r1b=<HOST_WORKSPACE>/_analysis/results/criterion_layer_r1b.json --arm r2b=<HOST_WORKSPACE>/_analysis/results/criterion_layer_r2b.json --arm r1pre=<HOST_WORKSPACE>/_analysis/results/criterion_layer_r1pre.json
+baseline: 130 idx, 118 outside the shared set -> [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132]
+r1b: 12 idx, 0 outside the shared set
+r2b: 12 idx, 0 outside the shared set
+r1pre: 15 idx, 3 outside the shared set -> [14, 15, 16]
+shared idx: 12 -> [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+
+--- baseline (restricted to shared idx)
+  baseline                           n=392   mean=+0.3929  1:157  0:232  -1:3
+     report-layer             n=213   mean=+0.4836 zero=108 (50.7%)  1:104
+     all-spans-delivered      n=164   mean=+0.5610 zero=70 (42.7%)  1:93
+     delivered & span>=8      n=113   mean=+0.4867 zero=56 (49.6%)  1:56
+     delivered & span>=16     n=78    mean=+0.4744 zero=41 (52.6%)  1:37
+     never retrieved          n=97    mean=+0.3814 zero=58 (59.8%)  1:38
+     bodies only              n=48    mean=+0.1042 zero=41 (85.4%)  1:6
+     notes only               n=34    mean=+0.2647 zero=25 (73.5%)  1:9
+     earned while never retrieved: 38
+
+--- r1b (restricted to shared idx)
+  r1b                                n=392   mean=+0.4311  1:169  0:223  -1:0
+     report-layer             n=241   mean=+0.4772 zero=126 (52.3%)  1:115
+     all-spans-delivered      n=188   mean=+0.5319 zero=88 (46.8%)  1:100
+     delivered & span>=8      n=139   mean=+0.4532 zero=76 (54.7%)  1:63
+     delivered & span>=16     n=83    mean=+0.4458 zero=46 (55.4%)  1:37
+     never retrieved          n=88    mean=+0.4545 zero=48 (54.5%)  1:40
+     bodies only              n=46    mean=+0.1957 zero=37 (80.4%)  1:9
+     notes only               n=17    mean=+0.2941 zero=12 (70.6%)  1:5
+     earned while never retrieved: 40
+
+--- r2b (restricted to shared idx)
+  r2b                                n=392   mean=+0.4694  1:184  0:208  -1:0
+     report-layer             n=261   mean=+0.5402 zero=120 (46.0%)  1:141
+     all-spans-delivered      n=213   mean=+0.6150 zero=82 (38.5%)  1:131
+     delivered & span>=8      n=156   mean=+0.5641 zero=68 (43.6%)  1:88
+     delivered & span>=16     n=97    mean=+0.5979 zero=39 (40.2%)  1:58
+     never retrieved          n=78    mean=+0.3846 zero=48 (61.5%)  1:30
+     bodies only              n=40    mean=+0.2000 zero=32 (80.0%)  1:8
+     notes only               n=13    mean=+0.3846 zero=8 (61.5%)  1:5
+     earned while never retrieved: 30
+
+--- r1pre (restricted to shared idx)
+  r1pre                              n=392   mean=+0.4719  1:187  0:203  -1:2
+     report-layer             n=249   mean=+0.5341 zero=114 (45.8%)  1:134
+     all-spans-delivered      n=199   mean=+0.6080 zero=76 (38.2%)  1:122
+     delivered & span>=8      n=145   mean=+0.5655 zero=61 (42.1%)  1:83
+     delivered & span>=16     n=90    mean=+0.5778 zero=36 (40.0%)  1:53
+     never retrieved          n=95    mean=+0.4211 zero=55 (57.9%)  1:40
+     bodies only              n=41    mean=+0.1951 zero=33 (80.5%)  1:8
+     notes only               n=7     mean=+0.5714 zero=1 (14.3%)  1:5
+     earned while never retrieved: 40
+
+wrote <HOST_WORKSPACE>/_analysis/results/criterion_match_judged.json
+[criterion-watch 21:53:26] done at 21:53:26
