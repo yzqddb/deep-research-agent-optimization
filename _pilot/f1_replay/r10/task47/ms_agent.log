@@ -1684,7 +1684,7 @@ The correct action is to write **zero evidence cards** and report failure honest
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     "index": 0,
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     "type": "function",
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     "arguments": {
-[INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]         "path": "<HOME>/.ms_agent/projects/mnt-d-research-ai-for-research-deepresearch-benchmark-ms-agent-ms-agent-eval-dr_bench-results-runs_r7-ms_deepresearch_v2_r7-task47",
+[INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]         "path": "<HOME>/.ms_agent/projects/<PROJECT_DIR>-ms-agent-ms-agent-eval-dr_bench-results-runs_r7-ms_deepresearch_v2_r7-task47",
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]         "pattern": "**/*"
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     },
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     "tool_name": "file_system---glob"
@@ -1703,13 +1703,13 @@ The correct action is to write **zero evidence cards** and report failure honest
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]   \"success\": true,
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]   \"num_files\": 8,
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]   \"filenames\": [
-[INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     \"<HOME>/.ms_agent/projects/mnt-d-research-ai-for-research-deepresearch-benchmark-ms-agent-ms-agent-eval-dr_bench-results-runs_r7-ms_deepresearch_v2_r7-task47/session_22a5b9af.jsonl\",
-[INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     \"<HOME>/.ms_agent/projects/mnt-d-research-ai-for-research-deepresearch-benchmark-ms-agent-ms-agent-eval-dr_bench-results-runs_r7-ms_deepresearch_v2_r7-task47/session_22a5b9af.meta.json\",
+[INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     \"<HOME>/.ms_agent/projects/<PROJECT_DIR>-ms-agent-ms-agent-eval-dr_bench-results-runs_r7-ms_deepresearch_v2_r7-task47/session_22a5b9af.jsonl\",
+[INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     \"<HOME>/.ms_agent/projects/<PROJECT_DIR>-ms-agent-ms-agent-eval-dr_bench-results-runs_r7-ms_deepresearch_v2_r7-task47/session_22a5b9af.meta.json\",
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     \"<HOME>/.ms_agent/projec
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135] ...
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135] n_6af8d1b4.meta.json\",
-[INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     \"<HOME>/.ms_agent/projects/mnt-d-research-ai-for-research-deepresearch-benchmark-ms-agent-ms-agent-eval-dr_bench-results-runs_r7-ms_deepresearch_v2_r7-task47/session_b3c883f9.jsonl\",
-[INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     \"<HOME>/.ms_agent/projects/mnt-d-research-ai-for-research-deepresearch-benchmark-ms-agent-ms-agent-eval-dr_bench-results-runs_r7-ms_deepresearch_v2_r7-task47/session_b3c883f9.meta.json\"
+[INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     \"<HOME>/.ms_agent/projects/<PROJECT_DIR>-ms-agent-ms-agent-eval-dr_bench-results-runs_r7-ms_deepresearch_v2_r7-task47/session_b3c883f9.jsonl\",
+[INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]     \"<HOME>/.ms_agent/projects/<PROJECT_DIR>-ms-agent-ms-agent-eval-dr_bench-results-runs_r7-ms_deepresearch_v2_r7-task47/session_b3c883f9.meta.json\"
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]   ],
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135]   \"truncated\": false
 [INFO:ms_agent] [deep-research-researcher-searcher_tool-54216135] }",
